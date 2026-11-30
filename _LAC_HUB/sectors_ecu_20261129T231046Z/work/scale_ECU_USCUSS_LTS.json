@@ -1,0 +1,21 @@
+{
+ "model": "ECU_USCUSS",
+ "scenario": "LTS",
+ "target_year": 2050,
+ "target": -20547.0,
+ "labels": [
+  "CO2e_CUT"
+ ],
+ "from_year": 2035,
+ "factor": 1.0714285714102516,
+ "factor_limit": 1.0714285714102516,
+ "solved": -8539.43,
+ "gap_percent": 58.44,
+ "reached": false,
+ "solves": 3,
+ "changed_keys": 990,
+ "notes": {
+  "kept: no BAU row": 15,
+  "held at 0, where the scenario already has it": 30
+ }
+}

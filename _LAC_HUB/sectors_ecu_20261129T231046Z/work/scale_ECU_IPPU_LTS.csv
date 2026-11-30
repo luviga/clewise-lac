@@ -1,0 +1,4 @@
+model,scenario,target_year,factor,status,objective,solved,target,values_written,values_not_found,bounded_or_kept
+ECU_IPPU,LTS,2050,1.0,OPTIMAL,3285.81302,4.44051,4.245,658,0,225
+ECU_IPPU,LTS,2050,1.5,OPTIMAL,3163.450341,3.786283,4.245,658,0,360
+ECU_IPPU,LTS,2050,1.149421,OPTIMAL,3249.252913,4.245,4.245,658,0,360

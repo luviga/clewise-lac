@@ -1,0 +1,4 @@
+model,scenario,target_year,factor,status,objective,solved,target,values_written,values_not_found,bounded_or_kept
+ECU_WASTE,LTS,2050,1.0,OPTIMAL,18026.65391,14.2148,2.785,435,0,0
+ECU_WASTE,LTS,2050,1.5,OPTIMAL,18007.6102,14.0556,2.785,435,0,30
+ECU_WASTE,LTS,2050,8.489209,OPTIMAL,17741.40931,11.8297,2.785,435,0,30

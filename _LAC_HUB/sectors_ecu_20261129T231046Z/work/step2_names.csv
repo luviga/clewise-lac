@@ -1,0 +1,27 @@
+model,sheet,scenario,change
+ECU_AGR,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_AGR,Efficiency,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_AGR,SmartGrid,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_AGR,Emission_Restriction,,"rows removed 2, renamed 0, LTS rows built 0"
+ECU_AGR,A-Xtra_Scenarios.xlsx,NDCINC,Other_Scenarios set to NDC
+ECU_IPPU,Scenarios,NDCincond,removed
+ECU_IPPU,Scenarios,NDCcond,renamed NDC
+ECU_IPPU,Scenarios,LTS,built from NDC
+ECU_IPPU,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_IPPU,IPPU,,"rows removed 62, renamed 59, LTS rows built 59"
+ECU_IPPU,A-Xtra_Scenarios.xlsx,NDCincond,Other_Scenarios set to NDC
+ECU_USCUSS,Scenarios,NDCCON,removed
+ECU_USCUSS,Scenarios,NDCINC,removed
+ECU_USCUSS,Scenarios,LTS,built from NDC
+ECU_USCUSS,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_USCUSS,SmartGrid,,"rows removed 226, renamed 113, LTS rows built 113"
+ECU_USCUSS,Efficiency,,"rows removed 226, renamed 113, LTS rows built 113"
+ECU_USCUSS,A-Xtra_Scenarios.xlsx,NDCINC,Other_Scenarios set to NDC
+ECU_WASTE,Scenarios,NDCincond,removed
+ECU_WASTE,Scenarios,NDCcond,renamed NDC
+ECU_WASTE,Scenarios,LTS,built from NDC
+ECU_WASTE,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_WASTE,IPPU,,"rows removed 0, renamed 0, LTS rows built 0"
+ECU_WASTE,Waste,,"rows removed 32, renamed 33, LTS rows built 33"
+ECU_WASTE,EmissionsActivityRatio,,"rows removed 32, renamed 32, LTS rows built 32"
+ECU_WASTE,A-Xtra_Scenarios.xlsx,NDCincond,Other_Scenarios set to NDC
