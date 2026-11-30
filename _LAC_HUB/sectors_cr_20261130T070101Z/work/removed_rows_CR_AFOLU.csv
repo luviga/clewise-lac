@@ -1,0 +1,9 @@
+model,sheet,scenario,rows_removed
+CR_AFOLU,Efficiency,DCC,59
+CR_AFOLU,Efficiency,NDCincond,46
+CR_AFOLU,Electrical,LTS,1
+CR_AFOLU,Electrical,LTSNZ,1
+CR_AFOLU,Scenarios,DCC,1
+CR_AFOLU,Scenarios,NDCincond,1
+CR_AFOLU,SmartGrid,DCC,297
+CR_AFOLU,SmartGrid,NDCincond,280

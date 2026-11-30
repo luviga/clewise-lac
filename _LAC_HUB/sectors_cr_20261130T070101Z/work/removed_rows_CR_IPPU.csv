@@ -1,0 +1,5 @@
+model,sheet,scenario,rows_removed
+CR_IPPU,IPPU,DCC,39
+CR_IPPU,IPPU,NDCincond,36
+CR_IPPU,Scenarios,DCC,1
+CR_IPPU,Scenarios,NDCincond,1

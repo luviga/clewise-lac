@@ -1,0 +1,148 @@
+value_id,source_id,reading,page,number_as_printed,unit_as_printed,value_standard,agrees,text_or_place
+CR-SR-PIUP1-2030,CR-01,reading 1 (pdftotext layout text),p.54,115,Gg CO2e,115,yes,"contribution PIUP-1, line Reduccion estimada, 2030"
+CR-SR-PIUP1-2030,CR-01,reading 2 (PyMuPDF text),p.54,115,Gg CO2e,115,yes,"same line, second text extractor"
+CR-SR-PIUP1-2030,CR-01,reading 3 (page image read),p.54,115,Gg CO2e,115,yes,same line read on the rendered page
+CR-SR-PIUP1-2035,CR-01,reading 1 (pdftotext layout text),p.54,277,Gg CO2e,277,yes,"contribution PIUP-1, line Reduccion estimada, 2035"
+CR-SR-PIUP1-2035,CR-01,reading 2 (PyMuPDF text),p.54,277,Gg CO2e,277,yes,"same line, second text extractor"
+CR-SR-PIUP1-2035,CR-01,reading 3 (page image read),p.54,277,Gg CO2e,277,yes,same line read on the rendered page
+CR-SR-PIUP2-2030,CR-01,reading 1 (pdftotext layout text),p.55,53,Gg CO2e,53,yes,"contribution PIUP-2, line Reduccion estimada, 2030"
+CR-SR-PIUP2-2030,CR-01,reading 2 (PyMuPDF text),p.55,53,Gg CO2e,53,yes,"same line, second text extractor"
+CR-SR-PIUP2-2030,CR-01,reading 3 (page image read),p.55,53,Gg CO2e,53,yes,same line read on the rendered page
+CR-SR-PIUP2-2035,CR-01,reading 1 (pdftotext layout text),p.55,108,Gg CO2e,108,yes,"contribution PIUP-2, line Reduccion estimada, 2035"
+CR-SR-PIUP2-2035,CR-01,reading 2 (PyMuPDF text),p.55,108,Gg CO2e,108,yes,"same line, second text extractor"
+CR-SR-PIUP2-2035,CR-01,reading 3 (page image read),p.55,108,Gg CO2e,108,yes,same line read on the rendered page
+CR-SR-PIUP3-2030,CR-01,reading 1 (pdftotext layout text),p.56,4,Gg CO2e,4,yes,"contribution PIUP-3, line Reduccion estimada, 2030"
+CR-SR-PIUP3-2030,CR-01,reading 2 (PyMuPDF text),p.56,4,Gg CO2e,4,yes,"same line, second text extractor"
+CR-SR-PIUP3-2030,CR-01,reading 3 (page image read),p.56,4,Gg CO2e,4,yes,same line read on the rendered page
+CR-SR-PIUP3-2035,CR-01,reading 1 (pdftotext layout text),p.56,13,Gg CO2e,13,yes,"contribution PIUP-3, line Reduccion estimada, 2035"
+CR-SR-PIUP3-2035,CR-01,reading 2 (PyMuPDF text),p.56,13,Gg CO2e,13,yes,"same line, second text extractor"
+CR-SR-PIUP3-2035,CR-01,reading 3 (page image read),p.56,13,Gg CO2e,13,yes,same line read on the rendered page
+CR-SR-PIUP4-2030,CR-01,reading 1 (pdftotext layout text),p.57,3,Gg CO2e,3,yes,"contribution PIUP-4, line Reduccion estimada, 2030"
+CR-SR-PIUP4-2030,CR-01,reading 2 (PyMuPDF text),p.57,3,Gg CO2e,3,yes,"same line, second text extractor"
+CR-SR-PIUP4-2030,CR-01,reading 3 (page image read),p.57,3,Gg CO2e,3,yes,same line read on the rendered page
+CR-SR-PIUP4-2035,CR-01,reading 1 (pdftotext layout text),p.57,9,Gg CO2e,9,yes,"contribution PIUP-4, line Reduccion estimada, 2035"
+CR-SR-PIUP4-2035,CR-01,reading 2 (PyMuPDF text),p.57,9,Gg CO2e,9,yes,"same line, second text extractor"
+CR-SR-PIUP4-2035,CR-01,reading 3 (page image read),p.57,9,Gg CO2e,9,yes,same line read on the rendered page
+CR-SR-AG1-2030,CR-01,reading 1 (pdftotext layout text),p.60,33,Gg CO2e,33,yes,"contribution AG-1, line Reduccion estimada, 2030"
+CR-SR-AG1-2030,CR-01,reading 2 (PyMuPDF text),p.60,33,Gg CO2e,33,yes,"same line, second text extractor"
+CR-SR-AG1-2030,CR-01,reading 3 (page image read),p.60,33,Gg CO2e,33,yes,same line read on the rendered page
+CR-SR-AG1-2035,CR-01,reading 1 (pdftotext layout text),p.60,46,Gg CO2e,46,yes,"contribution AG-1, line Reduccion estimada, 2035"
+CR-SR-AG1-2035,CR-01,reading 2 (PyMuPDF text),p.60,46,Gg CO2e,46,yes,"same line, second text extractor"
+CR-SR-AG1-2035,CR-01,reading 3 (page image read),p.60,46,Gg CO2e,46,yes,same line read on the rendered page
+CR-SR-AG2-2030,CR-01,reading 1 (pdftotext layout text),p.61,40,Gg CO2e,40,yes,"contribution AG-2, line Reduccion estimada, 2030"
+CR-SR-AG2-2030,CR-01,reading 2 (PyMuPDF text),p.61,40,Gg CO2e,40,yes,"same line, second text extractor"
+CR-SR-AG2-2030,CR-01,reading 3 (page image read),p.61,40,Gg CO2e,40,yes,same line read on the rendered page
+CR-SR-AG2-2035,CR-01,reading 1 (pdftotext layout text),p.61,81,Gg CO2e,81,yes,"contribution AG-2, line Reduccion estimada, 2035"
+CR-SR-AG2-2035,CR-01,reading 2 (PyMuPDF text),p.61,81,Gg CO2e,81,yes,"same line, second text extractor"
+CR-SR-AG2-2035,CR-01,reading 3 (page image read),p.61,81,Gg CO2e,81,yes,same line read on the rendered page
+CR-SR-AG3-2030,CR-01,reading 1 (pdftotext layout text),p.62,12,Gg CO2e,12,yes,"contribution AG-3, line Reduccion estimada, 2030"
+CR-SR-AG3-2030,CR-01,reading 2 (PyMuPDF text),p.62,12,Gg CO2e,12,yes,"same line, second text extractor"
+CR-SR-AG3-2030,CR-01,reading 3 (page image read),p.62,12,Gg CO2e,12,yes,same line read on the rendered page
+CR-SR-AG3-2035,CR-01,reading 1 (pdftotext layout text),p.62,12,Gg CO2e,12,yes,"contribution AG-3, line Reduccion estimada, 2035"
+CR-SR-AG3-2035,CR-01,reading 2 (PyMuPDF text),p.62,12,Gg CO2e,12,yes,"same line, second text extractor"
+CR-SR-AG3-2035,CR-01,reading 3 (page image read),p.62,12,Gg CO2e,12,yes,same line read on the rendered page
+CR-SR-AG4-2030,CR-01,reading 1 (pdftotext layout text),p.63,2,Gg CO2e,2,yes,"contribution AG-4, line Reduccion estimada, 2030"
+CR-SR-AG4-2030,CR-01,reading 2 (PyMuPDF text),p.63,2,Gg CO2e,2,yes,"same line, second text extractor"
+CR-SR-AG4-2030,CR-01,reading 3 (page image read),p.63,2,Gg CO2e,2,yes,same line read on the rendered page
+CR-SR-AG4-2035,CR-01,reading 1 (pdftotext layout text),p.63,4,Gg CO2e,4,yes,"contribution AG-4, line Reduccion estimada, 2035"
+CR-SR-AG4-2035,CR-01,reading 2 (PyMuPDF text),p.63,4,Gg CO2e,4,yes,"same line, second text extractor"
+CR-SR-AG4-2035,CR-01,reading 3 (page image read),p.63,4,Gg CO2e,4,yes,same line read on the rendered page
+CR-SR-AG5-2030,CR-01,reading 1 (pdftotext layout text),p.64,43,Gg CO2e,43,yes,"contribution AG-5, line Reduccion estimada, 2030"
+CR-SR-AG5-2030,CR-01,reading 2 (PyMuPDF text),p.64,43,Gg CO2e,43,yes,"same line, second text extractor"
+CR-SR-AG5-2030,CR-01,reading 3 (page image read),p.64,43,Gg CO2e,43,yes,same line read on the rendered page
+CR-SR-AG5-2035,CR-01,reading 1 (pdftotext layout text),p.64,60,Gg CO2e,60,yes,"contribution AG-5, line Reduccion estimada, 2035"
+CR-SR-AG5-2035,CR-01,reading 2 (PyMuPDF text),p.64,60,Gg CO2e,60,yes,"same line, second text extractor"
+CR-SR-AG5-2035,CR-01,reading 3 (page image read),p.64,60,Gg CO2e,60,yes,same line read on the rendered page
+CR-SR-AG6-2030,CR-01,reading 1 (pdftotext layout text),p.65,214,Gg CO2e,214,yes,"contribution AG-6, line Reduccion estimada, 2030"
+CR-SR-AG6-2030,CR-01,reading 2 (PyMuPDF text),p.65,214,Gg CO2e,214,yes,"same line, second text extractor"
+CR-SR-AG6-2030,CR-01,reading 3 (page image read),p.65,214,Gg CO2e,214,yes,same line read on the rendered page
+CR-SR-AG6-2035,CR-01,reading 1 (pdftotext layout text),p.65,202,Gg CO2e,202,yes,"contribution AG-6, line Reduccion estimada, 2035"
+CR-SR-AG6-2035,CR-01,reading 2 (PyMuPDF text),p.65,202,Gg CO2e,202,yes,"same line, second text extractor"
+CR-SR-AG6-2035,CR-01,reading 3 (page image read),p.65,202,Gg CO2e,202,yes,same line read on the rendered page
+CR-SR-AG7-2030,CR-01,reading 1 (pdftotext layout text),p.66,2,Gg CO2e,2,yes,"contribution AG-7, line Reduccion estimada, 2030"
+CR-SR-AG7-2030,CR-01,reading 2 (PyMuPDF text),p.66,2,Gg CO2e,2,yes,"same line, second text extractor"
+CR-SR-AG7-2030,CR-01,reading 3 (page image read),p.66,2,Gg CO2e,2,yes,same line read on the rendered page
+CR-SR-AG7-2035,CR-01,reading 1 (pdftotext layout text),p.66,4,Gg CO2e,4,yes,"contribution AG-7, line Reduccion estimada, 2035"
+CR-SR-AG7-2035,CR-01,reading 2 (PyMuPDF text),p.66,4,Gg CO2e,4,yes,"same line, second text extractor"
+CR-SR-AG7-2035,CR-01,reading 3 (page image read),p.66,4,Gg CO2e,4,yes,same line read on the rendered page
+CR-SR-FOLU1-2030,CR-01,reading 1 (pdftotext layout text),p.69,391,Gg CO2e,391,yes,"contribution FOLU-1, line Reduccion estimada, 2030"
+CR-SR-FOLU1-2030,CR-01,reading 2 (PyMuPDF text),p.69,391,Gg CO2e,391,yes,"same line, second text extractor"
+CR-SR-FOLU1-2030,CR-01,reading 3 (page image read),p.69,391,Gg CO2e,391,yes,same line read on the rendered page
+CR-SR-FOLU1-2035,CR-01,reading 1 (pdftotext layout text),p.69,920,Gg CO2e,920,yes,"contribution FOLU-1, line Reduccion estimada, 2035"
+CR-SR-FOLU1-2035,CR-01,reading 2 (PyMuPDF text),p.69,920,Gg CO2e,920,yes,"same line, second text extractor"
+CR-SR-FOLU1-2035,CR-01,reading 3 (page image read),p.69,920,Gg CO2e,920,yes,same line read on the rendered page
+CR-SR-FOLU2-2030,CR-01,reading 1 (pdftotext layout text),p.69,1333,Gg CO2e,1333,yes,"contribution FOLU-2, line Reduccion estimada, 2030"
+CR-SR-FOLU2-2030,CR-01,reading 2 (PyMuPDF text),p.69,1333,Gg CO2e,1333,yes,"same line, second text extractor"
+CR-SR-FOLU2-2030,CR-01,reading 3 (page image read),p.69,1333,Gg CO2e,1333,yes,same line read on the rendered page
+CR-SR-FOLU2-2035,CR-01,reading 1 (pdftotext layout text),p.69,1610,Gg CO2e,1610,yes,"contribution FOLU-2, line Reduccion estimada, 2035"
+CR-SR-FOLU2-2035,CR-01,reading 2 (PyMuPDF text),p.69,1610,Gg CO2e,1610,yes,"same line, second text extractor"
+CR-SR-FOLU2-2035,CR-01,reading 3 (page image read),p.69,1610,Gg CO2e,1610,yes,same line read on the rendered page
+CR-SR-FOLU3-2030,CR-01,reading 1 (pdftotext layout text),p.70,75,Gg CO2e,75,yes,"contribution FOLU-3, line Reduccion estimada, 2030"
+CR-SR-FOLU3-2030,CR-01,reading 2 (PyMuPDF text),p.70,75,Gg CO2e,75,yes,"same line, second text extractor"
+CR-SR-FOLU3-2030,CR-01,reading 3 (page image read),p.70,75,Gg CO2e,75,yes,same line read on the rendered page
+CR-SR-FOLU3-2035,CR-01,reading 1 (pdftotext layout text),p.70,181,Gg CO2e,181,yes,"contribution FOLU-3, line Reduccion estimada, 2035"
+CR-SR-FOLU3-2035,CR-01,reading 2 (PyMuPDF text),p.70,181,Gg CO2e,181,yes,"same line, second text extractor"
+CR-SR-FOLU3-2035,CR-01,reading 3 (page image read),p.70,181,Gg CO2e,181,yes,same line read on the rendered page
+CR-SR-FOLU4-2030,CR-01,reading 1 (pdftotext layout text),p.72,186,Gg CO2e,186,yes,"contribution FOLU-4, line Reduccion estimada, 2030"
+CR-SR-FOLU4-2030,CR-01,reading 2 (PyMuPDF text),p.72,186,Gg CO2e,186,yes,"same line, second text extractor"
+CR-SR-FOLU4-2030,CR-01,reading 3 (page image read),p.72,186,Gg CO2e,186,yes,same line read on the rendered page
+CR-SR-FOLU4-2035,CR-01,reading 1 (pdftotext layout text),p.72,306,Gg CO2e,306,yes,"contribution FOLU-4, line Reduccion estimada, 2035"
+CR-SR-FOLU4-2035,CR-01,reading 2 (PyMuPDF text),p.72,306,Gg CO2e,306,yes,"same line, second text extractor"
+CR-SR-FOLU4-2035,CR-01,reading 3 (page image read),p.72,306,Gg CO2e,306,yes,same line read on the rendered page
+CR-SR-RE1-2030,CR-01,reading 1 (pdftotext layout text),p.74,335,Gg CO2e,335,yes,"contribution RE-1, line Reduccion estimada, 2030"
+CR-SR-RE1-2030,CR-01,reading 2 (PyMuPDF text),p.74,335,Gg CO2e,335,yes,"same line, second text extractor"
+CR-SR-RE1-2030,CR-01,reading 3 (page image read),p.74,335,Gg CO2e,335,yes,same line read on the rendered page
+CR-SR-RE1-2035,CR-01,reading 1 (pdftotext layout text),p.74,680,Gg CO2e,680,yes,"contribution RE-1, line Reduccion estimada, 2035"
+CR-SR-RE1-2035,CR-01,reading 2 (PyMuPDF text),p.74,680,Gg CO2e,680,yes,"same line, second text extractor"
+CR-SR-RE1-2035,CR-01,reading 3 (page image read),p.74,680,Gg CO2e,680,yes,same line read on the rendered page
+CR-SR-RE2-2030,CR-01,reading 1 (pdftotext layout text),p.75,371,Gg CO2e,371,yes,"contribution RE-2, line Reduccion estimada, 2030"
+CR-SR-RE2-2030,CR-01,reading 2 (PyMuPDF text),p.75,371,Gg CO2e,371,yes,"same line, second text extractor"
+CR-SR-RE2-2030,CR-01,reading 3 (page image read),p.75,371,Gg CO2e,371,yes,same line read on the rendered page
+CR-SR-RE2-2035,CR-01,reading 1 (pdftotext layout text),p.75,469,Gg CO2e,469,yes,"contribution RE-2, line Reduccion estimada, 2035"
+CR-SR-RE2-2035,CR-01,reading 2 (PyMuPDF text),p.75,469,Gg CO2e,469,yes,"same line, second text extractor"
+CR-SR-RE2-2035,CR-01,reading 3 (page image read),p.75,469,Gg CO2e,469,yes,same line read on the rendered page
+CR-SR-RE3-2030,CR-01,reading 1 (pdftotext layout text),p.76,42,Gg CO2e,42,yes,"contribution RE-3, line Reduccion estimada, 2030"
+CR-SR-RE3-2030,CR-01,reading 2 (PyMuPDF text),p.76,42,Gg CO2e,42,yes,"same line, second text extractor"
+CR-SR-RE3-2030,CR-01,reading 3 (page image read),p.76,42,Gg CO2e,42,yes,same line read on the rendered page
+CR-SR-RE3-2035,CR-01,reading 1 (pdftotext layout text),p.76,149,Gg CO2e,149,yes,"contribution RE-3, line Reduccion estimada, 2035"
+CR-SR-RE3-2035,CR-01,reading 2 (PyMuPDF text),p.76,149,Gg CO2e,149,yes,"same line, second text extractor"
+CR-SR-RE3-2035,CR-01,reading 3 (page image read),p.76,149,Gg CO2e,149,yes,same line read on the rendered page
+CR-SM-CLK-2030,CR-01,reading 1 (pdftotext layout text),p.55,"0,66",clinker per unit of cement (maximum),0.66,yes,"PIUP-2, 2030: Factor Clinker maximo 0,66 (con produccion anual de 1900 kton) para toda la industria"
+CR-SM-CLK-2030,CR-01,reading 2 (PyMuPDF text),p.55,"0,66",clinker per unit of cement (maximum),0.66,yes,"PIUP-2, 2030: Factor Clinker maximo 0,66 (con produccion anual de 1900 kton) para toda la industria"
+CR-SM-CLK-2030,CR-01,reading 3 (page image read),p.55,"0,66",clinker per unit of cement (maximum),0.66,yes,"PIUP-2, 2030: Factor Clinker maximo 0,66 (con produccion anual de 1900 kton) para toda la industria"
+CR-SM-CLK-2035,CR-01,reading 1 (pdftotext layout text),p.55,"0,62",clinker per unit of cement (maximum),0.62,yes,"PIUP-2, 2035: Factor Clinker maximo 0,62 (con produccion anual de 2200 kton) para toda la industria"
+CR-SM-CLK-2035,CR-01,reading 2 (PyMuPDF text),p.55,"0,62",clinker per unit of cement (maximum),0.62,yes,"PIUP-2, 2035: Factor Clinker maximo 0,62 (con produccion anual de 2200 kton) para toda la industria"
+CR-SM-CLK-2035,CR-01,reading 3 (page image read),p.55,"0,62",clinker per unit of cement (maximum),0.62,yes,"PIUP-2, 2035: Factor Clinker maximo 0,62 (con produccion anual de 2200 kton) para toda la industria"
+CR-T040,CR-01,reading 1 (pdftotext layout text),p.49,57 000,t per year of fossil fuel replaced,57000,yes,"EN-13, 2030: Sustitucion de 57 000 toneladas de combustibles fosiles por 86 000 toneladas de combustibles alternativos"
+CR-T040,CR-01,reading 2 (PyMuPDF text),p.49,57 000,t per year of fossil fuel replaced,57000,yes,"EN-13, 2030: Sustitucion de 57 000 toneladas de combustibles fosiles por 86 000 toneladas de combustibles alternativos"
+CR-T040,CR-01,reading 3 (page image read),p.49,57 000,t per year of fossil fuel replaced,57000,yes,"EN-13, 2030: Sustitucion de 57 000 toneladas de combustibles fosiles por 86 000 toneladas de combustibles alternativos"
+CR-T041,CR-01,reading 1 (pdftotext layout text),p.49,77 000,t per year of fuel replaced,77000,yes,"EN-13, 2035: Sustitucion de 77 000 toneladas por 116 000 toneladas de combustibles alternativos"
+CR-T041,CR-01,reading 2 (PyMuPDF text),p.49,77 000,t per year of fuel replaced,77000,yes,"EN-13, 2035: Sustitucion de 77 000 toneladas por 116 000 toneladas de combustibles alternativos"
+CR-T041,CR-01,reading 3 (page image read),p.49,77 000,t per year of fuel replaced,77000,yes,"EN-13, 2035: Sustitucion de 77 000 toneladas por 116 000 toneladas de combustibles alternativos"
+CR-SM-SAN-2035,CR-01,reading 1 (pdftotext layout text),p.76,38%,share of national sanitation,0.38,yes,"RE-3, 2035: Alcanza el 38% de saneamiento nacional"
+CR-SM-SAN-2035,CR-01,reading 2 (PyMuPDF text),p.76,38%,share of national sanitation,0.38,yes,"RE-3, 2035: Alcanza el 38% de saneamiento nacional"
+CR-SM-SAN-2035,CR-01,reading 3 (page image read),p.76,38%,share of national sanitation,0.38,yes,"RE-3, 2035: Alcanza el 38% de saneamiento nacional"
+CR-T078,CR-02,reading 1 (page image read),p.34 (printed page 25),"0,39",MtCO2eq,390.0,yes,"Table 4, IPPU, Scenario 1.5 C (2050)"
+CR-T078,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"0,39",MtCO2eq,390.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-T078,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"0,39",MtCO2eq,390.0,yes,"Cuadro 4, same cell (IPPU row)"
+CR-T080,CR-02,reading 1 (page image read),p.34 (printed page 25),"0,83",MtCO2eq,830.0,yes,"Table 4, Waste, Scenario 1.5 C (2050)"
+CR-T080,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"0,83",MtCO2eq,830.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-T080,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"0,83",MtCO2eq,830.0,yes,"Cuadro 4, same cell (Waste row)"
+CR-T081,CR-02,reading 1 (page image read),p.34 (printed page 25),"-5,50",MtCO2eq,-5500.0,yes,"Table 4, Net forest area, Scenario 1.5 C (2050)"
+CR-T081,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"-5,50",MtCO2eq,-5500.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-T081,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"-5,50",MtCO2eq,-5500.0,yes,"Cuadro 4, same cell (Net forest area row)"
+CR-T079,CR-02,reading 1 (page image read),p.34 (printed page 25),"1,64",MtCO2eq,1640.0,yes,"Table 4, Agriculture, Scenario 1.5 C (2050)"
+CR-T079,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"1,64",MtCO2eq,1640.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-T079,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"1,64",MtCO2eq,1640.0,yes,"Cuadro 4, same cell (Agriculture row)"
+CR-PB-IPPU-2050,CR-02,reading 1 (page image read),p.34 (printed page 25),"1,41",MtCO2eq,1410.0,yes,"Table 4, Industrial processes, Base case scenario (2050)"
+CR-PB-IPPU-2050,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"1,41",MtCO2eq,1410.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-PB-IPPU-2050,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"1,41",MtCO2eq,1410.0,yes,"Cuadro 4, same cell (Industrial processes row)"
+CR-PB-AGR-2050,CR-02,reading 1 (page image read),p.34 (printed page 25),"5,90",MtCO2eq,5900.0,yes,"Table 4, Agriculture, Base case scenario (2050)"
+CR-PB-AGR-2050,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"5,90",MtCO2eq,5900.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-PB-AGR-2050,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"5,90",MtCO2eq,5900.0,yes,"Cuadro 4, same cell (Agriculture row)"
+CR-PB-WASTE-2050,CR-02,reading 1 (page image read),p.34 (printed page 25),"2,97",MtCO2eq,2970.0,yes,"Table 4, Waste, Base case scenario (2050)"
+CR-PB-WASTE-2050,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"2,97",MtCO2eq,2970.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-PB-WASTE-2050,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"2,97",MtCO2eq,2970.0,yes,"Cuadro 4, same cell (Waste row)"
+CR-PB-FOR-2050,CR-02,reading 1 (page image read),p.34 (printed page 25),"-3,50",MtCO2eq,-3500.0,yes,"Table 4, Net forest area, Base case scenario (2050)"
+CR-PB-FOR-2050,CR-02,reading 2 (pdftotext layout text),p.34 (printed page 25),"-3,50",MtCO2eq,-3500.0,yes,"Table 4, same cell in the layout text (columns interleaved, read by row order)"
+CR-PB-FOR-2050,CR-03,reading 3 (PyMuPDF text of the Spanish version),p.34,"-3,50",MtCO2eq,-3500.0,yes,"Cuadro 4, same cell (Net forest area row)"

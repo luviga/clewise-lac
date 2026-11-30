@@ -1,0 +1,4 @@
+model,path,kind,a2_compiler,b1_runner,scenarios,base_scenario,stage3,model_file_version,description
+CR_AFOLU,CostaRica/CR_AFOLU/t1_confection,sector,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|NDCincond|NDCcond|DCC,BAU,no,v1,sector model CR_AFOLU; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
+CR_IPPU,CostaRica/CR_IPPU,sector,A2_Compiler_IPPU.py,B1_Base_Scenarios_Adj_Parallel_IPPU.py,BAU|NDCincond|NDCcond|DCC,BAU,no,v2,sector model CR_IPPU; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
+CR_WASTE,CostaRica/CR_WASTE,sector,A2_Compiler_Waste.py,B1_Base_Scenarios_Adj_Parallel_Waste.py,BAU|NDCincond|NDCcond|DCC,BAU,no,v3,sector model CR_WASTE; scenarios from B1_Scenario_Config.xlsx sheet Scenarios

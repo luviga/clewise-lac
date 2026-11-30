@@ -1,0 +1,32 @@
+604
+('SpecifiedAnnualDemand', 'E5FORC') 70
+('SpecifiedAnnualDemand', 'E5DEFA') 35
+('TotalTechnologyAnnualActivityLowerLimit', 'DEFANT') 35
+('TotalTechnologyAnnualActivityUpperLimit', 'DEFANT') 35
+('SpecifiedAnnualDemand', 'E5DEFN') 25
+('TotalTechnologyAnnualActivityLowerLimit', 'DEFNON') 25
+('TotalTechnologyAnnualActivityUpperLimit', 'DEFNON') 25
+('TotalTechnologyAnnualActivityLowerLimit', 'CAMOTL') 21
+('TotalTechnologyAnnualActivityUpperLimit', 'CAMOTL') 21
+('SpecifiedAnnualDemand', 'E5OTLM') 14
+('TotalTechnologyAnnualActivityLowerLimit', 'CAMPAS') 14
+('TotalTechnologyAnnualActivityUpperLimit', 'CAMPAS') 14
+('EmissionActivityRatio', 'LNDAGR') 7
+('EmissionActivityRatio', 'LNDGAN') 7
+('OutputActivityRatio', 'AGRBAN') 7
+('OutputActivityRatio', 'AGRCAF') 7
+('OutputActivityRatio', 'AGRFRT') 7
+('OutputActivityRatio', 'AGROTG') 7
+('OutputActivityRatio', 'AGRPIN') 7
+('OutputActivityRatio', 'AGRRIC') 7
+('OutputActivityRatio', 'AGRVEG') 7
+('SpecifiedAnnualDemand', 'E5COVO') 7
+('SpecifiedAnnualDemand', 'E5OTLD') 7
+('SpecifiedAnnualDemand', 'E5PASD') 7
+('SpecifiedAnnualDemand', 'E5PASM') 7
+('TotalTechnologyAnnualActivityLowerLimit', 'T5DRYP') 7
+('TotalTechnologyAnnualActivityLowerLimit', 'T5DRYS') 7
+('TotalTechnologyAnnualActivityLowerLimit', 'T5INFC') 7
+('TotalTechnologyAnnualActivityLowerLimit', 'T5MGRP') 7
+('TotalTechnologyAnnualActivityLowerLimit', 'T5MGRS') 7
+median rel diff 0.00559335485366768 max 24199999.999999996 n<1e-4 59

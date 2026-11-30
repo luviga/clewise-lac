@@ -1,0 +1,4 @@
+try,factor,solved_kt_CO2e,target_kt_CO2e,gap_percent,status
+0,1.0,2050.42,708.1,189.566,searching
+1,1.5,1795.6000000000001,708.1,153.58,searching
+2,3.6338591947256873,708.071,708.1,-0.004,met
