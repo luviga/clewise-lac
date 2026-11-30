@@ -1,0 +1,95 @@
+ECU_IPPU NDC AnnualEmissionLimit.csv from NDCcond
+ECU_IPPU NDC DepreciationMethod.csv from NDCcond
+ECU_IPPU NDC DiscountRate.csv from NDCcond
+ECU_IPPU NDC ModelPeriodEmissionLimit.csv from NDCcond
+ECU_IPPU NDC REMinProductionTarget.csv from NDCcond
+ECU_IPPU NDC RETagFuel.csv from NDCcond
+ECU_IPPU NDC RETagTechnology.csv from NDCcond
+ECU_IPPU NDC TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_IPPU NDC TotalAnnualMinCapacity.csv from NDCcond
+ECU_IPPU NDC TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_IPPU NDC TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_IPPU LTS AnnualEmissionLimit.csv from NDCcond
+ECU_IPPU LTS DepreciationMethod.csv from NDCcond
+ECU_IPPU LTS DiscountRate.csv from NDCcond
+ECU_IPPU LTS ModelPeriodEmissionLimit.csv from NDCcond
+ECU_IPPU LTS REMinProductionTarget.csv from NDCcond
+ECU_IPPU LTS RETagFuel.csv from NDCcond
+ECU_IPPU LTS RETagTechnology.csv from NDCcond
+ECU_IPPU LTS TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_IPPU LTS TotalAnnualMinCapacity.csv from NDCcond
+ECU_IPPU LTS TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_IPPU LTS TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_WASTE NDC AnnualEmissionLimit.csv from NDCcond
+ECU_WASTE NDC DepreciationMethod.csv from NDCcond
+ECU_WASTE NDC DiscountRate.csv from NDCcond
+ECU_WASTE NDC ModelPeriodEmissionLimit.csv from NDCcond
+ECU_WASTE NDC REMinProductionTarget.csv from NDCcond
+ECU_WASTE NDC RETagFuel.csv from NDCcond
+ECU_WASTE NDC RETagTechnology.csv from NDCcond
+ECU_WASTE NDC TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_WASTE NDC TotalAnnualMinCapacity.csv from NDCcond
+ECU_WASTE NDC TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_WASTE NDC TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_WASTE LTS AnnualEmissionLimit.csv from NDCcond
+ECU_WASTE LTS DepreciationMethod.csv from NDCcond
+ECU_WASTE LTS DiscountRate.csv from NDCcond
+ECU_WASTE LTS ModelPeriodEmissionLimit.csv from NDCcond
+ECU_WASTE LTS REMinProductionTarget.csv from NDCcond
+ECU_WASTE LTS RETagFuel.csv from NDCcond
+ECU_WASTE LTS RETagTechnology.csv from NDCcond
+ECU_WASTE LTS TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_WASTE LTS TotalAnnualMinCapacity.csv from NDCcond
+ECU_WASTE LTS TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_WASTE LTS TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_USCUSS LTS AnnualEmissionLimit.csv from NDC
+ECU_USCUSS LTS DepreciationMethod.csv from NDC
+ECU_USCUSS LTS DiscountRate.csv from NDC
+ECU_USCUSS LTS ModelPeriodEmissionLimit.csv from NDC
+ECU_USCUSS LTS REMinProductionTarget.csv from NDC
+ECU_USCUSS LTS RETagFuel.csv from NDC
+ECU_USCUSS LTS RETagTechnology.csv from NDC
+ECU_USCUSS LTS TotalAnnualMaxCapacityInvestment.csv from NDC
+ECU_USCUSS LTS TotalAnnualMinCapacity.csv from NDC
+ECU_USCUSS LTS TotalTechnologyModelPeriodActivityLowerLimit.csv from NDC
+ECU_USCUSS LTS TotalTechnologyModelPeriodActivityUpperLimit.csv from NDC
+ECU_IPPU B1 NDC AnnualEmissionLimit.csv from NDCcond
+ECU_IPPU B1 LTS AnnualEmissionLimit.csv from NDCcond
+ECU_IPPU B1 NDC DepreciationMethod.csv from NDCcond
+ECU_IPPU B1 LTS DepreciationMethod.csv from NDCcond
+ECU_IPPU B1 NDC DiscountRate.csv from NDCcond
+ECU_IPPU B1 LTS DiscountRate.csv from NDCcond
+ECU_IPPU B1 NDC ModelPeriodEmissionLimit.csv from NDCcond
+ECU_IPPU B1 LTS ModelPeriodEmissionLimit.csv from NDCcond
+ECU_IPPU B1 NDC REMinProductionTarget.csv from NDCcond
+ECU_IPPU B1 LTS REMinProductionTarget.csv from NDCcond
+ECU_IPPU B1 NDC RETagFuel.csv from NDCcond
+ECU_IPPU B1 LTS RETagFuel.csv from NDCcond
+ECU_IPPU B1 NDC RETagTechnology.csv from NDCcond
+ECU_IPPU B1 LTS RETagTechnology.csv from NDCcond
+ECU_IPPU B1 NDC TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_IPPU B1 LTS TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_IPPU B1 NDC TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_IPPU B1 LTS TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_IPPU B1 NDC TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_IPPU B1 LTS TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_WASTE B1 NDC AnnualEmissionLimit.csv from NDCcond
+ECU_WASTE B1 LTS AnnualEmissionLimit.csv from NDCcond
+ECU_WASTE B1 NDC DepreciationMethod.csv from NDCcond
+ECU_WASTE B1 LTS DepreciationMethod.csv from NDCcond
+ECU_WASTE B1 NDC DiscountRate.csv from NDCcond
+ECU_WASTE B1 LTS DiscountRate.csv from NDCcond
+ECU_WASTE B1 NDC ModelPeriodEmissionLimit.csv from NDCcond
+ECU_WASTE B1 LTS ModelPeriodEmissionLimit.csv from NDCcond
+ECU_WASTE B1 NDC REMinProductionTarget.csv from NDCcond
+ECU_WASTE B1 LTS REMinProductionTarget.csv from NDCcond
+ECU_WASTE B1 NDC RETagFuel.csv from NDCcond
+ECU_WASTE B1 LTS RETagFuel.csv from NDCcond
+ECU_WASTE B1 NDC RETagTechnology.csv from NDCcond
+ECU_WASTE B1 LTS RETagTechnology.csv from NDCcond
+ECU_WASTE B1 NDC TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_WASTE B1 LTS TotalAnnualMaxCapacityInvestment.csv from NDCcond
+ECU_WASTE B1 NDC TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_WASTE B1 LTS TotalTechnologyModelPeriodActivityLowerLimit.csv from NDCcond
+ECU_WASTE B1 NDC TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond
+ECU_WASTE B1 LTS TotalTechnologyModelPeriodActivityUpperLimit.csv from NDCcond

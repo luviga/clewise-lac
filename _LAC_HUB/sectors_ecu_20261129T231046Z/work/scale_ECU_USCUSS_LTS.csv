@@ -1,0 +1,4 @@
+model,scenario,target_year,factor,status,objective,solved,target,values_written,values_not_found,bounded_or_kept
+ECU_USCUSS,LTS,2050,1.0,OPTIMAL,947761.8379,-6622.7,-20547.0,990,0,15
+ECU_USCUSS,LTS,2050,1.0714,OPTIMAL,947738.1287,-8538.67,-20547.0,990,0,45
+ECU_USCUSS,LTS,2050,1.071429,OPTIMAL,947738.1192,-8539.43,-20547.0,990,0,45

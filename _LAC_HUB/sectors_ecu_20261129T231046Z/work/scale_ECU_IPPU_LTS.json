@@ -1,0 +1,23 @@
+{
+ "model": "ECU_IPPU",
+ "scenario": "LTS",
+ "target_year": 2050,
+ "target": 4.245,
+ "labels": [
+  "CO2e_CEM",
+  "CO2e_IPPU"
+ ],
+ "from_year": 2035,
+ "factor": 1.1494206139459238,
+ "factor_limit": 3.1999999999616193,
+ "solved": 4.245,
+ "gap_percent": 0.0,
+ "reached": true,
+ "solves": 3,
+ "changed_keys": 658,
+ "notes": {
+  "kept: no-limit marker": 15,
+  "lower limit capped at the demand it supplies": 135,
+  "no-limit marker in BAU: scaled from the BAU lower limit of the same key": 210
+ }
+}

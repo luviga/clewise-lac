@@ -1,0 +1,61 @@
+model,workbook,sheet,cell,parameter,set,year,before,after,value_id,rule
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AB62,InputActivityRatio,CLK_PROD,2036,0.68,0.674667,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AB63,InputActivityRatio,RAW_MAT_CEM,2036,0.32,0.325333,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AC62,InputActivityRatio,CLK_PROD,2037,0.68,0.669333,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AC63,InputActivityRatio,RAW_MAT_CEM,2037,0.32,0.330667,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AD62,InputActivityRatio,CLK_PROD,2038,0.68,0.664,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AD63,InputActivityRatio,RAW_MAT_CEM,2038,0.32,0.336,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AE62,InputActivityRatio,CLK_PROD,2039,0.68,0.658667,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AE63,InputActivityRatio,RAW_MAT_CEM,2039,0.32,0.341333,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AF62,InputActivityRatio,CLK_PROD,2040,0.68,0.653333,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AF63,InputActivityRatio,RAW_MAT_CEM,2040,0.32,0.346667,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AG62,InputActivityRatio,CLK_PROD,2041,0.68,0.648,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AG63,InputActivityRatio,RAW_MAT_CEM,2041,0.32,0.352,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AH62,InputActivityRatio,CLK_PROD,2042,0.68,0.642667,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AH63,InputActivityRatio,RAW_MAT_CEM,2042,0.32,0.357333,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AI62,InputActivityRatio,CLK_PROD,2043,0.68,0.637333,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AI63,InputActivityRatio,RAW_MAT_CEM,2043,0.32,0.362667,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AJ62,InputActivityRatio,CLK_PROD,2044,0.68,0.632,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AJ63,InputActivityRatio,RAW_MAT_CEM,2044,0.32,0.368,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AK62,InputActivityRatio,CLK_PROD,2045,0.68,0.626667,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AK63,InputActivityRatio,RAW_MAT_CEM,2045,0.32,0.373333,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AL62,InputActivityRatio,CLK_PROD,2046,0.68,0.621333,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AL63,InputActivityRatio,RAW_MAT_CEM,2046,0.32,0.378667,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AM62,InputActivityRatio,CLK_PROD,2047,0.68,0.616,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AM63,InputActivityRatio,RAW_MAT_CEM,2047,0.32,0.384,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AN62,InputActivityRatio,CLK_PROD,2048,0.68,0.610667,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AN63,InputActivityRatio,RAW_MAT_CEM,2048,0.32,0.389333,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AO62,InputActivityRatio,CLK_PROD,2049,0.68,0.605333,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AO63,InputActivityRatio,RAW_MAT_CEM,2049,0.32,0.394667,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AP62,InputActivityRatio,CLK_PROD,2050,0.68,0.6,ECU-M201,"clinker per unit of cement, straight line from the 2035 NDC value"
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AP63,InputActivityRatio,RAW_MAT_CEM,2050,0.32,0.4,ECU-M201,other materials per unit of cement: 1 minus the clinker factor
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AB127,EmissionActivityRatio,CERAMICS,2036,1.0,0.993333,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AC127,EmissionActivityRatio,CERAMICS,2037,1.0,0.986667,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AD127,EmissionActivityRatio,CERAMICS,2038,1.0,0.98,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AE127,EmissionActivityRatio,CERAMICS,2039,1.0,0.973333,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AF127,EmissionActivityRatio,CERAMICS,2040,1.0,0.966667,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AG127,EmissionActivityRatio,CERAMICS,2041,1.0,0.96,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AH127,EmissionActivityRatio,CERAMICS,2042,1.0,0.953333,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AI127,EmissionActivityRatio,CERAMICS,2043,1.0,0.946667,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AJ127,EmissionActivityRatio,CERAMICS,2044,1.0,0.94,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AK127,EmissionActivityRatio,CERAMICS,2045,1.0,0.933333,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AL127,EmissionActivityRatio,CERAMICS,2046,1.0,0.926667,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AM127,EmissionActivityRatio,CERAMICS,2047,1.0,0.92,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AN127,EmissionActivityRatio,CERAMICS,2048,1.0,0.913333,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AO127,EmissionActivityRatio,CERAMICS,2049,1.0,0.906667,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AP127,EmissionActivityRatio,CERAMICS,2050,1.0,0.9,ECU-M202,emission factor of CERAMICS times (1 - 0.1 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AB128,EmissionActivityRatio,LIME_PROD,2036,1.0,0.996667,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AC128,EmissionActivityRatio,LIME_PROD,2037,1.0,0.993333,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AD128,EmissionActivityRatio,LIME_PROD,2038,1.0,0.99,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AE128,EmissionActivityRatio,LIME_PROD,2039,1.0,0.986667,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AF128,EmissionActivityRatio,LIME_PROD,2040,1.0,0.983333,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AG128,EmissionActivityRatio,LIME_PROD,2041,1.0,0.98,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AH128,EmissionActivityRatio,LIME_PROD,2042,1.0,0.976667,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AI128,EmissionActivityRatio,LIME_PROD,2043,1.0,0.973333,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AJ128,EmissionActivityRatio,LIME_PROD,2044,1.0,0.97,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AK128,EmissionActivityRatio,LIME_PROD,2045,1.0,0.966667,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AL128,EmissionActivityRatio,LIME_PROD,2046,1.0,0.963333,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AM128,EmissionActivityRatio,LIME_PROD,2047,1.0,0.96,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AN128,EmissionActivityRatio,LIME_PROD,2048,1.0,0.956667,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AO128,EmissionActivityRatio,LIME_PROD,2049,1.0,0.953333,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)
+ECU_IPPU,B1_Scenario_Config.xlsx,IPPU,AP128,EmissionActivityRatio,LIME_PROD,2050,1.0,0.95,ECU-M203,emission factor of LIME_PROD times (1 - 0.05 x share of the 2036-2050 path)

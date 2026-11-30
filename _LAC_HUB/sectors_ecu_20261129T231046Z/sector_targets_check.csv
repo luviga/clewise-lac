@@ -1,0 +1,4 @@
+model,scenario,year,labels,solved,published,gap_percent,result,factor,factor_limit_physical_bounds
+ECU_IPPU,LTS,2050,CO2e_CEM+CO2e_IPPU,4.245,4.245,0.001,met,1.149421,3.2
+ECU_USCUSS,LTS,2050,CO2e_CUT,-8539.27,-20547.0,58.44,unreachable,1.071429,1.071429
+ECU_WASTE,LTS,2050,CO2e_WASTE,11.8298,2.785,324.768,unreachable,8.489209,8.489209
