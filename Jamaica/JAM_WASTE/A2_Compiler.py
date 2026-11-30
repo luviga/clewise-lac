@@ -1027,6 +1027,9 @@ for d in range(len(list_dicts)):
     df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ]
     df_to_print = df_to_print.replace({ 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:other_setup_params[ 'Other_Scenarios' ] } })
     df_to_print.to_csv('./A2_Output_Params/LTS/' + list_dicts[d] + '.csv', index=False, header=True)
+    df_to_print = df_to_print.replace( { 'Scenario':{"LTS":"NDC"} } )
+    __import__( 'os' ).makedirs( './A2_Output_Params/NDC', exist_ok=True )
+    df_to_print.to_csv( './A2_Output_Params/NDC/' + list_dicts[d] + '.csv', index=False, header=True)
 #
 end_2 = time.time()   
 time_elapsed_2 = -start1 + end_2

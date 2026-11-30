@@ -3967,6 +3967,40 @@ if __name__ == '__main__':
 
         #########################################################################################
 
+    #########################################################################################
+    ''' HISTORY RULE: every value of a non-base scenario in a year up to the last history year equals the value of
+    the base scenario for the same parameter and indices (history is the same in every scenario). The scenario rows
+    above round every value they write to 4 decimals, so a policy row cannot reproduce an unrounded base value; this
+    rule removes that residue. The last history year is history_end_year of config/scenarios/rules/stage_controller.csv,
+    read through lac_tables.py at the repository root (the same value the check suite uses). '''
+    sys.path.insert( 0, os.path.abspath( os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..' ) ) )
+    import lac_tables as LT
+    history_end_year = int( LT.controller( 'history_end_year' ) )
+    for this_scen in stable_scenarios.keys():
+        if this_scen == ref_scenario:
+            continue
+        for this_param in stable_scenarios[ this_scen ].keys():
+            if this_param not in stable_scenarios[ ref_scenario ] or 'y' not in stable_scenarios[ this_scen ][ this_param ]:
+                continue
+            base_dict = stable_scenarios[ ref_scenario ][ this_param ]
+            pol_dict = stable_scenarios[ this_scen ][ this_param ]
+            idx_names = [ k for k in pol_dict.keys() if k != 'value' ]
+            if any( len( base_dict.get( k, [] ) ) != len( base_dict[ 'value' ] ) for k in idx_names ):
+                continue
+            base_map = {}
+            for i in range( len( base_dict[ 'value' ] ) ):
+                base_map[ tuple( str( base_dict[ k ][ i ] ) for k in idx_names ) ] = base_dict[ 'value' ][ i ]
+            for i in range( len( pol_dict[ 'value' ] ) ):
+                try:
+                    this_year = int( float( pol_dict[ 'y' ][ i ] ) )
+                except ( ValueError, IndexError ):
+                    continue
+                if this_year > history_end_year:
+                    continue
+                this_key = tuple( str( pol_dict[ k ][ i ] ) for k in idx_names )
+                if this_key in base_map:
+                    pol_dict[ 'value' ][ i ] = base_map[ this_key ]
+
     print('  finished, now to processing')
     # sys.exit()
 
