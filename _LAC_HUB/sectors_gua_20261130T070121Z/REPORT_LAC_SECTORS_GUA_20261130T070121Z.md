@@ -1,5 +1,7 @@
 # REPORT LAC_SECTORS_GUA 20261130T070121Z
 
+The scaling results of this report are superseded by `_LAC_HUB/sectors_gua_fix_20261130T212506Z/`: since 30 November 2026 no input is scaled to a published total.
+
 Pull request #25 (draft). The Guatemala sector models GUA_AFOLU, GUA_IPPU and GUA_WASTE now carry BAU, NDC and LTS
 only. History (years up to 2024) is identical in every scenario, costs are the same in every scenario, every
 EmissionsPenalty is 0, LTS equals NDC through 2035, and the check suite finds no FAIL at the b1 point. All nine

@@ -1,0 +1,7 @@
+table,row,column,finding
+scenario_difference_register.csv,,"policy_measure,source",clean
+published_totals_comparison.csv,,"document_basis,model_quantity,document_reference",clean
+published_totals_inputs.csv,,"document_basis,model_quantity_definition,document_reference",clean
+sector_targets_check.csv,,quantity,clean
+lts_ndc_groups.csv,,why_these_rows_move_together,clean
+all job files,,,no em dash
