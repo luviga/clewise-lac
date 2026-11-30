@@ -1,0 +1,5 @@
+model,sheet,scenario,rows_removed
+RD_IPPU,EmissionsActivityRatio,NDCincond,1
+RD_IPPU,IPPU,NDCincond,16
+RD_IPPU,IPPU_old,NDCincond,36
+RD_IPPU,Scenarios,NDCincond,1

@@ -1,0 +1,15 @@
+path,reason
+DominicanRepublic/RD_AFOLU/A2_Output_Params/BAU/CapitalCost.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/A2_Output_Params/BAU/EmissionActivityRatio.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/A2_Output_Params/BAU/EmissionsPenalty.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/A2_Output_Params/BAU/FixedCost.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/A2_Output_Params/BAU/ResidualCapacity.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/A2_Output_Params/BAU/VariableCost.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/B1_Output_Params/BAU/EmissionActivityRatio.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/B1_Output_Params/BAU/EmissionsPenalty.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/B1_Output_Params/BAU/FixedCost.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/B1_Output_Params/BAU/ResidualCapacity.csv,same keyed content as HEAD (row order or number format only)
+DominicanRepublic/RD_AFOLU/Blend_Shares_0.pickle,side file of the runs
+DominicanRepublic/RD_AFOLU/SelectedResults.csv,side file of the runs
+DominicanRepublic/RD_IPPU/SelectedResults.csv,side file of the runs
+DominicanRepublic/RD_WASTE/SelectedResults.csv,side file of the runs

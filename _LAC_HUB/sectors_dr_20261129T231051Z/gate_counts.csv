@@ -1,0 +1,32 @@
+point,stage,model,check,class,count,count_in_pr20_run,equal
+b1,baseline,RD_AFOLU,B5,FAIL,6,6,yes
+b1,baseline,RD_AFOLU,R1,FAIL,6,6,yes
+b1,baseline,RD_AFOLU,R4,FAIL,348,348,yes
+b1,baseline,RD_AFOLU,R5,FAIL,552,552,yes
+b1,baseline,RD_AFOLU,R7,WARN,450,,
+b1,baseline,RD_AFOLU,R8,WARN,32,,
+b1,baseline,RD_AFOLU,S3,WARN,56,,
+b1,baseline,RD_AFOLU,S6,WARN,418,,
+b1,baseline,RD_IPPU,R5,FAIL,32,32,yes
+b1,baseline,RD_IPPU,R8,WARN,6,,
+b1,baseline,RD_IPPU,S3,WARN,3,,
+b1,baseline,RD_WASTE,R4,FAIL,2,2,yes
+b1,baseline,RD_WASTE,R5,FAIL,46,46,yes
+b1,baseline,RD_WASTE,R8,WARN,6,,
+b1,baseline,RD_WASTE,S3,WARN,18,,
+b1,final (scripts/dr_gates.py),RD_AFOLU,R7,WARN,458,,
+b1,final (scripts/dr_gates.py),RD_IPPU,R7,WARN,2,,
+b1,final (scripts/dr_gates.py),RD_WASTE,R7,WARN,27,,
+b1,final (scripts/dr_gates.py),RD_AFOLU,R8,WARN,32,,
+b1,final (scripts/dr_gates.py),RD_IPPU,R8,WARN,6,,
+b1,final (scripts/dr_gates.py),RD_WASTE,R8,WARN,6,,
+b1,final (scripts/dr_gates.py),RD_AFOLU,S3,WARN,55,,
+b1,final (scripts/dr_gates.py),RD_IPPU,S3,WARN,3,,
+b1,final (scripts/dr_gates.py),RD_WASTE,S3,WARN,18,,
+b1,final (scripts/dr_gates.py),RD_AFOLU,S6,WARN,418,,
+b1,final (scripts/dr_gates.py),RD_AFOLU,all,FAIL,0,,
+b1,final (scripts/dr_gates.py),RD_IPPU,all,FAIL,0,,
+b1,final (scripts/dr_gates.py),RD_WASTE,all,FAIL,0,,
+b1,final (plain py -I gates; config/gates/models.csv lists the old names),RD_AFOLU,S7,FAIL,4,,
+b1,final (plain py -I gates; config/gates/models.csv lists the old names),RD_IPPU,S7,FAIL,4,,
+b1,final (plain py -I gates; config/gates/models.csv lists the old names),RD_WASTE,S7,FAIL,4,,

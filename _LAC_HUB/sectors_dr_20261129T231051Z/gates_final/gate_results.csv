@@ -1,0 +1,1026 @@
+check,class,model,scenario,point,parameter,technology,fuel,emission,year,timeslice,values,message
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E0_CRU,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E0_LPG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E3_LATHUM,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E3_DCON,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E3_WET,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E3_DRY,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5INDHYD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5TOTDSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5TOTGSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5TOTELE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5TACGSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5TACKER,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5AGRLPG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5GANEXPCARBOV,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5COMNGS,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019-2050 (32 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5RESBIM,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019-2050 (32 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5AGREXPLEG,,2020,,,"fuel produced but neither demanded, used nor tagged in 2020-2021 (2 years)"
+S3,WARN,RD_AFOLU,BAU,b1,OutputActivityRatio,,E5GANEXPOTRCAR,,2020,,,"fuel produced but neither demanded, used nor tagged in 2020-2050 (31 years)"
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,IMPOTRCARPRO,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5DSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5GSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5NGSCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LPGCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ELECOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5FIRCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5DSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5GSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5NGSIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LPGIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ELEIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5HYDIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5COKIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5BIMIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5COAIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5FOIIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LPGRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ELERES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5KERRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5FIRRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5BIMRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5GSLCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LPGCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5NGSEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5KEREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5BIMEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5DSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5GSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ELETOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5GSLTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5KERTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5DSLAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LPGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ELEAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5RICAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5BANAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5SGCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5COCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CAFAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ROTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5FRTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CERAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5TRVEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5OTPAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LECGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CARAVIGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CARBOVGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CARPORGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5OTRCARPROGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5OTRCARGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5RICAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5BANAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5SGCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5COCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CAFAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5ROTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5FRTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CERAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5TRVEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5OTPAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5LECGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CARAVIGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CARBOVGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5CARPORGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5OTRCARPROGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,OperationalLife,T5OTRCARGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,IMPOTRCARPRO,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5DSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5GSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5NGSCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LPGCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ELECOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5FIRCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5DSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5GSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5NGSIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LPGIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ELEIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5HYDIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5COKIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5BIMIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5COAIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5FOIIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LPGRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ELERES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5KERRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5FIRRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5BIMRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5GSLCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LPGCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5NGSEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5KEREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5BIMEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5DSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5GSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ELETOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5GSLTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5KERTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5DSLAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LPGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ELEAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5RICAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5BANAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5SGCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5COCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CAFAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ROTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5FRTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CERAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5TRVEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5OTPAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LECGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CARAVIGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CARBOVGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CARPORGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5OTRCARPROGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5OTRCARGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5RICAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5BANAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5SGCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5COCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CAFAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5ROTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5FRTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CERAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5TRVEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5OTPAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5LECGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CARAVIGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CARBOVGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5CARPORGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5OTRCARPROGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,BAU,b1,CapacityToActivityUnit,T5OTRCARGANEXP,,,,,default 1,no explicit value; the declared default applies
+R8,WARN,RD_AFOLU,BAU,b1,,EXTT_CRU,E0_CRU,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,EXTT_LPG,E0_LPG,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,DIST_FIR,E1FIR,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,DIST_BGS,E1BGS,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,DIST_KER,E1KER,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,SOIALL,E1_SOI,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,BAU,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E0_CRU,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E0_LPG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E3_LATHUM,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E3_DCON,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E3_WET,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E3_DRY,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5INDHYD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2027 (10 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5TOTDSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5TOTGSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5TOTELE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5TACGSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5TACKER,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5AGRLPG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5GANEXPCARBOV,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5COMNGS,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019-2050 (32 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5RESBIM,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019-2050 (32 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5AGREXPLEG,,2020,,,"fuel produced but neither demanded, used nor tagged in 2020-2021 (2 years)"
+S3,WARN,RD_AFOLU,NDC,b1,OutputActivityRatio,,E5GANEXPOTRCAR,,2020,,,"fuel produced but neither demanded, used nor tagged in 2020-2050 (31 years)"
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,IMPOTRCARPRO,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5DSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5GSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5NGSCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LPGCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ELECOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5FIRCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5DSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5GSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5NGSIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LPGIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ELEIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5HYDIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5COKIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5BIMIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5COAIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5FOIIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LPGRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ELERES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5KERRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5FIRRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5BIMRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5GSLCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LPGCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5NGSEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5KEREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5BIMEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5DSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5GSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ELETOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5GSLTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5KERTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5DSLAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LPGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ELEAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5RICAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5BANAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5SGCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5COCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CAFAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ROTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5FRTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CERAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5TRVEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5OTPAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LECGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CARAVIGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CARBOVGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CARPORGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5OTRCARPROGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5OTRCARGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5RICAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5BANAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5SGCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5COCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CAFAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5ROTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5FRTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CERAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5TRVEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5OTPAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5LECGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CARAVIGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CARBOVGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5CARPORGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5OTRCARPROGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,T5OTRCARGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,OperationalLife,TRANE6NOMOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,IMPOTRCARPRO,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5DSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5GSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5NGSCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LPGCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ELECOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5FIRCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5DSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5GSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5NGSIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LPGIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ELEIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5HYDIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5COKIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5BIMIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5COAIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5FOIIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LPGRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ELERES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5KERRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5FIRRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5BIMRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5GSLCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LPGCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5NGSEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5KEREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5BIMEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5DSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5GSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ELETOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5GSLTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5KERTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5DSLAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LPGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ELEAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5RICAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5BANAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5SGCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5COCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CAFAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ROTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5FRTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CERAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5TRVEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5OTPAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LECGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CARAVIGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CARBOVGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CARPORGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5OTRCARPROGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5OTRCARGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5RICAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5BANAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5SGCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5COCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CAFAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5ROTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5FRTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CERAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5TRVEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5OTPAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5LECGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CARAVIGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CARBOVGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5CARPORGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5OTRCARPROGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,T5OTRCARGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,NDC,b1,CapacityToActivityUnit,TRANE6NOMOT,,,,,default 1,no explicit value; the declared default applies
+R8,WARN,RD_AFOLU,NDC,b1,,EXTT_CRU,E0_CRU,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,EXTT_LPG,E0_LPG,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,DIST_FIR,E1FIR,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,DIST_BGS,E1BGS,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,DIST_KER,E1KER,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,SOIALL,E1_SOI,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,NDC,b1,,TRANE6NOMOT,E6TRNOMOT,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E0_CRU,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E0_LPG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E3_LATHUM,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E3_DCON,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E3_WET,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E3_DRY,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5INDHYD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2027 (10 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5TOTDSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5TOTGSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5TOTELE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5TACGSL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5TACKER,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5AGRLPG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5GANEXPCARBOV,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5COMNGS,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019-2050 (32 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5RESBIM,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019-2050 (32 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5AGREXPLEG,,2020,,,"fuel produced but neither demanded, used nor tagged in 2020-2021 (2 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5GANEXPOTRCAR,,2020,,,"fuel produced but neither demanded, used nor tagged in 2020-2050 (31 years)"
+S3,WARN,RD_AFOLU,LTS,b1,OutputActivityRatio,,E5CAMCUL,,2050,,,"fuel produced but neither demanded, used nor tagged in 2050"
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,IMPOTRCARPRO,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5DSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5GSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5NGSCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LPGCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ELECOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5FIRCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5DSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5GSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5NGSIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LPGIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ELEIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5HYDIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5COKIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5BIMIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5COAIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5FOIIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LPGRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ELERES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5KERRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5FIRRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5BIMRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5GSLCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LPGCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5NGSEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5KEREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5BIMEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5DSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5GSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ELETOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5GSLTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5KERTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5DSLAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LPGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ELEAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5RICAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5BANAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5SGCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5COCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CAFAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ROTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5FRTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CERAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5TRVEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5OTPAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LECGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CARAVIGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CARBOVGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CARPORGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5OTRCARPROGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5OTRCARGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5RICAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5BANAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5SGCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5COCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CAFAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5ROTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5FRTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CERAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5TRVEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5OTPAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5LECGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CARAVIGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CARBOVGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5CARPORGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5OTRCARPROGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,T5OTRCARGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,OperationalLife,TRANE6NOMOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,IMPOTRCARPRO,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5DSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5GSLCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5NGSCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LPGCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ELECOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5FIRCOM,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5DSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5GSLIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5NGSIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LPGIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ELEIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5HYDIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5COKIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5BIMIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5COAIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5FOIIND,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LPGRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ELERES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5KERRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5FIRRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5BIMRES,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5GSLCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LPGCON,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5NGSEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5KEREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5BIMEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5DSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5GSLTOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ELETOT,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5GSLTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5KERTAC,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5DSLAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LPGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ELEAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5RICAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5BANAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5SGCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5COCAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CAFAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ROTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5FRTAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CERAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5TRVEGAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5OTPAGR,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LECGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CARAVIGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CARBOVGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CARPORGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5OTRCARPROGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5OTRCARGAN,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5RICAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5BANAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5SGCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5COCAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CAFAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5ROTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5FRTAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CERAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5TRVEGAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5OTPAGREXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5LECGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CARAVIGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CARBOVGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5CARPORGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5OTRCARPROGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,T5OTRCARGANEXP,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,RD_AFOLU,LTS,b1,CapacityToActivityUnit,TRANE6NOMOT,,,,,default 1,no explicit value; the declared default applies
+R8,WARN,RD_AFOLU,LTS,b1,,EXTT_CRU,E0_CRU,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,EXTT_LPG,E0_LPG,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,DIST_FIR,E1FIR,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,DIST_BGS,E1BGS,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,DIST_KER,E1KER,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,SOIALL,E1_SOI,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_AFOLU,LTS,b1,,TRANE6NOMOT,E6TRNOMOT,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Auto,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Taxi,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Motos,,,2018,,25.4362,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_SUV,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Buses_Pub,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Buses_Tur,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Buses_Micro,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_He_Freight,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,Techs_Li_Freight,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRAUTELE,,,2018,,0.1322,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRSUVELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRMOTELE,,,2018,,0.2518,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRTAXELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBPUELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBTURELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRMBSELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYLFELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYTKELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRAUTDSL,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRAUTGSL,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRAUTLPG,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRTAXGSL,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRTAXLPG,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRMOTGSL,,,2018,,25.4362,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRSUVDSL,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRSUVGSL,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRSUVLPG,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRSUVNGS,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBPUDSL,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBPUGSL,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBPULPG,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBPUHYD,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBTURDSL,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBTURGSL,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBTURLPG,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRBTURHYD,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRMBSDSL,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRMBSGSL,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRMBSLPG,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYTKDSL,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYTKGSL,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYLFDSL,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYLFGSL,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYLFLPG,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalAnnualMaxCapacity,TRYLFNGS,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,IMPRIC,,,2018,,0.0232,"UNTRACED: 18 cells in 2018-2047 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,IMPSGC,,,2018,,0.0033,"UNTRACED: 12 cells in 2018-2032 (12 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTP,,,2019,,0.0081,"UNTRACED: 4 cells in 2019-2023 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMFOR,,,2018,,0.0124,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCUL,,,2018,,0.0025,"UNTRACED: 32 cells in 2018-2050 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPAS,,,2018,,0.0107,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMASENTA,,,2018,,0.1134,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,IMPRIC,,,2018,,0.0228,"UNTRACED: 19 cells in 2018-2045 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,IMPSGC,,,2018,,0.003,"UNTRACED: 12 cells in 2018-2029 (12 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTP,,,2019,,0.0079,"UNTRACED: 5 cells in 2019-2026 (5 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,CAMFOR,,,2018,,0.0124,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,CAMCUL,,,2018,,0.0025,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,CAMPAS,,,2018,,0.0106,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTDSL,,,2018,,0.3298,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTGSL,,,2018,,4.6174,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTLPG,,,2018,,1.4512,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTELE,,,2025,,0.044,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXGSL,,,2018,,0.0313,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXLPG,,,2018,,1.5061,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRMOTGSL,,,2018,,24.6314,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRMOTELE,,,2025,,0.1675,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVDSL,,,2018,,0.8083,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVGSL,,,2018,,0.9766,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVLPG,,,2018,,1.2797,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVNGS,,,2018,,0.26973,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUDSL,,,2018,,0.067,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUGSL,,,2018,,0.0719,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPULPG,,,2023,,0.0251,"UNTRACED: 17 cells in 2023-2039 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURDSL,,,2025,,0.0176,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURGSL,,,2025,,0.0194,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURLPG,,,2025,,0.0057,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSDSL,,,2018,,1.7115,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSGSL,,,2018,,1.8784,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSLPG,,,2018,,0.5426,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKDSL,,,2018,,0.2026,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKGSL,,,2025,,0.0024,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFDSL,,,2018,,3.1808,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFGSL,,,2018,,0.1631,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFLPG,,,2018,,0.6932,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVELE,,,2025,,0.0224,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXELE,,,2025,,0.0105,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUELE,,,2025,,0.0011,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURELE,,,2025,,0.0002,"UNTRACED: 25 cells in 2025-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSELE,,,2025,,0.0278,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFELE,,,2025,,0.0272,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKELE,,,2025,,0.0014,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,PPPVD,,,2026,,0.6711,"UNTRACED: 24 cells in 2026-2049 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRAUTELE,,,2018,,0.1322,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBPUELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBTURELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRMBSELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRMOTELE,,,2018,,0.2518,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRSUVELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRTAXELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYLFELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYTKELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Auto,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Buses_Micro,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Buses_Pub,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Buses_Tur,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_He_Freight,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Li_Freight,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Motos,,,2018,,25.4362,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_SUV,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Taxi,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Telef,,,2025,,0.134,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Trains,,,2025,,0.1707,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,Techs_Trains_Freight,,,2025,,0.0031,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRAUTDSL,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRAUTGSL,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRAUTLPG,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRTAXGSL,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRTAXLPG,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRMOTGSL,,,2018,,25.4362,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRSUVDSL,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRSUVGSL,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRSUVLPG,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRSUVNGS,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBPUDSL,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBPUGSL,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBPULPG,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBPUHYD,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBTURDSL,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBTURGSL,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBTURLPG,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRBTURHYD,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRMBSDSL,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRMBSGSL,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRMBSLPG,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYTKDSL,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYTKGSL,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYLFDSL,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYLFGSL,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYLFLPG,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRYLFNGS,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalAnnualMaxCapacity,TRANRAILINF,,,2025,,0,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPRIC,,,2018,,0.0232,"UNTRACED: 20 cells in 2018-2047 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPSGC,,,2018,,0.0033,"UNTRACED: 9 cells in 2018-2026 (9 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCOC,,,2025,,0.0188,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPTRVEG,,,2026,,0.1215,"UNTRACED: 15 cells in 2026-2050 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCAF,,,2025,,0.0202,"UNTRACED: 25 cells in 2025-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPLEG,,,2025,,0.1195,"UNTRACED: 17 cells in 2025-2049 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPROT,,,2025,,0.1529,"UNTRACED: 11 cells in 2025-2046 (11 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPFRT,,,2025,,0.1244,"UNTRACED: 9 cells in 2025-2044 (9 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTP,,,2019,,0.0081,"UNTRACED: 4 cells in 2019-2023 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPLEC,,,2026,,0.0415,"UNTRACED: 24 cells in 2026-2050 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCARAVI,,,2031,,0.0984,"UNTRACED: 14 cells in 2031-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCARBOV,,,2026,,0.0042,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTRCARPRO,,,2026,,0.0819,"UNTRACED: 20 cells in 2026-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCARPOR,,,2028,,0.1486,"UNTRACED: 15 cells in 2028-2050 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTRCAR,,,2034,,0.0001,"UNTRACED: 17 cells in 2034-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMFOR,,,2018,,0.0124,"UNTRACED: 30 cells in 2018-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCUL,,,2018,,0.0025,"UNTRACED: 32 cells in 2018-2050 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPAS,,,2018,,0.0107,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMASENTA,,,2018,,0.1134,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,LU_DCON,,,2027,,0.2634,"UNTRACED: 10 cells in 2027-2050 (10 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,LU_DRY,,,2031,,0.3378,"UNTRACED: 4 cells in 2031-2050 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_RIC,,,2028,,0.1978,"UNTRACED: 14 cells in 2028-2049 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_BAN,,,2025,,0.0206,"UNTRACED: 19 cells in 2025-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_SGC,,,2028,,0.1269,"UNTRACED: 14 cells in 2028-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_COC,,,2030,,0.1758,"UNTRACED: 11 cells in 2030-2050 (11 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_TRVEG,,,2025,,0.02,"UNTRACED: 22 cells in 2025-2050 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_CAF,,,2025,,0.1053,"UNTRACED: 14 cells in 2025-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_LEG,,,2025,,0.05,"UNTRACED: 20 cells in 2025-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_ROT,,,2027,,0.0373,"UNTRACED: 20 cells in 2027-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AG_FRT,,,2028,,0.0145,"UNTRACED: 18 cells in 2028-2050 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGR_CER,,,2025,,0.0241,"UNTRACED: 21 cells in 2025-2050 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGR_OTP,,,2026,,0.4141,"UNTRACED: 2 cells in 2026-2038 (2 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GA_LEC,,,2049,,0.3899,"UNTRACED: 1 cells in 2049 with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GA_CARAVI,,,2029,,0.0511,"UNTRACED: 19 cells in 2029-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GA_CARBOV,,,2026,,0.444,"UNTRACED: 3 cells in 2026-2047 (3 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GA_OTRCARPRO,,,2029,,0.0511,"UNTRACED: 19 cells in 2029-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GA_CARPOR,,,2029,,0.0511,"UNTRACED: 19 cells in 2029-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GA_OTRCAR,,,2029,,0.0511,"UNTRACED: 19 cells in 2029-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5TRVEGAGR,,,2026,,0.2834,"UNTRACED: 7 cells in 2026-2049 (7 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5FRTAGR,,,2028,,0.3071,"UNTRACED: 6 cells in 2028-2043 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,PPCOA,,,2025,,32.6458,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,PPWNDOFF,,,2031,,0.7575,"UNTRACED: 20 cells in 2031-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,PPICEFOI,,,2025,,7.536,"UNTRACED: 5 cells in 2025-2029 (5 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,PPCCTNGSDSL,,,2025,,6.8887,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AGR_CER,,,2026,,0.024,"UNTRACED: 20 cells in 2026-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AGR_OTP,,,2037,,0.3925,"UNTRACED: 4 cells in 2037-2045 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_BAN,,,2026,,0.0205,"UNTRACED: 16 cells in 2026-2050 (16 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_CAF,,,2027,,0.1043,"UNTRACED: 19 cells in 2027-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_COC,,,2027,,0.177,"UNTRACED: 15 cells in 2027-2050 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_FRT,,,2026,,0.0144,"UNTRACED: 18 cells in 2026-2050 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_LEG,,,2026,,0.0498,"UNTRACED: 22 cells in 2026-2050 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_RIC,,,2027,,0.1975,"UNTRACED: 12 cells in 2027-2050 (12 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_ROT,,,2026,,0.0372,"UNTRACED: 19 cells in 2026-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_SGC,,,2026,,0.1272,"UNTRACED: 17 cells in 2026-2049 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AG_TRVEG,,,2026,,0.0199,"UNTRACED: 21 cells in 2026-2050 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,CAMASENTA,,,2026,,0.1122,"UNTRACED: 24 cells in 2026-2049 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,CAMCUL,,,2018,,0.0025,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,CAMFOR,,,2018,,0.0124,"UNTRACED: 30 cells in 2018-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,CAMPAS,,,2018,,0.0106,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GA_CARAVI,,,2026,,0.0492,"UNTRACED: 20 cells in 2026-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GA_CARBOV,,,2046,,0.4353,"UNTRACED: 2 cells in 2046-2050 (2 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GA_CARPOR,,,2026,,0.0492,"UNTRACED: 20 cells in 2026-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GA_LEC,,,2029,,0.412,"UNTRACED: 6 cells in 2029-2050 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GA_OTRCAR,,,2026,,0.0492,"UNTRACED: 20 cells in 2026-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GA_OTRCARPRO,,,2026,,0.0492,"UNTRACED: 20 cells in 2026-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCAF,,,2025,,0.0197,"UNTRACED: 25 cells in 2025-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCARAVI,,,2025,,0.0882,"UNTRACED: 19 cells in 2025-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCARBOV,,,2026,,0.0042,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCARPOR,,,2025,,0.1381,"UNTRACED: 18 cells in 2025-2049 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCOC,,,2025,,0.0183,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPFRT,,,2026,,0.141,"UNTRACED: 13 cells in 2026-2046 (13 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPLEC,,,2025,,0.0434,"UNTRACED: 23 cells in 2025-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPLEG,,,2025,,0.1161,"UNTRACED: 16 cells in 2025-2050 (16 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTP,,,2019,,0.0079,"UNTRACED: 4 cells in 2019-2023 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTRCAR,,,2034,,0.0001,"UNTRACED: 17 cells in 2034-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTRCARPRO,,,2027,,0.0827,"UNTRACED: 20 cells in 2027-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPRIC,,,2018,,0.0228,"UNTRACED: 21 cells in 2018-2048 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPROT,,,2025,,0.1486,"UNTRACED: 17 cells in 2025-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPSGC,,,2018,,0.003,"UNTRACED: 12 cells in 2018-2037 (12 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPTRVEG,,,2025,,0.1107,"UNTRACED: 20 cells in 2025-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,LU_DCON,,,2027,,0.262,"UNTRACED: 7 cells in 2027-2048 (7 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,LU_DRY,,,2032,,0.3341,"UNTRACED: 6 cells in 2032-2045 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPCCTNGSDSL,,,2033,,3.6094,"UNTRACED: 17 cells in 2033-2049 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPCOA,,,2031,,16.839,"UNTRACED: 9 cells in 2031-2039 (9 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPICEFOI,,,2027,,4.2943,"UNTRACED: 3 cells in 2027-2029 (3 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPPVD,,,2027,,5.4313,"UNTRACED: 23 cells in 2027-2049 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPPVT,,,2028,,16.8847,"UNTRACED: 22 cells in 2028-2049 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPWNDON,,,2031,,20.225,"UNTRACED: 19 cells in 2031-2049 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTDSL,,,2018,,0.3298,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTELE,,,2025,,0.0435,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTGSL,,,2018,,4.6174,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTLPG,,,2018,,1.4512,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUDSL,,,2018,,0.067,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUELE,,,2025,,0.0011,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUGSL,,,2018,,0.0719,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPULPG,,,2023,,0.0251,"UNTRACED: 17 cells in 2023-2039 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURDSL,,,2025,,0.0176,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURELE,,,2025,,0.0002,"UNTRACED: 25 cells in 2025-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURGSL,,,2025,,0.0194,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURLPG,,,2025,,0.0057,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSDSL,,,2018,,1.7115,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSELE,,,2025,,0.0279,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSGSL,,,2018,,1.8784,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSLPG,,,2018,,0.5426,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRMOTELE,,,2025,,0.1659,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRMOTGSL,,,2018,,24.6314,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVDSL,,,2018,,0.8083,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVELE,,,2025,,0.0222,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVGSL,,,2018,,0.9766,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVLPG,,,2018,,1.2797,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVNGS,,,2018,,0.26973,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXELE,,,2025,,0.0104,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXGSL,,,2018,,0.0313,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXLPG,,,2018,,1.5061,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFDSL,,,2018,,3.1808,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFELE,,,2025,,0.0272,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFGSL,,,2018,,0.1631,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFLPG,,,2018,,0.6932,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKDSL,,,2018,,0.2026,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKELE,,,2025,,0.0014,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKGSL,,,2025,,0.0024,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Auto,,,2025,,8.2649,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Buses_Micro,,,2025,,5.291,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Buses_Pub,,,2025,,0.207,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_He_Freight,,,2025,,0.2613,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Motos,,,2025,,31.497,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_SUV,,,2025,,4.2187,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Taxi,,,2025,,1.9671,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Telef,,,2025,,0.134,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Trains,,,2025,,0.1707,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Trains_Freight,,,2025,,0.0031,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,PPWNDOFF,,,2031,,0.637,"UNTRACED: 20 cells in 2031-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,ResidualCapacity,PPCOA,,,2031,,0.7428,"UNTRACED: 19 cells in 2031-2049 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,NDC,b1,ResidualCapacity,PPICEFOI,,,2026,,0.4758,"UNTRACED: 24 cells in 2026-2049 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,PPPVD,,,2026,,0.6711,"UNTRACED: 24 cells in 2026-2049 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRAUTELE,,,2018,,0.1322,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBPUELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBTURELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRMBSELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRMOTELE,,,2018,,0.2518,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRSUVELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRTAXELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYLFELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYTKELE,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Auto,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Buses_Micro,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Buses_Pub,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Buses_Tur,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_He_Freight,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Li_Freight,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Motos,,,2018,,25.4362,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_SUV,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Taxi,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Telef,,,2025,,0.134,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Trains,,,2025,,0.1707,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,Techs_Trains_Freight,,,2025,,0.0031,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRAUTDSL,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRAUTGSL,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRAUTLPG,,,2018,,6.6755,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRTAXGSL,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRTAXLPG,,,2018,,1.5877,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRMOTGSL,,,2018,,25.4362,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRSUVDSL,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRSUVGSL,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRSUVLPG,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRSUVNGS,,,2018,,3.4081,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBPUDSL,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBPUGSL,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBPULPG,,,2018,,0.1653,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBPUHYD,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBTURDSL,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBTURGSL,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBTURLPG,,,2018,,0.0377,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRBTURHYD,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRMBSDSL,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRMBSGSL,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRMBSLPG,,,2018,,4.2244,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYTKDSL,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYTKGSL,,,2018,,0.2092,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYLFDSL,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYLFGSL,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYLFLPG,,,2018,,4.1271,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRYLFNGS,,,2018,,0,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalAnnualMaxCapacity,TRANRAILINF,,,2025,,0,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPRIC,,,2018,,0.0232,"UNTRACED: 21 cells in 2018-2049 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPSGC,,,2018,,0.0033,"UNTRACED: 9 cells in 2018-2026 (9 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCOC,,,2025,,0.0188,"UNTRACED: 24 cells in 2025-2050 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPTRVEG,,,2026,,0.1215,"UNTRACED: 15 cells in 2026-2049 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCAF,,,2025,,0.0202,"UNTRACED: 24 cells in 2025-2050 (24 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPLEG,,,2025,,0.1195,"UNTRACED: 19 cells in 2025-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPROT,,,2025,,0.1529,"UNTRACED: 14 cells in 2025-2048 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPFRT,,,2025,,0.1244,"UNTRACED: 14 cells in 2025-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTP,,,2019,,0.0081,"UNTRACED: 4 cells in 2019-2023 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPLEC,,,2026,,0.0415,"UNTRACED: 19 cells in 2026-2049 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCARAVI,,,2031,,0.0984,"UNTRACED: 13 cells in 2031-2050 (13 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCARBOV,,,2026,,0.0042,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTRCARPRO,,,2026,,0.0819,"UNTRACED: 18 cells in 2026-2050 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCARPOR,,,2028,,0.1486,"UNTRACED: 14 cells in 2028-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPOTRCAR,,,2034,,0.0001,"UNTRACED: 17 cells in 2034-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMFOR,,,2018,,0.0124,"UNTRACED: 30 cells in 2018-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCUL,,,2018,,0.0025,"UNTRACED: 31 cells in 2018-2049 (31 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPAS,,,2018,,0.0107,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMASENTA,,,2018,,0.1134,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,LU_DCON,,,2027,,0.2634,"UNTRACED: 8 cells in 2027-2050 (8 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,LU_DRY,,,2031,,0.3378,"UNTRACED: 4 cells in 2031-2050 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_RIC,,,2028,,0.1978,"UNTRACED: 12 cells in 2028-2048 (12 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_BAN,,,2025,,0.0206,"UNTRACED: 16 cells in 2025-2045 (16 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_SGC,,,2028,,0.1269,"UNTRACED: 14 cells in 2028-2049 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_COC,,,2030,,0.1758,"UNTRACED: 10 cells in 2030-2049 (10 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_TRVEG,,,2025,,0.02,"UNTRACED: 21 cells in 2025-2050 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_CAF,,,2025,,0.1053,"UNTRACED: 16 cells in 2025-2050 (16 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_LEG,,,2025,,0.05,"UNTRACED: 20 cells in 2025-2048 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_ROT,,,2027,,0.0373,"UNTRACED: 17 cells in 2027-2049 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AG_FRT,,,2028,,0.0145,"UNTRACED: 17 cells in 2028-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGR_CER,,,2025,,0.0241,"UNTRACED: 20 cells in 2025-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGR_OTP,,,2026,,0.4141,"UNTRACED: 2 cells in 2026-2041 (2 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GA_LEC,,,2036,,0.4103,"UNTRACED: 2 cells in 2036-2041 (2 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GA_CARAVI,,,2029,,0.0511,"UNTRACED: 20 cells in 2029-2049 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GA_CARBOV,,,2026,,0.444,"UNTRACED: 4 cells in 2026-2049 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GA_OTRCARPRO,,,2029,,0.0511,"UNTRACED: 20 cells in 2029-2049 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GA_CARPOR,,,2029,,0.0511,"UNTRACED: 20 cells in 2029-2049 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GA_OTRCAR,,,2029,,0.0511,"UNTRACED: 20 cells in 2029-2049 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5TRVEGAGR,,,2026,,0.2834,"UNTRACED: 7 cells in 2026-2049 (7 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5FRTAGR,,,2028,,0.3071,"UNTRACED: 6 cells in 2028-2043 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,PPCOA,,,2025,,32.6458,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,PPWNDOFF,,,2031,,0.7575,"UNTRACED: 20 cells in 2031-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,PPICEFOI,,,2025,,7.536,"UNTRACED: 5 cells in 2025-2029 (5 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,PPCCTNGSDSL,,,2025,,6.8887,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AGR_CER,,,2026,,0.024,"UNTRACED: 20 cells in 2026-2049 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AGR_OTP,,,2040,,0.387,"UNTRACED: 2 cells in 2040-2043 (2 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_BAN,,,2026,,0.0205,"UNTRACED: 13 cells in 2026-2044 (13 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_CAF,,,2027,,0.1043,"UNTRACED: 19 cells in 2027-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_COC,,,2027,,0.177,"UNTRACED: 15 cells in 2027-2050 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_FRT,,,2026,,0.0144,"UNTRACED: 21 cells in 2026-2050 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_LEG,,,2026,,0.0498,"UNTRACED: 22 cells in 2026-2049 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_RIC,,,2027,,0.1975,"UNTRACED: 15 cells in 2027-2050 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_ROT,,,2026,,0.0372,"UNTRACED: 17 cells in 2026-2049 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_SGC,,,2026,,0.1272,"UNTRACED: 18 cells in 2026-2050 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AG_TRVEG,,,2026,,0.0199,"UNTRACED: 21 cells in 2026-2050 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,CAMASENTA,,,2026,,0.1122,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,CAMCUL,,,2018,,0.0025,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,CAMFOR,,,2018,,0.0124,"UNTRACED: 30 cells in 2018-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,CAMPAS,,,2018,,0.0106,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,GA_CARAVI,,,2026,,0.0492,"UNTRACED: 21 cells in 2026-2049 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,GA_CARPOR,,,2026,,0.0492,"UNTRACED: 21 cells in 2026-2049 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,GA_LEC,,,2029,,0.412,"UNTRACED: 5 cells in 2029-2050 (5 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,GA_OTRCAR,,,2026,,0.0492,"UNTRACED: 21 cells in 2026-2049 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,GA_OTRCARPRO,,,2026,,0.0492,"UNTRACED: 21 cells in 2026-2049 (21 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCAF,,,2025,,0.0197,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCARAVI,,,2025,,0.0882,"UNTRACED: 18 cells in 2025-2048 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCARBOV,,,2026,,0.0042,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCARPOR,,,2025,,0.1381,"UNTRACED: 18 cells in 2025-2049 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCOC,,,2025,,0.0183,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPFRT,,,2026,,0.141,"UNTRACED: 14 cells in 2026-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPLEC,,,2025,,0.0434,"UNTRACED: 25 cells in 2025-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPLEG,,,2025,,0.1161,"UNTRACED: 16 cells in 2025-2049 (16 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTP,,,2019,,0.0079,"UNTRACED: 4 cells in 2019-2023 (4 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTRCAR,,,2034,,0.0001,"UNTRACED: 17 cells in 2034-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPOTRCARPRO,,,2027,,0.0827,"UNTRACED: 19 cells in 2027-2048 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPRIC,,,2018,,0.0228,"UNTRACED: 19 cells in 2018-2046 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPROT,,,2025,,0.1486,"UNTRACED: 14 cells in 2025-2048 (14 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPSGC,,,2018,,0.003,"UNTRACED: 11 cells in 2018-2030 (11 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPTRVEG,,,2025,,0.1107,"UNTRACED: 18 cells in 2025-2050 (18 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,LU_DCON,,,2027,,0.262,"UNTRACED: 6 cells in 2027-2039 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,LU_DRY,,,2032,,0.3341,"UNTRACED: 6 cells in 2032-2048 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPCCTNGSDSL,,,2033,,3.6094,"UNTRACED: 17 cells in 2033-2049 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPCOA,,,2031,,16.839,"UNTRACED: 9 cells in 2031-2039 (9 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPICEFOI,,,2027,,4.2943,"UNTRACED: 3 cells in 2027-2029 (3 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPPVD,,,2027,,5.4313,"UNTRACED: 23 cells in 2027-2049 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPPVT,,,2028,,16.8847,"UNTRACED: 22 cells in 2028-2049 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPWNDON,,,2031,,20.225,"UNTRACED: 19 cells in 2031-2049 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTDSL,,,2018,,0.3298,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTELE,,,2025,,0.0435,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTGSL,,,2018,,4.6174,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRAUTLPG,,,2018,,1.4512,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUDSL,,,2018,,0.067,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUELE,,,2025,,0.0011,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPUGSL,,,2018,,0.0719,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBPULPG,,,2023,,0.0251,"UNTRACED: 17 cells in 2023-2039 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURDSL,,,2025,,0.0176,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURELE,,,2025,,0.0002,"UNTRACED: 25 cells in 2025-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURGSL,,,2025,,0.0194,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRBTURLPG,,,2025,,0.0057,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSDSL,,,2018,,1.7115,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSELE,,,2025,,0.0279,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSGSL,,,2018,,1.8784,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRMBSLPG,,,2018,,0.5426,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRMOTELE,,,2025,,0.1659,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRMOTGSL,,,2018,,24.6314,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVDSL,,,2018,,0.8083,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVELE,,,2025,,0.0222,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVGSL,,,2018,,0.9766,"UNTRACED: 32 cells in 2018-2049 (32 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVLPG,,,2018,,1.2797,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRSUVNGS,,,2018,,0.26973,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXELE,,,2025,,0.0104,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXGSL,,,2018,,0.0313,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRTAXLPG,,,2018,,1.5061,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFDSL,,,2018,,3.1808,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFELE,,,2025,,0.0272,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFGSL,,,2018,,0.1631,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYLFLPG,,,2018,,0.6932,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKDSL,,,2018,,0.2026,"UNTRACED: 22 cells in 2018-2039 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKELE,,,2025,,0.0014,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,TRYTKGSL,,,2025,,0.0024,"UNTRACED: 15 cells in 2025-2039 (15 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Auto,,,2025,,8.2649,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Buses_Micro,,,2025,,5.291,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Buses_Pub,,,2025,,0.207,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_He_Freight,,,2025,,0.2613,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Motos,,,2025,,31.497,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_SUV,,,2025,,4.2187,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Taxi,,,2025,,1.9671,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Telef,,,2025,,0.134,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Trains,,,2025,,0.1707,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,Techs_Trains_Freight,,,2025,,0.0031,"UNTRACED: 26 cells in 2025-2050 (26 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,PPWNDOFF,,,2031,,0.637,"UNTRACED: 20 cells in 2031-2050 (20 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,ResidualCapacity,PPCOA,,,2031,,0.7428,"UNTRACED: 19 cells in 2031-2049 (19 years) with no workbook, rule or register origin"
+R7,WARN,RD_AFOLU,LTS,b1,ResidualCapacity,PPICEFOI,,,2026,,0.4758,"UNTRACED: 24 cells in 2026-2049 (24 years) with no workbook, rule or register origin"
+S3,WARN,RD_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUPU_N2O,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+R8,WARN,RD_IPPU,BAU,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_IPPU,BAU,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,RD_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUPU_N2O,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+R8,WARN,RD_IPPU,NDC,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_IPPU,NDC,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,RD_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUPU_N2O,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+R8,WARN,RD_IPPU,LTS,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_IPPU,LTS,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R7,WARN,RD_IPPU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,REFR_AC_HFC32,,,2036,,0.1173,"UNTRACED: 12 cells in 2036-2049 (12 years) with no workbook, rule or register origin"
+R7,WARN,RD_IPPU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,REFR_AC_HFC32,,,2036,,0.1173,"UNTRACED: 12 cells in 2036-2049 (12 years) with no workbook, rule or register origin"
+S3,WARN,RD_WASTE,BAU,b1,OutputActivityRatio,,E5TSWLANDFILL_ELEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,BAU,b1,OutputActivityRatio,,E5TSWCO2_CH4_BURN,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,BAU,b1,OutputActivityRatio,,E5WWIWW_SUGAR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,BAU,b1,OutputActivityRatio,,E5WWIWW_ALCOHOL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,BAU,b1,OutputActivityRatio,,E5WWIWW_BEER,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,BAU,b1,OutputActivityRatio,,E5WWIWW_MILK,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+R8,WARN,RD_WASTE,BAU,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_WASTE,BAU,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,RD_WASTE,NDC,b1,OutputActivityRatio,,E5TSWLANDFILL_ELEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,RD_WASTE,NDC,b1,OutputActivityRatio,,E5TSWCO2_CH4_BURN,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,NDC,b1,OutputActivityRatio,,E5WWIWW_SUGAR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,NDC,b1,OutputActivityRatio,,E5WWIWW_ALCOHOL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,NDC,b1,OutputActivityRatio,,E5WWIWW_BEER,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,NDC,b1,OutputActivityRatio,,E5WWIWW_MILK,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+R8,WARN,RD_WASTE,NDC,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_WASTE,NDC,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,RD_WASTE,LTS,b1,OutputActivityRatio,,E5TSWLANDFILL_ELEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,RD_WASTE,LTS,b1,OutputActivityRatio,,E5TSWCO2_CH4_BURN,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,LTS,b1,OutputActivityRatio,,E5WWIWW_SUGAR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,LTS,b1,OutputActivityRatio,,E5WWIWW_ALCOHOL,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,LTS,b1,OutputActivityRatio,,E5WWIWW_BEER,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,RD_WASTE,LTS,b1,OutputActivityRatio,,E5WWIWW_MILK,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+R8,WARN,RD_WASTE,LTS,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,RD_WASTE,LTS,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,SEWER_NO_T,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,SEWERWW,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,,2040,,0.2808,"UNTRACED: 6 cells in 2040-2049 (6 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,,2026,,0.1421,"UNTRACED: 23 cells in 2026-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,,2026,,0.2102,"UNTRACED: 22 cells in 2026-2050 (22 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,SEWER_NO_T,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,,2027,,0.3231,"UNTRACED: 17 cells in 2027-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,,2027,,0.3231,"UNTRACED: 17 cells in 2027-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,SEWERWW,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,SEWER_NO_T,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,SEWERWW,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,,2026,,0.1421,"UNTRACED: 8 cells in 2026-2035 (8 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,,2026,,0.2102,"UNTRACED: 8 cells in 2026-2035 (8 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,SEWER_NO_T,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,,2027,,0.3231,"UNTRACED: 3 cells in 2027-2035 (3 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,,2027,,0.3231,"UNTRACED: 3 cells in 2027-2035 (3 years) with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,,2029,,0.3318,"UNTRACED: 1 cells in 2029 with no workbook, rule or register origin"
+R7,WARN,RD_WASTE,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,SEWERWW,,,2027,,0.1334,"UNTRACED: 23 cells in 2027-2050 (23 years) with no workbook, rule or register origin"

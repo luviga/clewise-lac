@@ -1,0 +1,6 @@
+iteration,factor,how,NDC_status,BAU_kt_2030,NDC_kt_2030,cut_kt,target_cut_kt,gap_percent,note
+1,1.0,full compile and solve (runs/s3_afolu),OPTIMAL,1481.17,-2626.81,4107.98,2039.24,101.45,the model's own NDC after the repairs
+2,0.5,scratch data file scaled key by key (dr_afolu_scratch.py),OPTIMAL,1481.17,-579.858,2061.03,2039.24,1.07,secant step from 1 and 0.5 gives 0.4947
+3,0.4947,full compile (workbook constants only),UNDEFINED,1481.17,,,2039.24,,formula cells of scaled rows kept their full NDC values; fixed in dr_scale.py (--orig-base)
+4,0.4947,full compile (formula cells written as numbers),UNDEFINED,1481.17,,,2039.24,,Exact_Multiplier rows scaled as absolute values; fixed in dr_scale.py (BAU value of a multiplier is 1)
+5,0.4947,full compile and solve (runs/s5_afolu_f04947c),OPTIMAL,1481.17,-571.322,2052.49,2039.24,0.65,within 1 percent: final factor
