@@ -439,6 +439,16 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
         get_column_letter = None
     prov = ctx.setdefault("_prov", [])
     caps = root / "_STAGE3_RESULTS" / "EMISSION_CAPS.csv"
+    # runner rules (config/gates/runner_rules.csv): a value no register, A2 table or workbook cell explains is
+    # credited to the named rule of the B1 runner when the model, parameter and technology match (and, when the rule
+    # names a sheet, the technology has a row in that sheet)
+    runner_rules = []
+    rf = root / "config" / "gates" / "runner_rules.csv"
+    if rf.exists():
+        for r in C.read_csv(rf):
+            runner_rules.append(dict(models=set(r["model"].split("|")), params=set(r["parameter"].split("|")),
+                                     rx=re.compile(r["technology_regex"]), sheet=r.get("sheet", "").strip(),
+                                     block=r["runner_block"], rule=r["rule"]))
     for sc, v in views.items():
         a2 = {}
         for name in params:
@@ -504,6 +514,14 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
                             origin = (f"B1_Scenario_Config.xlsx sheet {s_} cell {get_column_letter(hit + 1)}{i} "
                                       f"(read by {model_row['b1_runner']})")
                             break
+                if kind == "UNTRACED" and t:
+                    for rr in runner_rules:
+                        if ctx["model"] not in rr["models"] or name not in rr["params"] or not rr["rx"].search(t):
+                            continue
+                        if rr["sheet"] and not any(s_ == rr["sheet"] for s_, _, _ in sheet_rows.get(t, [])):
+                            continue
+                        kind, origin = "runner rule", f"{model_row['b1_runner']}: {rr['block']}"
+                        break
                 agg[(name, t, f, e, kind, origin)].append((y, val))
         for (name, t, f, e, kind, origin), items in agg.items():
             items.sort()

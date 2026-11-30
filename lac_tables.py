@@ -189,6 +189,106 @@ def scenario_values(lever, country=_ALL, scenario_role=None):
     return out
 
 
+def blend_shares(country, scenario_name, fuel, years):
+    """Yearly biofuel blend share (fraction) of one fuel ('ethanol' in gasoline, 'biodiesel' in diesel) from
+    inputs/scenarios/blend_shares.csv: linear between the years of the table, the first value before its first year
+    and the last value after its last year. A scenario without rows takes the rows of the base scenario; a country
+    and fuel without rows give 0 in every year."""
+    rows = [r for r in _csv('inputs', 'scenarios', 'blend_shares.csv') if r['country'] == country and r['fuel'] == fuel]
+    pts = {int(r['year']): float(r['share']) for r in rows if r['scenario'] == scenario_name}
+    if not pts:
+        pts = {int(r['year']): float(r['share']) for r in rows if r['scenario'] == scenario('base')}
+    if not pts:
+        return [0.0 for _ in years]
+    ks = sorted(pts)
+    out = []
+    for y in years:
+        y = int(y)
+        if y <= ks[0]:
+            out.append(pts[ks[0]])
+        elif y >= ks[-1]:
+            out.append(pts[ks[-1]])
+        else:
+            lo = max(k for k in ks if k <= y)
+            hi = min(k for k in ks if k >= y)
+            out.append(pts[lo] if hi == lo else pts[lo] + (pts[hi] - pts[lo]) * (y - lo) / (hi - lo))
+    return out
+
+
+def biofuel_prices_gj(fuel, years):
+    """Import-parity price of a biofuel in US$ per GJ (million US$ per PJ) by year, from
+    inputs/scenarios/biofuel_prices.csv: price per hectolitre / (0.1 x lower heating value in MJ per litre); the last
+    year's price holds after it and the first year's before it."""
+    rows = {int(r['year']): float(r['price_printed']) / (0.1 * float(r['lhv_mj_per_l']))
+            for r in _csv('inputs', 'scenarios', 'biofuel_prices.csv') if r['fuel'] == fuel}
+    ks = sorted(rows)
+    return [rows[min(max(int(y), ks[0]), ks[-1])] for y in years]
+
+
+def _blend_by_year(country, scenario_name, fuel, par):
+    ys = sorted({int(y) for y in par['y']})
+    return dict(zip(ys, blend_shares(country, scenario_name, fuel, ys)))
+
+
+def apply_blend_rules(country, scenario_name, stable, digits):
+    """Blend rules of the B1 runners, from inputs/scenarios/blend_shares.csv (shares) and biofuel_prices.csv (prices),
+    on the parameter dictionaries of one scenario (lists r, t, f, e, m, y, value). Nothing changes in a year whose
+    share is 0, so a scenario with no blend is left as compiled.
+      blend_mixer   (technology_types.csv, value fuel|fossil input|bio input): InputActivityRatio of the fossil
+                    input = 1 - b and of the biofuel input = b per unit of blended fuel;
+      gasoline_blend, diesel_blend (with emission_labels.csv): emission factors x (1 - b), the fossil share of
+                    the blended fuel (ethanol share for gasoline, biodiesel share for diesel);
+      blend_supply  (value fuel): VariableCost of the supply technology = (1 - b) x its cost + b x the biofuel
+                    import-parity price.
+    Returns {fuel: {year: share}} of the fuels the scenario blends."""
+    used = {}
+    mixers = tech_map('blend_mixer', country)
+    for tech, spec in mixers.items():
+        fuel, fossil, bio = spec[0], spec[1], spec[2]
+        par = stable['InputActivityRatio']
+        sh = _blend_by_year(country, scenario_name, fuel, par)
+        for i, t in enumerate(par['t']):
+            if t != tech:
+                continue
+            b = sh[int(par['y'][i])]
+            if par['f'][i] == fossil:
+                par['value'][i] = round(1.0 - b, digits)
+            elif par['f'][i] == bio:
+                par['value'][i] = round(b, digits)
+        used[fuel] = sh
+    for group, fuel in (('gasoline_blend', 'ethanol'), ('diesel_blend', 'biodiesel')):
+        emap = emission_map(group, country)
+        if not emap:
+            continue
+        par = stable['EmissionActivityRatio']
+        sh = _blend_by_year(country, scenario_name, fuel, par)
+        if not any(v > 0 for v in sh.values()):
+            continue
+        for i, t in enumerate(par['t']):
+            if t in emap and par['e'][i] in emap[t]:
+                b = sh[int(par['y'][i])]
+                if b > 0:
+                    par['value'][i] = round(float(par['value'][i]) * (1.0 - b), digits)
+        used[fuel] = sh
+    supply = tech_map('blend_supply', country)
+    if supply:
+        par = stable['VariableCost']
+        for tech, fuel in supply.items():
+            sh = _blend_by_year(country, scenario_name, fuel, par)
+            if not any(v > 0 for v in sh.values()):
+                continue
+            ys = sorted(sh)
+            price = dict(zip(ys, biofuel_prices_gj(fuel, ys)))
+            for i, t in enumerate(par['t']):
+                if t == tech:
+                    y = int(par['y'][i])
+                    b = sh[y]
+                    if b > 0:
+                        par['value'][i] = round((1.0 - b) * float(par['value'][i]) + b * price[y], digits)
+            used[fuel] = sh
+    return used
+
+
 def scenario_value_overrides(lever):
     """{country: {scenario name: {year: value}}} of the countries that have their own rows of a lever."""
     names = []

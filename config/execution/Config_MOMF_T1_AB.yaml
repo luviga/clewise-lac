@@ -2,6 +2,7 @@
 # lac_tables.stage_values('execution', country): the general section, updated by the country's section.
 # A value sits in the general section when every runner that uses it holds the same value, and in a country
 # section when only that country's runner uses it or the runners differ.
+# Biofuel blend shares are not here: the runners read inputs/scenarios/blend_shares.csv (lac_tables.blend_shares).
 general:
   rounding_digits: 4                # digits of the values the runners round before writing B1_Output_Params
   upper_security_factor: 1.01       # upper margin over a frozen or adjusted value
@@ -17,7 +18,7 @@ countries:
     first_year: 2018
     variation_start_year: 2024
     discount_year: 2024
-    discount_rate: 0.12
+    discount_rate: 0.081
     last_year: 2050
     driven_distance_reference_year: 2019
     milestone_years: [2030, 2040, 2050]
@@ -29,11 +30,7 @@ countries:
     last_year: 2050
     inflexion_year: 2025
     discount_rate: 0.12
-    biodiesel_blend_start: [2026, 1]      # [year, percent]
-    biodiesel_blend_final: [2030, 5]
-    ethanol_blend_start: [2024, 9.98]
-    ethanol_blend_mid: [2025, 9.99]
-    ethanol_blend_final: [2026, 10]
+    emission_factor_rounding_digits: 12   # digits of the SmartGrid emission factors (4 digits erased CH4 and N2O factors near 1e-7)
   Guatemala:
     output_discount_rate: 0.07            # rate that discounts the cost columns of the output tables
     discount_year: 2025
@@ -42,11 +39,6 @@ countries:
     last_year: 2050
     driven_distance_reference_year: 2019
     milestone_years: [2030, 2040, 2050]
-    biodiesel_blend_start: [2026, 0]
-    biodiesel_blend_final: [2030, 0]
-    ethanol_blend_start: [2024, 0]
-    ethanol_blend_mid: [2025, 5]
-    ethanol_blend_final: [2026, 10]
   Honduras:
     discount_year: 2025
     discount_rate: 0.12
@@ -54,22 +46,13 @@ countries:
     history_end_year: 2024
     last_year: 2050
     driven_distance_reference_year: 2019
-    milestone_years: [2030, 2040, 2050]
+    milestone_years: [2030, 2035, 2040, 2050]   # years of the Mode_Shift and Tech_Adoption milestone columns
+    milestone_column: 'v_{year}'          # name of the milestone column of a year in those sheets
     upper_security_factor_special: 1.005  # upper margin of the special security technology
-    biodiesel_blend_start: [2025, 0]
-    biodiesel_blend_final: [2030, 5]
-    ethanol_blend_start: [2025, 0]
-    ethanol_blend_mid: [2030, 4.99]
-    ethanol_blend_final: [2035, 5.00]
   Jamaica:
     discount_year: 2025
-    discount_rate: 0.10262
+    discount_rate: 0.09482
     first_year: 2018
     history_end_year: 2024
     last_year: 2050
     driven_distance_reference_year: 2019
-    biodiesel_blend_start: [2026, 1]
-    biodiesel_blend_final: [2030, 5]
-    ethanol_blend_start: [2024, 9.98]
-    ethanol_blend_mid: [2025, 9.99]
-    ethanol_blend_final: [2026, 10]

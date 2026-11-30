@@ -91,10 +91,24 @@ def build(country, scenarios, techs, renewable_techs, anchor_gen, cf_af, denomin
             raw = (g_ren + add) / d
             cap = LT.controller('max_target_share', '1')
             val = round(min(raw, cap), digits)
-            cur[y] = (val, 'capacity rule', '|'.join(ids),
-                      f"({g_ren:.4f} PJ renewable generation {LT.controller('anchor_year')} + "
-                      + ' + '.join(parts) + f") / {d:.4f} PJ total generation {y}"
-                      + (f" = {raw:.4f}, capped at {cap}" if raw > cap else ''))
+            der = (f"({g_ren:.4f} PJ renewable generation {LT.controller('anchor_year')} + "
+                   + ' + '.join(parts) + f") / {d:.4f} PJ total generation {y}"
+                   + (f" = {raw:.4f}, capped at {cap}" if raw > cap else ''))
+            basis = 'capacity rule'
+            # Rule E part 6 (decision c): the computed share never exceeds a published share of the same country:
+            # the published share in force in that year in the scenario (held after its year), or, when the
+            # scenario has none before that year, the smallest published share of the country
+            pub = [(int(r['year']), float(r['value']), r.get('value_id', '')) for r in _rows(SHARE_LEVER)
+                   if r['country'] == country]
+            in_force = sorted((py, pv, pid) for py, pv, pid in pub
+                              if py <= y and any(r['scenario'] == sc and int(r['year']) == py
+                                                 for r in _rows(SHARE_LEVER) if r['country'] == country))
+            ref = in_force[-1] if in_force else (min(pub, key=lambda p: p[1]) if pub else None)
+            if ref is not None and val > ref[1]:
+                der = (f"rule E part 6: published share {ref[1]} ({ref[2]}) used; the capacity rule gives the more "
+                       f"ambitious {val} not used: " + der)
+                val, basis = ref[1], 'published share (rule E part 6)'
+            cur[y] = (val, basis, '|'.join(ids), der)
         if cur:
             out[sc] = cur
     # LTS equals NDC through lts_equals_ndc_until: the LTS curve takes the NDC points up to that year and the NDC

@@ -26,8 +26,8 @@ from .findings import row, write
 from .layers import layer_b, layer_p, layer_s
 from .results import layer_x
 from .standard import (bau_differences, history_identity, layer_r_scenario, load_difference_register,
-                       load_value_registers, provenance, published_as_maximum, renewable_rule_outputs,
-                       value_register_check)
+                       load_value_registers, provenance, renewable_rule_outputs, value_register_check)
+from .targets import lts_not_below_ndc, published_targets_exact, published_values_compiled
 from .view import View
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,7 +131,9 @@ def check_model(args):
             c = dict(ctx0)
             out.extend(value_register_check(m, views, c, regs, diffreg))
             info["r1_unchecked"] = c.get("_r1_unchecked", {}).get(m["path"], 0)
-            out.extend(published_as_maximum(m, views, dict(ctx0), root))
+            out.extend(published_targets_exact(m, views, dict(ctx0), root))
+        out.extend(published_values_compiled(m, views, dict(ctx0), root))
+        out.extend(lts_not_below_ndc(m, views, dict(ctx0), root))
         b1_views = None
         if point == "final":
             b1_views = {}

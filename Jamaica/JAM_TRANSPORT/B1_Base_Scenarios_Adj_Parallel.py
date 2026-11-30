@@ -1984,6 +1984,7 @@ def csv_printer_parallel(s, scenario_list, stable_scenarios, basic_header_elemen
     #########################################################################################
     print('4: We have printed the inputs. We will store the parameters that the experiment uses and be done.')
     # let us be reminded of the 'each_parameter_header'
+    os.makedirs( './B1_Output_Params/' + str( scenario_list[s] ), exist_ok=True )  # the folder of every activated scenario
     for p in range( len( parameters_to_print ) ):
         param_filename = './B1_Output_Params/' + str( scenario_list[s] ) + '/' + str( parameters_to_print[p] ) + '.csv'
         with open( param_filename, 'w', newline = '') as param_csv:
@@ -2216,6 +2217,26 @@ if __name__ == '__main__':
                                 stable_scenarios[ scenario_list[scen] ][ this_param ][ set_initial ].append( row[ header_row[h] ] )
                         stable_scenarios[ scenario_list[scen] ][ this_param ][ 'value' ].append( row[ header_row[-1] ] )
                         #
+    # History identical in every scenario: an activity ratio row that only a policy scenario holds takes 0, the
+    # parameter default the base scenario uses, in the years up to history_end_year
+    # (config/scenarios/rules/stage_controller.csv; base scenario from config/scenarios/scenario_catalogue.csv)
+    _cfg = os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..', 'config', 'scenarios' )
+    with open( os.path.join( _cfg, 'rules', 'stage_controller.csv' ), encoding='utf-8' ) as _fh:
+        _hist_end = int( [ r['value'] for r in csv.DictReader( _fh ) if r['name'] == 'history_end_year' ][0] )
+    with open( os.path.join( _cfg, 'scenario_catalogue.csv' ), encoding='utf-8' ) as _fh:
+        _base = [ r['scenario'] for r in csv.DictReader( _fh ) if r['role'] == 'base' ][0]
+    for _sc in scenario_list:
+        if _sc == _base or _base not in stable_scenarios:
+            continue
+        for _par in ( 'InputActivityRatio', 'OutputActivityRatio' ):
+            if _par not in stable_scenarios[ _sc ] or _par not in stable_scenarios[ _base ]:
+                continue
+            _d, _b = stable_scenarios[ _sc ][ _par ], stable_scenarios[ _base ][ _par ]
+            _keys = [ k for k in _d if k not in ( 'value', 'y' ) ]
+            _bset = set( tuple( _b[ k ][ i ] for k in _keys ) for i in range( len( _b[ 'value' ] ) ) )
+            for _i in range( len( _d[ 'value' ] ) ):
+                if int( _d[ 'y' ][ _i ] ) <= _hist_end and tuple( _d[ k ][ _i ] for k in _keys ) not in _bset:
+                    _d[ 'value' ][ _i ] = '0'
     stable_scenarios_freeze = deepcopy(stable_scenarios)
     ####################################################################################################################################################
     # 1 - DISTANCE DICTIONARY:

@@ -66,3 +66,44 @@ energy_report,1,,CO2e_sources,Jamaica,results tables of the job,energy emission 
 energy_report,1,,CO2e_DE,CostaRica,results tables of the job,energy emission labels reported against published levels: the model has no total label, so its demand, power and transport labels (disjoint) are summed
 energy_report,1,,CO2e_PWR,CostaRica,results tables of the job,energy emission labels reported against published levels: the model has no total label, so its demand, power and transport labels (disjoint) are summed
 energy_report,1,,CO2e_TRN,CostaRica,results tables of the job,energy emission labels reported against published levels: the model has no total label, so its demand, power and transport labels (disjoint) are summed
+diesel_blend,1,T4DSL_HEA,CO2e,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,2,T4DSL_HEA,CO2,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,3,T4DSL_HEA,CH4,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,4,T4DSL_HEA,N2O,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,5,T4DSL_LIG,CO2e,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,6,T4DSL_LIG,CO2,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,7,T4DSL_LIG,CH4,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,8,T4DSL_LIG,N2O,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,9,T4DSL_PRI,CO2e,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,10,T4DSL_PRI,CO2,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,11,T4DSL_PRI,CH4,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,12,T4DSL_PRI,N2O,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,13,T4DSL_PUB,CO2e,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,14,T4DSL_PUB,CO2,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,15,T4DSL_PUB,CH4,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,16,T4DSL_PUB,N2O,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,17,T4DSL_TUR,CO2e,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,18,T4DSL_TUR,CO2,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,19,T4DSL_TUR,CH4,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,20,T4DSL_TUR,N2O,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+diesel_blend,21,DIST_DSL,CO2e_sources,Honduras,B1 runner,emissions of the diesel technologies scaled by the biodiesel blend
+gasoline_blend,1,T4GSL_LIG,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,2,T4GSL_LIG,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,3,T4GSL_PRI,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,4,T4GSL_PRI,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,5,T4GSL_PUB,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,6,T4GSL_PUB,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,7,T5GSLIND,CO2_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+gasoline_blend,8,T5GSLIND,CO2e_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,1,T4DSL_HEA,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,2,T4DSL_HEA,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,3,T4DSL_LIG,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,4,T4DSL_LIG,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,5,T4DSL_PRI,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,6,T4DSL_PRI,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,7,T4DSL_PUB,CO2_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,8,T4DSL_PUB,CO2e_TRN,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,9,T5DSLAGR,CO2_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,10,T5DSLAGR,CO2e_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,11,T5DSLIND,CO2_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+diesel_blend,12,T5DSLIND,CO2e_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel

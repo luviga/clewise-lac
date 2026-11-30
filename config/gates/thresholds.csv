@@ -28,3 +28,6 @@ stage3_patched_parameters,TotalTechnologyAnnualActivityLowerLimit|TotalTechnolog
 r1_value_tol,1e-3,R1,relative tolerance when a register value is looked up in the compiled file (registers keep the workbook digits)
 r1_conversion_marker,compiled to,R1,text of the register unit column that says the compiler converts the workbook value; such rows are not compared with the compiled file
 solver_abs_tol,1e-5,B P,a violation found by a bound check but no larger than this (absolute) is a WARN: GLPK accepts it within its feasibility tolerance (CR_AFOLU E5DEGDRY 2022 is short by 8e-6 and solves)
+r9_share_tol,0.005,R9,a compiled share (fleet class; blend; renewable) and its published value agree when they differ by at most this absolute amount: the target tolerance of the suite (x2_tolerance); the runners round limits to 4 digits and the Costa Rica runner adds the residual capacity of an electric class to its lower limit
+r9_capacity_rel_tol,1e-3,R9,a compiled minimum or maximum capacity and its published value agree within this share of the value
+r10_tol,0.002,R10,an LTS value lower than the NDC value of the same year by more than this (absolute share; share of the value for capacity) fails

@@ -3114,10 +3114,10 @@ OutputActivityRatio,LTS,JAM,Techs_Aviation,E6TDPASAVI,,1,2052,,,,,,1.0
 OutputActivityRatio,LTS,JAM,Techs_Aviation,E6TDPASAVI,,1,2053,,,,,,1.0
 OutputActivityRatio,LTS,JAM,Techs_Aviation,E6TDPASAVI,,1,2054,,,,,,1.0
 OutputActivityRatio,LTS,JAM,Techs_Aviation,E6TDPASAVI,,1,2055,,,,,,1.0
-OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2021,,,,,,1.0
-OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2022,,,,,,1.0
-OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2023,,,,,,1.0
-OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2024,,,,,,1.0
+OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2021,,,,,,0
+OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2022,,,,,,0
+OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2023,,,,,,0
+OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2024,,,,,,0
 OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2025,,,,,,1.0
 OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2026,,,,,,1.0
 OutputActivityRatio,LTS,JAM,TRANE6NOMOT,E6TRNOMOT,,1,2027,,,,,,1.0

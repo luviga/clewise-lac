@@ -1,0 +1,14 @@
+country,technology_group,largest_addition_mw,year_of_addition,years_examined,source_id,note
+DominicanRepublic,solar,269.60,2023,2000-2024,OC_MEM2024,OC Memoria Anual 2024 Tabla 36 p.126
+DominicanRepublic,wind,187.00,2019,2000-2024,OC_MEM2024,Tabla 36 p.126
+DominicanRepublic,hydro,89.62,2012,2000-2024,OC_MEM2024,Tabla 36 p.126
+DominicanRepublic,biomass,30.00,2017,2000-2024,OC_MEM2024,Tabla 36 p.126 San Pedro Bio-Energy
+DominicanRepublic,coal,782.00,2019,2000-2024,OC_MEM2024,Tabla 36 p.126 Punta Catalina
+DominicanRepublic,oil_engines,225.20,2013,2000-2024,OC_MEM2024,Tabla 36 p.126; the 376.05 MW step of 2012 crosses the break between Tabla 35 and 36 (new agents) and is not used
+DominicanRepublic,natural_gas,359.25,2017,2000-2024,OC_MEM2024,Tabla 36 p.125 combined cycle (conversion of 236 MW of gas turbines; net gas capacity +123.25)
+Honduras,solar,59.9,2018,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71 (from ENEE December bulletins)
+Honduras,wind,50.0,2017,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
+Honduras,hydro,110.8,2020,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
+Honduras,biomass,37.5,2016,2015-2024,CEPAL_SICA2023,Cuadro 53 p.71 Cogeneracion
+Honduras,geothermal,35.0,2017,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
+Honduras,fossil,234.9,2024,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71 Termica (bunker diesel coal)

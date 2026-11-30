@@ -1,6 +1,6 @@
 model,path,kind,a2_compiler,b1_runner,scenarios,base_scenario,stage3,model_file_version,description
 CR_AFOLU,CostaRica/CR_AFOLU/t1_confection,sector,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|NDCincond|NDCcond|DCC,BAU,no,v1,sector model CR_AFOLU; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
-CR_ENERGY,CostaRica/CR_ENERGY/t1_confection,energy,A2_Compiler_CostaRica.py,B1_Base_Scenarios_Adj_Parallel_CostaRica.py,BAU|NDC|LTS|LTSOPT,BAU,yes,v1,energy model CR_ENERGY; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
+CR_ENERGY,CostaRica/CR_ENERGY/t1_confection,energy,A2_Compiler_CostaRica.py,B1_Base_Scenarios_Adj_Parallel_CostaRica.py,BAU|NDC|LTS,BAU,yes,v1,energy model CR_ENERGY; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
 CR_IPPU,CostaRica/CR_IPPU,sector,A2_Compiler_IPPU.py,B1_Base_Scenarios_Adj_Parallel_IPPU.py,BAU|NDCincond|NDCcond|DCC,BAU,no,v2,sector model CR_IPPU; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
 CR_WASTE,CostaRica/CR_WASTE,sector,A2_Compiler_Waste.py,B1_Base_Scenarios_Adj_Parallel_Waste.py,BAU|NDCincond|NDCcond|DCC,BAU,no,v3,sector model CR_WASTE; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
 RD_AFOLU,DominicanRepublic/RD_AFOLU,sector,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|NDCcond|NDCincond,BAU,no,v2,sector model RD_AFOLU; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
@@ -21,5 +21,5 @@ HON_IPPU,Honduras/HON_IPPU,sector,A2_Compiler_IPPU.py,B1_Base_Scenarios_Adj_Para
 HON_WASTE,Honduras/HON_WASTE,sector,A2_Compiler_Waste.py,B1_Base_Scenarios_Adj_Parallel_Waste.py,BAU|NDCincond|NDCcond,BAU,no,v3,sector model HON_WASTE; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
 JAM_AFOLU,Jamaica/JAM_AFOLU,sector,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|LTS|NDC,BAU,no,v2,sector model JAM_AFOLU; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
 JAM_ENERGY,Jamaica/JAM_ENERGY,energy,A2_Compiler_Jamaica.py,B1_Base_Scenarios_Adj_Parallel_Jamaica.py,BAU|NDC|LTS,BAU,yes,v2,energy model JAM_ENERGY; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
-JAM_TRANSPORT,Jamaica/JAM_TRANSPORT,transport,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|NDP|NDC|LTS|LTSOPT,BAU,no,v1,transport model JAM_TRANSPORT; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
+JAM_TRANSPORT,Jamaica/JAM_TRANSPORT,transport,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|NDC|LTS,BAU,no,v1,transport model JAM_TRANSPORT; scenarios from B1_Scenario_Config.xlsx sheet Scenarios
 JAM_WASTE,Jamaica/JAM_WASTE,sector,A2_Compiler.py,B1_Base_Scenarios_Adj_Parallel.py,BAU|LTS,BAU,no,v2,sector model JAM_WASTE; scenarios from B1_Scenario_Config.xlsx sheet Scenarios

@@ -53,8 +53,14 @@ Layer S (structure and connectivity), layer B (pairs of limits), layer P (limits
   tightening both ways along the chain; P2 least emissions against `AnnualEmissionLimit`; P3 the renewable target
   (`RE4`); P4 the reserve margin (`RM3`).
 - R1 registered values reached the compiled files; R2 no emission penalty; R3 rule outputs in [0, 1]; R4 history
-  identical across scenarios; R5 every BAU to policy difference registered; R6 published targets only as minimums;
-  R7 provenance of every limit value (`provenance.csv`); R8 free unlimited sources.
+  identical across scenarios; R5 every BAU to policy difference registered; R6 published targets exact under rule E
+  of 29 November (Min/Max, the loaded value in the loaded column, an NDC value in the column of its own year);
+  R7 provenance of every limit value (`provenance.csv`; the B1 runner rules of `config/gates/runner_rules.csv`
+  count as origins); R8 free unlimited sources.
+- R9 every loaded published value equals the compiled share or capacity in its own year in its scenario (fleet
+  class share of its group's activity lower limit, minimum and maximum capacity, blend share, and at the final point
+  the renewable share the power plant lower limits imply, released years of an emission cap scenario excepted).
+- R10 in every LTS scenario no published lever is below the NDC value of the same year (rule E part 6).
 - X1 one-year jumps; X2 loaded targets met; X3 solved history identical across scenarios.
 
 ## How to read a FAIL and fix it
