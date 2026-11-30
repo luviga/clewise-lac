@@ -552,13 +552,61 @@ for d in range( len( list_dicts ) ):
     df_to_print = overall_param_df_dict[ list_dicts[d] ]    
     df_to_print.to_csv( './A2_Output_Params/BAU/' + list_dicts[d] + '.csv', index=False, header=True)
 #
+#
+# LAC_SECTORS_ECU: the policy tables go to every policy scenario that B1_Scenario_Config.xlsx activates (sheet
+# Scenarios, rows Activated YES and not Base), and their rows for years up to the history end year of
+# config/scenarios/rules/stage_controller.csv carry the base scenario's values, so that history is identical in
+# every scenario. A policy row of a history year that the base scenario lacks takes the parameter's default of
+# B1_Default_Param.xlsx (what the base scenario holds without the row); without a declared default it is dropped.
+import csv as _csv
+import os as _os
+
+
+def _history_end_year():
+    _p = _os.path.join('..', '..', 'config', 'scenarios', 'rules', 'stage_controller.csv')
+    with open(_p, encoding='utf-8', newline='') as _fh:
+        for _r in _csv.DictReader(_fh):
+            if _r.get('name') == 'history_end_year':
+                return int(float(_r['value']))
+    raise KeyError('history_end_year')
+
+
+def _with_base_history(base_df, pol_df, last_year, default=None):
+    if base_df is None or 'YEAR' not in pol_df.columns or 'YEAR' not in base_df.columns:
+        return pol_df
+    idx = [c for c in pol_df.columns if c not in ('PARAMETER', 'Scenario', 'Value')]
+
+    def key(df):
+        return pd.Series(['|'.join(t) for t in df[idx].astype(str).itertuples(index=False, name=None)], index=df.index, dtype=object)
+    base_hist = base_df[pd.to_numeric(base_df['YEAR'], errors='coerce') <= last_year]
+    base_val = dict(zip(key(base_hist), base_hist['Value']))
+    out = pol_df.reset_index(drop=True)
+    hist = pd.to_numeric(out['YEAR'], errors='coerce') <= last_year
+    k = key(out)
+    inbase = k.isin(list(base_val))
+    keep = ~hist | inbase | (default is not None)
+    out.loc[hist & inbase, 'Value'] = k[hist & inbase].map(base_val)
+    if default is not None:
+        out.loc[hist & ~inbase, 'Value'] = default
+    missing = set(base_val) - set(k[hist])
+    if missing:
+        print('history rows of the base scenario missing from the policy tables:', len(missing), sorted(missing)[:3])
+    return out[keep]
+
+
+_scen_sheet = pd.read_excel('./B1_Scenario_Config.xlsx', sheet_name='Scenarios')
+_policy_scenarios = [str(r) for r, a, b in zip(_scen_sheet['Reference'], _scen_sheet['Activated'], _scen_sheet['Base'])
+                     if str(a).strip().upper() == 'YES' and str(b).strip().upper() != 'YES']
+_last_year = _history_end_year()
+_dv = pd.read_excel('./B1_Default_Param.xlsx', sheet_name='Default_Values')
+_defaults = dict(zip(_dv['Parameter'], _dv['Default_Value']))
 list_dicts = list( overall_param_df_dict_ndp.keys() )
 for d in range( len( list_dicts ) ):
-    df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ]
-    df_to_print = df_to_print.replace( { 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:"NDCincond"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDCincond/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"NDCincond":"NDCcond"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDCcond/' + list_dicts[d] + '.csv', index=False, header=True)
+    for _scen in _policy_scenarios:
+        df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ].replace( { 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:_scen } } )
+        df_to_print = _with_base_history( overall_param_df_dict.get( list_dicts[d] ), df_to_print, _last_year, _defaults.get( list_dicts[d] ) )
+        _os.makedirs( './A2_Output_Params/' + _scen, exist_ok=True )
+        df_to_print.to_csv( './A2_Output_Params/' + _scen + '/' + list_dicts[d] + '.csv', index=False, header=True)
 #    df_to_print = df_to_print.replace( { 'Scenario':{"NDCcond":"TREND3"} } )
 #    df_to_print.to_csv( './A2_Output_Params/TREND3/' + list_dicts[d] + '.csv', index=False, header=True)
 #

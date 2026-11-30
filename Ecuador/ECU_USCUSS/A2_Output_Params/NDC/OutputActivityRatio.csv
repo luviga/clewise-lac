@@ -6059,10 +6059,10 @@ OutputActivityRatio,NDC,ECU,Techs_Rail,E6TDFREHEA,,1,2047,,,,,,1.0
 OutputActivityRatio,NDC,ECU,Techs_Rail,E6TDFREHEA,,1,2048,,,,,,1.0
 OutputActivityRatio,NDC,ECU,Techs_Rail,E6TDFREHEA,,1,2049,,,,,,1.0
 OutputActivityRatio,NDC,ECU,Techs_Rail,E6TDFREHEA,,1,2050,,,,,,1.0
-OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2021,,,,,,1.0
-OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2022,,,,,,1.0
-OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2023,,,,,,1.0
-OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2024,,,,,,1.0
+OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2021,,,,,,0.0
+OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2022,,,,,,0.0
+OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2023,,,,,,0.0
+OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2024,,,,,,0.0
 OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2025,,,,,,1.0
 OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2026,,,,,,1.0
 OutputActivityRatio,NDC,ECU,TRANE6NOMOT,E6TRNOMOT,,1,2027,,,,,,1.0
