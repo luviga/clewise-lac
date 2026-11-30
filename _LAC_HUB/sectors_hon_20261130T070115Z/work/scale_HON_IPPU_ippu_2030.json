@@ -1,0 +1,18 @@
+{
+ "model": "HON_IPPU",
+ "group": "ippu",
+ "year": 2030,
+ "target": 447.7782,
+ "labels": [
+  "CO2e_IPPU"
+ ],
+ "bau": 2721.51,
+ "factor": 1.2346387555214127,
+ "f30": null,
+ "fixed": {},
+ "factor_limit": 1.4585227174684405,
+ "solved_cut": 447.7800000000002,
+ "gap_percent": 0.0,
+ "reached": true,
+ "solves": 3
+}

@@ -1,0 +1,18 @@
+{
+ "model": "HON_WASTE",
+ "group": "waste",
+ "year": 2030,
+ "target": 530.9318,
+ "labels": [
+  "CO2e_WASTE"
+ ],
+ "bau": 3343.88,
+ "factor": 1.2971,
+ "f30": null,
+ "fixed": {},
+ "factor_limit": 1.838459074497223,
+ "solved_cut": 530.8499999999999,
+ "gap_percent": -0.015,
+ "reached": true,
+ "solves": 1
+}

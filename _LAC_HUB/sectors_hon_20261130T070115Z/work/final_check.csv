@@ -1,0 +1,10 @@
+model,scenario,status,objective,seconds_model,steps
+HON_AFOLU,BAU,compiled,,228,a2: exit 0; b1: exit 0
+HON_AFOLU,LTS,compiled,,228,a2: exit 0; b1: exit 0
+HON_AFOLU,NDC,compiled,,228,a2: exit 0; b1: exit 0
+HON_IPPU,BAU,compiled,,24,a2: exit 0; b1: exit 0
+HON_IPPU,LTS,compiled,,24,a2: exit 0; b1: exit 0
+HON_IPPU,NDC,compiled,,24,a2: exit 0; b1: exit 0
+HON_WASTE,BAU,compiled,,57,a2: exit 0; b1: exit 0
+HON_WASTE,LTS,compiled,,57,a2: exit 0; b1: exit 0
+HON_WASTE,NDC,compiled,,57,a2: exit 0; b1: exit 0

@@ -1,0 +1,11 @@
+{
+ "model": "HON_AFOLU",
+ "group": "agriculture",
+ "year": 2030,
+ "target": 4.29526,
+ "factor": 1.3442622479051352,
+ "factor_limit": 1.3442622479051352,
+ "reached": false,
+ "solves": 0,
+ "note": "factor at the physical bound (dolomite liming factor of LU_CUL reaches 0 in 2035); the cut is read from the final solve"
+}

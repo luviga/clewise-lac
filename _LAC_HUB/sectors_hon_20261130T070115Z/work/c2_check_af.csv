@@ -1,0 +1,4 @@
+model,scenario,status,objective,seconds_model,steps
+HON_AFOLU,BAU,compiled,,409,a2: exit 0; b1: exit 0
+HON_AFOLU,LTS,compiled,,409,a2: exit 0; b1: exit 0
+HON_AFOLU,NDC,compiled,,409,a2: exit 0; b1: exit 0

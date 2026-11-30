@@ -1,0 +1,16 @@
+model,sheet,scenario,change
+HON_AFOLU,Scenarios,NDP,removed
+HON_AFOLU,Distance_Levers,,"rows removed 9, renamed 0, LTS rows built 0"
+HON_AFOLU,Mode_Shift,,"rows removed 2, renamed 0, LTS rows built 0"
+HON_AFOLU,Occupancy_Rate,,"rows removed 9, renamed 0, LTS rows built 0"
+HON_AFOLU,Electrical,,"rows removed 20, renamed 0, LTS rows built 0"
+HON_AFOLU,Tech_Adoption,,"rows removed 30, renamed 0, LTS rows built 0"
+HON_AFOLU,SmartGrid,,"rows removed 143, renamed 0, LTS rows built 0"
+HON_AFOLU,Efficiency,,"rows removed 39, renamed 0, LTS rows built 0"
+HON_IPPU,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_IPPU,IPPU,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_IPPU,EmissionsActivityRatio,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_WASTE,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_WASTE,Waste,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_WASTE,EmissionsActivityRatio,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_WASTE,IPPU,,"rows removed 0, renamed 0, LTS rows built 0"

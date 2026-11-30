@@ -1,0 +1,10 @@
+model,scenario,status,objective,seconds_model,steps
+HON_AFOLU,NDC,OPTIMAL,4.363010532e+05,831,a2: exit 0; b1: exit 0
+HON_AFOLU,BAU,unknown,,831,a2: exit 0; b1: exit 0
+HON_AFOLU,NDP,unknown,,831,a2: exit 0; b1: exit 0
+HON_IPPU,NDCincond,OPTIMAL,1.871286540e+03,73,a2: exit 0; b1: exit 0
+HON_IPPU,BAU,OPTIMAL,2.344619184e+03,73,a2: exit 0; b1: exit 0
+HON_IPPU,NDCcond,unknown,,73,a2: exit 0; b1: exit 0
+HON_WASTE,BAU,OPTIMAL,6.403608446e+03,150,a2: exit 0; b1: exit 0
+HON_WASTE,NDCcond,OPTIMAL,6.403608446e+03,150,a2: exit 0; b1: exit 0
+HON_WASTE,NDCincond,unknown,,150,a2: exit 0; b1: exit 0
