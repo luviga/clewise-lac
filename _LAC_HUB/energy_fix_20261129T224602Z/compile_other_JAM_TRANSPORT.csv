@@ -1,0 +1,4 @@
+model,scenario,data_file_written,data_file_mb,written_after_start,translation,rows,columns,check_seconds,model_seconds,steps
+JAM_TRANSPORT,BAU,yes,0.13,yes,translated,1366575,1351276,36.6,91.8,a2 exit 0 (21.8s); b1 exit 0 (69.3s)
+JAM_TRANSPORT,NDC,yes,0.13,yes,translated,1366709,1351307,41.1,91.8,a2 exit 0 (21.8s); b1 exit 0 (69.3s)
+JAM_TRANSPORT,LTS,yes,0.13,yes,translated,1366685,1351307,44.9,91.8,a2 exit 0 (21.8s); b1 exit 0 (69.3s)

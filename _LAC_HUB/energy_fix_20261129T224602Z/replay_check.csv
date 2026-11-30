@@ -1,0 +1,3 @@
+defect,put back,expected,flagged,first row,rows
+Honduras 2035 fleet targets placed in v_2040 (LAC_ALIGN placement),the baseline compile of this job (unchanged main: HON-T027 to T029 in v_2040 and v_2050) read with this job's published_values_loaded.csv (values in v_2035),R9,yes,"R9 FAIL HON_ENERGY NDC TRAUTELE 2035: compiled share 0.0525 vs loaded 0.075 (also TRAUTHG 0.1333 vs 0.2, TRYTKHD and TRYLFHD 0.1000 vs 0.15)",49 R9 rows (NDC and LTS)
+Honduras 2035 fleet targets placed in v_2040 (LAC_ALIGN placement),published value of 2025 only in the v_2040 column of a synthetic Tech_Adoption sheet (test_gates.py test_R6_published_target_exact),R6,yes,R6 FAIL: published target of 2025 is not in the column of its own year (v_2025),1
