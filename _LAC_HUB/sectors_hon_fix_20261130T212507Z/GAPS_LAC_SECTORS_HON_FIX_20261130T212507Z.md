@@ -92,3 +92,6 @@ are in this folder unless a path is given.
 - A search of every tracked file with `git grep` started downloading the blobs of the partial clone; it was stopped
   and replaced by the search of item 10.
 - No restart.
+- The temporary files of this job (the head copy, the kept unscaled tables, solve and suite outputs) were not
+  deleted at the end: the session refused the removal of the temporary folder. They hold no tracked content
+  and can be removed by hand.

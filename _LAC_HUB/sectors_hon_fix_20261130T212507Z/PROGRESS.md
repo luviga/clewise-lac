@@ -17,4 +17,4 @@ same commit). Times are read from `date -u` when written.
 | 2026-11-30T23:00Z | step 3 | done | 0 label-years where LTS exceeds NDC after 2035 after the recompile; nine solves OPTIMAL |
 | 2026-11-30T23:10Z | steps 4, 5 | done | comparison table, measure checks (0 differing), register regenerated (448 rows), REPORT line added |
 | 2026-11-30T23:20Z | step 6 | done | gates pass: compile diff 3,594 explained, 0 unexplained, BAU 0; suite 0 FAIL; tests pass; hygiene clean |
-| 2026-11-30T23:25Z | step 7 | running | commits, push, pull request description |
+| 2026-11-30T23:30Z | step 7 | done | commit 1 (models), commit 2 (table removed, register, REPORT line, this folder), pushed; #27 stays a draft, its description has the section "Fix of 30 November 2026"; temporary files left (GAPS section 4) |
