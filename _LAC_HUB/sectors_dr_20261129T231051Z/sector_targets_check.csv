@@ -1,0 +1,16 @@
+value_id,kind,model,emission_label,scenario,year,quantity,published,solved,unit,gap_percent,result,note
+DR-SF-AFOLU,figure,RD_AFOLU,CO2e_AFOLU,NDC,2030,cut against BAU,2039.24,2052.49,kt CO2e,0.65,met within 1 percent,
+DR-SF-AFOLU,figure,RD_AFOLU,CO2e_AFOLU,LTS,2030,cut against BAU,2039.24,2052.49,kt CO2e,0.65,met within 1 percent,
+DR-SF-IPPU,figure,RD_IPPU,CO2e_IPPU,NDC,2030,cut against BAU,191.71,191.7,kt CO2e,-0.005,met within 1 percent,
+DR-SF-IPPU,figure,RD_IPPU,CO2e_IPPU,LTS,2030,cut against BAU,191.71,191.7,kt CO2e,-0.005,met within 1 percent,
+DR-SF-WASTE,figure,RD_WASTE,CO2e_WASTE,NDC,2030,cut against BAU,289.2,289.38,kt CO2e,0.062,met within 1 percent,
+DR-SF-WASTE,figure,RD_WASTE,CO2e_WASTE,LTS,2030,cut against BAU,289.2,289.38,kt CO2e,0.062,met within 1 percent,
+DR-T038,figure (part),,,NDC,2030,cut against BAU,,,kt CO2e,,checked through DR-SF-AFOLU,the model has one CO2e label for the sector; parts are not compared on their own
+DR-SF-AGR,figure (part),,,NDC,2030,cut against BAU,,,kt CO2e,,checked through DR-SF-AFOLU,the model has one CO2e label for the sector; parts are not compared on their own
+DR-T040,figure (part),,,NDC,2030,cut against BAU,,,kt CO2e,,checked through DR-SF-WASTE,the model has one CO2e label for the sector; parts are not compared on their own
+DR-T042,figure (part),,,NDC,2030,cut against BAU,,,kt CO2e,,checked through DR-SF-WASTE,the model has one CO2e label for the sector; parts are not compared on their own
+DR-SM-01,measure,RD_IPPU,,NDC,2030,HFC demand below BAU (all four HFC),0.05,0.0641,share,,met (minimum),loaded as a minimum
+DR-SM-02,measure,RD_WASTE,,NDC,2035,recycled inorganic waste over municipal solid waste,0.07,0.1449,share,,met (minimum),loaded as a minimum
+DR-SM-02,measure,RD_WASTE,,LTS,2035,recycled inorganic waste over municipal solid waste,0.07,0.1449,share,,met (minimum),loaded as a minimum
+DR-T037,measure,RD_AFOLU,,NDC,2030,"wetland area (LU_WET lower limit) after 2030, least value",0.0256,0.0256,Mha,,met (minimum),"wetland area rows of the model NDC kept, not scaled"
+DR-T037,measure,RD_AFOLU,,LTS,2030,"wetland area (LU_WET lower limit) after 2030, least value",0.0256,0.0256,Mha,,met (minimum),"wetland area rows of the model NDC kept, not scaled"

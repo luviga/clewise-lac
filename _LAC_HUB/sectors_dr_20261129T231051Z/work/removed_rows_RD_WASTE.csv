@@ -1,0 +1,4 @@
+model,sheet,scenario,rows_removed
+RD_WASTE,EmissionsActivityRatio,NDCincond,4
+RD_WASTE,Scenarios,NDCincond,1
+RD_WASTE,Waste,NDCincond,35

@@ -3983,6 +3983,69 @@ if __name__ == '__main__':
     # generator_or_executor = 'Executor'
 
     #########################################################################################
+    #########################################################################################
+    # LAC_SECTORS_DR maximum capacity floor (ASSUMPTION, decision h of 29 November 2026): a maximum capacity below the
+    # residual capacity (the existing fleet) cannot hold, so in every scenario and year where ResidualCapacity of a
+    # technology is above its TotalAnnualMaxCapacity, the maximum takes the residual value. The Tech_Adoption rows
+    # write the maximum from an adoption curve that is 0 up to Initial_Year_of_Uncertainty and have no cell per year.
+    _floor_log = []
+    for _sc in scenario_list:
+        _mx, _rc = stable_scenarios[_sc].get('TotalAnnualMaxCapacity'), stable_scenarios[_sc].get('ResidualCapacity')
+        if not _mx or not _rc:
+            continue
+        _res = {(str(_rc['t'][_i]), str(_rc['y'][_i])): float(_rc['value'][_i]) for _i in range(len(_rc['value']))}
+        for _i in range(len(_mx['value'])):
+            _k = (str(_mx['t'][_i]), str(_mx['y'][_i]))
+            if _k in _res and _res[_k] > float(_mx['value'][_i]):
+                _floor_log.append([_sc, _k[0], _k[1], _mx['value'][_i], _res[_k]])
+                _mx['value'][_i] = _res[_k]
+    with open('./Executables/max_capacity_floor_log.csv', 'w', newline='') as _fh:
+        _w = csv.writer(_fh)
+        _w.writerow(['scenario', 'technology', 'year', 'before', 'after'])
+        _w.writerows(_floor_log)
+    print('maximum capacity floor: values raised to the residual capacity', len(_floor_log))
+    #########################################################################################
+    # LAC_SECTORS_DR history rule: every input of a policy scenario for the years up to the last history year equals
+    # the base scenario (BAU). The last history year is history_end_year of config/scenarios/rules/stage_controller.csv.
+    # Values are replaced in place (the data file printer writes the tables by position): a key the base scenario
+    # holds takes its value; a key it lacks takes the parameter default of B1_Default_Param.xlsx, as the base scenario
+    # then reads the default.
+    _hist_end = None
+    with open('../../config/scenarios/rules/stage_controller.csv', encoding='utf-8') as _fh:
+        for _row in csv.DictReader(_fh):
+            if _row.get('name') == 'history_end_year':
+                _hist_end = int(float(_row['value']))
+    _hist_log = []
+    for _sc in scenario_list:
+        if _sc == ref_scenario:
+            continue
+        for _par, _tab in stable_scenarios[_sc].items():
+            if 'y' not in _tab or _par not in stable_scenarios[ref_scenario]:
+                continue
+            _btab = stable_scenarios[ref_scenario][_par]
+            _cols = [c for c in _tab if c != 'value']
+            _bvals = {}
+            for _i in range(len(_btab['value'])):
+                _bvals[tuple(str(_btab[c][_i]) for c in _cols)] = _btab['value'][_i]
+            _dflt = list_param_default_value_value[list_param_default_value_params.index(_par)]
+            for _i in range(len(_tab['value'])):
+                if int(float(_tab['y'][_i])) > _hist_end:
+                    continue
+                _k = tuple(str(_tab[c][_i]) for c in _cols)
+                _new = _bvals.get(_k, _dflt)
+                try:
+                    _same = float(_new) == float(_tab['value'][_i])
+                except (TypeError, ValueError):
+                    _same = str(_new) == str(_tab['value'][_i])
+                if not _same:
+                    _hist_log.append([_sc, _par] + list(_k) + [_tab['value'][_i], _new])
+                    _tab['value'][_i] = _new
+    with open('./Executables/history_rule_log.csv', 'w', newline='') as _fh:
+        _w = csv.writer(_fh)
+        _w.writerow(['scenario', 'parameter', 'key', 'before', 'after'])
+        for _r in _hist_log:
+            _w.writerow([_r[0], _r[1], ';'.join(_r[2:-2]), _r[-2], _r[-1]])
+    print('history rule: values set to the base scenario', len(_hist_log))
     if is_this_last_update == True:
         #
         print('3: Let us store the inputs for later analysis.')

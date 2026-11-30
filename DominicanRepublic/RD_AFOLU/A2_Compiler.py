@@ -1018,17 +1018,25 @@ for d in range(len(list_dicts)):
     df_to_print = overall_param_df_dict[ list_dicts[d] ]
     df_to_print.to_csv('./A2_Output_Params/BAU/' + list_dicts[d] + '.csv', index=False, header=True)
 #
+# LAC_SECTORS_DR: one folder per activated policy scenario of B1_Scenario_Config.xlsx (sheet Scenarios), so the
+# folders and labels follow the scenario names of the configuration instead of names fixed in this script.
+import os as _os
+_scen_cfg = pd.read_excel('./B1_Scenario_Config.xlsx', sheet_name='Scenarios')
+_policy_scenarios = [str(s) for s, a, b in zip(_scen_cfg['Name'], _scen_cfg['Activated'], _scen_cfg['Base'])
+                     if str(a).strip().upper() == 'YES' and str(b).strip().upper() != 'YES']
 list_dicts = list(overall_param_df_dict_ndp.keys())
 for d in range(len(list_dicts)):
-    df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ]
-    df_to_print = df_to_print.replace({ 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:other_setup_params[ 'Other_Scenarios' ] } })
-    df_to_print.to_csv('./A2_Output_Params/LTS/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"LTS":"LTSNZ"} } )
-    df_to_print.to_csv( './A2_Output_Params/LTSNZ/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"LTSNZ":"NDCincond"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDCincond/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"NDCincond":"NDCcond"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDCcond/' + list_dicts[d] + '.csv', index=False, header=True)
+    for _s in _policy_scenarios:
+        df_to_print = overall_param_df_dict_ndp[list_dicts[d]].replace({'Scenario': {other_setup_params['Main_Scenario']: _s}})
+        _os.makedirs('./A2_Output_Params/' + _s, exist_ok=True)
+        df_to_print.to_csv('./A2_Output_Params/' + _s + '/' + list_dicts[d] + '.csv', index=False, header=True)
+# Tables this compiler does not write (header-only templates of A2_Output_Params/Default) are copied into a
+# policy folder that lacks them, as the tracked BAU folder holds them.
+import shutil as _shutil
+for _s in _policy_scenarios:
+    for _f in sorted(_os.listdir('./A2_Output_Params/Default')):
+        if _f.endswith('.csv') and not _os.path.exists('./A2_Output_Params/' + _s + '/' + _f):
+            _shutil.copyfile('./A2_Output_Params/Default/' + _f, './A2_Output_Params/' + _s + '/' + _f)
 #
 end_2 = time.time()   
 time_elapsed_2 = -start1 + end_2

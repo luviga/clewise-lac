@@ -1,0 +1,451 @@
+workbook,sheet,cell,scenario,parameter,set,set2,year,BAU_value,old_NDC_value,factor,new_value,rule
+B1_Scenario_Config.xlsx,Waste,AE47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2036,0.3409,0.7615918399999999,,0.849589072,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2037,0.3466,0.75632056,,0.932409604,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2038,0.3524,0.7510547000000001,,1.015330136,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2039,0.3582,0.74578884,,1.098250668,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2040,0.3641,0.7405284,,1.1812712,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2041,0.3688,0.73520292,,1.263091732,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2042,0.3736,0.72978828,,1.345012264,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2043,0.3785,0.72447364,,1.427032796,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2044,0.3834,0.7191589999999999,,1.509053328,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2045,0.3884,0.7138497800000001,,1.59117386,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2046,0.3922,0.70847552,,1.672094392,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2047,0.3961,0.70310668,,1.753114924,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2048,0.4,0.69773784,,1.834135456,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2049,0.4039,0.692369,,1.915155988,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2050,0.4078,0.68700016,,1.99617652,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2036,0.3409,0.7615918399999999,,0.849589072,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2037,0.3466,0.75632056,,0.932409604,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2038,0.3524,0.7510547000000001,,1.015330136,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2039,0.3582,0.74578884,,1.098250668,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2040,0.3641,0.7405284,,1.1812712,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2041,0.3688,0.73520292,,1.263091732,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2042,0.3736,0.72978828,,1.345012264,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2043,0.3785,0.72447364,,1.427032796,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2044,0.3834,0.7191589999999999,,1.509053328,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2045,0.3884,0.7138497800000001,,1.59117386,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2046,0.3922,0.70847552,,1.672094392,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2047,0.3961,0.70310668,,1.753114924,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2048,0.4,0.69773784,,1.834135456,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2049,0.4039,0.692369,,1.915155988,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2050,0.4078,0.68700016,,1.99617652,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2036,0.0057,4.21129428,,4.653985428,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2037,0.0058,4.1796154,,5.065092276,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2038,0.0059,4.14793652,,5.476199124,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2039,0.006,4.11625764,,5.887305972,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2040,0.0061,4.084673339999999,,6.29841282,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2041,0.0061,4.05298904,,6.709419668,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2042,0.0062,4.021310160000001,,7.120526516,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2043,0.0063,3.98963128,,7.531633364,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2044,0.0064,3.95804698,,7.942740212,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2045,0.0065,3.9263681,,8.35384706,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2046,0.0065,3.8946838,,8.764853908,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2047,0.0066,3.86300492,,9.175960756,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2048,0.0067,3.83142062,,9.587067604,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2049,0.0067,3.79973632,,9.998074452,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2050,0.0068,3.76805744,,10.4091813,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2036,4.8526,0.2630109200000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2037,4.9334,0.2673902799999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2038,5.0151,0.2718184199999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2039,5.098,0.2763116000000005,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2040,5.1817,0.2808481399999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2041,5.2495,0.2845228999999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2042,5.318,0.2882356000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2043,5.3872,0.29198624,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2044,5.4571,0.2957748200000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2045,5.5275,0.2995904999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2046,5.5821,0.3025498200000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2047,5.6372,0.3055362400000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2048,5.6925,0.3085335000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2049,5.7484,0.3115632800000006,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2050,5.8045,0.3146038999999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2036,0.1948,0.01055816000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2037,0.1981,0.01073702000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2038,0.2013,0.01091046000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2039,0.2047,0.01109473999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2040,0.208,0.01127359999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2041,0.2107,0.01141994000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2042,0.2135,0.01157170000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2043,0.2163,0.01172346000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2044,0.2191,0.01187521999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2045,0.2219,0.01202697999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2046,0.2241,0.01214622000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2047,0.2263,0.01226546000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2048,0.2285,0.0123847,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2049,0.2308,0.01250936,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2050,0.233,0.01262860000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2036,0.2883,0.01562585999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2037,0.2931,0.01588602,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2038,0.298,0.01615159999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2039,0.3029,0.01641718000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2040,0.3079,0.01668818,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2041,0.3119,0.01690498000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2042,0.316,0.01712720000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2043,0.3201,0.01734942,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2044,0.3243,0.01757706000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2045,0.3284,0.01779928000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2046,0.3317,0.01797814000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2047,0.335,0.01815700000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2048,0.3382,0.01833044,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2049,0.3416,0.01851471999999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2050,0.3449,0.01869357999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2036,0.3409,0.7615918399999999,,0.849589072,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2037,0.3466,0.75632056,,0.932409604,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2038,0.3524,0.7510547000000001,,1.015330136,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2039,0.3582,0.74578884,,1.098250668,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2040,0.3641,0.7405284,,1.1812712,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2041,0.3688,0.73520292,,1.263091732,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2042,0.3736,0.72978828,,1.345012264,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2043,0.3785,0.72447364,,1.427032796,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2044,0.3834,0.7191589999999999,,1.509053328,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2045,0.3884,0.7138497800000001,,1.59117386,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2046,0.3922,0.70847552,,1.672094392,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2047,0.3961,0.70310668,,1.753114924,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2048,0.4,0.69773784,,1.834135456,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2049,0.4039,0.692369,,1.915155988,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2050,0.4078,0.68700016,,1.99617652,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2036,4.8583,4.4743052,,4.499709388,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2037,4.9392,4.44700568,,4.498854436,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2038,5.021,4.41975494,,4.498899484,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2039,5.104,4.39256924,,4.500144532,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2040,5.1878,4.36552148,,4.50218958,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2041,5.2556,4.337511940000001,,4.488234628,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2042,5.3242,4.309545760000001,,4.475079676,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2043,5.3935,4.28161752,,4.462624724,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2044,5.4635,4.2538218,,4.450869772,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2045,5.534,4.2259586,,4.43961482,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2046,5.5886,4.19723362,,4.412459868,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2047,5.6438,4.16854116,,4.385904916,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2048,5.6992,4.139954120000001,,4.359549964,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2049,5.7551,4.111299600000001,,4.333695012,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2050,5.8113,4.08266134,,4.30814006,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2036,0.4831,0.02618402000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2037,0.4912,0.02662303999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2038,0.4993,0.02706206,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2039,0.5076,0.02751192000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2040,0.5159,0.02796177999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2041,0.5226,0.02832492000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2042,0.5295,0.02869889999999997,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2043,0.5364,0.02907287999999997,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2044,0.5434,0.02945228,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2045,0.5503,0.02982625999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2046,0.5558,0.03012435999999996,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2047,0.5613,0.03042246000000004,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2048,0.5667,0.03071513999999997,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2049,0.5724,0.03102408000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2050,0.5779,0.03132217999999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2036,0.3409,0.7615918399999999,,0.849589072,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2037,0.3466,0.75632056,,0.932409604,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2038,0.3524,0.7510547000000001,,1.015330136,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2039,0.3582,0.74578884,,1.098250668,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2040,0.3641,0.7405284,,1.1812712,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2041,0.3688,0.73520292,,1.263091732,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2042,0.3736,0.72978828,,1.345012264,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2043,0.3785,0.72447364,,1.427032796,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2044,0.3834,0.7191589999999999,,1.509053328,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2045,0.3884,0.7138497800000001,,1.59117386,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2046,0.3922,0.70847552,,1.672094392,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2047,0.3961,0.70310668,,1.753114924,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2048,0.4,0.69773784,,1.834135456,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2049,0.4039,0.692369,,1.915155988,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2050,0.4078,0.68700016,,1.99617652,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2036,4.8583,4.4743052,,4.499709388,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2037,4.9392,4.44700568,,4.498854436,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2038,5.021,4.41975494,,4.498899484,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2039,5.104,4.39256924,,4.500144532,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2040,5.1878,4.36552148,,4.50218958,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2041,5.2556,4.337511940000001,,4.488234628,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2042,5.3242,4.309545760000001,,4.475079676,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2043,5.3935,4.28161752,,4.462624724,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2044,5.4635,4.2538218,,4.450869772,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2045,5.534,4.2259586,,4.43961482,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2046,5.5886,4.19723362,,4.412459868,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2047,5.6438,4.16854116,,4.385904916,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2048,5.6992,4.139954120000001,,4.359549964,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2049,5.7551,4.111299600000001,,4.333695012,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2050,5.8113,4.08266134,,4.30814006,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2036,0.4831,0.02618402000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2037,0.4912,0.02662303999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2038,0.4993,0.02706206,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2039,0.5076,0.02751192000000002,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2040,0.5159,0.02796177999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2041,0.5226,0.02832492000000003,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2042,0.5295,0.02869889999999997,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2043,0.5364,0.02907287999999997,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2044,0.5434,0.02945228,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2045,0.5503,0.02982625999999999,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2046,0.5558,0.03012435999999996,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2047,0.5613,0.03042246000000004,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2048,0.5667,0.03071513999999997,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2049,0.5724,0.03102408000000001,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2050,0.5779,0.03132217999999998,,0.0,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2036,0.3409,0.7615918399999999,,0.849589072,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2037,0.3466,0.75632056,,0.932409604,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2038,0.3524,0.7510547000000001,,1.015330136,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2039,0.3582,0.74578884,,1.098250668,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2040,0.3641,0.7405284,,1.1812712,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2041,0.3688,0.73520292,,1.263091732,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2042,0.3736,0.72978828,,1.345012264,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2043,0.3785,0.72447364,,1.427032796,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2044,0.3834,0.7191589999999999,,1.509053328,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2045,0.3884,0.7138497800000001,,1.59117386,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2046,0.3922,0.70847552,,1.672094392,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2047,0.3961,0.70310668,,1.753114924,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2048,0.4,0.69773784,,1.834135456,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2049,0.4039,0.692369,,1.915155988,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2050,0.4078,0.68700016,,1.99617652,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2036,5.3414,4.50048922,,4.484297124,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2037,5.4304,4.47362872,,4.442474068,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2038,5.5203,4.446817,,4.401551012,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2039,5.6116,4.42008116,,4.362027956,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2040,5.7037,4.39348326,,4.3233049,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2041,5.7782,4.36583686,,4.266981844,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2042,5.8537,4.338244660000001,,4.211658788,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2043,5.9299,4.3106904,,4.157035732,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2044,6.0069,4.28327408,,4.103212676,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2045,6.0843,4.25578486,,4.04978962,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2046,6.1444,4.22735798,,3.979066564,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2047,6.2051,4.19896362,,3.908943508,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2048,6.2659,4.17066926,,3.838920452,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2049,6.3275,4.142323680000001,,3.769697396,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2050,6.3892,4.11398352,,3.70057434,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2036,5.6824,5.262086480000001,,5.334005112,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AF68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2037,5.777,5.22994928,,5.374921504,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AG68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2038,5.8727,5.1978717,,5.416937896,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AH68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2039,5.9697,5.16586458,,5.460254288,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AI68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2040,6.0677,5.13400624,,5.50457068,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AJ68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2041,6.1472,5.101050620000001,,5.530387072,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AK68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2042,6.2274,5.06803836,,5.556903464,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AL68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2043,6.3084,5.03516404,,5.584219856,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AM68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2044,6.3902,5.00242766,,5.612336248,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AN68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2045,6.4727,4.96963464,,5.64115264,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AO68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2046,6.5366,4.9358335,,5.651369032,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AP68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2047,6.6011,4.90206488,,5.662185424,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AQ68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2048,6.6659,4.868407100000002,,5.673301816,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AR68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2049,6.7313,4.83468726,,5.685018208,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AS68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2050,6.7971,4.800989100000001,,5.6971346,LTS continuation after 2035
+B1_Scenario_Config.xlsx,Waste,AE68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2036,5.6824,5.334005112,,5.334005112,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2037,5.777,5.374921504,,5.374921504,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2038,5.8727,5.416937895999999,,5.416937896,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2039,5.9697,5.460254287999999,,5.460254288,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2040,6.0677,5.50457068,,5.50457068,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2041,6.1472,5.530387071999999,,5.530387072,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2042,6.2274,5.556903463999999,,5.556903464,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2043,6.3084,5.584219855999999,,5.584219856,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2044,6.3902,5.612336247999999,,5.612336248,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2045,6.4727,5.641152639999999,,5.64115264,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2046,6.5366,5.651369031999999,,5.651369032,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2047,6.6011,5.662185423999999,,5.662185424,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2048,6.6659,5.673301815999999,,5.673301816,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2049,6.7313,5.685018207999999,,5.685018208,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS68,LTS,SpecifiedAnnualDemand,E5TSWTSW,,2050,6.7971,5.697134599999999,,5.6971346,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2036,0.3409,0.849589072,,0.8530549819,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2037,0.3466,0.9324096040000001,,0.9406664572,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2038,0.3524,1.015330136,,1.0297518995,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2039,0.3582,1.098250668,,1.1202988908,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2040,0.3641,1.1812712,,1.2124090043,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2041,0.3688,1.263091732,,1.3014207297,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2042,0.3736,1.345012264,,1.3914390637,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2043,0.3785,1.427032796,,1.4825156252,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2044,0.3834,1.509053328,,1.5745976869,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2045,0.3884,1.59117386,,1.6677852487,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2046,0.3922,1.672094392,,1.7559891324,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2047,0.3961,1.753114924,,1.8447519519,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2048,0.4,1.834135456,,1.9339275007,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2049,0.4039,1.915155988,,2.0236212986,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS47,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,,2050,0.4078,1.99617652,,2.1137970333,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2036,0.3409,0.849589072,,0.8530549819,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2037,0.3466,0.9324096040000001,,0.9406664572,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2038,0.3524,1.015330136,,1.0297518995,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2039,0.3582,1.098250668,,1.1202988908,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2040,0.3641,1.1812712,,1.2124090043,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2041,0.3688,1.263091732,,1.3014207297,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2042,0.3736,1.345012264,,1.3914390637,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2043,0.3785,1.427032796,,1.4825156252,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2044,0.3834,1.509053328,,1.5745976869,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2045,0.3884,1.59117386,,1.6677852487,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2046,0.3922,1.672094392,,1.7559891324,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2047,0.3961,1.753114924,,1.8447519519,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2048,0.4,1.834135456,,1.9339275007,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2049,0.4039,1.915155988,,2.0236212986,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS48,LTS,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,,2050,0.4078,1.99617652,,2.1137970333,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2036,0.3409,0.849589072,,0.8530549819,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2037,0.3466,0.9324096040000001,,0.9406664572,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2038,0.3524,1.015330136,,1.0297518995,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2039,0.3582,1.098250668,,1.1202988908,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2040,0.3641,1.1812712,,1.2124090043,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2041,0.3688,1.263091732,,1.3014207297,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2042,0.3736,1.345012264,,1.3914390637,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2043,0.3785,1.427032796,,1.4825156252,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2044,0.3834,1.509053328,,1.5745976869,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2045,0.3884,1.59117386,,1.6677852487,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2046,0.3922,1.672094392,,1.7559891324,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2047,0.3961,1.753114924,,1.8447519519,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2048,0.4,1.834135456,,1.9339275007,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2049,0.4039,1.915155988,,2.0236212986,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS61,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,,2050,0.4078,1.99617652,,2.1137970333,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2036,0.3409,0.849589072,,0.8530549819,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2037,0.3466,0.9324096040000001,,0.9406664572,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2038,0.3524,1.015330136,,1.0297518995,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2039,0.3582,1.098250668,,1.1202988908,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2040,0.3641,1.1812712,,1.2124090043,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2041,0.3688,1.263091732,,1.3014207297,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2042,0.3736,1.345012264,,1.3914390637,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2043,0.3785,1.427032796,,1.4825156252,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2044,0.3834,1.509053328,,1.5745976869,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2045,0.3884,1.59117386,,1.6677852487,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2046,0.3922,1.672094392,,1.7559891324,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2047,0.3961,1.753114924,,1.8447519519,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2048,0.4,1.834135456,,1.9339275007,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2049,0.4039,1.915155988,,2.0236212986,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS65,LTS,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,,2050,0.4078,1.99617652,,2.1137970333,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2036,0.3409,0.849589072,,0.8530549819,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2037,0.3466,0.9324096040000001,,0.9406664572,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2038,0.3524,1.015330136,,1.0297518995,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2039,0.3582,1.098250668,,1.1202988908,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2040,0.3641,1.1812712,,1.2124090043,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2041,0.3688,1.263091732,,1.3014207297,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2042,0.3736,1.345012264,,1.3914390637,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2043,0.3785,1.427032796,,1.4825156252,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2044,0.3834,1.509053328,,1.5745976869,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2045,0.3884,1.59117386,,1.6677852487,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2046,0.3922,1.672094392,,1.7559891324,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2047,0.3961,1.753114924,,1.8447519519,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2048,0.4,1.834135456,,1.9339275007,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2049,0.4039,1.915155988,,2.0236212986,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS57,LTS,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,,2050,0.4078,1.99617652,,2.1137970333,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2036,5.3414,4.484297124,,4.4809501301,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2037,5.4304,4.442474067999999,,4.4342550468,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2038,5.5203,4.401551012,,4.3871859965,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2039,5.6116,4.362027955999999,,4.3399553972,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2040,5.7037,4.3233049,,4.2921616757,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2041,5.7782,4.266981844,,4.2289663423,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2042,5.8537,4.211658787999999,,4.1654644003,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2043,5.9299,4.157035732,,4.1017042308,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2044,6.0069,4.103212676,,4.0377385611,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2045,6.0843,4.049789619999999,,3.9733673913,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2046,6.1444,3.979066564,,3.8953798996,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2047,6.2051,3.908943507999999,,3.8174334721,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2048,6.2659,3.838920452,,3.7393743153,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2049,6.3275,3.769697395999999,,3.6613969094,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS67,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_SS,,2050,6.3892,3.700574339999999,,3.5833375667,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2036,4.8583,4.499709387999999,,4.4809501301,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2037,4.9392,4.498854435999998,,4.4342550468,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2038,5.021,4.498899483999998,,4.3871859965,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2039,5.104,4.500144531999998,,4.3399553972,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2040,5.1878,4.502189579999998,,4.2921616757,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2041,5.2556,4.488234627999997,,4.2289663423,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2042,5.3242,4.475079675999997,,4.1654644003,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2043,5.3935,4.462624723999997,,4.1017042308,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2044,5.4635,4.450869771999996,,4.0377385611,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2045,5.534,4.439614819999996,,3.9733673913,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2046,5.5886,4.412459867999995,,3.8953798996,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2047,5.6438,4.385904915999995,,3.8174334721,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2048,5.6992,4.359549963999995,,3.7393743153,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2049,5.7551,4.333695011999994,,3.6613969094,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS59,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_BLEND,,2050,5.8113,4.308140059999994,,3.5833375667,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2036,4.8583,4.499709387999999,,4.4809501301,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2037,4.9392,4.498854435999998,,4.4342550468,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2038,5.021,4.498899483999998,,4.3871859965,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2039,5.104,4.500144531999998,,4.3399553972,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2040,5.1878,4.502189579999998,,4.2921616757,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2041,5.2556,4.488234627999997,,4.2289663423,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2042,5.3242,4.475079675999997,,4.1654644003,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2043,5.3935,4.462624723999997,,4.1017042308,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2044,5.4635,4.450869771999996,,4.0377385611,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2045,5.534,4.439614819999996,,3.9733673913,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2046,5.5886,4.412459867999995,,3.8953798996,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2047,5.6438,4.385904915999995,,3.8174334721,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2048,5.6992,4.359549963999995,,3.7393743153,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2049,5.7551,4.333695011999994,,3.6613969094,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS63,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_DCOLL,,2050,5.8113,4.308140059999994,,3.5833375667,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2036,0.4831,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2037,0.4912,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2038,0.4993,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2039,0.5076,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2040,0.5159,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2041,0.5226,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2042,0.5295,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2043,0.5364,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2044,0.5434,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2045,0.5503,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2046,0.5558,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2047,0.5613,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2048,0.5667,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2049,0.5724,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS60,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_OSS_NO_COLL,,2050,0.5779,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2036,0.4831,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2037,0.4912,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2038,0.4993,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2039,0.5076,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2040,0.5159,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2041,0.5226,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2042,0.5295,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2043,0.5364,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2044,0.5434,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2045,0.5503,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2046,0.5558,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2047,0.5613,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2048,0.5667,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2049,0.5724,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS64,LTS,TotalTechnologyAnnualActivityLowerLimit,BLEND_NO_COLL,,2050,0.5779,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2036,0.0057,4.653985427999999,,4.4809501301,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2037,0.0058,5.065092275999999,,4.4342550468,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2038,0.0059,5.476199123999998,,4.3871859965,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2039,0.006,5.887305971999998,,4.3399553972,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2040,0.0061,6.298412819999998,,4.2921616757,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2041,0.0061,6.709419667999997,,4.2289663423,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2042,0.0062,7.120526515999997,,4.1654644003,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2043,0.0063,7.531633363999997,,4.1017042308,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2044,0.0064,7.942740211999997,,4.0377385611,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2045,0.0065,8.353847059999996,,3.9733673913,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2046,0.0065,8.764853907999996,,3.8953798996,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2047,0.0066,9.175960755999995,,3.8174334721,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2048,0.0067,9.587067603999998,,3.7393743153,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2049,0.0067,9.998074451999997,,3.6613969094,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS51,LTS,TotalTechnologyAnnualActivityLowerLimit,LANDFILL,,2050,0.0068,10.4091813,,3.5833375667,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2036,4.8526,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2037,4.9334,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2038,5.0151,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2039,5.098,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2040,5.1817,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2041,5.2495,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2042,5.318,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2043,5.3872,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2044,5.4571,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2045,5.5275,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2046,5.5821,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2047,5.6372,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2048,5.6925,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2049,5.7484,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS52,LTS,TotalTechnologyAnnualActivityLowerLimit,NO_CONTR_OD,,2050,5.8045,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2036,0.1948,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2037,0.1981,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2038,0.2013,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2039,0.2047,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2040,0.208,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2041,0.2107,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2042,0.2135,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2043,0.2163,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2044,0.2191,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2045,0.2219,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2046,0.2241,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2047,0.2263,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2048,0.2285,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2049,0.2308,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS55,LTS,TotalTechnologyAnnualActivityLowerLimit,OPEN_BURN,,2050,0.233,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AE56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2036,0.2883,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AF56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2037,0.2931,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AG56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2038,0.298,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AH56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2039,0.3029,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AI56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2040,0.3079,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AJ56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2041,0.3119,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AK56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2042,0.316,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AL56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2043,0.3201,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AM56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2044,0.3243,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AN56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2045,0.3284,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AO56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2046,0.3317,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AP56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2047,0.335,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AQ56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2048,0.3382,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AR56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2049,0.3416,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
+B1_Scenario_Config.xlsx,Waste,AS56,LTS,TotalTechnologyAnnualActivityLowerLimit,SIT_CLAN,,2050,0.3449,0,,0.0,LTS continuation after 2035 on route shares (dr_waste_lts.py)
