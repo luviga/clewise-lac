@@ -1,0 +1,49 @@
+value_id,sector,scenario,year,quantity,value,unit,value_kt_CO2e,source_id,page,reading_status,model,emission_label,lever,use
+JAM-T005,economy-wide incl. forestry,NDC,2030,cut against base year,0.263,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T006,economy-wide incl. forestry,NDC,2030,cut against BAU,0.262,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T007,economy-wide incl. forestry,NDC,2035,cut against base year,0.271,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T008,economy-wide incl. forestry,NDC,2035,cut against BAU,0.338,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T011,energy and cement,NDC,2035,cut against base year,0.283,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: energy and cement, not a sector model of this job"
+JAM-T012,energy and cement,NDC,2035,cut against BAU,0.36,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: energy and cement, not a sector model of this job"
+JAM-T013,economy-wide incl. forestry,NDC,2030,cut against base year,0.306,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T014,economy-wide incl. forestry,NDC,2030,cut against BAU,0.305,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T015,economy-wide incl. forestry,NDC,2035,cut against base year,0.417,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T016,economy-wide incl. forestry,NDC,2035,cut against BAU,0.471,fraction,,JAM-01,p.2;p.5,3 of 3,,,,"report only: economy-wide target, no sector figure"
+JAM-T032,IPPU cement,NDC,2035,level against base,0.11,fraction,,JAM-01,p.2,3 of 3,,,,not modelled: Jamaica has no IPPU model
+JAM-T033,IPPU cement,NDC,2035,cut,40.0,kt CO2 eq,40.0,JAM-01,p.2,3 of 3,,,,not modelled: Jamaica has no IPPU model
+JAM-T034,forestry,NDC,2033,measure,67.0,percent,,JAM-01,p.7,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,none,no lever: the model has no protected-area quantity; protection keeps the BAU mangrove area
+JAM-T035,forestry,NDC,2027,measure,7000.0,ha,,JAM-01,p.7,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,none,no lever: restoration and protection are one area; the restored part is loaded through JAM-T039
+JAM-T036,forestry,NDC,2035,measure,10.0,percent of land,,JAM-01,p.7,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,"E5BOSDEN demand, LU_DEN band",loaded in NDC (+0.025277 Mha by 2035)
+JAM-T037,forestry,NDC,2030,measure,3000000.0,trees,,JAM-01,p.7,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,none,no lever: urban trees are not a land class of the model
+JAM-T038,forestry,NDC,,measure,30.0,percent,,JAM-01,p.7,not in the #13 table,JAM_AFOLU,CO2e,none,no lever and no year: tree cover within Local Planning Areas
+JAM-T039,forestry,NDC,2030,measure,2200.0,ha,,JAM-01,p.17,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,"E5BOSMAN demand, LU_MAN band",loaded in NDC (+0.0022 Mha by 2030)
+JAM-T040,forestry,NDC,2035,measure,1000.0,ha,,JAM-01,p.17,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,"E5BOSMAN demand, LU_MAN band",loaded in NDC (+0.0010 Mha more by 2035)
+JAM-T041,forestry,NDC,2035,measure,100.0,percent,,JAM-01,p.17,not in the #13 table,JAM_AFOLU,CO2e,none,no lever: seagrass is not a land class of the model
+JAM-T042,forestry,NDC,2033,measure,30.0,percent,,JAM-01,p.16,not in the #13 table: three readings in third_readings.csv,JAM_AFOLU,CO2e,none,no lever: conservation keeps the BAU area
+JAM-T043,forestry,NDC,,measure,47.9,percent of land,,JAM-01,p.16,not in the #13 table,JAM_AFOLU,CO2e,LU_FOR,held back by #13 (no year); checked: no scenario loses forest against 2021
+JAM-T044,water,NDC,2036,measure,0.3,fraction,,JAM-01,p.15,3 of 3,,,none,no lever: non-revenue water is not in the waste model
+JAM-P008,energy and cement,NDC,2030,projection,6200.0,kt CO2 eq,6200.0,JAM-01,p.21,3 of 3,,,,report only (mixed sectors)
+JAM-P009,energy and cement,NDC,2035,projection,6100.0,kt CO2 eq,6100.0,JAM-01,p.21,3 of 3,,,,report only (mixed sectors)
+JAM-P010,energy and cement,NDC,2030,projection,5900.0,kt CO2 eq,5900.0,JAM-01,p.21,2 of 3,,,,report only (mixed sectors)
+JAM-P011,energy and cement,NDC,2035,projection,5300.0,kt CO2 eq,5300.0,JAM-01,p.21,3 of 3,,,,report only (mixed sectors)
+JAM-P012,"energy, cement and forestry",NDC,2030,projection,4200.0,kt CO2 eq,4200.0,JAM-01,p.21,2 of 3,,,,report only (mixed sectors)
+JAM-P013,"energy, cement and forestry",NDC,2035,projection,4000.0,kt CO2 eq,4000.0,JAM-01,p.21,3 of 3,,,,report only (mixed sectors)
+JAM-P014,"energy, cement and forestry",NDC,2035,projection,3300.0,kt CO2 eq,3300.0,JAM-01,p.21,3 of 3,,,,report only (mixed sectors)
+JAM-T087,IPPU cement,LTS,2025,measure,0.82,fraction,,JAM-02,p.14;p.74,3 of 3,,,,not modelled: Jamaica has no IPPU model
+JAM-T088,IPPU cement,LTS,2030,measure,0.7,fraction,,JAM-02,p.14;p.74,3 of 3,,,,not modelled: Jamaica has no IPPU model
+JAM-T089,industry energy,LTS,2030,measure,0.25,fraction,,JAM-02,p.14;p.74,3 of 3,,,,not a sector model of this job (energy model)
+JAM-T090,IPPU cement fuel,LTS,2040,measure,0.83,fraction,,JAM-02,p.15;p.74,3 of 3,,,,not modelled in a sector model of this job
+JAM-T091,industry energy,LTS,2050,measure,0.15,fraction,,JAM-02,p.15;p.74,3 of 3,,,,not a sector model of this job (energy model)
+JAM-T092,IPPU,LTS,2050,cut against base year,0.6,fraction,,JAM-02,p.70,3 of 3,,,,not modelled: Jamaica has no IPPU model
+JAM-T093,forestry,LTS,2030,measure,0.05,fraction,,JAM-02,p.14;p.80;p.81,3 of 3,JAM_AFOLU,CO2e,LU_FOR,"dated 2030: overruled by the NDC, which holds forest values (rule 4); reported"
+JAM-T094,forestry,LTS,2030,measure,0.3,fraction,,JAM-02,p.14;p.80;p.81,3 of 3,JAM_AFOLU,CO2e,none,dated 2030 and no lever (the model has no deforestation flow)
+JAM-T095,forestry,LTS,2050,measure,0.03,fraction,,JAM-02,p.15;p.80;p.81,3 of 3,JAM_AFOLU,CO2e,LU_FOR,checked in LTS 2050 against 2021 (first model year for 2020)
+JAM-T096,forestry,LTS,2050,measure,4000.0,ha,,JAM-02,p.15;p.80;p.81,2 of 3; third reading agrees (third_readings.csv),JAM_AFOLU,CO2e,"E5BOSMAN demand, LU_MAN band",loaded in LTS after 2035 (+0.004 Mha above BAU by 2050)
+JAM-T097,forestry,LTS,2050,measure,150.0,ha per year,,JAM-02,p.15;p.81,3 of 3,JAM_AFOLU,CO2e,"E5BOSSEC demand, LU_SEC band",loaded in LTS after 2035 (+150 ha per year on top of NDC)
+JAM-T098,agriculture,LTS,2030,cut against base year,0.14,fraction,,JAM-02,p.14;p.87,3 of 3,JAM_AFOLU,CO2e,CO2e of T5*GAN,"dated 2030: overruled by the NDC, which holds livestock values (rule 4); reported"
+JAM-T099,agriculture,LTS,2030,cut against base year,0.2,fraction,,JAM-02,p.14;p.87,3 of 3,JAM_AFOLU,CO2e,none,dated 2030 and gas-specific: the model has no CH4 label
+JAM-T100,agriculture,LTS,2050,measure with sequestration figure,27.0,kt CO2 eq per year,27.0,JAM-02,p.15;p.87,3 of 3,JAM_AFOLU,CO2e,EmissionActivityRatio LU_CROP (CO2eO),loaded in LTS after 2035 (27 kt CO2e per year by 2050)
+JAM-T101,waste,LTS,,measure,90.0,percent,,JAM-02,p.92,not in the #13 table,JAM_WASTE,CO2e_WASTE,none,no year printed (held out by #13 scout); reported
+JAM-T102,waste,LTS,,cut,70.0,percent,,JAM-02,p.92,not in the #13 table,JAM_WASTE,CO2e_WASTE,CO2e_WASTE,held back by #13 (no year); reported
+JAM-T103,waste,LTS,,measure,1.0,landfills,,JAM-02,p.92,not in the #13 table,JAM_WASTE,CO2e_WASTE,none,no year printed; reported
+JAM-LTS-p89,waste,reference,2050,reference projection,1.3,MtCO2e,1300,JAM-02,p.89,"own reading (report only; reference trajectory of the waste sector, rule 3)",JAM_WASTE,CO2e_WASTE,,reported beside the model BAU; also confirms that the model emission unit is Mt CO2e

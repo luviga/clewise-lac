@@ -1,0 +1,31 @@
+stage,check,class,model,count,expected_from_20
+step 0 baseline,R4,FAIL,JAM_AFOLU,14,14
+step 0 baseline,R4,FAIL,JAM_WASTE,1,1
+step 0 baseline,R5,FAIL,JAM_AFOLU,79,79
+step 0 baseline,R5,FAIL,JAM_WASTE,19,19
+step 0 baseline,R7,WARN,JAM_AFOLU,159,
+step 0 baseline,R7,WARN,JAM_WASTE,6,
+step 0 baseline,R8,WARN,JAM_AFOLU,3,
+step 0 baseline,R8,WARN,JAM_WASTE,4,
+step 0 baseline,S3,WARN,JAM_AFOLU,15,
+step 0 baseline,S6,WARN,JAM_AFOLU,258,
+step 8 after (repository models table),R7,WARN,JAM_AFOLU,159,
+step 8 after (repository models table),R7,WARN,JAM_WASTE,6,
+step 8 after (repository models table),R8,WARN,JAM_AFOLU,3,
+step 8 after (repository models table),R8,WARN,JAM_WASTE,4,
+step 8 after (repository models table),S3,WARN,JAM_AFOLU,15,
+step 8 after (repository models table),S6,WARN,JAM_AFOLU,258,
+step 8 after (repository models table),R4,FAIL,JAM_AFOLU,0,
+step 8 after (repository models table),R5,FAIL,JAM_AFOLU,0,
+step 8 after (repository models table),R4,FAIL,JAM_WASTE,0,
+step 8 after (repository models table),R5,FAIL,JAM_WASTE,0,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R7,WARN,JAM_AFOLU,159,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R7,WARN,JAM_WASTE,6,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R8,WARN,JAM_AFOLU,3,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R8,WARN,JAM_WASTE,6,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",S3,WARN,JAM_AFOLU,15,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",S6,WARN,JAM_AFOLU,258,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R4,FAIL,JAM_AFOLU,0,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R5,FAIL,JAM_AFOLU,0,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R4,FAIL,JAM_WASTE,0,
+"step 8 after (models table with JAM_WASTE NDC listed, temporary copy)",R5,FAIL,JAM_WASTE,0,

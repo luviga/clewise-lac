@@ -1,0 +1,7 @@
+model,workbook,sheet,cell,scenario,parameter,item,year,BAU value,old value,new value,kind
+JAM_AFOLU,B1_Scenario_Config.xlsx,SmartGrid,L160,LTS,TotalTechnologyAnnualActivityLowerLimit,LU_SET,2022,0.1014,0.101475,0.1014,history
+JAM_AFOLU,B1_Scenario_Config.xlsx,SmartGrid,L162,LTS,TotalTechnologyAnnualActivityUpperLimit,LU_SET,2022,0.1127,0.11275,0.1127,history
+JAM_AFOLU,B1_Scenario_Config.xlsx,SmartGrid,K163,LTS,TotalTechnologyAnnualActivityUpperLimit,LU_OTL,2021,0.0083,0.008360000000000001,0.0083,history
+JAM_AFOLU,B1_Scenario_Config.xlsx,SmartGrid,L251,NDC,TotalTechnologyAnnualActivityLowerLimit,LU_SET,2022,0.1014,0.101475,0.1014,history
+JAM_AFOLU,B1_Scenario_Config.xlsx,SmartGrid,L253,NDC,TotalTechnologyAnnualActivityUpperLimit,LU_SET,2022,0.1127,0.11275,0.1127,history
+JAM_AFOLU,B1_Scenario_Config.xlsx,SmartGrid,K254,NDC,TotalTechnologyAnnualActivityUpperLimit,LU_OTL,2021,0.0083,0.008360000000000001,0.0083,history

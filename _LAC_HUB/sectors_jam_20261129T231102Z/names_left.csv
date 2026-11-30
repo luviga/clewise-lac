@@ -1,0 +1,30 @@
+where,model,sheet_or_folder,scenario_field,rows
+compiled,JAM_AFOLU,JAM_AFOLU/A2_Output_Params/BAU,BAU,1
+compiled,JAM_AFOLU,JAM_AFOLU/A2_Output_Params/Default,(no scenario rows),1
+compiled,JAM_AFOLU,JAM_AFOLU/A2_Output_Params/LTS,LTS,1
+compiled,JAM_AFOLU,JAM_AFOLU/A2_Output_Params/NDC,NDC,1
+compiled,JAM_AFOLU,JAM_AFOLU/B1_Output_Params/BAU,BAU,1
+compiled,JAM_AFOLU,JAM_AFOLU/B1_Output_Params/LTS,LTS,1
+compiled,JAM_AFOLU,JAM_AFOLU/B1_Output_Params/NDC,NDC,1
+compiled,JAM_WASTE,JAM_WASTE/A2_Output_Params/BAU,BAU,1
+compiled,JAM_WASTE,JAM_WASTE/A2_Output_Params/Default,(no scenario rows),1
+compiled,JAM_WASTE,JAM_WASTE/A2_Output_Params/LTS,LTS,1
+compiled,JAM_WASTE,JAM_WASTE/A2_Output_Params/NDC,NDC,1
+compiled,JAM_WASTE,JAM_WASTE/B1_Output_Params/BAU,BAU,1
+compiled,JAM_WASTE,JAM_WASTE/B1_Output_Params/LTS,LTS,1
+compiled,JAM_WASTE,JAM_WASTE/B1_Output_Params/NDC,NDC,1
+configuration,JAM_AFOLU,Efficiency,BAU,2
+configuration,JAM_AFOLU,Efficiency,LTS,6
+configuration,JAM_AFOLU,Efficiency,NDC,6
+configuration,JAM_AFOLU,Scenarios,BAU,1
+configuration,JAM_AFOLU,Scenarios,LTS,1
+configuration,JAM_AFOLU,Scenarios,NDC,1
+configuration,JAM_AFOLU,SmartGrid,BAU,76
+configuration,JAM_AFOLU,SmartGrid,LTS,106
+configuration,JAM_AFOLU,SmartGrid,NDC,105
+configuration,JAM_WASTE,Scenarios,BAU,1
+configuration,JAM_WASTE,Scenarios,LTS,1
+configuration,JAM_WASTE,Scenarios,NDC,1
+configuration,JAM_WASTE,Waste,BAU,6
+configuration,JAM_WASTE,Waste,LTS,53
+configuration,JAM_WASTE,Waste,NDC,6
