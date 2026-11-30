@@ -1,0 +1,17 @@
+country,technology_group,technologies,largest_addition_mw,year_of_addition,years_examined,source_id,note
+DominicanRepublic,solar,PPPVT|PPPVD,269.60,2023,2000-2024,OC_MEM2024,OC Memoria Anual 2024 Tabla 36 p.126
+DominicanRepublic,wind,PPWNDON,187.00,2019,2000-2024,OC_MEM2024,Tabla 36 p.126
+DominicanRepublic,hydro,PPHDAM|PPDHYD,89.62,2012,2000-2024,OC_MEM2024,Tabla 36 p.126
+DominicanRepublic,biomass,PPBIM|PPDBIM,30.00,2017,2000-2024,OC_MEM2024,Tabla 36 p.126 (San Pedro Bio-Energy)
+DominicanRepublic,coal,PPCOA,782.00,2019,2000-2024,OC_MEM2024,Tabla 36 p.126 (Punta Catalina)
+DominicanRepublic,oil engines and turbines,PPICEFOI|PPICEGASFOI|PPAFOI|PPADSL|PPDDSL|PPDFOI|PPDGSL|PPDGLP|PPCCFOIDSL|PPCCTDSL,225.20,2013,2000-2024,OC_MEM2024,Tabla 36 p.126 internal combustion engines; the 376.05 MW step of 2012 crosses the break between Tablas 35 and 36 (new agents) and is not used
+DominicanRepublic,natural gas,PPCCTNGS|PPCCTNGSDSL|PPANGS|PPDNGS,359.25,2017,2000-2024,OC_MEM2024,Tabla 36 p.125 combined cycle
+DominicanRepublic,biogas,PPDBGS,,,2000-2024,OC_MEM2024,no limit: the record does not report biogas apart
+Honduras,solar,PPPVT|PPPVD,59.9,2018,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71 (from ENEE December bulletins)
+Honduras,wind,PPWNDON,50.0,2017,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
+Honduras,hydro,PPHDAM|PPHROR,110.8,2020,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
+Honduras,biomass,PPBIM,37.5,2016,2015-2024,CEPAL_SICA2023,Cuadro 53 p.71 Cogeneracion
+Honduras,geothermal,PPGEO,35.0,2017,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
+Honduras,fossil,PPCOA|PPCOK|PPFOI|PPGTDSL|PPGTGLP|PPICEDSL|PPNGS,234.9,2024,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71 Termica
+Honduras,biogas,PPBGS,,,2015-2024,CEPAL_SICA2024,no limit: the record does not report biogas apart
+Honduras,nuclear,PPNUC,,,2015-2024,CEPAL_SICA2024,no limit: no nuclear plant in the record
