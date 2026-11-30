@@ -138,15 +138,18 @@ def history_identity(model, views, ctx, stage3_model):
 
 
 def load_difference_register(root, thr):
-    f = C.latest_job_file(root, thr["register_scenario_difference"])
+    """The scenario difference registers of every dated folder, read together (a row of an older folder still
+    covers its cell). Returns the spans by key and the list of files read (None when there is none)."""
+    files = C.job_files(root, thr["register_scenario_difference"])
     reg = defaultdict(list)
-    if f is None:
+    if not files:
         return reg, None
-    for r in C.read_csv(f):
-        reg[(r["model"], r["parameter"], r["scenario"], r.get("technology", ""), r.get("fuel", ""),
-             r.get("emission", ""))].append((int(r["first_year"]) if r["first_year"] else 0,
-                                            int(r["last_year"]) if r["last_year"] else 9999))
-    return reg, f
+    for f in files:
+        for r in C.read_csv(f):
+            reg[(r["model"], r["parameter"], r["scenario"], r.get("technology", ""), r.get("fuel", ""),
+                 r.get("emission", ""))].append((int(r["first_year"]) if r["first_year"] else 0,
+                                                int(r["last_year"]) if r["last_year"] else 9999))
+    return reg, files
 
 
 def bau_differences(model_path, views, ctx, reg):

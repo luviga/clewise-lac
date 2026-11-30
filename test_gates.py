@@ -562,6 +562,61 @@ def test_result_fields():
     assert FIELDS[:2] == ["check", "class"]
 
 
+def _wording_root(t: Path, note):
+    (t / "config" / "gates").mkdir(parents=True, exist_ok=True)
+    shutil.copy(HERE / "config" / "gates" / "process_words.csv", t / "config" / "gates" / "process_words.csv")
+    (t / "inputs" / "scenarios").mkdir(parents=True, exist_ok=True)
+    with open(t / "inputs" / "scenarios" / "values.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["country", "value", "note"])
+        w.writerow(["X", "0.1", note])
+    return t
+
+
+def test_R11_process_words_flagged():
+    from gates.wording import process_word_findings
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _wording_root(Path(tmp), "ASSUMPTION: 0.1 of the fleet, kept as used by the earlier job (sheet Tech_Adoption)")
+        rows = list(process_word_findings(t, ctx(point="b1")))
+    assert found(rows, "R11", "FAIL"), rows
+    assert any("row 2" in r["values"] and "note" in r["values"] for r in rows)
+
+
+def test_R11_plain_wording_passes():
+    from gates.wording import process_word_findings
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _wording_root(Path(tmp), "ASSUMPTION: 0.1 of the light vehicle fleet electric in 2030, the share the "
+                                     "national plan names for that year (p.12)")
+        rows = list(process_word_findings(t, ctx(point="b1")))
+    assert not found(rows, "R11"), rows
+
+
+def test_R5_register_of_an_older_folder_covers_its_cell():
+    from gates.standard import load_difference_register
+    head = ("model,parameter,scenario,technology,fuel,emission,year_group,cells,first_year,last_year,example_year,"
+            "bau_value,policy_value,policy_measure,source\n")
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        old, new = t / "_LAC_HUB" / "a_20260101T000000Z", t / "_LAC_HUB" / "b_20260201T000000Z"
+        old.mkdir(parents=True)
+        new.mkdir(parents=True)
+        (old / "scenario_difference_register.csv").write_text(
+            head + "M,CapitalCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,measure,\n", encoding="utf-8")
+        (new / "scenario_difference_register.csv").write_text(
+            head + "M,VariableCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,other measure,\n", encoding="utf-8")
+        reg, files = load_difference_register(t, thresholds())
+        vs = two_scenarios(t, {"CapitalCost": {("R", "SRC", "2025"): 5}})
+        rows = list(bau_differences("M", vs, ctx(), reg))
+    assert len(files) == 2 and not found(rows, "R5"), rows
+
+
+def test_models_table_is_current():
+    """The tracked config/gates/models.csv equals the output of its builder (a stale table fails)."""
+    from gates import models_table
+    assert (HERE / "config" / "gates" / "models.csv").read_bytes().decode("utf-8") == \
+        models_table.render(models_table.build(HERE)), "config/gates/models.csv is stale: run py -I gates/models_table.py"
+
+
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 
 if __name__ == "__main__":

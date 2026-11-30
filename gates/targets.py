@@ -10,7 +10,8 @@ R9  every loaded published value equals the compiled value in its own year, in t
                              minimum capacity and maximum capacity both equal to the value in GW;
       blend shares (inputs/scenarios/blend_shares.csv rows with a value id): the biofuel input ratio of the mixer
                              (technology_types.csv blend_mixer) or 1 - (emission factor of a blended technology /
-                             the base scenario's factor) (gasoline_blend, diesel_blend);
+                             the base scenario's factor) (gasoline_blend, diesel_blend), against the energy share
+                             the blend rule computes from the published value (a volume share is converted);
       renewable shares (final point; scenario_values.csv renewable_share): sum of the activity lower limits of the
                              renewable power plants over the sum over all power plants, except a released scenario
                              (energy emission cap) from cap_start_year, where the published share is a floor.
@@ -243,7 +244,9 @@ def published_values_compiled(model_row, views, ctx, root):
             if y not in views[sc].years:
                 continue
             got = blend_share(lt, country, views, sc, base, r["fuel"], y)
-            want = float(r["share"])
+            # the compiled share is the energy share: a share published by volume is converted by the blend rule
+            # (lac_tables.blend_shares, heating values of inputs/scenarios/fuel_heating_values.csv)
+            want = lt.blend_shares(country, sc, r["fuel"], [int(y)])[0]
             if got is not None and abs(got - want) > tol:
                 yield row(dict(ctx, scenario=sc), "R9", FAIL, parameter=f"blend share {r['fuel']}", year=y,
                           values=f"compiled {got:.4f} vs table {want:g}",

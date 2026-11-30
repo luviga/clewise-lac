@@ -1,0 +1,49 @@
+term,whole_word,why
+job,yes,names the work process that wrote a value instead of the reason for the value
+jobs,yes,names the work process that wrote a value instead of the reason for the value
+agent,yes,names the work process that wrote a value instead of the reason for the value
+agents,yes,names the work process that wrote a value instead of the reason for the value
+hub,yes,names the review process instead of the reason for the value
+brief,yes,names the work instruction instead of the reason for the value
+briefs,yes,names the work instruction instead of the reason for the value
+pull request,yes,names the review process instead of the reason for the value
+review,yes,names the review process instead of the reason for the value
+reviewer,yes,names the review process instead of the reason for the value
+commit,yes,names the version history instead of the reason for the value
+register,yes,names an internal file of the work process instead of a public source
+registers,yes,names an internal file of the work process instead of a public source
+rule E,yes,names an internal rule letter instead of the reason the rule rests on
+decision a,yes,names an internal decision letter instead of the reason the decision rests on
+decision b,yes,names an internal decision letter instead of the reason the decision rests on
+decision c,yes,names an internal decision letter instead of the reason the decision rests on
+decision d,yes,names an internal decision letter instead of the reason the decision rests on
+decision e,yes,names an internal decision letter instead of the reason the decision rests on
+decision f,yes,names an internal decision letter instead of the reason the decision rests on
+decision g,yes,names an internal decision letter instead of the reason the decision rests on
+decision h,yes,names an internal decision letter instead of the reason the decision rests on
+decision i,yes,names an internal decision letter instead of the reason the decision rests on
+decision j,yes,names an internal decision letter instead of the reason the decision rests on
+decision k,yes,names an internal decision letter instead of the reason the decision rests on
+decision l,yes,names an internal decision letter instead of the reason the decision rests on
+decision (,no,names an internal decision letter instead of the reason the decision rests on
+LAC_,no,names a work package of the process instead of the reason for the value
+kept as used,no,refers to an earlier state of the inputs instead of the reason for the value
+retained,yes,refers to an earlier state of the inputs instead of the reason for the value
+previously,yes,refers to an earlier state of the inputs instead of the reason for the value
+earlier run,no,refers to an earlier run instead of the reason for the value
+earlier compile,no,refers to an earlier run instead of the reason for the value
+stay as they are,no,refers to an earlier state of the inputs instead of the reason for the value
+as on main,no,refers to the version history instead of the reason for the value
+not found,no,reports a failed search instead of the reason for the value
+not recovered,no,reports a failed search instead of the reason for the value
+could not be found,no,reports a failed search instead of the reason for the value
+workbook,yes,names an internal file instead of the reason for the value
+sheet,yes,names an internal file instead of the reason for the value
+cell,yes,names an internal file location instead of the reason for the value
+CSV,yes,names an internal file format instead of the reason for the value
+script,yes,names internal code instead of the reason for the value
+SHA-256,no,names a file hash instead of the reason for the value
+.csv,no,names an internal file instead of the reason for the value
+.xlsx,no,names an internal file instead of the reason for the value
+.py,no,names internal code instead of the reason for the value
+.yaml,no,names an internal file instead of the reason for the value

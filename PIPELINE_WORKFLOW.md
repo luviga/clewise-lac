@@ -356,3 +356,6 @@ MODELS_LAC_4/
   `energy_cap` of `config/scenarios/emission_labels.csv`; the scenario is solved again. Stage 3 apply has
   released its power plant share pins from `cap_start_year` (upper limits open, lower limits = FLOOR_LOWER;
   the locked plants of Stage 1, biomass, biogas, bagasse and geothermal, keep the controller upper limit).
+- **Models table** (`py -I gates/models_table.py` from the root): run it after every merge that changes a model's
+  scenarios, and commit the regenerated `config/gates/models.csv` (the check suite reads its scenario lists;
+  `test_gates.py` fails while the tracked table differs from the builder's output).

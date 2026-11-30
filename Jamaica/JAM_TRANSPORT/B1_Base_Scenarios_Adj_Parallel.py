@@ -2,6 +2,24 @@
 """
 @author: Luis Victor-Gallardo // 2021
 """
+# Values and names of this script come from the tables read by lac_tables.py (repository root).
+import sys as _LTsys
+from pathlib import Path as _LTPath
+_LTsys.path.insert(0, str(next(p for p in _LTPath(__file__).resolve().parents if (p / 'lac_tables.py').exists())))
+import lac_tables as LT
+_TC = _LTPath(__file__).resolve().parents[1].name  # the country folder that holds the model folder
+_TB1 = LT.stage_values('execution', _TC)
+
+def adoption_milestone_cells(df, n):
+    """Cells of row n of the Tech_Adoption sheet in the milestone columns, in the order of the configured years
+    (adoption_milestone_years, column names from adoption_milestone_column); a column the sheet does not hold reads
+    'interp', so that year is interpolated."""
+    out = []
+    for _my in _TB1['adoption_milestone_years']:
+        _col = _TB1['adoption_milestone_column'].format(year=_my)
+        out.append(df.loc[n, _col] if _col in df.columns else 'interp')
+    return out
+
 import errno
 import scipy
 import pandas as pd
@@ -2356,9 +2374,7 @@ if __name__ == '__main__':
         elif str( base_configuration_adoption.loc[ n ,'Logistic'] ) == 'NO' and str( base_configuration_adoption.loc[ n ,'Linear'] ) == 'YES':
             adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ].update( {'Values':[], 'Type':'Linear', 'Restriction_Type':str( base_configuration_adoption.loc[ n ,'Restriction_Type'] ) } ) # WE MUST REMEMBER THE ORDER OF APPENDING THE PARAMETERS OF LINEAR BEHAVIOR: y_ini, v_2050
             adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ][ 'Values' ].append( float( base_configuration_adoption.loc[ n ,'y_ini'] ) )
-            adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ][ 'Values' ].append( base_configuration_adoption.loc[ n ,'v_2030'] )
-            adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ][ 'Values' ].append( base_configuration_adoption.loc[ n ,'v_2040'] )
-            adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ][ 'Values' ].append( base_configuration_adoption.loc[ n ,'v_2050'] )
+            adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ][ 'Values' ].extend( adoption_milestone_cells( base_configuration_adoption, n ) )
             #
         #
         adoption_params[ base_configuration_adoption_unique_scenario_list[-1] ][ base_configuration_adoption_group_set_list[-1] ].update( {'Sector':store_the_sector} )
@@ -3239,27 +3255,16 @@ if __name__ == '__main__':
                 #########################################################################################
                 if this_type == 'Linear':
                     y_ini  = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 0 ] # This is not used / remove in future versions.
-                    v_2030 = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1 ]
-                    v_2040 = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 2 ]
-                    v_2050 = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 3 ]
+                    v_milestones = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1: ]
                     #
                     known_years_ini = [e for e in range(2021, int(y_ini)+1)]
                     known_years = known_years_ini + [2030, 2040, 2050 ]
-                    #2030
-                    try:
-                        float_v2030 = float(v_2030)
-                    except Exception:
-                        float_v2030 = 'interp'
-                    #2040
-                    try:
-                        float_v2040 = float(v_2040)
-                    except Exception:
-                        float_v2040 = 'interp' 
-                    #2050
-                    try:
-                        float_v2050 = float(v_2050)
-                    except Exception:    
-                        float_v2050 = 'interp'
+                    float_milestones = []
+                    for _vm in v_milestones:
+                        try:
+                            float_milestones.append( float(_vm) )
+                        except Exception:
+                            float_milestones.append( 'interp' )
                     #
                     ### if this_sector == 'Industry':
                     # Here we must know the initial share (extracting the group values):
@@ -3298,7 +3303,7 @@ if __name__ == '__main__':
                     ###         #
                     ###     #
                     #
-                    known_values = known_value_ini + [float_v2030, float_v2040, float_v2050 ]
+                    known_values = known_value_ini + float_milestones
                     #
                     x_coord_tofill, xp_coord_known, yp_coord_known = [], [], []
                     for y in range( len( time_range_vector ) ):
@@ -3307,18 +3312,11 @@ if __name__ == '__main__':
                             xp_coord_known.append( float(y) )
                             yp_coord_known.append( float(known_value_ini[y]) )
                             not_known_e = False
-                        if v_2030 != 'interp' and time_range_vector[y] == 2030:
-                            xp_coord_known.append( float(y) )
-                            yp_coord_known.append( float(v_2030) )
-                            not_known_e = False
-                        if v_2040 != 'interp' and time_range_vector[y] == 2040:
-                            xp_coord_known.append( float(y) )
-                            yp_coord_known.append( float(v_2040) )
-                            not_known_e = False
-                        if v_2050 != 'interp' and time_range_vector[y] == 2050:
-                            xp_coord_known.append( float(y) )
-                            yp_coord_known.append( float(v_2050) )
-                            not_known_e = False
+                        for _vm, _my in zip( v_milestones, _TB1['adoption_milestone_years'] ):
+                            if _vm != 'interp' and time_range_vector[y] == _my:
+                                xp_coord_known.append( float(y) )
+                                yp_coord_known.append( float(_vm) )
+                                not_known_e = False
                         if not_known_e == True:
                             x_coord_tofill.append( float(y) )
                     #
