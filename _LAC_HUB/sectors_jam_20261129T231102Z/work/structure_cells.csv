@@ -1,0 +1,9 @@
+model,sheet,cell,item,change,note
+JAM_WASTE,Scenarios,row 4,NDC,added,NDC|YES|NO|NDC|ref|Represents the policies of the Nationally Determined Contribution.
+JAM_WASTE,Waste,row 71,NDC EmissionsPenalty RM,added (copy of BAU row),
+JAM_WASTE,Waste,row 72,NDC EmissionsPenalty FERT_ORG,added (copy of BAU row),
+JAM_WASTE,Waste,row 73,NDC EmissionsPenalty salud_residuos,added (copy of BAU row),
+JAM_WASTE,Waste,row 74,NDC EmissionsPenalty contam_agua,added (copy of BAU row),
+JAM_WASTE,Waste,row 75,NDC EmissionsPenalty turismo_residuos,added (copy of BAU row),
+JAM_WASTE,Waste,row 76,NDC EmissionsPenalty water_reuse,added (copy of BAU row),
+JAM_WASTE,Waste,F2,LTS SpecifiedAnnualDemand E5TSWTSW,Built-in YES -> NO,row equals BAU times 1.0256 in every year 2021-2055; LTS takes the BAU demand

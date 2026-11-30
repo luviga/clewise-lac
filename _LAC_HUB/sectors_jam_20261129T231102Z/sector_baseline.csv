@@ -1,0 +1,6 @@
+model,scenario,status,objective,align_status,align_objective,note
+Jamaica/JAM_AFOLU,BAU,OPTIMAL,18534.72677,OPTIMAL,8642.084056,LAC_ALIGN value is from before the cost and history changes merged in #19; the objective here is the solve of main after #20
+Jamaica/JAM_AFOLU,LTS,OPTIMAL,18534.72677,OPTIMAL,8503.868992,LAC_ALIGN value is from before the cost and history changes merged in #19; the objective here is the solve of main after #20
+Jamaica/JAM_AFOLU,NDC,OPTIMAL,18534.72677,OPTIMAL,8503.868992,LAC_ALIGN value is from before the cost and history changes merged in #19; the objective here is the solve of main after #20
+Jamaica/JAM_WASTE,BAU,OPTIMAL,1318.499141,OPTIMAL,3156.931071,LAC_ALIGN value is from before the cost and history changes merged in #19; the objective here is the solve of main after #20
+Jamaica/JAM_WASTE,LTS,OPTIMAL,1630.541287,OPTIMAL,2677.211371,LAC_ALIGN value is from before the cost and history changes merged in #19; the objective here is the solve of main after #20

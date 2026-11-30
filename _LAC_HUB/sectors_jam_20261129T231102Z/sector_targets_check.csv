@@ -1,0 +1,14 @@
+value_id,scenario,model,quantity,published,solved,unit,gap_percent,status
+JAM-T036,NDC,JAM_AFOLU,"LU_DEN activity NDC minus BAU, 2035",0.025277,0.02529,Mha,0.05,measure loaded
+JAM-T039,NDC,JAM_AFOLU,"LU_MAN activity NDC minus BAU, 2030",0.0022,0.002194,Mha,-0.26,measure loaded
+JAM-T040,NDC,JAM_AFOLU,"LU_MAN activity NDC minus BAU, 2035",0.0032,0.003191,Mha,-0.29,measure loaded
+JAM-T096,LTS,JAM_AFOLU,"LU_MAN activity LTS minus BAU, 2050",0.004,0.00398,Mha,-0.51,measure loaded
+JAM-T097,LTS,JAM_AFOLU,"LU_SEC activity LTS minus NDC, 2050",0.00225,0.0022,Mha,-2.22,measure loaded
+JAM-T100,LTS,JAM_AFOLU,"LU_CROP emissions LTS minus BAU, 2050 (label CO2eO)",-0.027,-0.02711,Mt CO2e,-0.41,measure loaded; label CO2eO is outside the compared CO2e label
+JAM-T095,BAU,JAM_AFOLU,LU_FOR activity 2050 minus 2021 (2021 for 2020),0.032972999999999995,0.003933,Mha,-88.07,below the published value
+JAM-T095,NDC,JAM_AFOLU,LU_FOR activity 2050 minus 2021 (2021 for 2020),0.032972999999999995,0.065076,Mha,97.36,checked: at least the published value
+JAM-T095,LTS,JAM_AFOLU,LU_FOR activity 2050 minus 2021 (2021 for 2020),0.032972999999999995,0.068076,Mha,106.46,checked: at least the published value
+JAM-T093,NDC,JAM_AFOLU,"LU_FOR activity 2030 over 2021, minus 1",0.05,0.062748,fraction,25.5,"reported (overruled by the NDC, rule 4)"
+JAM-T098,NDC,JAM_AFOLU,"livestock CO2e 2030 over 2021, minus 1 (cut shown negative)",-0.14,-0.284911,fraction,-103.51,"reported (overruled by the NDC, rule 4)"
+JAM-T043,all,JAM_AFOLU,lowest LU_FOR activity 2025-2055 minus 2021,0,-0.002276,Mha,,forest loss in a scenario
+JAM-LTS-p89,BAU,JAM_WASTE,"waste CO2e 2050, model BAU against the LTS reference projection",1.3,1.30543,Mt CO2e,0.42,"reported (reference projection, rule 3)"
