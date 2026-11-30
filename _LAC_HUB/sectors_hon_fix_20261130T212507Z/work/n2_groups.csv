@@ -1,0 +1,48 @@
+model,group,parameter,key_pattern
+HON_IPPU,refrigerant HFC32: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC32
+HON_IPPU,refrigerant HFC32: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC32
+HON_IPPU,refrigerant HFC32: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC32
+HON_IPPU,refrigerant HFC125: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC125
+HON_IPPU,refrigerant HFC125: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC125
+HON_IPPU,refrigerant HFC125: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC125
+HON_IPPU,refrigerant HFC134a: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC134a
+HON_IPPU,refrigerant HFC134a: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC134a
+HON_IPPU,refrigerant HFC134a: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC134a
+HON_IPPU,refrigerant HFC143a: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC143a
+HON_IPPU,refrigerant HFC143a: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC143a
+HON_IPPU,refrigerant HFC143a: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC143a
+HON_IPPU,refrigerant HFC152a: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC152a
+HON_IPPU,refrigerant HFC152a: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC152a
+HON_IPPU,refrigerant HFC152a: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC152a
+HON_IPPU,refrigerant HFC227ea: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC227ea
+HON_IPPU,refrigerant HFC227ea: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC227ea
+HON_IPPU,refrigerant HFC227ea: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC227ea
+HON_IPPU,refrigerant HFC236fa: demand and the activity limits of the technology that supplies it,SpecifiedAnnualDemand,FUEL=E5IPPUREFR_AC_HFC236fa
+HON_IPPU,refrigerant HFC236fa: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=REFR_AC_HFC236fa
+HON_IPPU,refrigerant HFC236fa: demand and the activity limits of the technology that supplies it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=REFR_AC_HFC236fa
+HON_IPPU,"cement inputs: clinker factor, 1 minus the factor, and the cap of traditional clinker computed from it",InputActivityRatio,TECHNOLOGY=PROD_CEM;FUEL=CLK_PROD;MODE_OF_OPERATION=1
+HON_IPPU,"cement inputs: clinker factor, 1 minus the factor, and the cap of traditional clinker computed from it",InputActivityRatio,TECHNOLOGY=PROD_CEM;FUEL=RAW_MAT_CEM;MODE_OF_OPERATION=1
+HON_IPPU,"cement inputs: clinker factor, 1 minus the factor, and the cap of traditional clinker computed from it",TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=PROD_CLK_TRAD
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",SpecifiedAnnualDemand,FUEL=E5TSWTSW
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=INORG_SS
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=INORG_DCOLL
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=OSS_INORG
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=INORG_RCY_OS
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=ORG_SS
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=ORG_DCOLL
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=OSS_ORG
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=COMPOST
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=NO_SS
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=NO_OSS_BLEND
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=BLEND_NO_DCOLL
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=BLEND_NO_COLL
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=LANDFILL
+HON_WASTE,"solid waste: generation and the collection, separation and disposal chains that balance it",TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=NO_CONTR_OD
+HON_WASTE,domestic wastewater: demand and the activity limits of the technology that treats it,SpecifiedAnnualDemand,FUEL=E5WWDWW_DC
+HON_WASTE,domestic wastewater: demand and the activity limits of the technology that treats it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=DWW_DC
+HON_WASTE,domestic wastewater: demand and the activity limits of the technology that treats it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=DWW_DC
+HON_WASTE,industrial wastewater: demand and the activity limits of the technology that treats it,SpecifiedAnnualDemand,FUEL=E5WWIWW
+HON_WASTE,industrial wastewater: demand and the activity limits of the technology that treats it,TotalTechnologyAnnualActivityLowerLimit,TECHNOLOGY=IWW
+HON_WASTE,industrial wastewater: demand and the activity limits of the technology that treats it,TotalTechnologyAnnualActivityUpperLimit,TECHNOLOGY=IWW
+HON_WASTE,landfill gas: methane factor and its CO2e equivalent,EmissionActivityRatio,TECHNOLOGY=LANDFILL;EMISSION=CH4_WASTE;*
+HON_WASTE,landfill gas: methane factor and its CO2e equivalent,EmissionActivityRatio,TECHNOLOGY=LANDFILL;EMISSION=CO2e_WASTE;*
