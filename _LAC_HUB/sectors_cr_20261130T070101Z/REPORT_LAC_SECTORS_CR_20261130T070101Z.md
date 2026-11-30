@@ -1,5 +1,7 @@
 # REPORT LAC_SECTORS_CR (stamp 20261130T070101Z)
 
+The scaling results of this report are superseded by `_LAC_HUB/sectors_cr_fix_20261130T212450Z/`: since 30 November 2026 no input is scaled to a published total.
+
 Pull request: #26 (draft), branch `job/sectors-cr`, from `main` at #21 (start check: tree as the brief names it).
 Energy models untouched and never solved.
 

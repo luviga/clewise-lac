@@ -1,0 +1,9 @@
+point,model,check,class,count_head,count_now,equal
+b1,CR_AFOLU,P1,WARN,87,87,yes
+b1,CR_AFOLU,R7,WARN,159,159,yes
+b1,CR_AFOLU,R8,WARN,9,9,yes
+b1,CR_AFOLU,S3,WARN,93,93,yes
+b1,CR_AFOLU,S6,WARN,6,6,yes
+b1,CR_IPPU,R8,WARN,6,6,yes
+b1,CR_IPPU,S3,WARN,39,39,yes
+b1,CR_WASTE,R8,WARN,6,6,yes

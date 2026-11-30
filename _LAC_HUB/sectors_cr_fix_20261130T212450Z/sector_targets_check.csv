@@ -1,0 +1,13 @@
+value_id,kind,model,emission_label,scenario,year,quantity,published,solved,unit,difference_percent,result,note
+CR-SM-CLK-2030,measure,CR_IPPU,,NDC,2030,clinker per unit of cement,0.66,0.66,ratio,,equal,loaded on the clinker input ratio of cement
+CR-SM-CLK-2030,measure,CR_IPPU,,LTS,2030,clinker per unit of cement,0.66,0.66,ratio,,equal,loaded on the clinker input ratio of cement
+CR-SM-CLK-2035,measure,CR_IPPU,,NDC,2035,clinker per unit of cement,0.62,0.62,ratio,,equal,loaded on the clinker input ratio of cement
+CR-SM-CLK-2035,measure,CR_IPPU,,LTS,2035,clinker per unit of cement,0.62,0.62,ratio,,equal,loaded on the clinker input ratio of cement
+CR-T047,measure,CR_IPPU,,NDC,2030,HFC demand (kg) against its 2020 to 2022 average,0.1,-0.2187,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-T047,measure,CR_IPPU,,LTS,2030,HFC demand (kg) against its 2020 to 2022 average,0.1,-0.2187,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-T048,measure,CR_IPPU,,NDC,2035,HFC demand (kg) against its 2020 to 2022 average,0.3,-0.1445,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-T048,measure,CR_IPPU,,LTS,2035,HFC demand (kg) against its 2020 to 2022 average,0.3,-0.1445,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-SM-SAN-2035,measure,CR_WASTE,,NDC,2035,people on sewers with treatment over people on sewers and septic systems,0.38,0.3843,share,1.13,checked,denominator not defined by the NDC
+CR-SM-SAN-2035,measure,CR_WASTE,,LTS,2035,people on sewers with treatment over people on sewers and septic systems,0.38,0.3843,share,1.13,checked,denominator not defined by the NDC
+CR-T058,condition,CR_AFOLU,land labels,NDC,2025 to 2035,"land labels net emission, highest year",< 0,-4024.79,kt CO2e,,negative in every year,the printed 76938 Gg CO2e is not used (its unit cannot hold)
+CR-T058,condition,CR_AFOLU,land labels,LTS,2025 to 2035,"land labels net emission, highest year",< 0,-4024.79,kt CO2e,,negative in every year,the printed 76938 Gg CO2e is not used (its unit cannot hold)
