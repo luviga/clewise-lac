@@ -1,0 +1,6 @@
+sheet,parameter,set,set2
+Waste,TotalTechnologyAnnualActivityLowerLimit,INORG_RCY_OS,
+Waste,TotalTechnologyAnnualActivityUpperLimit,INORG_RCY_OS,
+Waste,TotalTechnologyAnnualActivityLowerLimit,INORG_DCOLL,
+Waste,TotalTechnologyAnnualActivityLowerLimit,INORG_SS,
+Waste,TotalTechnologyAnnualActivityLowerLimit,OSS_INORG,

@@ -43,7 +43,7 @@ caps and build limits 555 (9). BAU changes only under steps 3 to 8.
 |---|---|---|---|---|
 | Costa Rica | Fleet shares (Tech_Adoption) | CR-T012, T013, T015, T016, T019, T027 and others, 2030 and 2035 | exact in own-year columns, lines between, held after | equal to NDC through 2035; CR-T086 (0.95 light vehicles) and CR-T083 (0.85 buses) in 2050 |
 | Costa Rica | Ethanol blend | CR-T020 0.10 (2027), CR-T021 0.15 (2030) | exact | equal to NDC |
-| Costa Rica | Distributed solar | CR-T042 250 MW (2030), CR-T043 300 MW (2035) | minimum = maximum capacity | equal to NDC through 2035, 450 MW in 2050 from the long-term document |
+| Costa Rica | Distributed solar | CR-T042 250 MW (2030), CR-T043 300 MW (2035) | minimum = maximum capacity | equal to NDC through 2035, 450 MW in 2050 continuing the NDC pace between CR-T042 and CR-T043 (10 MW a year) |
 | Costa Rica | Storage | CR-T044 15 MW (2035), new battery technology | minimum = maximum capacity | equal to NDC |
 | Costa Rica | Long-term values dated 2035 | CR-T084, CR-T085 | | not used (rule E part 5) |
 | Honduras | Fleet shares | HON-T026 0.03 (2030), HON-T027 0.075, T028 0.20, T029 0.15 (2035) | exact, 2035 values in a new `v_2035` column | equal to NDC through 2035; 0.10 (2040) and 0.15 (2050) on the electric classes from the SEN electromobility strategy |

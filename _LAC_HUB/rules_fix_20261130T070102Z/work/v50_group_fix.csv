@@ -1,0 +1,5 @@
+model,class,value,restriction,source_id,page,derivation,assumption_sentence
+CR_ENERGY,TRNSEDDSL,0.033333,,,,LTS 2050 share of the class scaled by 0.8333 so that the minimum shares of group TRNSED add to 1 with the published shares (0.95); the row gave 0.0400,
+CR_ENERGY,TRNSEDLPG,0.016667,,,,LTS 2050 share of the class scaled by 0.8333 so that the minimum shares of group TRNSED add to 1 with the published shares (0.95); the row gave 0.0200,
+CR_ENERGY,TRNSUVDSL,0.035714,,,,LTS 2050 share of the class scaled by 0.5102 so that the minimum shares of group TRNSUV add to 1 with the published shares (0.95); the row gave 0.0700,
+CR_ENERGY,TRNSUVLPG,0.014286,,,,LTS 2050 share of the class scaled by 0.5102 so that the minimum shares of group TRNSUV add to 1 with the published shares (0.95); the row gave 0.0280,

@@ -1,0 +1,4 @@
+model,scenario,data_file_written,data_file_mb,written_after_start,translation,rows,columns,check_seconds,model_seconds,steps
+CR_ENERGY,BAU,yes,0.36,yes,translated,2843839,2822927,61.6,123.6,a2+b1 exit 0 (123.6s)
+CR_ENERGY,NDC,yes,0.36,yes,translated,2843937,2822953,61.7,123.6,a2+b1 exit 0 (123.6s)
+CR_ENERGY,LTS,yes,0.36,yes,translated,2843982,2822953,61.7,123.6,a2+b1 exit 0 (123.6s)

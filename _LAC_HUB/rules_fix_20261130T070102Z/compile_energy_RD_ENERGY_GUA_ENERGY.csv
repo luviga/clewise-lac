@@ -1,0 +1,7 @@
+model,scenario,data_file_written,data_file_mb,written_after_start,translation,rows,columns,check_seconds,model_seconds,steps
+RD_ENERGY,BAU,yes,0.34,yes,translated,3631526,3605498,63.8,120.8,a2+b1 exit 0 (120.8s)
+RD_ENERGY,NDC,yes,0.35,yes,translated,3631734,3605531,64.1,120.8,a2+b1 exit 0 (120.8s)
+RD_ENERGY,LTS,yes,0.35,yes,translated,3631728,3605531,64.3,120.8,a2+b1 exit 0 (120.8s)
+GUA_ENERGY,BAU,yes,0.26,yes,translated,2333376,2313175,42.8,488.8,a2+b1 exit 0 (488.8s)
+GUA_ENERGY,NDC,yes,0.26,yes,translated,2333418,2313208,43.8,488.8,a2+b1 exit 0 (488.8s)
+GUA_ENERGY,LTS,yes,0.26,yes,translated,2333433,2313208,43.9,488.8,a2+b1 exit 0 (488.8s)

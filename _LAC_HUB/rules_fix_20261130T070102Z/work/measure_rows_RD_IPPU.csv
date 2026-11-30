@@ -1,0 +1,13 @@
+sheet,parameter,set,set2
+IPPU,SpecifiedAnnualDemand,E5IPPUREFR_AC_HFC32,
+IPPU,SpecifiedAnnualDemand,E5IPPUREFR_AC_HFC125,
+IPPU,SpecifiedAnnualDemand,E5IPPUREFR_AC_HFC134a,
+IPPU,SpecifiedAnnualDemand,E5IPPUREFR_AC_HFC143a,
+IPPU,TotalTechnologyAnnualActivityLowerLimit,REFR_AC_HFC32,
+IPPU,TotalTechnologyAnnualActivityUpperLimit,REFR_AC_HFC32,
+IPPU,TotalTechnologyAnnualActivityLowerLimit,REFR_AC_HFC125,
+IPPU,TotalTechnologyAnnualActivityUpperLimit,REFR_AC_HFC125,
+IPPU,TotalTechnologyAnnualActivityLowerLimit,REFR_AC_HFC134a,
+IPPU,TotalTechnologyAnnualActivityUpperLimit,REFR_AC_HFC134a,
+IPPU,TotalTechnologyAnnualActivityLowerLimit,REFR_AC_HFC143a,
+IPPU,TotalTechnologyAnnualActivityUpperLimit,REFR_AC_HFC143a,

@@ -1,0 +1,4 @@
+reading,calibration,w_trend_2050_gg_co2e,detail
+1,axis spacing,5858.2,"68.870 Gg CO2e per point from the tick labels; trend line y at 2050 = 325.93, at 2018 = 374.09 (points)"
+2,trend 2070 label 7.200,5825.7,"scale from 2,541 (2018) to 7,200 (2070) on the trend line; trend line y at 2050 = 325.93, at 2018 = 374.09 (points)"
+3,"CC 2070 target 3,650",5823.0,"scale from 2,541 (2018) to 3,650 (2070) on the CC line; trend line y at 2050 = 325.93, at 2018 = 374.09 (points)"
