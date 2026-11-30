@@ -1,0 +1,14 @@
+model,sheet,scenario,change
+GUA_IPPU,Scenarios,NDPlow,removed
+GUA_IPPU,Scenarios,NDPhigh,removed
+GUA_IPPU,Scenarios,NDP,renamed NDC
+GUA_IPPU,Scenarios,LTS,added as a copy of NDC
+GUA_IPPU,IPPU,,"rows removed 32, renamed 16, LTS rows added 16"
+GUA_IPPU,A-Xtra_Scenarios,NDP,Other_Scenarios set to NDC
+GUA_WASTE,Scenarios,NDPlow,removed
+GUA_WASTE,Scenarios,NDPhigh,removed
+GUA_WASTE,Scenarios,NDP,renamed NDC
+GUA_WASTE,Scenarios,LTS,added as a copy of NDC
+GUA_WASTE,Waste,,"rows removed 62, renamed 31, LTS rows added 31"
+GUA_WASTE,EmissionsActivityRatio,,"rows removed 12, renamed 6, LTS rows added 6"
+GUA_WASTE,A-Xtra_Scenarios,NDP,Other_Scenarios set to NDC

@@ -1,0 +1,11 @@
+run,model,check,class,count
+baseline,GUA_IPPU,R5,FAIL,48
+baseline,GUA_IPPU,R8,WARN,8
+baseline,GUA_IPPU,S3,WARN,4
+baseline,GUA_WASTE,R5,FAIL,78
+baseline,GUA_WASTE,R8,WARN,4
+baseline,GUA_WASTE,S3,WARN,12
+final,GUA_IPPU,R8,WARN,6
+final,GUA_IPPU,S3,WARN,5
+final,GUA_WASTE,R8,WARN,3
+final,GUA_WASTE,S3,WARN,9

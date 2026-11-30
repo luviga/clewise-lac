@@ -1,0 +1,12 @@
+model,scenario,year,value_id,quantity,labels,solved_Mt_or_value,published_Mt_or_value,gap_percent,result,factor,factor_limit_physical_bounds
+GUA_IPPU,NDC,2035,GUA-T026,cut against BAU,CO2e_IPPU,0.3949,0.8944,55.842,unreachable,1.08017,1.08017
+GUA_AFOLU,NDC,2035,GUA-T031,cut against BAU,co2e,15.8948,15.895,0.001,met,4.827499,
+GUA_IPPU,LTS,2019-2050,GUA-T063,cumulative cut (0.2873 of the model cumulative BAU 222.69),CO2e_IPPU,13.213,63.985,79.35,unreachable,0.996725,0.996725
+GUA_WASTE,LTS,2019-2050,GUA-T066,cumulative cut (1.8664 of the model cumulative BAU 133.70),CO2e_WASTE,52.832,249.545,78.829,unreachable,1.174178,1.174178
+GUA_AFOLU,LTS,2019-2050,GUA-T064+GUA-T065,cumulative cut (0.5064 of the model cumulative BAU 923.17),co2e,467.47,467.47,0.0,met,2.041978,
+GUA_AFOLU,NDC,2035,GUA-M01,measure loaded: gross deforestation (Mha),Deforestacion,0.020833,0.020833,0.0,"loaded, equal",,
+GUA_AFOLU,NDC,2035,GUA-M02,check: forest gain at or above 0.022994 Mha,Restauracion,0.04118,0.022994,,pass,,
+GUA_AFOLU,NDC,2035,GUA-M03,check: net deforestation at or below 0 (gain minus gross deforestation at or above 0),Restauracion - Deforestacion,0.020347,0.002161,,pass,,
+GUA_IPPU,NDC,2024,GUA-M04,"check: HFC use in CO2e at or below 1.0 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.5541,1.218,,pass,,
+GUA_IPPU,NDC,2029,GUA-M04,"check: HFC use in CO2e at or below 0.9 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.495,1.0962,,pass,,
+GUA_IPPU,NDC,2035,GUA-M04,"check: HFC use in CO2e at or below 0.7 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.332,0.8526,,pass,,

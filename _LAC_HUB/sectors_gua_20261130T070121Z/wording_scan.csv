@@ -1,0 +1,5 @@
+table,row,column,finding
+sector_scaling_gua.csv,,assumption_sentence,clean
+sector_targets.csv,,note,clean
+scenario_difference_register.csv,,"policy_measure,source",clean
+all job files,,,no em dash
