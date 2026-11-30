@@ -1340,6 +1340,8 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements, par
     #
     # Print parameters with it default value
     for parm in params['params_inputs_data']:																																		   
+        if len( this_scenario_data.get( parm, {} ).get( 'value', [] ) ) > 0:  # written above with its data
+            continue
         g.write(f'param {parm} default ' + str(params['default_val_params'][parm]) + ' :=\n;\n')
     for sna, val_parm in params['params_inputs_data_excep_by_scen'].items():																									 
         if scenario_list[scen] == params[sna]:
@@ -2066,6 +2068,12 @@ if __name__ == '__main__':
     # print('check what is going on here')
     
     params = load_and_process_yaml(os.path.join(file_config_address, 'MOMF_B1_exp_manager.yaml'))
+    # The discount rate written as the DiscountRate default of every data file comes from B1_Default_Param.xlsx
+    # (sheet Default_Values), the table the other runners read, not from the yaml defaults.
+    _default_param = pd.read_excel( 'B1_Default_Param.xlsx', sheet_name='Default_Values' )
+    _discount_rate = float( _default_param.loc[ _default_param['Parameter'] == 'DiscountRate', 'Default_Value' ].iloc[0] )
+    params['default_val_params']['DiscountRate'] = _discount_rate
+    params['disc_rate'] = _discount_rate
 
     # if config
 
@@ -4019,6 +4027,11 @@ if __name__ == '__main__':
                     if params['Use_Blend_Shares_B1']:
                         Blend_Shares[ scenario_list[s] ][  Gasoline_Techs[n] ].update( { Gasoline_Techs_Emissions[ Gasoline_Techs[n] ][n2]:biofuel_shares } )
         '''
+        ### BLOCK 10: biofuel blends, rule lac_tables.apply_blend_rules on inputs/scenarios/blend_shares.csv (shares by
+        ### country, scenario, fuel and year) and inputs/scenarios/biofuel_prices.csv; a year with share 0 is left as compiled.
+        # (Costa Rica keeps no Blend_Shares record: Use_Blend_Shares_B1 is off in its configuration)
+        _blend_used = LT.apply_blend_rules( _TC, scenario_list[s], stable_scenarios[ scenario_list[s] ], _TB1['rounding_digits'] )
+
         # print('reached here')
         # sys.exit()
         if params['Use_Transport_B1'] and params['Use_Emi_restriction_B1']:

@@ -21,8 +21,9 @@ from gates import run as RUN  # noqa: E402
 from gates.findings import FIELDS  # noqa: E402
 from gates.layers import layer_b, layer_p, layer_s  # noqa: E402
 from gates.results import layer_x  # noqa: E402
-from gates.standard import (bau_differences, history_identity, layer_r_scenario, published_as_maximum,  # noqa: E402
+from gates.standard import (bau_differences, history_identity, layer_r_scenario,  # noqa: E402
                             provenance, renewable_rule_outputs, value_register_check)
+from gates.targets import lts_not_below_ndc, published_targets_exact, published_values_compiled  # noqa: E402
 from gates.view import View  # noqa: E402
 
 # Parameter declarations of the OSeMOSYS model files (structure only).
@@ -427,26 +428,68 @@ def test_R5_difference_registered():
     assert found(bad, "R5", "FAIL") and not found(good, "R5")
 
 
-def test_R6_published_target_as_maximum():
+def _targets_root(t: Path, rows):
+    """A temporary root with the tables R6, R9 and R10 read and a published_values_loaded.csv of the given rows."""
+    (t / "config" / "gates").mkdir(parents=True, exist_ok=True)
+    (t / "config" / "scenarios").mkdir(parents=True, exist_ok=True)
+    shutil.copy(HERE / "config" / "gates" / "thresholds.csv", t / "config" / "gates" / "thresholds.csv")
+    shutil.copy(HERE / "config" / "scenarios" / "scenario_catalogue.csv",
+                t / "config" / "scenarios" / "scenario_catalogue.csv")
+    (t / "inputs" / "scenarios").mkdir(parents=True, exist_ok=True)
+    (t / "inputs" / "scenarios" / "scenario_values.csv").write_text(
+        "country,scenario,lever,lever_kind,year,value,unit,source_id,value_id,note\n", encoding="utf-8")
+    job = t / "_LAC_HUB" / "job_20260101T000000Z"
+    job.mkdir(parents=True, exist_ok=True)
+    head = ("value_id,country,scenario,year,value_standard,unit_standard,check_status,result,model_input,value_written,"
+            "unit_written,reason\n")
+    body = "".join(f"{vid},X,{sc},{year},{val},fraction,3 of 3,loaded,M/B1_Scenario_Config.xlsx Tech_Adoption {sc} SRC "
+                   f"{col},{val},share,\n" for vid, sc, year, col, val in rows)
+    (job / "published_values_loaded.csv").write_text(head + body, encoding="utf-8")
+    (t / "M").mkdir(exist_ok=True)
+
+
+def test_R6_published_target_exact():
     import pandas as pd
-    with tempfile.TemporaryDirectory() as tmp:
-        t = Path(tmp)
-        (t / "config" / "gates").mkdir(parents=True)
-        shutil.copy(HERE / "config" / "gates" / "thresholds.csv", t / "config" / "gates" / "thresholds.csv")
-        job = t / "_LAC_HUB" / "job_20260101T000000Z"
-        job.mkdir(parents=True)
-        (job / "published_values_loaded.csv").write_text(
-            "value_id,country,scenario,year,value_standard,unit_standard,check_status,result,model_input,value_written,"
-            "unit_written,reason\nX-T1,X,NDC,2030,0.1,fraction,3 of 3,loaded,M/B1_Scenario_Config.xlsx Tech_Adoption NDC SRC v_2030,"
-            "0.1,share,\n")
-        (t / "M").mkdir()
-        vs = two_scenarios(t, {})
-        res = {}
-        for rt in ("Min/Max", "Min"):
-            pd.DataFrame({"Scenario": ["NDC"], "Tech_Set": ["SRC"], "v_2030": [0.1], "Restriction_Type": [rt]}).to_excel(
+    res = {}
+    for case, col in (("own year", "v_2025"), ("later column", "v_2040")):
+        with tempfile.TemporaryDirectory() as tmp:
+            t = Path(tmp)
+            _targets_root(t, [("X-T1", "NDC", 2025, col, 0.1)])
+            vs = two_scenarios(t, {})
+            pd.DataFrame({"Scenario": ["NDC"], "Tech_Set": ["SRC"], "v_2025": [0.1 if col == "v_2025" else "interp"],
+                          "v_2040": [0.1], "Restriction_Type": ["Min/Max"]}).to_excel(
                 t / "M" / "B1_Scenario_Config.xlsx", sheet_name="Tech_Adoption", index=False)
-            res[rt] = list(published_as_maximum({"path": "M"}, vs, ctx(root=t), t))
-    assert found(res["Min/Max"], "R6", "FAIL") and not found(res["Min"], "R6")
+            res[case] = list(published_targets_exact({"path": "M"}, vs, ctx(root=t), t))
+    assert found(res["later column"], "R6", "FAIL") and not found(res["own year"], "R6")
+
+
+def test_R9_published_value_compiled():
+    # SRC is the class technology, CONV its group (it takes SRC's output F1); share = SRC lower / (0.999 x CONV lower)
+    res = {}
+    for case, src_low in (("exact", 0.999), ("off", 0.5)):
+        with tempfile.TemporaryDirectory() as tmp:
+            t = Path(tmp)
+            _targets_root(t, [("X-T1", "NDC", 2025, "v_2025", 0.1)])
+            vs = two_scenarios(t, {"TotalTechnologyAnnualActivityLowerLimit": {("R", "SRC", "2025"): src_low,
+                                                                              ("R", "CONV", "2025"): 10}})
+            res[case] = list(published_values_compiled({"path": "M"}, vs, ctx(root=t), t))
+    assert found(res["off"], "R9", "FAIL") and not found(res["exact"], "R9")
+
+
+def test_R10_lts_not_below_ndc():
+    res = {}
+    for case, lts_low in (("above", 1.5), ("below", 0.5)):
+        with tempfile.TemporaryDirectory() as tmp:
+            t = Path(tmp)
+            _targets_root(t, [("X-T1", "LTS", 2025, "v_2025", 0.1)])
+            low = {("R", "CONV", "2025"): 10}
+            vb = view_of(t, spec_with(), "BAU_0.txt")
+            vn = view_of(t, spec_with(TotalTechnologyAnnualActivityLowerLimit={**low, ("R", "SRC", "2025"): 0.999}),
+                         "NDC_0.txt")
+            vl = view_of(t, spec_with(TotalTechnologyAnnualActivityLowerLimit={**low, ("R", "SRC", "2025"): lts_low}),
+                         "LTS_0.txt")
+            res[case] = list(lts_not_below_ndc({"path": "M"}, {"BAU": vb, "NDC": vn, "LTS": vl}, ctx(root=t), t))
+    assert found(res["below"], "R10", "FAIL") and not found(res["above"], "R10")
 
 
 def test_R7_untraced_limit():

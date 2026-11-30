@@ -25,6 +25,7 @@ from pathlib import Path
 import pandas as pd
 
 import lac_tables as LT
+import scenario_rules as SR
 
 # =====================================================================
 # CONFIGURATION (values and names from the tables read by lac_tables.py)
@@ -45,6 +46,41 @@ CAP_START_YEAR = LT.controller("cap_start_year", "3")
 CAP_SCENARIOS = {(r["country"], r["scenario"]) for r in LT._value_rows() if r["lever"] == CAP_LEVER}
 
 COUNTRY_CONFIG = LT.country_table("model_dir")
+
+
+def capacity_target_techs(country, scenario):
+    """Power plants that carry a published capacity target in the scenario (technology_types.csv group
+    capacity_target_plant, value = the lever of inputs/scenarios/scenario_values.csv that holds the target). They are
+    not orphans of the controller in that scenario: their compiled activity limits stay, so the capacity the target
+    builds can run."""
+    return {t for t, lever in LT.tech_map("capacity_target_plant", country).items()
+            if scenario in LT.scenario_values(lever, country)}
+
+
+def keeps_locked_upper(country):
+    """Decision (b): in a released scenario the locked plants (biomass, biogas, bagasse, geothermal) keep their
+    controller upper limit after cap_start_year when the country's stage_controller.csv row says yes."""
+    return str(LT.controller("locked_upper_after_release", "3", country)).strip().lower() == "yes"
+
+
+def build_rate_limits(country):
+    """Decision (i): {technology: GW} of config/scenarios/rules/build_rate_limits.csv, the largest single-year
+    capacity addition of the technology's group in the regulator record (MW / capacity_mw_per_gw); written as
+    TotalAnnualMaxCapacityInvestment of every technology of the group from cap_start_year in a released scenario."""
+    import csv as _csv
+    out = {}
+    f = LT.ROOT / "config" / "scenarios" / "rules" / "build_rate_limits.csv"
+    if not f.exists():
+        return out
+    with open(f, encoding="utf-8", newline="") as fh:
+        for r in _csv.DictReader(fh):
+            if r["country"] != country or not str(r["largest_addition_mw"]).strip():
+                continue
+            gw = float(r["largest_addition_mw"]) / LT.controller("capacity_mw_per_gw", "1")
+            for t in str(r["technologies"]).split("|"):
+                if t.strip():
+                    out[t.strip()] = gw
+    return out
 
 CONTROLLER_LOWER_SHEET = "CURRENT_LOWER"
 CONTROLLER_UPPER_SHEET = "CURRENT_UPPER"
@@ -675,7 +711,10 @@ def main():
             # Every country and scenario caps them at 0 from 2025.
             all_pp_in_txt = find_all_pp_techs_in_txt(content)
             ctrl_pp_techs = {t for t in ctrl_lower if is_pp_tech(t)}
-            orphan_techs = [t for t in all_pp_in_txt if t not in ctrl_pp_techs]
+            cap_target = capacity_target_techs(country, scenario)
+            orphan_techs = [t for t in all_pp_in_txt if t not in ctrl_pp_techs and t not in cap_target]
+            if cap_target & set(all_pp_in_txt):
+                log.append(f"  Capacity-target plants kept out of the orphan rule: {', '.join(sorted(cap_target))}")
             if orphan_techs:
                 log.append(f"  Found {len(orphan_techs)} orphan PP techs: {', '.join(orphan_techs)}")
 
@@ -720,7 +759,7 @@ def main():
                     if is_pp_tech(tech):
                         def _upper(y, v):
                             if released and y >= CAP_START_YEAR:
-                                if not is_locked_tech(tech):
+                                if not (is_locked_tech(tech) and keeps_locked_upper(country)):
                                     return LT.controller("uncapped_value", "3")
                                 v = pre_release_lower[tech].get(y, 0.0)
                             return v * LOWER_TO_UPPER_FACTOR if v > LT.controller("change_tolerance") else zero_lower_upper
@@ -751,6 +790,18 @@ def main():
                     default_val=LT.controller("uncapped_value", "3"), uncap_sentinel=None
                 )
                 log.append(f"  MaxCapacity: cleared {n_maxcap} PP tech caps to 99999 (--uncap-pp-maxcap)")
+
+            # Step 4c: build rate limits of the released plants (decision i)
+            if released:
+                limits = build_rate_limits(country)
+                present = set(all_pp_in_txt)
+                inv_rows = {t: {y: gw for y in SR.years_of(content) if y >= CAP_START_YEAR}
+                            for t, gw in limits.items() if t in present}
+                if inv_rows:
+                    content, n_inv = SR.set_rows(content, "TotalAnnualMaxCapacityInvestment", inv_rows,
+                                                 SR.years_of(content), region)
+                    log.append(f"  Build rate limits from {CAP_START_YEAR}: {n_inv} values on {len(inv_rows)} plants "
+                               f"(build_rate_limits.csv)")
 
             # Step 5: ReserveMargin + tags
             if not args.no_reserve_margin:

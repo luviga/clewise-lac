@@ -1298,7 +1298,8 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements ):
     g.write('param TotalAnnualMaxCapacityInvestment default 99999 :=\n;\n')
     #g.write('param TotalAnnualMaxCapacity default 999999999 :=\n;\n')
     #if scenario_list[scen] == 'BAU':
-    g.write('param TotalAnnualMinCapacity default 0 :=\n;\n')
+    if len( this_scenario_data.get( 'TotalAnnualMinCapacity', {} ).get( 'value', [] ) ) == 0:  # no data written above
+        g.write('param TotalAnnualMinCapacity default 0 :=\n;\n')
     # g.write('param TotalTechnologyAnnualActivityUpperLimit default 99999 :=\n;\n')
     g.write('param TotalTechnologyModelPeriodActivityLowerLimit default 0 :=\n;\n')
     g.write('param TotalTechnologyModelPeriodActivityUpperLimit default 99999 :=\n;\n')
@@ -3707,75 +3708,18 @@ if __name__ == '__main__':
         #'''
         #***********************************************************************************************
         
-        ### BLOCK 10: Integrate biofuels according to RECOPE / *we must use a new interpolation function*.
-        #  Note: the biodiesel blend will affect all the sectors, not only transport.
-        if scenario_list[s] != LT.scenario('base'): # GENERALIZE THIS LATER.
-            #
-            Diesel_Techs = []
-            #
-            Diesel_Techs_Emissions = {}
-            #
-            Gasoline_Techs = []
-                #'T4GSL_LIG',
-                #'T4GSL_PRI',
-                #'DIST_GSL' ]
-            #
-            Gasoline_Techs_Emissions = {}
-                #'T4GSL_LIG':[ 'CO2e' ],
-                #'T4GSL_PRI':[ 'CO2e' ],
-                #'DIST_GSL':['CO2e_sources'] }
-            #
-            # 10.1. Let us adjust for diesel and biodiesel: (remember to use  *time_range_vector*)
-            for n in range( len( Diesel_Techs ) ):
-                #
-                Blend_Shares[ scenario_list[s] ].update( { Diesel_Techs[n]:{} } )
-                #
-                for n2 in range( len( Diesel_Techs_Emissions[ Diesel_Techs[n] ] ) ):
-                    this_tech_emission_indices_diesel = [ i for i, x in enumerate( stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ][ 't' ] ) if x == Diesel_Techs[n] ]
-                    this_tech_emission_indices_emission = [ i for i, x in enumerate( stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ][ 'e' ] ) if x == Diesel_Techs_Emissions[ Diesel_Techs[n] ][n2] ]
-                    #
-                    r_index = set(this_tech_emission_indices_diesel) & set(this_tech_emission_indices_emission)
-                    this_tech_emission_indices = list( r_index )
-                    this_tech_emission_indices.sort()
-                    #
-                    value_list = deepcopy( stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ]['value'][ this_tech_emission_indices[0]:this_tech_emission_indices[-1]+1 ] )
-                    value_list = [ float(value_list[j]) for j in range( len(value_list) ) ]
-                    #
-                    start_blend_point = _TB1['biodiesel_blend_start']
-                    final_blend_point = _TB1['biodiesel_blend_final']
-                    new_value_list_rounded, biofuel_shares = interpolation_blend( start_blend_point, 'None', final_blend_point, value_list, time_range_vector )
-                    #
-                    stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ]['value'][ this_tech_emission_indices[0]:this_tech_emission_indices[-1]+1 ] = deepcopy( new_value_list_rounded )
-                    #
-                    Blend_Shares[ scenario_list[s] ][  Diesel_Techs[n] ].update( { Diesel_Techs_Emissions[ Diesel_Techs[n] ][n2]: deepcopy( biofuel_shares ) } )
-                    #
-                #
-            #
-            # 10.2. Let us adjust for gasoline and ethanol: (remember to use  *time_range_vector*)
-            for n in range( len( Gasoline_Techs ) ):
-                #
-                Blend_Shares[ scenario_list[s] ].update( { Gasoline_Techs[n]:{} } )
-                #
-                for n2 in range( len( Gasoline_Techs_Emissions[ Gasoline_Techs[n] ] ) ):
-                    this_tech_emission_indices_gasoline = [ i for i, x in enumerate( stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ][ 't' ] ) if x == Gasoline_Techs[n] ]
-                    this_tech_emission_indices_emission = [ i for i, x in enumerate( stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ][ 'e' ] ) if x == Gasoline_Techs_Emissions[ Gasoline_Techs[n] ][n2] ]
-                    #
-                    r_index = set(this_tech_emission_indices_gasoline) & set(this_tech_emission_indices_emission)
-                    this_tech_emission_indices = list( r_index )
-                    this_tech_emission_indices.sort()
-                    #
-                    value_list = deepcopy( stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ]['value'][ this_tech_emission_indices[0]:this_tech_emission_indices[-1]+1 ] )
-                    value_list = [ float(value_list[j]) for j in range( len(value_list) ) ]
-                    #
-                    start_blend_point = _TB1['ethanol_blend_start']
-                    mid_blend_point = _TB1['ethanol_blend_mid']
-                    final_blend_point = _TB1['ethanol_blend_final']
-                    new_value_list_rounded, biofuel_shares = interpolation_blend( start_blend_point, mid_blend_point, final_blend_point, value_list, time_range_vector )
-                    #
-                    stable_scenarios[ scenario_list[ s ] ][ 'EmissionActivityRatio' ]['value'][ this_tech_emission_indices[0]:this_tech_emission_indices[-1]+1 ] = deepcopy( new_value_list_rounded )
-                    #
-                    Blend_Shares[ scenario_list[s] ][  Gasoline_Techs[n] ].update( { Gasoline_Techs_Emissions[ Gasoline_Techs[n] ][n2]:biofuel_shares } )
-        
+        ### BLOCK 10: biofuel blends, rule lac_tables.apply_blend_rules on inputs/scenarios/blend_shares.csv (shares by
+        ### country, scenario, fuel and year) and inputs/scenarios/biofuel_prices.csv; a year with share 0 is left as compiled.
+        _blend_used = LT.apply_blend_rules( _TC, scenario_list[s], stable_scenarios[ scenario_list[s] ], _TB1['rounding_digits'] )
+        for _grp, _fuel in ( ( 'gasoline_blend', 'ethanol' ), ( 'diesel_blend', 'biodiesel' ) ):
+            if _fuel not in _blend_used:
+                continue
+            _shares = [ round( _blend_used[ _fuel ].get( int( _y ), 0.0 ), _TB1['rounding_digits'] ) for _y in time_range_vector ]
+            for _tech, _emis in LT.emission_map( _grp, _TC ).items():
+                Blend_Shares[ scenario_list[s] ].setdefault( _tech, {} )
+                for _e in _emis:
+                    Blend_Shares[ scenario_list[s] ][ _tech ][ _e ] = _shares
+
     print('  finished the standard adjustment, now to processing')
 
     # print('check 0')
