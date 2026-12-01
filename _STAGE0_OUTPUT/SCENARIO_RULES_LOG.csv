@@ -9,7 +9,7 @@ CostaRica,NDC,history,SpecifiedAnnualDemand,4
 CostaRica,LTS,hydrogen,TotalTechnologyAnnualActivityUpperLimit,330
 CostaRica,LTS,hydrogen,TotalTechnologyAnnualActivityLowerLimit,0
 CostaRica,LTS,history,TotalTechnologyAnnualActivityLowerLimit,32
-CostaRica,LTS,history,TotalAnnualMaxCapacity,45
+CostaRica,LTS,history,TotalAnnualMaxCapacity,37
 CostaRica,LTS,history,SpecifiedAnnualDemand,4
 DominicanRepublic,BAU,hydrogen,TotalTechnologyAnnualActivityUpperLimit,297
 DominicanRepublic,BAU,hydrogen,TotalTechnologyAnnualActivityLowerLimit,0
@@ -20,7 +20,7 @@ DominicanRepublic,NDC,history,SpecifiedAnnualDemand,157
 DominicanRepublic,NDC,history,OutputActivityRatio,7
 DominicanRepublic,LTS,hydrogen,TotalTechnologyAnnualActivityUpperLimit,297
 DominicanRepublic,LTS,hydrogen,TotalTechnologyAnnualActivityLowerLimit,0
-DominicanRepublic,LTS,history,TotalAnnualMaxCapacity,140
+DominicanRepublic,LTS,history,TotalAnnualMaxCapacity,98
 DominicanRepublic,LTS,history,SpecifiedAnnualDemand,157
 DominicanRepublic,LTS,history,OutputActivityRatio,7
 Ecuador,BAU,hydrogen,TotalTechnologyAnnualActivityUpperLimit,90
