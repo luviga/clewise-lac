@@ -9,7 +9,7 @@ CostaRica,NDC,history,SpecifiedAnnualDemand,4
 CostaRica,LTS,hydrogen,TotalTechnologyAnnualActivityUpperLimit,330
 CostaRica,LTS,hydrogen,TotalTechnologyAnnualActivityLowerLimit,0
 CostaRica,LTS,history,TotalTechnologyAnnualActivityLowerLimit,32
-CostaRica,LTS,history,TotalAnnualMaxCapacity,49
+CostaRica,LTS,history,TotalAnnualMaxCapacity,37
 CostaRica,LTS,history,SpecifiedAnnualDemand,4
 DominicanRepublic,BAU,hydrogen,TotalTechnologyAnnualActivityUpperLimit,297
 DominicanRepublic,BAU,hydrogen,TotalTechnologyAnnualActivityLowerLimit,0

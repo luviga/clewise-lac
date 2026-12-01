@@ -10,6 +10,7 @@ _LTsys.path.insert(0, str(next(p for p in _LTPath(__file__).resolve().parents if
 import lac_tables as LT
 _TC = LT.country_of(__file__)
 _TB1 = LT.stage_values('execution', _TC)
+_N4_UNTIL = int( float( LT.controller( 'lts_equals_ndc_until', '1' ) ) )  # LAC_RULES_FIX2 rule N4: last year of the NDC type
 
 REGION_STR = LT.country_value(_TC, 'code')
 #LTS_STR = 'LTS'
@@ -2379,6 +2380,7 @@ if __name__ == '__main__':
         #
     #
     for s in range( len( scenario_list ) ):
+        _n4_fill = {}  # LAC_RULES_FIX2 rule N4: maxima that BLOCK 7 writes for part of the years only
         #
         this_set_type_initial = S_DICT_sets_structure['initial'][ S_DICT_sets_structure['set'].index('TECHNOLOGY') ]
         capacity_variables = [ 'TotalAnnualMaxCapacity', 'TotalTechnologyAnnualActivityLowerLimit' ]
@@ -3099,6 +3101,29 @@ if __name__ == '__main__':
                     cap_vars = [ 'TotalAnnualMaxCapacity']
                 if this_param == 'Max' and this_sector == 'Industry':
                     cap_vars = [ 'TotalTechnologyAnnualActivityUpperLimit']
+                # LAC_RULES_FIX2 rule N4 (restriction type by period): when the LTS scenario is compiled, its row takes the restriction
+                # type of the NDC row of the same Tech_Set for every year up to lts_equals_ndc_until and its own type for the
+                # years after; a technology with no NDC row keeps its own type in every year. A limit that the type of a year
+                # does not write keeps, in that year, the value it has without this row.
+                def _n4_cap_vars_of( _n4_rt ):
+                    if _n4_rt == 'Min/Max' and this_sector == 'Transport':
+                        return [ 'TotalAnnualMaxCapacity', 'TotalTechnologyAnnualActivityLowerLimit' ]
+                    if _n4_rt == 'Min/Max' and this_sector == 'Industry':
+                        return [ 'TotalTechnologyAnnualActivityUpperLimit', 'TotalTechnologyAnnualActivityLowerLimit' ]
+                    if _n4_rt == 'Min':
+                        return [ 'TotalTechnologyAnnualActivityLowerLimit' ]
+                    if _n4_rt == 'Max' and this_sector == 'Transport':
+                        return [ 'TotalAnnualMaxCapacity' ]
+                    if _n4_rt == 'Max' and this_sector == 'Industry':
+                        return [ 'TotalTechnologyAnnualActivityUpperLimit' ]
+                    return []
+                _n4_types = [ this_param for _n4_y in time_range_vector ]
+                if scenario_list[s] == LT.scenario('lts') and this_set in adoption_params.get( LT.scenario('ndc'), {} ):
+                    _n4_ndc_type = adoption_params[ LT.scenario('ndc') ][ this_set ][ 'Restriction_Type' ]
+                    _n4_types = [ _n4_ndc_type if int( float( _n4_y ) ) <= _N4_UNTIL else this_param for _n4_y in time_range_vector ]
+                if len( set( _n4_types ) ) > 1:
+                    _n4_all = _n4_cap_vars_of( 'Min/Max' ) + _n4_cap_vars_of( 'Max' ) + _n4_cap_vars_of( 'Min' )
+                    cap_vars = [ _v for _i, _v in enumerate( _n4_all ) if _v not in _n4_all[ :_i ] and any( _v in _n4_cap_vars_of( _t ) for _t in set( _n4_types ) ) ]
                 #########################################################################################
                 # Here, let's select the groups:
                 if this_sector == 'Transport':
@@ -3242,6 +3267,24 @@ if __name__ == '__main__':
                         new_value_list_rounded = [ round(elem, _TB1['rounding_digits']) for elem in new_value_list ]
                         
                     #
+                    # LAC_RULES_FIX2 rule N4: the years whose restriction type does not write this limit keep the value the limit has without
+                    # this row (the earlier row of the technology; else 0 for a lower limit and, for a maximum, the default the data
+# file declares for the parameter, as for an absent key);
+                    # a maximum written for part of the years only is completed by the runner's rule for technologies with no
+                    # maximum, further down
+                    _n4_off = [ cap_vars[cp] not in _n4_cap_vars_of( _n4_t ) for _n4_t in _n4_types ]
+                    if any( _n4_off ):
+                        _n4_idx = [ i for i, x in enumerate( stable_scenarios[ scenario_list[ s ] ][ cap_vars[cp] ][ 't' ] ) if x == str( this_set ) ]
+                        for _n4_y in range( len( time_range_vector ) ):
+                            if _n4_off[ _n4_y ]:
+                                if len( _n4_idx ) != 0:
+                                    new_value_list_rounded[ _n4_y ] = stable_scenarios[ scenario_list[ s ] ][ cap_vars[cp] ]['value'][ _n4_idx[ _n4_y ] ]
+                                elif cap_vars[cp] == 'TotalTechnologyAnnualActivityLowerLimit':
+                                    new_value_list_rounded[ _n4_y ] = 0
+                                else:
+                                    new_value_list_rounded[ _n4_y ] = float( list_param_default_value_value[ list_param_default_value_params.index( cap_vars[cp] ) ] )
+                        if len( _n4_idx ) == 0 and cap_vars[cp] == 'TotalAnnualMaxCapacity':
+                            _n4_fill[ this_set ] = _n4_off
                     this_set_range_indices = [ i for i, x in enumerate( stable_scenarios[ scenario_list[ s ] ][ cap_vars[cp] ][ 't' ] ) if x == str( this_set ) ]
                     if len( this_set_range_indices ) != 0:
                         stable_scenarios[ scenario_list[s] ][ cap_vars[ cp ] ]['value'][ this_set_range_indices[0]:this_set_range_indices[-1]+1 ] = deepcopy(new_value_list_rounded)
@@ -3560,6 +3603,16 @@ if __name__ == '__main__':
         #***********************************************************************************************
         #'''
         # Let's define rules to limit the adoption of technology in the early years:
+        # LAC_RULES_FIX2 rule N4 (end): a maximum that BLOCK 7 wrote for part of the years only is taken out here, so the rule below
+        # writes the other years as it does for a technology with no maximum; the years of the row are put back after it
+        _n4_saved = {}
+        for _n4_tech in _n4_fill:
+            _n4_mc = stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ]
+            _n4_idx = [ i for i, x in enumerate( _n4_mc['t'] ) if x == str( _n4_tech ) ]
+            _n4_saved[ _n4_tech ] = ( [ _n4_mc['r'][ i ] for i in _n4_idx ], [ _n4_mc['value'][ i ] for i in _n4_idx ] )
+            _n4_keep = [ i not in set( _n4_idx ) for i in range( len( _n4_mc['t'] ) ) ]
+            for _n4_k in ( 'r', 't', 'y', 'value' ):
+                _n4_mc[ _n4_k ] = [ x for x, k in zip( _n4_mc[ _n4_k ], _n4_keep ) if k ]
         unique_residual_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'ResidualCapacity' ][ 't' ] ) )
         unique_max_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
         unique_low_lim_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
@@ -3604,6 +3657,19 @@ if __name__ == '__main__':
                         else:
                             stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ]['value'].append( _TB1['max_capacity_open'] ) # this 99 is a top that is hardly ever reached
         #
+        # LAC_RULES_FIX2 rule N4 (end): the years of the rows taken out above are put back
+        for _n4_tech in _n4_saved:
+            _n4_mc = stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ]
+            _n4_idx = [ i for i, x in enumerate( _n4_mc['t'] ) if x == str( _n4_tech ) ]
+            _n4_r, _n4_v = _n4_saved[ _n4_tech ]
+            for _n4_y in range( len( time_range_vector ) ):
+                if len( _n4_idx ) == 0:
+                    _n4_mc['r'].append( _n4_r[ _n4_y ] )
+                    _n4_mc['t'].append( _n4_tech )
+                    _n4_mc['y'].append( str( time_range_vector[ _n4_y ] ) )
+                    _n4_mc['value'].append( float( list_param_default_value_value[ list_param_default_value_params.index( 'TotalAnnualMaxCapacity' ) ] ) if _n4_fill[ _n4_tech ][ _n4_y ] else _n4_v[ _n4_y ] )
+                elif not _n4_fill[ _n4_tech ][ _n4_y ]:
+                    _n4_mc['value'][ _n4_idx[ _n4_y ] ] = _n4_v[ _n4_y ]
         unique_min_cap_techs = list( set( stable_scenarios[ scenario_list[ s ] ][ 'TotalAnnualMinCapacity' ][ 't' ] ) )
         for t in range( len( unique_min_cap_techs ) ):
             this_tech = unique_min_cap_techs[t]

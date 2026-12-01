@@ -22,7 +22,7 @@ from gates.findings import FIELDS  # noqa: E402
 from gates.layers import layer_b, layer_p, layer_s  # noqa: E402
 from gates.results import layer_x  # noqa: E402
 from gates.standard import (bau_differences, history_identity, layer_r_scenario,  # noqa: E402
-                            provenance, renewable_rule_outputs, value_register_check)
+                            lts_equals_ndc, provenance, renewable_rule_outputs, value_register_check)
 from gates.targets import lts_not_below_ndc, published_targets_exact, published_values_compiled  # noqa: E402
 from gates.view import View  # noqa: E402
 
@@ -420,6 +420,19 @@ def test_R4_history_identical():
     assert found(bad, "R4", "FAIL") and not found(good, "R4")
 
 
+def test_R12_lts_equals_ndc_through_until():
+    """R12 fails on an LTS value that differs from NDC in a year up to lts_equals_ndc_until; a pair of no-limit values
+    and an absent key read as its default pass."""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        vn = view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "CONV", "2025"): 99999}), "NDC_0.txt")
+        bad = view_of(t, spec_with(CapitalCost={("R", "SRC", "2025"): 5}), "LTS_0.txt")
+        good = view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "CONV", "2024"): 9999999999}), "LTS_0.txt")
+        rb = list(lts_equals_ndc({}, {"NDC": vn, "LTS": bad}, ctx(), stage3_model=False))
+        rg = list(lts_equals_ndc({}, {"NDC": vn, "LTS": good}, ctx(), stage3_model=False))
+    assert found(rb, "R12", "FAIL") and not found(rg, "R12"), (rb, rg)
+
+
 def test_R5_difference_registered():
     with tempfile.TemporaryDirectory() as tmp:
         vs = two_scenarios(Path(tmp), {"CapitalCost": {("R", "SRC", "2025"): 5}})
@@ -517,6 +530,8 @@ def results_case(tmp: Path, rows, values):
     (tmp / "config" / "scenarios" / "rules").mkdir(parents=True)
     shutil.copy(HERE / "config" / "scenarios" / "rules" / "stage_controller.csv",
                 tmp / "config" / "scenarios" / "rules" / "stage_controller.csv")
+    shutil.copy(HERE / "config" / "scenarios" / "scenario_catalogue.csv",
+                tmp / "config" / "scenarios" / "scenario_catalogue.csv")
     (tmp / "inputs" / "scenarios").mkdir(parents=True)
     (tmp / "inputs" / "scenarios" / "scenario_values.csv").write_text(
         "country,scenario,lever,lever_kind,year,value,unit,source_id,value_id,note\n" + values)
@@ -548,6 +563,18 @@ def test_X2_target_met():
     assert found(bad, "X2", "FAIL") and not found(good, "X2")
 
 
+def test_X4_lts_not_above_ndc_after_until():
+    """X4 fails when LTS energy emissions exceed NDC in a year after lts_equals_ndc_until; within tolerance passes."""
+    rows = [["X", "NDC", 2040, 100, 5, 0, 0.5], ["X", "LTS", 2040, 110, 5, 0, 0.5],
+            ["X", "NDC", 2030, 100, 5, 0, 0.5], ["X", "LTS", 2030, 150, 5, 0, 0.5]]
+    with tempfile.TemporaryDirectory() as tmp:
+        bad = results_case(Path(tmp), rows, "")
+    rows[1][3] = 100.4
+    with tempfile.TemporaryDirectory() as tmp:
+        good = results_case(Path(tmp), rows, "")
+    assert found(bad, "X4", "FAIL") and not found(good, "X4"), (bad, good)
+
+
 def test_X3_history_results_identical():
     rows = [["X", "BAU", 2023, 100, 5, 0, 0.5], ["X", "NDC", 2023, 187, 5, 0, 0.5]]
     with tempfile.TemporaryDirectory() as tmp:
@@ -560,6 +587,61 @@ def test_X3_history_results_identical():
 
 def test_result_fields():
     assert FIELDS[:2] == ["check", "class"]
+
+
+def _wording_root(t: Path, note):
+    (t / "config" / "gates").mkdir(parents=True, exist_ok=True)
+    shutil.copy(HERE / "config" / "gates" / "process_words.csv", t / "config" / "gates" / "process_words.csv")
+    (t / "inputs" / "scenarios").mkdir(parents=True, exist_ok=True)
+    with open(t / "inputs" / "scenarios" / "values.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["country", "value", "note"])
+        w.writerow(["X", "0.1", note])
+    return t
+
+
+def test_R11_process_words_flagged():
+    from gates.wording import process_word_findings
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _wording_root(Path(tmp), "ASSUMPTION: 0.1 of the fleet, kept as used by the earlier job (sheet Tech_Adoption)")
+        rows = list(process_word_findings(t, ctx(point="b1")))
+    assert found(rows, "R11", "FAIL"), rows
+    assert any("row 2" in r["values"] and "note" in r["values"] for r in rows)
+
+
+def test_R11_plain_wording_passes():
+    from gates.wording import process_word_findings
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _wording_root(Path(tmp), "ASSUMPTION: 0.1 of the light vehicle fleet electric in 2030, the share the "
+                                     "national plan names for that year (p.12)")
+        rows = list(process_word_findings(t, ctx(point="b1")))
+    assert not found(rows, "R11"), rows
+
+
+def test_R5_register_of_an_older_folder_covers_its_cell():
+    from gates.standard import load_difference_register
+    head = ("model,parameter,scenario,technology,fuel,emission,year_group,cells,first_year,last_year,example_year,"
+            "bau_value,policy_value,policy_measure,source\n")
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        old, new = t / "_LAC_HUB" / "a_20260101T000000Z", t / "_LAC_HUB" / "b_20260201T000000Z"
+        old.mkdir(parents=True)
+        new.mkdir(parents=True)
+        (old / "scenario_difference_register.csv").write_text(
+            head + "M,CapitalCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,measure,\n", encoding="utf-8")
+        (new / "scenario_difference_register.csv").write_text(
+            head + "M,VariableCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,other measure,\n", encoding="utf-8")
+        reg, files = load_difference_register(t, thresholds())
+        vs = two_scenarios(t, {"CapitalCost": {("R", "SRC", "2025"): 5}})
+        rows = list(bau_differences("M", vs, ctx(), reg))
+    assert len(files) == 2 and not found(rows, "R5"), rows
+
+
+def test_models_table_is_current():
+    """The tracked config/gates/models.csv equals the output of its builder (a stale table fails)."""
+    from gates import models_table
+    assert (HERE / "config" / "gates" / "models.csv").read_bytes().decode("utf-8") == \
+        models_table.render(models_table.build(HERE)), "config/gates/models.csv is stale: run py -I gates/models_table.py"
 
 
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

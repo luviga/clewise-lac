@@ -1,5 +1,7 @@
 # REPORT LAC_SECTORS_ECU 20261129T231046Z
 
+The scaling results of this report are superseded by `_LAC_HUB/rules_fix2_20261130T212454Z/`: since 30 November 2026 no input is scaled to a published total and no scenario carries an emissions cap.
+
 Pull request #23 (draft). Ecuador sector models ECU_AGR, ECU_IPPU, ECU_USCUSS and ECU_WASTE now carry BAU, NDC and
 LTS only. History (2021 to 2024) is identical in every scenario, costs are the same in every scenario, LTS equals NDC
 through 2035, every EmissionsPenalty is 0, and the check suite finds no FAIL at the b1 point. All 12 scenarios solve

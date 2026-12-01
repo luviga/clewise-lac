@@ -1,0 +1,19 @@
+model,scenario,data_file_written,data_file_mb,written_after_start,translation,rows,columns,check_seconds,model_seconds,steps,round
+CR_ENERGY,BAU,yes,0.36,yes,translated,2843839,2822927,52.3,109.8,a2+b1 exit 0 (109.8s),round 2 (runner patch n4b)
+CR_ENERGY,NDC,yes,0.36,yes,translated,2843937,2822953,51.8,109.8,a2+b1 exit 0 (109.8s),round 2 (runner patch n4b)
+CR_ENERGY,LTS,yes,0.36,yes,translated,2843982,2822953,52.5,109.8,a2+b1 exit 0 (109.8s),round 2 (runner patch n4b)
+RD_ENERGY,BAU,yes,0.34,yes,translated,3631526,3605498,77.9,139.8,a2+b1 exit 0 (139.8s),round 2 (runner patch n4b)
+RD_ENERGY,NDC,yes,0.35,yes,translated,3631734,3605531,77.5,139.8,a2+b1 exit 0 (139.8s),round 2 (runner patch n4b)
+RD_ENERGY,LTS,yes,0.35,yes,translated,3631728,3605531,78.4,139.8,a2+b1 exit 0 (139.8s),round 2 (runner patch n4b)
+ECU_Energy,BAU,yes,0.39,yes,translated,3106397,3085332,87.4,192.3,a2+b1 exit 0 (192.3s),round 1
+ECU_Energy,NDC,yes,0.4,yes,translated,3106422,3085332,86.9,192.3,a2+b1 exit 0 (192.3s),round 1
+ECU_Energy,LTS,yes,0.4,yes,translated,3106422,3085332,88.2,192.3,a2+b1 exit 0 (192.3s),round 1
+GUA_ENERGY,BAU,yes,0.26,yes,translated,2333376,2313175,46.3,582.5,a2+b1 exit 0 (582.5s),round 2 (runner patch n4b)
+GUA_ENERGY,NDC,yes,0.26,yes,translated,2333418,2313208,46.7,582.5,a2+b1 exit 0 (582.5s),round 2 (runner patch n4b)
+GUA_ENERGY,LTS,yes,0.26,yes,translated,2333433,2313208,47.6,582.5,a2+b1 exit 0 (582.5s),round 2 (runner patch n4b)
+HON_ENERGY,BAU,yes,0.36,yes,translated,2986376,2964283,56.7,117.5,a2+b1 exit 0 (117.5s),round 2 (runner patch n4b)
+HON_ENERGY,NDC,yes,0.35,yes,translated,2986790,2964316,56.9,117.5,a2+b1 exit 0 (117.5s),round 2 (runner patch n4b)
+HON_ENERGY,LTS,yes,0.35,yes,translated,2986783,2964316,57.2,117.5,a2+b1 exit 0 (117.5s),round 2 (runner patch n4b)
+JAM_ENERGY,BAU,yes,0.31,yes,translated,4859757,4832548,151.2,240.4,a2+b1 exit 0 (240.4s),round 1
+JAM_ENERGY,NDC,yes,0.3,yes,translated,4859803,4832548,152.5,240.4,a2+b1 exit 0 (240.4s),round 1
+JAM_ENERGY,LTS,yes,0.3,yes,translated,4859803,4832548,151.8,240.4,a2+b1 exit 0 (240.4s),round 1

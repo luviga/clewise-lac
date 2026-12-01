@@ -53,15 +53,28 @@ Layer S (structure and connectivity), layer B (pairs of limits), layer P (limits
   tightening both ways along the chain; P2 least emissions against `AnnualEmissionLimit`; P3 the renewable target
   (`RE4`); P4 the reserve margin (`RM3`).
 - R1 registered values reached the compiled files; R2 no emission penalty; R3 rule outputs in [0, 1]; R4 history
-  identical across scenarios; R5 every BAU to policy difference registered; R6 published targets exact under rule E
+  identical across scenarios; R5 every BAU to policy difference registered (the scenario difference registers of every
+  dated folder are read together); R6 published targets exact under rule E
   of 29 November (Min/Max, the loaded value in the loaded column, an NDC value in the column of its own year);
   R7 provenance of every limit value (`provenance.csv`; the B1 runner rules of `config/gates/runner_rules.csv`
   count as origins); R8 free unlimited sources.
 - R9 every loaded published value equals the compiled share or capacity in its own year in its scenario (fleet
-  class share of its group's activity lower limit, minimum and maximum capacity, blend share, and at the final point
+  class share of its group's activity lower limit, minimum and maximum capacity, blend share as an energy share (a share published by volume converted by the blend rule), and at the final point
   the renewable share the power plant lower limits imply, released years of an emission cap scenario excepted).
 - R10 in every LTS scenario no published lever is below the NDC value of the same year (rule E part 6).
-- X1 one-year jumps; X2 loaded targets met; X3 solved history identical across scenarios.
+- R11 wording of the input tables: every cell of a tracked table under `inputs/` and `config/` that holds ASSUMPTION,
+  and every cell of a column named note, notes, assumption, assumption_sentence or description there, holds none
+  of the terms of `config/gates/process_words.csv` (words of the work process, its history, its files or a failed
+  search); a match names the file, row, column and term. Run once per suite run for the whole repository.
+- R12 LTS equals NDC through `lts_equals_ndc_until`: in every model with an LTS and an NDC scenario, every compiled
+  key of a year up to that year has the same value in both (two values at or above `no_limit_at_or_above` count as
+  equal; an absent key counts as the default of its parameter). At `b1` the power plant limits from
+  `first_patch_year` on (Stage 3 writes them) and the history years of the models R4 warns about are left out; at
+  `final` nothing is left out.
+- X1 one-year jumps; X2 loaded targets met; X3 solved history identical across scenarios; X4 LTS energy emissions at
+  most NDC in every year after `lts_equals_ndc_until`, within `x2_tolerance` as a share of the NDC value.
+- Since 30 November 2026 no scenario carries an energy emission cap: no `AnnualEmissionLimit` is written, so P2 has
+  no row to test and the emission cap step of the `final` point writes nothing (its code is unused).
 
 ## How to read a FAIL and fix it
 

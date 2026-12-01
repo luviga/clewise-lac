@@ -140,13 +140,23 @@ def load_floor(xlsx_path):
 
 
 def controller_slice(df, country, scenario):
-    """Return dict  {tech: {year_int: value, ...}}  for a (country, scenario)."""
+    """Return dict  {tech: {year_int: value, ...}}  for a (country, scenario).
+    LTS equals NDC through lts_equals_ndc_until (stage controller, rule of 30 November 2026): for the LTS scenario
+    the values of those years are the NDC values of the same technology (the controller rows of the two scenarios
+    rest on separate Stage 0 solves and differ before that year)."""
     sub = df[(df["Country"] == country) & (df["Scenario"] == scenario)]
     yr_cols = [c for c in sub.columns if isinstance(c, (int, float))]
     out = {}
     for _, row in sub.iterrows():
         tech = row["Tech"]
         out[tech] = {int(y): float(row[y]) for y in yr_cols}
+    if scenario == LT.scenario("lts"):
+        until = int(LT.controller("lts_equals_ndc_until", "1"))
+        ndc = controller_slice(df, country, LT.scenario("ndc"))
+        for tech, vals in out.items():
+            for y in vals:
+                if y <= until and y in ndc.get(tech, {}):
+                    vals[y] = ndc[tech][y]
     return out
 
 

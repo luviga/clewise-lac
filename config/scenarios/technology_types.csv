@@ -212,7 +212,7 @@ capacity_kind_nonhydro_renewable,BIM,token,all,,renewable_targets.py,name token 
 capacity_kind_nonhydro_renewable,BIO,token,all,,renewable_targets.py,name token of the plants whose capacity factor turns published nonhydro renewable capacity into generation (capacity rule)
 capacity_kind_nonhydro_renewable,BGS,token,all,,renewable_targets.py,name token of the plants whose capacity factor turns published nonhydro renewable capacity into generation (capacity rule)
 capacity_kind_nonhydro_renewable,SUG,token,all,,renewable_targets.py,name token of the plants whose capacity factor turns published nonhydro renewable capacity into generation (capacity rule)
-blend_mixer,BLEND_GSL,name,CostaRica,ethanol|E1_PURGSL|E1_ETA,B1 runner (lac_tables.apply_blend_rules),gasoline mixer: takes 1 - b of pure gasoline and b of ethanol per unit of blended gasoline (b: ethanol share of blend_shares.csv)
+blend_mixer,BLEND_GSL,name,CostaRica,ethanol|E1_PURGSL|E1_ETA,B1 runner (lac_tables.apply_blend_rules),gasoline mixer: takes 1 - b of pure gasoline and b of ethanol per unit of blended gasoline (b: ethanol share of the blend share table as a share of the energy)
 blend_mixer,BLEND_DSL,name,CostaRica,biodiesel|E1_PURDSL|E1_BIODSL,B1 runner (lac_tables.apply_blend_rules),diesel mixer: takes 1 - b of pure diesel and b of biodiesel per unit of blended diesel
 blend_supply,DIST_GSL,name,Honduras,ethanol,B1 runner (lac_tables.apply_blend_rules),gasoline supply whose variable cost is (1 - b) x its cost + b x the ethanol import-parity price
 blend_supply,DIST_DSL,name,Honduras,biodiesel,B1 runner (lac_tables.apply_blend_rules),diesel supply whose variable cost is (1 - b) x its cost + b x the biodiesel import-parity price

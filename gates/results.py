@@ -84,6 +84,25 @@ def layer_x(root, results_file, ctx, models=None, scenarios=None):
                     yield row(c2, "X2", FAIL, parameter=emi_cols[0], year=str(ty),
                               values=f"result {e:g} > BAU {b:g} x (1 - {r_:g}) = {cap:g}",
                               message="energy emission reduction against BAU not met")
+    # X4: LTS energy emissions at most NDC in every year after lts_equals_ndc_until (rule of 30 November)
+    roles = {r["role"]: r["scenario"] for r in C.catalogue(root)}
+    ndc_s, lts_s = roles.get("ndc"), roles.get("lts")
+    until = int(float(C.controller(root, "lts_equals_ndc_until")))
+    for c in sorted({cc for cc, _ in by}):
+        yn, yl = by.get((c, ndc_s)), by.get((c, lts_s))
+        if not yn or not yl or not emi_cols:
+            continue
+        c2 = dict(ctx, model=c, scenario=lts_s)
+        for y in sorted(yl):
+            if y <= until or y not in yn:
+                continue
+            for col in emi_cols:
+                a, b = _f(yn[y].get(col)), _f(yl[y].get(col))
+                if a is None or b is None:
+                    continue
+                if b > a + tol * abs(a):
+                    yield row(c2, "X4", FAIL, parameter=col, year=str(y), values=f"{ndc_s} {a:g} vs {lts_s} {b:g}",
+                              message=f"LTS energy emissions above {ndc_s} after {until}")
     # X3: history identical across scenarios
     last = int(C.controller(root, thr["history_end_year_key"]))
     xcols = [c for c in str(thr["x3_columns"]).split("|") if c in cols]

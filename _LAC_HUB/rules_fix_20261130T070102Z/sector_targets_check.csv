@@ -1,0 +1,4 @@
+model,figure,published,solved,unit,gap_percent,within_1_percent,note
+RD_IPPU,DR-SF-IPPU: NDC cut of CO2e_IPPU against BAU in 2030,191.71,149.5,kt CO2e,-22.018,no,DR-SM-01 exact (HFC 0.95 x BAU in 2030); no other NDC measure moves CO2e_IPPU
+RD_WASTE,DR-SF-WASTE: NDC cut of CO2e_WASTE against BAU in 2030,289.2,289.14,kt CO2e,-0.021,yes,factor 1.0020; DR-SM-02 exact (7 percent valorised in 2035)
+ECU_WASTE,"ECU-P127 (D4): LTS CO2e_WASTE in 2050, model BAU 2050 x 2,785 / 5,825.7",6.9476564189711105,11.8298,Mt CO2e,70.27,no,factor 8.4892 at the physical bound (domestic wastewater demand at 0)
