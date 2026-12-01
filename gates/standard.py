@@ -137,6 +137,74 @@ def history_identity(model, views, ctx, stage3_model):
                           message=f"history input differs from {base} in {_years_text([i[0] for i in items])}{note}")
 
 
+def _power_plant_prefixes(root):
+    """Name prefixes of power plants (config/scenarios/technology_types.csv, group power_plant_prefix)."""
+    return tuple(r["technology"].strip().upper() for r in
+                 C.read_csv(root / "config" / "scenarios" / "technology_types.csv")
+                 if r.get("group") == "power_plant_prefix" and r.get("technology"))
+
+
+def lts_equals_ndc(model, views, ctx, stage3_model):
+    """R12: every compiled key of a year up to lts_equals_ndc_until has the same value in LTS and NDC. Two values at or
+    above no_limit_at_or_above count as equal; an absent key counts as the default of its parameter. At the b1 point
+    the power plant limits from first_patch_year on (Stage 3 writes them) and, in the models whose history the
+    pipeline equalises later (the models R4 warns about), the history years are left out; at the final point nothing
+    is left out."""
+    thr, root = ctx["thr"], ctx["root"]
+    roles = {r["role"]: r["scenario"] for r in C.catalogue(root)}
+    ndc, lts = roles.get("ndc"), roles.get("lts")
+    if ndc not in views or lts not in views:
+        return
+    until = int(float(C.controller(root, "lts_equals_ndc_until")))
+    nolim = thr["no_limit_at_or_above"]
+    b1_rules = ctx["point"] == "b1" and stage3_model
+    last = int(float(C.controller(root, thr["history_end_year_key"])))
+    first_patch = int(float(C.controller(root, "first_patch_year")))
+    plants = _power_plant_prefixes(root)
+    patched = {p for p in str(thr.get("stage3_patched_parameters", "") or "").split("|") if p}
+    vn, vl = views[ndc], views[lts]
+    dims = vl.d.dims or vn.d.dims
+    c2 = dict(ctx, scenario=lts)
+    for name, sets in dims.items():
+        if "YEAR" not in sets:
+            continue
+        yi = sets.index("YEAR")
+        ti = sets.index("TECHNOLOGY") if "TECHNOLOGY" in sets else None
+        pn, pl = vn.d.params.get(name), vl.d.params.get(name)
+        if pn is None and pl is None:
+            continue
+        dn = pn.default if pn is not None and pn.default is not None else (pl.default if pl is not None else None)
+        dl = pl.default if pl is not None and pl.default is not None else dn
+        dn = 0.0 if dn is None else dn
+        dl = 0.0 if dl is None else dl
+        grp = defaultdict(list)
+        for k in set(pn.values if pn else {}) | set(pl.values if pl else {}):
+            y = int(k[yi])
+            if y > until:
+                continue
+            if b1_rules:
+                if y <= last:
+                    continue
+                if (name in patched and y >= first_patch and ti is not None
+                        and str(k[ti]).strip().upper().startswith(plants)):
+                    continue
+            a = pn.values.get(k, dn) if pn else dn
+            b = pl.values.get(k, dl) if pl else dl
+            a, b = (a or 0.0), (b or 0.0)
+            if a >= nolim and b >= nolim:
+                continue
+            if abs(a - b) > thr["rel_tol"] * max(abs(a), abs(b)) + thr["abs_tol"]:
+                grp[k[:yi] + k[yi + 1:]].append((k[yi], a, b))
+        for k, items in grp.items():
+            items.sort()
+            full = k[:yi] + (items[0][0],) + k[yi:]
+            t, f, e, y, l, other = _key_parts(sets, full)
+            yield row(c2, "R12", FAIL, parameter=name, technology=t, fuel=f, emission=e, year=items[0][0],
+                      timeslice=l,
+                      values=f"{ndc} {items[0][1]:.6g} vs {lts} {items[0][2]:.6g}" + (f" [{other}]" if other else ""),
+                      message=f"LTS differs from {ndc} up to {until} in {_years_text([i[0] for i in items])}")
+
+
 def load_difference_register(root, thr):
     """The scenario difference registers of every dated folder, read together (a row of an older folder still
     covers its cell). Returns the spans by key and the list of files read (None when there is none)."""
@@ -362,6 +430,10 @@ def value_register_check(model_row, views, ctx, regs, diffreg):
         scs, tech, emi, fuel, years = it
         named_scen = any(x in scen for x in str(r.get("tech", "")).split("|"))
         dims = any_v.d.dims[name]
+        # a name that is both a technology and a fuel (DWW_DC in ECU_WASTE) is read as the set the parameter has
+        tech = tech if "TECHNOLOGY" in dims else ""
+        fuel = fuel if "FUEL" in dims else ""
+        emi = emi if "EMISSION" in dims else ""
         for sc in scs:
             if sc not in views:
                 continue

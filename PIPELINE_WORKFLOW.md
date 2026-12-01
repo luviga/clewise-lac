@@ -356,6 +356,16 @@ MODELS_LAC_4/
   `energy_cap` of `config/scenarios/emission_labels.csv`; the scenario is solved again. Stage 3 apply has
   released its power plant share pins from `cap_start_year` (upper limits open, lower limits = FLOOR_LOWER;
   the locked plants of Stage 1, biomass, biogas, bagasse and geothermal, keep the controller upper limit).
+  Since 30 November 2026 no scenario carries an energy emission cap: `scenario_values.csv` holds no
+  `energy_emission_reduction_vs_bau` row, so this step writes no limit and releases no share pin. The cap code
+  (`stage3_emission_cap.py`, the release in `stage3_apply.py`), the controller rows `cap_start_year`,
+  `cap_from_year`, `cap_target_year` and `locked_upper_after_release` and `config/scenarios/rules/build_rate_limits.csv`
+  are unused; after 2035 every LTS runs on its published measures, the continued NDC pace and the power plant limits
+  of the controller.
+- **Restriction type by period** (B1 runners of CR, RD, GUA, HON and JAM_TRANSPORT, from 30 November 2026): when the
+  LTS scenario is compiled, a Tech_Adoption row takes the restriction type of the NDC row of the same `Tech_Set` for
+  every year up to `lts_equals_ndc_until` and its own type for the years after; a technology with no NDC row keeps its
+  own type. A limit the type of a year does not write keeps the value it has without the row.
 - **Models table** (`py -I gates/models_table.py` from the root): run it after every merge that changes a model's
   scenarios, and commit the regenerated `config/gates/models.csv` (the check suite reads its scenario lists;
   `test_gates.py` fails while the tracked table differs from the builder's output).

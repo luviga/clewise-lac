@@ -66,7 +66,15 @@ Layer S (structure and connectivity), layer B (pairs of limits), layer P (limits
   and every cell of a column named note, notes, assumption, assumption_sentence or description there, holds none
   of the terms of `config/gates/process_words.csv` (words of the work process, its history, its files or a failed
   search); a match names the file, row, column and term. Run once per suite run for the whole repository.
-- X1 one-year jumps; X2 loaded targets met; X3 solved history identical across scenarios.
+- R12 LTS equals NDC through `lts_equals_ndc_until`: in every model with an LTS and an NDC scenario, every compiled
+  key of a year up to that year has the same value in both (two values at or above `no_limit_at_or_above` count as
+  equal; an absent key counts as the default of its parameter). At `b1` the power plant limits from
+  `first_patch_year` on (Stage 3 writes them) and the history years of the models R4 warns about are left out; at
+  `final` nothing is left out.
+- X1 one-year jumps; X2 loaded targets met; X3 solved history identical across scenarios; X4 LTS energy emissions at
+  most NDC in every year after `lts_equals_ndc_until`, within `x2_tolerance` as a share of the NDC value.
+- Since 30 November 2026 no scenario carries an energy emission cap: no `AnnualEmissionLimit` is written, so P2 has
+  no row to test and the emission cap step of the `final` point writes nothing (its code is unused).
 
 ## How to read a FAIL and fix it
 

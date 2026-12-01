@@ -26,7 +26,8 @@ from .findings import row, write
 from .layers import layer_b, layer_p, layer_s
 from .results import layer_x
 from .standard import (bau_differences, history_identity, layer_r_scenario, load_difference_register,
-                       load_value_registers, provenance, renewable_rule_outputs, value_register_check)
+                       load_value_registers, lts_equals_ndc, provenance, renewable_rule_outputs,
+                       value_register_check)
 from .targets import lts_not_below_ndc, published_targets_exact, published_values_compiled
 from .view import View
 from .wording import process_word_findings
@@ -127,6 +128,7 @@ def check_model(args):
         regs = load_value_registers(root, thr)
         diffreg, _ = load_difference_register(root, thr)
         out.extend(history_identity(m, views, dict(ctx0), m["stage3"] == "yes"))
+        out.extend(lts_equals_ndc(m, views, dict(ctx0), m["stage3"] == "yes"))
         out.extend(bau_differences(m["path"], views, dict(ctx0), diffreg))
         if point == "b1":
             c = dict(ctx0)
