@@ -1,0 +1,75 @@
+model,workbook,sheet,cell,scenario,parameter,technology,year,old_value,new_value,value_id
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,T38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2025,0.6999999999999998,0.6933,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,U38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2026,0.6919999999999998,0.6867,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,V38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2027,0.6839999999999999,0.68,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,W38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2028,0.6759999999999999,0.6733,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,X38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2029,0.6679999999999999,0.6667,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Y38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2030,0.6599999999999999,0.66,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Z38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2031,0.652,0.652,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AA38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2032,0.644,0.644,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AB38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2033,0.636,0.636,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AC38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2034,0.628,0.628,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AD38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2035,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AE38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2036,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AF38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2037,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AG38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2038,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AH38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2039,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AI38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2040,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AJ38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2041,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AK38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2042,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AL38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2043,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AM38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2044,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AN38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2045,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AO38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2046,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AP38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2047,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AQ38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2048,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AR38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2049,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AS38,NDC,InputActivityRatio,PROD_CEM (input CLK_PROD),2050,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,T39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2025,0.3000000000000002,0.3067,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,U39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2026,0.3080000000000002,0.3133,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,V39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2027,0.3160000000000001,0.32,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,W39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2028,0.3240000000000001,0.3267,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,X39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2029,0.3320000000000001,0.3333,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Y39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2030,0.3400000000000001,0.34,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Z39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2031,0.348,0.348,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AA39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2032,0.356,0.356,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AB39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2033,0.364,0.364,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AC39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2034,0.372,0.372,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AD39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2035,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AE39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2036,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AF39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2037,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AG39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2038,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AH39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2039,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AI39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2040,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AJ39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2041,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AK39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2042,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AL39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2043,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AM39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2044,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AN39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2045,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AO39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2046,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AP39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2047,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AQ39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2048,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AR39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2049,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AS39,NDC,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2050,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,T77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2025,0.6999999999999998,0.6933,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,U77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2026,0.6919999999999998,0.6867,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,V77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2027,0.6839999999999999,0.68,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,W77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2028,0.6759999999999999,0.6733,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,X77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2029,0.6679999999999999,0.6667,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Y77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2030,0.6599999999999999,0.66,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Z77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2031,0.652,0.652,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AA77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2032,0.644,0.644,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AB77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2033,0.636,0.636,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AC77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2034,0.628,0.628,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AD77,LTS,InputActivityRatio,PROD_CEM (input CLK_PROD),2035,0.62,0.62,CR-SM-CLK-2030; CR-SM-CLK-2035
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,T78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2025,0.3000000000000002,0.3067,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,U78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2026,0.3080000000000002,0.3133,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,V78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2027,0.3160000000000001,0.32,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,W78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2028,0.3240000000000001,0.3267,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,X78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2029,0.3320000000000001,0.3333,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Y78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2030,0.3400000000000001,0.34,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,Z78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2031,0.348,0.348,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AA78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2032,0.356,0.356,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AB78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2033,0.364,0.364,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AC78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2034,0.372,0.372,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)
+CR_IPPU,B1_Scenario_Config.xlsx,IPPU,AD78,LTS,InputActivityRatio,PROD_CEM (input RAW_MAT_CEM),2035,0.38,0.38,CR-SM-CLK-2030; CR-SM-CLK-2035 (1 minus the clinker value)

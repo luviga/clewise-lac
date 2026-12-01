@@ -1,0 +1,28 @@
+value_id,kind,model,emission_label,scenario,year,quantity,published,solved,unit,gap_percent,result,note
+CR-SF-IPPU-2030,figure,CR_IPPU,CO2e_IPPU,NDC,2030,cut against BAU,168.0,168.32,kt CO2e,0.19,met within 1 percent,factor 1.0
+CR-SF-IPPU-2030,figure,CR_IPPU,CO2e_IPPU,LTS,2030,cut against BAU,168.0,168.32,kt CO2e,0.19,met within 1 percent,factor 1.0
+CR-SF-IPPU-2035,figure,CR_IPPU,CO2e_IPPU,NDC,2035,cut against BAU,385.0,384.68,kt CO2e,-0.08,met within 1 percent,factor 1.0
+CR-SF-IPPU-2035,figure,CR_IPPU,CO2e_IPPU,LTS,2035,cut against BAU,385.0,384.68,kt CO2e,-0.08,met within 1 percent,factor 1.0
+CR-SF-AFOLU-2030,figure,CR_AFOLU,sum of CO2E_ category labels,NDC,2030,cut against BAU,2331.0,1919.03,kt CO2e,-17.67,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-AFOLU-2030,figure,CR_AFOLU,sum of CO2E_ category labels,LTS,2030,cut against BAU,2331.0,1919.03,kt CO2e,-17.67,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-AFOLU-2035,figure,CR_AFOLU,sum of CO2E_ category labels,NDC,2035,cut against BAU,3426.0,2683.15,kt CO2e,-21.68,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-AFOLU-2035,figure,CR_AFOLU,sum of CO2E_ category labels,LTS,2035,cut against BAU,3426.0,2683.15,kt CO2e,-21.68,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-WASTE-2030,figure,CR_WASTE,CO2e_WASTE,NDC,2030,cut against BAU,748.0,671.64,kt CO2e,-10.21,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-WASTE-2030,figure,CR_WASTE,CO2e_WASTE,LTS,2030,cut against BAU,748.0,671.64,kt CO2e,-10.21,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-WASTE-2035,figure,CR_WASTE,CO2e_WASTE,NDC,2035,cut against BAU,1298.0,1153.95,kt CO2e,-11.1,unreachable (the factor stops at its bound limit),factor 1.0
+CR-SF-WASTE-2035,figure,CR_WASTE,CO2e_WASTE,LTS,2035,cut against BAU,1298.0,1153.95,kt CO2e,-11.1,unreachable (the factor stops at its bound limit),factor 1.0
+CR-T078,figure,CR_IPPU,CO2e,LTS,2050,level (rule 1d),708.1,708.07,kt CO2e,-0.0,met within 1 percent,model BAU 2050 2560.06 kt less 0.7234 x |BAU|; factor 3.633859
+CR-T080,figure,CR_WASTE,CO2e,LTS,2050,level (rule 1d),1233.68,1920.59,kt CO2e,55.68,unreachable (the factor stops at its bound limit),model BAU 2050 4414.48 kt less 0.7205 x |BAU|; factor 1.0
+CR-T079 + CR-T081,figure,CR_AFOLU,CO2e,LTS,2050,level (rule 1d),932.42,-3153.99,kt CO2e,-438.26,met as a maximum (solved level below the plan level),agriculture labels BAU 3677.7 kt less 0.722 x |BAU| = 1022.28; land labels BAU -57.18 kt less 0.5714 x |BAU| = -89.85; factor 1.0
+CR-SM-CLK-2030,measure,CR_IPPU,,NDC,2030,clinker per unit of cement,0.66,0.66,ratio,,equal,loaded on the clinker input ratio of cement
+CR-SM-CLK-2030,measure,CR_IPPU,,LTS,2030,clinker per unit of cement,0.66,0.66,ratio,,equal,loaded on the clinker input ratio of cement
+CR-SM-CLK-2035,measure,CR_IPPU,,NDC,2035,clinker per unit of cement,0.62,0.62,ratio,,equal,loaded on the clinker input ratio of cement
+CR-SM-CLK-2035,measure,CR_IPPU,,LTS,2035,clinker per unit of cement,0.62,0.62,ratio,,equal,loaded on the clinker input ratio of cement
+CR-T047,measure,CR_IPPU,,NDC,2030,HFC demand (kg) against its 2020 to 2022 average,0.1,-0.2187,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-T047,measure,CR_IPPU,,LTS,2030,HFC demand (kg) against its 2020 to 2022 average,0.1,-0.2187,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-T048,measure,CR_IPPU,,NDC,2035,HFC demand (kg) against its 2020 to 2022 average,0.3,-0.1445,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-T048,measure,CR_IPPU,,LTS,2035,HFC demand (kg) against its 2020 to 2022 average,0.3,-0.1445,fraction,,"reported, not loaded","the Kigali baseline adds 65 percent of the HCFC baseline, which the model does not hold, so the published cut is not comparable with this HFC-only figure"
+CR-SM-SAN-2035,measure,CR_WASTE,,NDC,2035,people on sewers with treatment over people on sewers and septic systems,0.38,0.3843,share,1.13,checked,denominator not defined by the NDC
+CR-SM-SAN-2035,measure,CR_WASTE,,LTS,2035,people on sewers with treatment over people on sewers and septic systems,0.38,0.3843,share,1.13,checked,denominator not defined by the NDC
+CR-T058,condition,CR_AFOLU,land labels,NDC,2025 to 2035,"land labels net emission, highest year",< 0,-4024.79,kt CO2e,,met (negative in every year),the printed 76938 Gg CO2e is not used (its unit cannot hold)
+CR-T058,condition,CR_AFOLU,land labels,LTS,2025 to 2035,"land labels net emission, highest year",< 0,-4024.79,kt CO2e,,met (negative in every year),the printed 76938 Gg CO2e is not used (its unit cannot hold)

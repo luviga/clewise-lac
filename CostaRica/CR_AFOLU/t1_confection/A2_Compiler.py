@@ -551,17 +551,31 @@ for d in range( len( list_dicts ) ):
     df_to_print = overall_param_df_dict[ list_dicts[d] ]    
     df_to_print.to_csv( './A2_Output_Params/BAU/' + list_dicts[d] + '.csv', index=False, header=True)
 #
-list_dicts = list( overall_param_df_dict_ndp.keys() )
-for d in range( len( list_dicts ) ):
-    df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ]
-    df_to_print = df_to_print.replace( { 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:"NDCincond"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDCincond/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"NDCincond":"NDCcond"} } )
-    df_to_print = df_to_print.replace( { 'Scenario':{"NDCincond":"DCC"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDCcond/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print.to_csv( './A2_Output_Params/DCC/' + list_dicts[d] + '.csv', index=False, header=True)
-#    df_to_print = df_to_print.replace( { 'Scenario':{"NDCcond":"TREND3"} } )
-#    df_to_print.to_csv( './A2_Output_Params/TREND3/' + list_dicts[d] + '.csv', index=False, header=True)
+# LAC_SECTORS_CR: one folder per activated policy scenario of B1_Scenario_Config.xlsx (sheet Scenarios), so the
+# folders and labels follow the scenario names of the configuration instead of names fixed in this script.
+import os as _os
+_scen_cfg = pd.read_excel('./B1_Scenario_Config.xlsx', sheet_name='Scenarios')
+_policy_scenarios = [str(s) for s, a, b in zip(_scen_cfg['Name'], _scen_cfg['Activated'], _scen_cfg['Base'])
+                     if str(a).strip().upper() == 'YES' and str(b).strip().upper() != 'YES']
+list_dicts = list(overall_param_df_dict_ndp.keys())
+for d in range(len(list_dicts)):
+    for _s in _policy_scenarios:
+        df_to_print = overall_param_df_dict_ndp[list_dicts[d]].replace({'Scenario': {other_setup_params['Main_Scenario']: _s}})
+        _os.makedirs('./A2_Output_Params/' + _s, exist_ok=True)
+        df_to_print.to_csv('./A2_Output_Params/' + _s + '/' + list_dicts[d] + '.csv', index=False, header=True)
+# Tables this compiler does not write are copied into a policy folder that lacks them: the header-only templates of
+# A2_Output_Params/Default, or, where that folder does not exist, the header-only tables of the BAU folder.
+import shutil as _shutil
+_tpl = './A2_Output_Params/Default' if _os.path.isdir('./A2_Output_Params/Default') else './A2_Output_Params/BAU'
+for _s in _policy_scenarios:
+    for _f in sorted(_os.listdir(_tpl)):
+        _src = _tpl + '/' + _f
+        if not _f.endswith('.csv') or _os.path.exists('./A2_Output_Params/' + _s + '/' + _f):
+            continue
+        with open(_src) as _fh:
+            _n = sum(1 for _ in _fh)
+        if _n <= 1:
+            _shutil.copyfile(_src, './A2_Output_Params/' + _s + '/' + _f)
 #
 end_2 = time.time()   
 time_elapsed_2 = -start1 + end_2

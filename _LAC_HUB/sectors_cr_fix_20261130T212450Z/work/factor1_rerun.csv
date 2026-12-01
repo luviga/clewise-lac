@@ -1,0 +1,7 @@
+model,mode,cells_planned,equal_to_workbook,formula_in_workbook,number_differs,largest_difference
+CR_AFOLU,ndc,13098,6419,2884,3795,5e-05
+CR_AFOLU,lts,5340,5340,0,0,0
+CR_IPPU,ndc,1036,1036,0,0,0
+CR_IPPU,lts,450,450,0,0,0
+CR_WASTE,ndc,1628,1628,0,0,0
+CR_WASTE,lts,660,660,0,0,0

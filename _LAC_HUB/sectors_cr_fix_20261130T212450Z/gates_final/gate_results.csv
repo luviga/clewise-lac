@@ -1,0 +1,406 @@
+check,class,model,scenario,point,parameter,technology,fuel,emission,year,timeslice,values,message
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E3_PLM,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E3_BAG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5AGROTP,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5GANPOR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5GANCHI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5AGREXPOTP,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5GANEXPPOR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5GANEXPCHI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5COVWET,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5COVPAS,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFANTWETPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFANTDRYPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFNONANTMGRPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFNONANTPLMPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5CRPDRYSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5PASWETSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5PASMGRSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5PASPLMSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5GANEXPLEC,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFANTMSTPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFANTMGRPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFANTPLMPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFNONANTWETPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFNONANTMSTPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5DEFNONANTDRYPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5CRPMGRSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5PASMSTSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5OTLWETSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5OTLMSTSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5OTLDRYSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,BAU,b1,OutputActivityRatio,,E5OTLPLMSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S6,WARN,CR_AFOLU,BAU,b1,OperationalLife,T5DRYSECFORCOV,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,CR_AFOLU,BAU,b1,CapacityToActivityUnit,T5DRYSECFORCOV,,,,,default 1,no explicit value; the declared default applies
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2022,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2023,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2024,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2025,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2026,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2027,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2028,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2029,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2030,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2031,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2032,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2033,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2034,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2035,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2036,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2037,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2038,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2039,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2040,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2041,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2042,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2043,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2044,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2045,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2046,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2047,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2048,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2049,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,BAU,b1,,,E5DEGDRY,,2050,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+R8,WARN,CR_AFOLU,BAU,b1,,LNDRSC,E1_LND,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_AFOLU,BAU,b1,,IMPWOD,E3_WOD,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_AFOLU,BAU,b1,,PROCHI,E3_CHI,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E3_PLM,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E3_BAG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5AGROTP,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5GANPOR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5GANCHI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5AGREXPOTP,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5GANEXPPOR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5GANEXPCHI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5COVWET,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5COVPAS,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFANTWETPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFANTDRYPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFNONANTMGRPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2024 (7 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFNONANTPLMPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2024 (7 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5CRPDRYSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5PASWETSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5PASMGRSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5PASPLMSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5GANEXPLEC,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFNONANTWETPRI,,2025,,,"fuel produced but neither demanded, used nor tagged in 2025-2050 (26 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFNONANTMSTPRI,,2025,,,"fuel produced but neither demanded, used nor tagged in 2025-2050 (26 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFNONANTDRYPRI,,2025,,,"fuel produced but neither demanded, used nor tagged in 2025-2050 (26 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFANTMSTPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFANTMGRPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFANTPLMPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5DEFNONANTDRYSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5CRPMGRSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5PASMSTSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5OTLWETSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5OTLDRYSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,NDC,b1,OutputActivityRatio,,E5OTLPLMSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S6,WARN,CR_AFOLU,NDC,b1,OperationalLife,T5DRYSECFORCOV,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,CR_AFOLU,NDC,b1,CapacityToActivityUnit,T5DRYSECFORCOV,,,,,default 1,no explicit value; the declared default applies
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2022,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2023,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2024,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2025,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2026,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2027,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2028,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2029,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2030,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2031,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2032,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2033,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2034,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2035,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2036,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2037,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2038,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2039,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2040,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2041,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2042,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2043,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2044,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2045,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2046,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2047,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2048,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2049,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,NDC,b1,,,E5DEGDRY,,2050,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+R8,WARN,CR_AFOLU,NDC,b1,,LNDRSC,E1_LND,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_AFOLU,NDC,b1,,IMPWOD,E3_WOD,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_AFOLU,NDC,b1,,PROCHI,E3_CHI,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E3_PLM,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E3_BAG,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5AGROTP,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5GANPOR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5GANCHI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5AGREXPOTP,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5GANEXPPOR,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5GANEXPCHI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5COVWET,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5COVPAS,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFANTWETPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFANTDRYPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFNONANTMGRPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2024 (7 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFNONANTPLMPRI,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2024 (7 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5CRPDRYSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5PASWETSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5PASMGRSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5PASPLMSEC,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2025 (8 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5GANEXPLEC,,2019,,,"fuel produced but neither demanded, used nor tagged in 2019"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFNONANTWETPRI,,2025,,,"fuel produced but neither demanded, used nor tagged in 2025-2050 (26 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFNONANTMSTPRI,,2025,,,"fuel produced but neither demanded, used nor tagged in 2025-2050 (26 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFNONANTDRYPRI,,2025,,,"fuel produced but neither demanded, used nor tagged in 2025-2050 (26 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFANTMSTPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFANTMGRPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFANTPLMPRI,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5DEFNONANTDRYSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5CRPMGRSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5PASMSTSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5OTLWETSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5OTLDRYSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S3,WARN,CR_AFOLU,LTS,b1,OutputActivityRatio,,E5OTLPLMSEC,,2026,,,"fuel produced but neither demanded, used nor tagged in 2026-2050 (25 years)"
+S6,WARN,CR_AFOLU,LTS,b1,OperationalLife,T5DRYSECFORCOV,,,,,default 1,no explicit value; the declared default applies
+S6,WARN,CR_AFOLU,LTS,b1,CapacityToActivityUnit,T5DRYSECFORCOV,,,,,default 1,no explicit value; the declared default applies
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2022,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2023,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2024,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2025,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2026,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2027,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2028,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2029,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2030,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2031,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2032,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2033,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2034,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2035,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2036,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2037,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2038,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2039,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2040,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2041,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2042,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2043,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2044,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2045,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2046,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2047,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2048,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2049,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+P1,WARN,CR_AFOLU,LTS,b1,,,E5DEGDRY,,2050,,least 0.00170808 > most 0.0017,least requirement of the fuel exceeds the most supply its producers can give in the year
+R8,WARN,CR_AFOLU,LTS,b1,,LNDRSC,E1_LND,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_AFOLU,LTS,b1,,IMPWOD,E3_WOD,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_AFOLU,LTS,b1,,PROCHI,E3_CHI,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCAR,,,2018,,0.0226,"UNTRACED: 11 cells in 2018-2030 (11 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTWETPRI,,,2033,,0.2474,"UNTRACED: 2 cells in 2033-2045 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTMGRPRI,,,2018,,0.0333,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTPLMPRI,,,2018,,0.0071,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTDRYSEC,,,2018,,0.0997,"UNTRACED: 19 cells in 2018-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTMGRSEC,,,2018,,0.193,"UNTRACED: 31 cells in 2018-2050 (31 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTPLMSEC,,,2033,,0.3827,"UNTRACED: 14 cells in 2033-2050 (14 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEFNONANTWETPRI,,,2018,,0.1232,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCRPMGRSEC,,,2018,,0.0333,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCRPPLMSEC,,,2018,,0.0242,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASMSTSEC,,,2018,,0.0639,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASDRYSEC,,,2018,,0.0105,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASPLMSEC,,,2026,,0.0467,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLDRYSEC,,,2018,,0.0946,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLPLMSEC,,,2018,,0.2576,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORWET,,,2018,,0.0521,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORMST,,,2018,,0.0621,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORDRY,,,2018,,0.0018,"UNTRACED: 2 cells in 2018-2019 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRSGC,,,2025,,0.0591,"UNTRACED: 11 cells in 2025-2050 (11 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRRIC,,,2018,,0.0392,"UNTRACED: 8 cells in 2018-2050 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRBAN,,,2022,,0.0456,"UNTRACED: 8 cells in 2022-2050 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRCAF,,,2018,,0.0946,"UNTRACED: 15 cells in 2018-2050 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRPLM,,,2019,,0.0731,"UNTRACED: 19 cells in 2019-2050 (19 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRPIN,,,2027,,0.0409,"UNTRACED: 6 cells in 2027-2050 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRORG,,,2049,,0.0249,"UNTRACED: 2 cells in 2049-2050 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRFRT,,,2018,,0.0078,"UNTRACED: 1 cells in 2018 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGRVEG,,,2018,,0.0889,"UNTRACED: 23 cells in 2018-2050 (23 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,AGROTG,,,2019,,0.0196,"UNTRACED: 5 cells in 2019-2050 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,GANLEC,,,2018,,0.2524,"UNTRACED: 6 cells in 2018-2031 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5CARGAN,,,2018,,0.085,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5OTHCOV,,,2018,,0.1082,"UNTRACED: 15 cells in 2018-2044 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5MGRSECFORCOV,,,2019,,0.0119,"UNTRACED: 29 cells in 2019-2050 (29 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5MSTSECFORCOV,,,2035,,0.4547,"UNTRACED: 6 cells in 2035-2049 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5PLMPRIFORCOV,,,2021,,0.1154,"UNTRACED: 30 cells in 2021-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5PLMSECFORCOV,,,2019,,0.0219,"UNTRACED: 31 cells in 2019-2050 (31 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5WETSECFORCOV,,,2019,,0.3072,"UNTRACED: 18 cells in 2019-2050 (18 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityUpperLimit,T5DRYSECFORCOV,,,2020,,0.0264,"UNTRACED: 31 cells in 2020-2050 (31 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCAR,,,2018,,0.0224,"UNTRACED: 13 cells in 2018-2035 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTDRYSEC,,,2018,,0.0987,"UNTRACED: 18 cells in 2018-2049 (18 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTMGRSEC,,,2018,,0.1911,"UNTRACED: 30 cells in 2018-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTPLMSEC,,,2039,,0.2187,"UNTRACED: 9 cells in 2039-2049 (9 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,DEGFORWET,,,2018,,0.0511,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,DEGFORMST,,,2018,,0.0609,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,AGRWOD,,,2018,,0.0563,"UNTRACED: 28 cells in 2018-2050 (28 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,GANLEC,,,2018,,0.2499,"UNTRACED: 8 cells in 2018-2033 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5CARGAN,,,2018,,0.0833,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5OTHCOV,,,2018,,0.106,"UNTRACED: 15 cells in 2018-2044 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5MGRPRIFORCOV,,,2018,,0.0342,"UNTRACED: 1 cells in 2018 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5MGRSECFORCOV,,,2018,,0.0119,"UNTRACED: 29 cells in 2018-2049 (29 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5MSTSECFORCOV,,,2035,,0.4456,"UNTRACED: 6 cells in 2035-2048 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5PLMPRIFORCOV,,,2021,,0.1131,"UNTRACED: 30 cells in 2021-2050 (30 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5PLMSECFORCOV,,,2018,,0.0224,"UNTRACED: 29 cells in 2018-2050 (29 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5WETSECFORCOV,,,2018,,0.3013,"UNTRACED: 17 cells in 2018-2050 (17 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5DRYPRIFORCOV,,,2018,,0.0363,"UNTRACED: 33 cells in 2018-2050 (33 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,BAU,b1,TotalTechnologyAnnualActivityLowerLimit,T5DRYSECFORCOV,,,2018,,0.0262,"UNTRACED: 32 cells in 2018-2050 (32 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCAR,,,2018,,0.0226,"UNTRACED: 11 cells in 2018-2030 (11 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTWETPRI,,,2033,,0.2474,"UNTRACED: 2 cells in 2033-2045 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTMGRPRI,,,2018,,0.0333,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTPLMPRI,,,2018,,0.0071,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTDRYSEC,,,2018,,0.0997,"UNTRACED: 13 cells in 2018-2035 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTMGRSEC,,,2018,,0.193,"UNTRACED: 15 cells in 2018-2035 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTPLMSEC,,,2034,,0.3384,"UNTRACED: 2 cells in 2034-2035 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFNONANTWETPRI,,,2018,,0.1232,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEFNONANTMGRSEC,,,2026,,0.0656,"UNTRACED: 25 cells in 2026-2050 (25 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCRPMGRSEC,,,2018,,0.0333,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCRPPLMSEC,,,2018,,0.0242,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASMSTSEC,,,2018,,0.0639,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASDRYSEC,,,2018,,0.0105,"UNTRACED: 14 cells in 2018-2035 (14 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLMSTSEC,,,2026,,0.0071,"UNTRACED: 8 cells in 2026-2034 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLDRYSEC,,,2018,,0.0946,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLPLMSEC,,,2018,,0.2576,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORWET,,,2018,,0.0521,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORMST,,,2018,,0.0621,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORDRY,,,2018,,0.0018,"UNTRACED: 2 cells in 2018-2019 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRSGC,,,2025,,0.0591,"UNTRACED: 5 cells in 2025-2032 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRRIC,,,2018,,0.0392,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRBAN,,,2022,,0.0456,"UNTRACED: 7 cells in 2022-2034 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRCAF,,,2018,,0.0946,"UNTRACED: 15 cells in 2018-2035 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRPLM,,,2019,,0.0731,"UNTRACED: 15 cells in 2019-2035 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRPIN,,,2031,,0.0409,"UNTRACED: 2 cells in 2031-2032 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRFRT,,,2018,,0.0078,"UNTRACED: 1 cells in 2018 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGRVEG,,,2018,,0.0889,"UNTRACED: 11 cells in 2018-2035 (11 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,AGROTG,,,2019,,0.0196,"UNTRACED: 3 cells in 2019-2022 (3 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,GANLEC,,,2018,,0.2524,"UNTRACED: 6 cells in 2018-2031 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5CARGAN,,,2018,,0.085,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5OTHCOV,,,2018,,0.1082,"UNTRACED: 4 cells in 2018-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5MGRSECFORCOV,,,2019,,0.0119,"UNTRACED: 6 cells in 2019-2024 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5PLMPRIFORCOV,,,2021,,0.1154,"UNTRACED: 4 cells in 2021-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5PLMSECFORCOV,,,2019,,0.0219,"UNTRACED: 6 cells in 2019-2024 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5WETSECFORCOV,,,2019,,0.3072,"UNTRACED: 1 cells in 2019 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityUpperLimit,T5DRYSECFORCOV,,,2020,,0.0264,"UNTRACED: 5 cells in 2020-2024 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCAR,,,2018,,0.0224,"UNTRACED: 13 cells in 2018-2035 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTDRYSEC,,,2018,,0.0987,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTMGRSEC,,,2018,,0.1911,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,DEGFORWET,,,2018,,0.0511,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,DEGFORMST,,,2018,,0.0609,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,AGRWOD,,,2018,,0.0563,"UNTRACED: 13 cells in 2018-2034 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,GANLEC,,,2018,,0.2499,"UNTRACED: 8 cells in 2018-2033 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5CARGAN,,,2018,,0.0833,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5OTHCOV,,,2018,,0.106,"UNTRACED: 4 cells in 2018-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5MGRPRIFORCOV,,,2018,,0.0342,"UNTRACED: 1 cells in 2018 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5MGRSECFORCOV,,,2018,,0.0119,"UNTRACED: 6 cells in 2018-2023 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5PLMPRIFORCOV,,,2021,,0.1131,"UNTRACED: 4 cells in 2021-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5PLMSECFORCOV,,,2018,,0.0224,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5WETSECFORCOV,,,2018,,0.3013,"UNTRACED: 4 cells in 2018-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5DRYPRIFORCOV,,,2018,,0.0363,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,NDC,b1,TotalTechnologyAnnualActivityLowerLimit,T5DRYSECFORCOV,,,2018,,0.0262,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,IMPCAR,,,2018,,0.0226,"UNTRACED: 11 cells in 2018-2030 (11 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTWETPRI,,,2033,,0.2474,"UNTRACED: 1 cells in 2033 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTMGRPRI,,,2018,,0.0333,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTPLMPRI,,,2018,,0.0071,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTDRYSEC,,,2018,,0.0997,"UNTRACED: 13 cells in 2018-2035 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTMGRSEC,,,2018,,0.193,"UNTRACED: 15 cells in 2018-2035 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFANTPLMSEC,,,2034,,0.3384,"UNTRACED: 2 cells in 2034-2035 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFNONANTWETPRI,,,2018,,0.1232,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEFNONANTMGRSEC,,,2026,,0.0656,"UNTRACED: 10 cells in 2026-2035 (10 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCRPMGRSEC,,,2018,,0.0333,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMCRPPLMSEC,,,2018,,0.0242,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASMSTSEC,,,2018,,0.0639,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMPASDRYSEC,,,2018,,0.0105,"UNTRACED: 14 cells in 2018-2035 (14 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLMSTSEC,,,2026,,0.0071,"UNTRACED: 8 cells in 2026-2034 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLDRYSEC,,,2018,,0.0946,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,CAMOTLPLMSEC,,,2018,,0.2576,"UNTRACED: 8 cells in 2018-2025 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORWET,,,2018,,0.0521,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORMST,,,2018,,0.0621,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,DEGFORDRY,,,2018,,0.0018,"UNTRACED: 2 cells in 2018-2019 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRSGC,,,2025,,0.0591,"UNTRACED: 5 cells in 2025-2032 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRRIC,,,2018,,0.0392,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRBAN,,,2022,,0.0456,"UNTRACED: 7 cells in 2022-2034 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRCAF,,,2018,,0.0946,"UNTRACED: 15 cells in 2018-2035 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRPLM,,,2019,,0.0731,"UNTRACED: 15 cells in 2019-2035 (15 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRPIN,,,2031,,0.0409,"UNTRACED: 2 cells in 2031-2032 (2 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRFRT,,,2018,,0.0078,"UNTRACED: 1 cells in 2018 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGRVEG,,,2018,,0.0889,"UNTRACED: 11 cells in 2018-2035 (11 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,AGROTG,,,2019,,0.0196,"UNTRACED: 3 cells in 2019-2022 (3 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,GANLEC,,,2018,,0.2524,"UNTRACED: 6 cells in 2018-2031 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5CARGAN,,,2018,,0.085,"UNTRACED: 5 cells in 2018-2022 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5OTHCOV,,,2018,,0.1082,"UNTRACED: 4 cells in 2018-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5MGRSECFORCOV,,,2019,,0.0119,"UNTRACED: 6 cells in 2019-2024 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5PLMPRIFORCOV,,,2021,,0.1154,"UNTRACED: 4 cells in 2021-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5PLMSECFORCOV,,,2019,,0.0219,"UNTRACED: 6 cells in 2019-2024 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5WETSECFORCOV,,,2019,,0.3072,"UNTRACED: 1 cells in 2019 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityUpperLimit,T5DRYSECFORCOV,,,2020,,0.0264,"UNTRACED: 5 cells in 2020-2024 (5 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,IMPCAR,,,2018,,0.0224,"UNTRACED: 13 cells in 2018-2035 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTDRYSEC,,,2018,,0.0987,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,DEFANTMGRSEC,,,2018,,0.1911,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,DEGFORWET,,,2018,,0.0511,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,DEGFORMST,,,2018,,0.0609,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,AGRWOD,,,2018,,0.0563,"UNTRACED: 13 cells in 2018-2034 (13 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,GANLEC,,,2018,,0.2499,"UNTRACED: 8 cells in 2018-2033 (8 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5CARGAN,,,2018,,0.0833,"UNTRACED: 4 cells in 2018-2021 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5OTHCOV,,,2018,,0.106,"UNTRACED: 4 cells in 2018-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5MGRPRIFORCOV,,,2018,,0.0342,"UNTRACED: 1 cells in 2018 with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5MGRSECFORCOV,,,2018,,0.0119,"UNTRACED: 6 cells in 2018-2023 (6 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5PLMPRIFORCOV,,,2021,,0.1131,"UNTRACED: 4 cells in 2021-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5PLMSECFORCOV,,,2018,,0.0224,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5WETSECFORCOV,,,2018,,0.3013,"UNTRACED: 4 cells in 2018-2024 (4 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5DRYPRIFORCOV,,,2018,,0.0363,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+R7,WARN,CR_AFOLU,LTS,b1,TotalTechnologyAnnualActivityLowerLimit,T5DRYSECFORCOV,,,2018,,0.0262,"UNTRACED: 7 cells in 2018-2024 (7 years) with no workbook, rule or register origin"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5INDCEM_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPULIME_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUGLASS_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUCARBONATE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUNITRIC_ACID,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUCARBIDE_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPULUBRI_OILS,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPULUBRI_GREASE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2020 (3 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUPARAFFIN,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUFIRE_PROT_HFC125,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2020 (3 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUAEROSOLS_HFC152a,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUFLUOR_GLASS_HFC152a,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,BAU,b1,OutputActivityRatio,,E5IPPUSF6_USE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+R8,WARN,CR_IPPU,BAU,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_IPPU,BAU,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5INDCEM_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPULIME_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUGLASS_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUCARBONATE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUNITRIC_ACID,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUCARBIDE_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPULUBRI_OILS,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPULUBRI_GREASE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2020 (3 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUPARAFFIN,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUFIRE_PROT_HFC125,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2020 (3 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUAEROSOLS_HFC152a,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUFLUOR_GLASS_HFC152a,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,NDC,b1,OutputActivityRatio,,E5IPPUSF6_USE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+R8,WARN,CR_IPPU,NDC,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_IPPU,NDC,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5INDCEM_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPULIME_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUGLASS_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUCARBONATE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUNITRIC_ACID,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2050 (33 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUCARBIDE_PROD,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPULUBRI_OILS,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPULUBRI_GREASE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2020 (3 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUPARAFFIN,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUFIRE_PROT_HFC125,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2020 (3 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUAEROSOLS_HFC152a,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUFLUOR_GLASS_HFC152a,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+S3,WARN,CR_IPPU,LTS,b1,OutputActivityRatio,,E5IPPUSF6_USE,,2018,,,"fuel produced but neither demanded, used nor tagged in 2018-2019 (2 years)"
+R8,WARN,CR_IPPU,LTS,b1,,RAW_MAT_CLK,RAW_MAT_CLK,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_IPPU,LTS,b1,,RAW_MAT_CEM,RAW_MAT_CEM,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_WASTE,BAU,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_WASTE,BAU,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_WASTE,NDC,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_WASTE,NDC,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_WASTE,LTS,b1,,OPEN_BURN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
+R8,WARN,CR_WASTE,LTS,b1,,SIT_CLAN,NO_COLL_SDF,,,,,"technology without input fuel, without a limit on activity or capacity, and with zero capital and variable cost (a free unlimited source)"
