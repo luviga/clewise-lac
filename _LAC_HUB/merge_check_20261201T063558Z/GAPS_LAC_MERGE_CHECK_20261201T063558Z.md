@@ -28,7 +28,8 @@
 9. The pull request body is CHANGES with the first line the brief asks for and no attribution line, as in the earlier
    pull requests of the repository.
 10. The job's scripts (`copy_data.py`, `analyse.py`, `d2_rows.py`) lived in the job's temporary folder and are not
-    committed: the brief lists the job folder files and says no other file. They were deleted with that folder.
+    committed: the brief lists the job folder files and says no other file. They remain in that folder, which was not deleted
+    (see Incidents).
 11. The brief copy is kept verbatim, with the folder names and commit hashes it holds, as every earlier brief copy in
     `_LAC_HUB` is. The files this job wrote name clones by their pull request ("the #26 job clone") and commits by
     their role, so they hold no machine path and no commit hash; `source_files.csv` names the source clone the same
@@ -62,5 +63,9 @@
 - The background shell that ran both suite points reported exit 1, while the suite's own lines in its logs read
   "b1 exit 0" and "final exit 0" and both result files are complete. The exit code of the wrapper came from the shell,
   not from the suite.
+- Step 6: the session's safety check refused the removal of the job's temporary folder (8.4 MB: the job's scripts,
+  logs, the models table copy, the file lists and the two experiment outputs). It is left for Luis to delete. The
+  temporary worktree inside it was removed with `git worktree remove`. This note was added in a commit after the
+  job folder commit.
 - None of the read-only clones was written; the only git commands run in them were `rev-parse`, `remote get-url`,
   `status` and `sparse-checkout list`, all of which only read.
