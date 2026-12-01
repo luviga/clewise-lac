@@ -1,0 +1,5 @@
+model,sheet,cell,scenario,parameter,technology,year,before,after
+HON_AFOLU,SmartGrid,AN192,NDC,TotalTechnologyAnnualActivityUpperLimit,AG_CAF,2046,0.47975,0.4797
+HON_AFOLU,SmartGrid,AR187,NDC,TotalTechnologyAnnualActivityUpperLimit,AG_MAI,2050,0.47975,0.4797
+HON_AFOLU,SmartGrid,AN349,LTS,TotalTechnologyAnnualActivityUpperLimit,AG_CAF,2046,0.47975,0.4797
+HON_AFOLU,SmartGrid,AR344,LTS,TotalTechnologyAnnualActivityUpperLimit,AG_MAI,2050,0.47975,0.4797

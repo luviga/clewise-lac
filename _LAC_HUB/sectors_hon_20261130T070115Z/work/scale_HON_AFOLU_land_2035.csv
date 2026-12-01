@@ -1,0 +1,4 @@
+model,group,year,factor,status,objective,solved_cut,target,values_written,values_not_found,bounded_or_kept,seconds
+HON_AFOLU,land,2035,0.02,OPTIMAL,428440.4823,0.1042,0.099101,1114,0,0,215.9
+HON_AFOLU,land,2035,0.018,OPTIMAL,428436.5072,0.094,0.099101,1114,0,0,210.5
+HON_AFOLU,land,2035,0.018999,OPTIMAL,428438.4822,0.099,0.099101,1114,0,0,213.4

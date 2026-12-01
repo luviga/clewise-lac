@@ -1,0 +1,2 @@
+model,group,year,factor,status,objective,solved_cut,target,values_written,values_not_found,bounded_or_kept,seconds
+HON_WASTE,waste,2030,1.2971,OPTIMAL,7037.220499,530.85,530.9318,252,0,0,8.8

@@ -3970,6 +3970,78 @@ if __name__ == '__main__':
     #
     #
     #########################################################################################
+    #########################################################################################
+    # LAC_SECTORS_HON history rule: every input of a policy scenario for the years up to the last history year equals
+    # the base scenario (BAU). The last history year is history_end_year of config/scenarios/rules/stage_controller.csv,
+    # read through lac_tables.py at the repository root (found by walking up from this script's folder). Values are
+    # replaced in place (the data file printer writes the tables by position): a key the base scenario holds takes its
+    # value; a key it lacks takes the parameter default of B1_Default_Param.xlsx, as the base scenario then reads the
+    # default.
+    _here = os.path.dirname(os.path.abspath(__file__))
+    _root = _here
+    while not os.path.exists(os.path.join(_root, 'lac_tables.py')) and os.path.dirname(_root) != _root:
+        _root = os.path.dirname(_root)
+    sys.path.insert(0, _root)
+    import lac_tables as _LT
+    _hist_end = int(_LT.controller('history_end_year'))
+    _hist_log = []
+    for _sc in scenario_list:
+        if _sc == ref_scenario:
+            continue
+        for _par, _tab in stable_scenarios[_sc].items():
+            if 'y' not in _tab or _par not in stable_scenarios[ref_scenario]:
+                continue
+            _btab = stable_scenarios[ref_scenario][_par]
+            _cols = [c for c in _tab if c != 'value']
+            _bvals = {}
+            for _i in range(len(_btab['value'])):
+                _bvals[tuple(str(_btab[c][_i]) for c in _cols)] = _btab['value'][_i]
+            _dflt = list_param_default_value_value[list_param_default_value_params.index(_par)]
+            for _i in range(len(_tab['value'])):
+                if int(float(_tab['y'][_i])) > _hist_end:
+                    continue
+                _k = tuple(str(_tab[c][_i]) for c in _cols)
+                _new = _bvals.get(_k, _dflt)
+                try:
+                    _same = float(_new) == float(_tab['value'][_i])
+                except (TypeError, ValueError):
+                    _same = str(_new) == str(_tab['value'][_i])
+                if not _same:
+                    _hist_log.append([_sc, _par] + list(_k) + [_tab['value'][_i], _new])
+                    _tab['value'][_i] = _new
+        # keys BAU holds that the policy table lacks: appended with the BAU history and the default after it
+        for _par, _btab in stable_scenarios[ref_scenario].items():
+            if 'y' not in _btab or _par not in stable_scenarios[_sc]:
+                continue
+            _tab = stable_scenarios[_sc][_par]
+            _cols = [c for c in _btab if c != 'value']
+            if sorted(_cols) != sorted(c for c in _tab if c != 'value'):
+                continue
+            _gcols = [c for c in _cols if c != 'y']
+            _have = {tuple(str(_tab[c][_i]) for c in _gcols) for _i in range(len(_tab['value']))}
+            _dflt = list_param_default_value_value[list_param_default_value_params.index(_par)]
+            _groups = {}
+            for _i in range(len(_btab['value'])):
+                _g = tuple(str(_btab[c][_i]) for c in _gcols)
+                if _g not in _have:
+                    _groups.setdefault(_g, []).append(_i)
+            for _g, _idx in _groups.items():
+                _hist = [_i for _i in _idx if int(float(_btab['y'][_i])) <= _hist_end]
+                if not any(float(_btab['value'][_i]) != float(_dflt) for _i in _hist):
+                    continue
+                for _i in _idx:
+                    _new = _btab['value'][_i] if int(float(_btab['y'][_i])) <= _hist_end else _dflt
+                    for c in _cols:
+                        _tab[c].append(_btab[c][_i])
+                    _tab['value'].append(_new)
+                    if int(float(_btab['y'][_i])) <= _hist_end:
+                        _hist_log.append([_sc, _par] + [str(_btab[c][_i]) for c in _cols] + ['absent', _new])
+    with open('./Executables/history_rule_log.csv', 'w', newline='') as _fh:
+        _w = csv.writer(_fh)
+        _w.writerow(['scenario', 'parameter', 'key', 'before', 'after'])
+        for _r in _hist_log:
+            _w.writerow([_r[0], _r[1], ';'.join(str(x) for x in _r[2:-2]), _r[-2], _r[-1]])
+    print('history rule: values set to the base scenario', len(_hist_log))
     if is_this_last_update == True:
         #
         print('3: Let us store the inputs for later analysis.')

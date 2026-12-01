@@ -1,0 +1,5 @@
+largest factor within the physical bounds 1.006896
+['HON_AFOLU', 'land', 2035, 0.02, 'OPTIMAL', '428440.4823', 0.1042, 0.099101, 1114, 0, 0, 215.9]
+['HON_AFOLU', 'land', 2035, 0.018, 'OPTIMAL', '428436.5072', 0.094, 0.099101, 1114, 0, 0, 210.5]
+['HON_AFOLU', 'land', 2035, 0.018999, 'OPTIMAL', '428438.4822', 0.099, 0.099101, 1114, 0, 0, 213.4]
+{"model": "HON_AFOLU", "group": "land", "year": 2035, "target": 0.099101, "labels": ["CO2e_LULUCF", "-CO2e_LULUCF@AG_RIC"], "bau": -5.564423199999999, "factor": 0.0189990466926069, "f30": 0.03718667164457688, "fixed": {"agriculture": [1.3442622479051352, 1.3442622479051352]}, "factor_limit": 1.0068964644310934, "solved_cut": 0.09903590000000051, "gap_percent": -0.066, "reached": true, "solves": 3}

@@ -1,0 +1,25 @@
+{
+ "model": "HON_AFOLU",
+ "group": "land",
+ "year": 2030,
+ "target": 0.099888,
+ "labels": [
+  "CO2e_LULUCF",
+  "-CO2e_LULUCF@AG_RIC"
+ ],
+ "bau": -5.5638308,
+ "factor": 0.03718667164457688,
+ "f30": null,
+ "fixed": {
+  "agriculture": [
+   1.3442622479051352,
+   1.3442622479051352
+  ]
+ },
+ "factor_limit": 1.0068026771768928,
+ "solved_cut": 0.09980850000000085,
+ "gap_percent": -0.08,
+ "reached": true,
+ "solves": 3,
+ "note": "search on 6-decimal trial values reached the figure (2030: f 0.0372 gave 0.0998 Mt; 2035: f 0.0190 gave 0.0990 Mt); with the 4 decimals the runner writes the response steps between levels (work/scale_af_land_20*_r4.out) and the closest factor is kept"
+}

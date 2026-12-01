@@ -1,0 +1,4 @@
+model,group,year,factor,status,objective,solved_cut,target,values_written,values_not_found,bounded_or_kept,seconds
+HON_IPPU,ippu,2030,1.0,OPTIMAL,2239.531027,386.69,447.7782,525,0,0,12.2
+HON_IPPU,ippu,2030,1.2,OPTIMAL,2151.24141,438.76,447.7782,525,0,0,15.1
+HON_IPPU,ippu,2030,1.234639,OPTIMAL,2135.950198,447.78,447.7782,525,0,0,16.8

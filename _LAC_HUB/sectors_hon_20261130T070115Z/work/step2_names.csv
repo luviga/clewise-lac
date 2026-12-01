@@ -1,0 +1,26 @@
+model,sheet,scenario,change
+HON_AFOLU,Scenarios,NDP,deactivated until its values are read (rule 4a)
+HON_AFOLU,Scenarios,LTS,built from NDC
+HON_AFOLU,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 9"
+HON_AFOLU,Mode_Shift,,"rows removed 0, renamed 0, LTS rows built 2"
+HON_AFOLU,Occupancy_Rate,,"rows removed 0, renamed 0, LTS rows built 9"
+HON_AFOLU,Electrical,,"rows removed 0, renamed 0, LTS rows built 20"
+HON_AFOLU,Tech_Adoption,,"rows removed 0, renamed 0, LTS rows built 30"
+HON_AFOLU,SmartGrid,,"rows removed 0, renamed 0, LTS rows built 143"
+HON_AFOLU,Efficiency,,"rows removed 0, renamed 0, LTS rows built 39"
+HON_AFOLU,A-Xtra_Scenarios.xlsx,NDP,Other_Scenarios set to NDC
+HON_IPPU,Scenarios,NDCincond,removed
+HON_IPPU,Scenarios,NDCcond,renamed NDC
+HON_IPPU,Scenarios,LTS,built from NDC
+HON_IPPU,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_IPPU,IPPU,,"rows removed 34, renamed 34, LTS rows built 34"
+HON_IPPU,EmissionsActivityRatio,,"rows removed 2, renamed 2, LTS rows built 2"
+HON_IPPU,A-Xtra_Scenarios.xlsx,NDCincond,Other_Scenarios set to NDC
+HON_WASTE,Scenarios,NDCincond,removed
+HON_WASTE,Scenarios,NDCcond,renamed NDC
+HON_WASTE,Scenarios,LTS,built from NDC
+HON_WASTE,Distance_Levers,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_WASTE,Waste,,"rows removed 37, renamed 37, LTS rows built 37"
+HON_WASTE,EmissionsActivityRatio,,"rows removed 8, renamed 8, LTS rows built 8"
+HON_WASTE,IPPU,,"rows removed 0, renamed 0, LTS rows built 0"
+HON_WASTE,A-Xtra_Scenarios.xlsx,NDCincond,Other_Scenarios set to NDC

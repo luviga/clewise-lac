@@ -1,0 +1,31 @@
+value_id,kind,model,group,scenario,year,quantity,published_in_model_terms,solved_or_loaded,unit,gap_percent,result,note
+HON-T010,figure,HON_AFOLU,agriculture,NDC,2030,cut against BAU,4.2953,1.7647,Mt CO2e,-58.916,unreachable (For the Discussion),model BAU 6.5590; published 4534.3 kt over the NDC sector BAU 6924 kt = 0.654867
+HON-T010,figure,HON_AFOLU,agriculture,LTS,2030,cut against BAU,4.2953,1.7647,Mt CO2e,-58.916,unreachable (For the Discussion),model BAU 6.5590; published 4534.3 kt over the NDC sector BAU 6924 kt = 0.654867
+HON-T011,figure,HON_AFOLU,agriculture,NDC,2035,cut against BAU,6.4038,2.9564,Mt CO2e,-53.833,unreachable (For the Discussion),model BAU 6.7498; published 6801.5 kt over the NDC sector BAU 7169 kt = 0.948738
+HON-T011,figure,HON_AFOLU,agriculture,LTS,2035,cut against BAU,6.4038,2.9564,Mt CO2e,-53.833,unreachable (For the Discussion),model BAU 6.7498; published 6801.5 kt over the NDC sector BAU 7169 kt = 0.948738
+HON-T012,figure,HON_IPPU,ippu,NDC,2030,cut against BAU,447.7782,447.78,kt CO2e,0.0,met within 1 percent,model BAU 2721.5100; published 503.8 kt over the NDC sector BAU 3062 kt = 0.164533
+HON-T012,figure,HON_IPPU,ippu,LTS,2030,cut against BAU,447.7782,447.78,kt CO2e,0.0,met within 1 percent,model BAU 2721.5100; published 503.8 kt over the NDC sector BAU 3062 kt = 0.164533
+HON-T013,figure,HON_IPPU,ippu,NDC,2035,cut against BAU,646.9771,646.98,kt CO2e,0.0,met within 1 percent,model BAU 3039.2600; published 755.7 kt over the NDC sector BAU 3550 kt = 0.212873
+HON-T013,figure,HON_IPPU,ippu,LTS,2035,cut against BAU,646.9771,646.98,kt CO2e,0.0,met within 1 percent,model BAU 3039.2600; published 755.7 kt over the NDC sector BAU 3550 kt = 0.212873
+HON-T014,figure,HON_WASTE,waste,NDC,2030,cut against BAU,530.9318,530.89,kt CO2e,-0.008,met within 1 percent,model BAU 3343.8800; published 503.8 kt over the NDC sector BAU 3173 kt = 0.158777
+HON-T014,figure,HON_WASTE,waste,LTS,2030,cut against BAU,530.9318,530.89,kt CO2e,-0.008,met within 1 percent,model BAU 3343.8800; published 503.8 kt over the NDC sector BAU 3173 kt = 0.158777
+HON-T015,figure,HON_WASTE,waste,NDC,2035,cut against BAU,844.7651,845.18,kt CO2e,0.049,met within 1 percent,model BAU 3913.6200; published 755.7 kt over the NDC sector BAU 3501 kt = 0.215853
+HON-T015,figure,HON_WASTE,waste,LTS,2035,cut against BAU,844.7651,845.18,kt CO2e,0.049,met within 1 percent,model BAU 3913.6200; published 755.7 kt over the NDC sector BAU 3501 kt = 0.215853
+HON-T016,figure,HON_AFOLU,land,NDC,2030,cut against BAU,0.0999,0.1142,Mt CO2e,14.367,unreachable (For the Discussion),model BAU -5.5638; published 503.8 kt over the NDC sector BAU 28062 kt = 0.017953
+HON-T016,figure,HON_AFOLU,land,LTS,2030,cut against BAU,0.0999,0.1142,Mt CO2e,14.367,unreachable (For the Discussion),model BAU -5.5638; published 503.8 kt over the NDC sector BAU 28062 kt = 0.017953
+HON-T017,figure,HON_AFOLU,land,NDC,2035,cut against BAU,0.0991,0.1139,Mt CO2e,14.97,unreachable (For the Discussion),model BAU -5.5644; published 755.7 kt over the NDC sector BAU 42432 kt = 0.017810
+HON-T017,figure,HON_AFOLU,land,LTS,2035,cut against BAU,0.0991,0.1139,Mt CO2e,14.97,unreachable (For the Discussion),model BAU -5.5644; published 755.7 kt over the NDC sector BAU 42432 kt = 0.017810
+HON-T036,figure (check only),HON_AFOLU,agriculture,NDC,2035,cumulative cut 2021-2035 of the livestock labels,2.1,5.1809,Mt CO2e,146.711,reported beside the model (not matched),"labels CO2e_LULUCF_FERMEN, _GESTI, _GESTI_N2O; years up to 2024 equal BAU"
+HON-T036,figure (check only),HON_AFOLU,agriculture,LTS,2035,cumulative cut 2021-2035 of the livestock labels,2.1,5.1809,Mt CO2e,146.711,reported beside the model (not matched),"labels CO2e_LULUCF_FERMEN, _GESTI, _GESTI_N2O; years up to 2024 equal BAU"
+HON-S01,measure,HON_IPPU,ippu,NDC,2030,clinker factor of cement,0.676,0.676,fraction,,equal,
+HON-S01,measure,HON_IPPU,ippu,LTS,2030,clinker factor of cement,0.676,0.676,fraction,,equal,
+HON-S02,measure,HON_IPPU,ippu,NDC,2035,clinker factor of cement,0.665,0.665,fraction,,equal,
+HON-S02,measure,HON_IPPU,ippu,LTS,2035,clinker factor of cement,0.665,0.665,fraction,,equal,
+HON-T046,measure,HON_WASTE,waste,NDC,2030,solid waste generation cut against BAU,0.05,0.05,fraction,,equal within the 4-decimal rounding,"generation BAU 2907.6585999999998, NDC 2762.2757"
+HON-T047,measure,HON_WASTE,waste,NDC,2035,solid waste generation cut against BAU,0.1,0.1,fraction,,equal within the 4-decimal rounding,"generation BAU 3309.3210999999997, NDC 2978.389"
+HON-S04,measure,HON_WASTE,waste,NDC,2030,rate of use of recoverable waste,0.22,0.22,fraction,,equal within the 4-decimal rounding,separated 607.7007 of 2762.2757
+HON-S05,measure,HON_WASTE,waste,NDC,2035,rate of use of recoverable waste,0.3,0.3,fraction,,equal within the 4-decimal rounding,separated 893.5167 of 2978.389
+HON-T046,measure,HON_WASTE,waste,LTS,2030,solid waste generation cut against BAU,0.05,0.05,fraction,,equal within the 4-decimal rounding,"generation BAU 2907.6585999999998, LTS 2762.2757"
+HON-T047,measure,HON_WASTE,waste,LTS,2035,solid waste generation cut against BAU,0.1,0.1,fraction,,equal within the 4-decimal rounding,"generation BAU 3309.3210999999997, LTS 2978.389"
+HON-S04,measure,HON_WASTE,waste,LTS,2030,rate of use of recoverable waste,0.22,0.22,fraction,,equal within the 4-decimal rounding,separated 607.7007 of 2762.2757
+HON-S05,measure,HON_WASTE,waste,LTS,2035,rate of use of recoverable waste,0.3,0.3,fraction,,equal within the 4-decimal rounding,separated 893.5167 of 2978.389

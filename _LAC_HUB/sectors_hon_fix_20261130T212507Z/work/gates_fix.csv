@@ -1,0 +1,21 @@
+gate,model,count,note
+6.1 names,HON_AFOLU,0,"activated ['BAU', 'LTS', 'NDC']; compiled folders ['BAU', 'LTS', 'NDC']"
+6.2 history,HON_AFOLU,0,keys up to 2024 that BAU holds and NDC or LTS sets differently
+6.2 history (keys only in a policy scenario),HON_AFOLU,280,"keys BAU lacks, at the declared default (as at the head)"
+6.3 LTS equals NDC through 2035,HON_AFOLU,0,differing keys
+6.4 EmissionsPenalty 0,HON_AFOLU,0,non-zero values
+6.4 same cost in every scenario,HON_AFOLU,0,cost keys differing from BAU
+6.1 names,HON_IPPU,0,"activated ['BAU', 'LTS', 'NDC']; compiled folders ['BAU', 'LTS', 'NDC']"
+6.2 history,HON_IPPU,0,keys up to 2024 that BAU holds and NDC or LTS sets differently
+6.2 history (keys only in a policy scenario),HON_IPPU,0,"keys BAU lacks, at the declared default (as at the head)"
+6.3 LTS equals NDC through 2035,HON_IPPU,0,differing keys
+6.4 EmissionsPenalty 0,HON_IPPU,0,non-zero values
+6.4 same cost in every scenario,HON_IPPU,0,cost keys differing from BAU
+6.1 names,HON_WASTE,0,"activated ['BAU', 'LTS', 'NDC']; compiled folders ['BAU', 'LTS', 'NDC']"
+6.2 history,HON_WASTE,0,keys up to 2024 that BAU holds and NDC or LTS sets differently
+6.2 history (keys only in a policy scenario),HON_WASTE,0,"keys BAU lacks, at the declared default (as at the head)"
+6.3 LTS equals NDC through 2035,HON_WASTE,0,differing keys
+6.4 EmissionsPenalty 0,HON_WASTE,0,non-zero values
+6.4 same cost in every scenario,HON_WASTE,0,cost keys differing from BAU
+"6.6 rule N1, unscaled cells",all,0,2604 cells; every one at the value the model held before any factor
+"6.6 rule N1, scaling tables in inputs/",all,0,

@@ -1,0 +1,29 @@
+run,model,check,class,count
+baseline,HON_AFOLU,R4,FAIL,164
+baseline,HON_AFOLU,R5,FAIL,398
+baseline,HON_IPPU,R5,FAIL,68
+baseline,HON_WASTE,R5,FAIL,48
+baseline,HON_AFOLU,R7,WARN,454
+baseline,HON_IPPU,R7,WARN,39
+baseline,HON_WASTE,R7,WARN,40
+baseline,HON_AFOLU,R8,WARN,47
+baseline,HON_IPPU,R8,WARN,6
+baseline,HON_WASTE,R8,WARN,3
+baseline,HON_AFOLU,S3,WARN,117
+baseline,HON_IPPU,S3,WARN,3
+baseline,HON_WASTE,S3,WARN,12
+baseline,HON_AFOLU,S6,WARN,124
+final,HON_AFOLU,R7,WARN,446
+final,HON_IPPU,R7,WARN,39
+final,HON_WASTE,R7,WARN,44
+final,HON_AFOLU,R8,WARN,47
+final,HON_IPPU,R8,WARN,6
+final,HON_WASTE,R8,WARN,3
+final,HON_AFOLU,S3,WARN,115
+final,HON_IPPU,S3,WARN,3
+final,HON_WASTE,S3,WARN,12
+final,HON_AFOLU,S6,WARN,124
+#20 counts (brief),HON_AFOLU,R4,FAIL,164
+#20 counts (brief),HON_AFOLU,R5,FAIL,398
+#20 counts (brief),HON_IPPU,R5,FAIL,68
+#20 counts (brief),HON_WASTE,R5,FAIL,48
