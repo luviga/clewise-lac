@@ -1,0 +1,5 @@
+model,check,class,head_count,count_now
+GUA_IPPU,R8,WARN,6,6
+GUA_IPPU,S3,WARN,5,0
+GUA_WASTE,R8,WARN,3,3
+GUA_WASTE,S3,WARN,9,9

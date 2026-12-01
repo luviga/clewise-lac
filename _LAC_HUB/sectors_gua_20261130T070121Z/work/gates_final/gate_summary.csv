@@ -1,0 +1,5 @@
+check,class,model,point,count
+R8,WARN,GUA_IPPU,b1,6
+R8,WARN,GUA_WASTE,b1,3
+S3,WARN,GUA_IPPU,b1,5
+S3,WARN,GUA_WASTE,b1,9

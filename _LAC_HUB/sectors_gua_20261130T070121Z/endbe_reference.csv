@@ -1,0 +1,6 @@
+sector,printed_points_kt,value_ids,cumulative_reference_2019_2050_kt,cumulative_cut_kt,cut_value_id,percentage_cut,formula
+Industry,2015:4700;2030:9500;2050:16700,GUA-P057;GUA-P058;GUA-P059,358480.0,103000,GUA-T063,0.287324,"straight line between the printed years, summed over 2019-2050; percentage = cumulative cut / cumulative reference"
+Agriculture,2015:10000;2030:12000;2050:15000,GUA-P060;GUA-P061;GUA-P062,406700.0,753000,GUA-T064,1.851488,"straight line between the printed years, summed over 2019-2050; percentage = cumulative cut / cumulative reference"
+LULUCF,2015:71000;2030:98000;2050:146000,GUA-P063;GUA-P064;GUA-P065,3521200.0,1236000,GUA-T065,0.351017,"straight line between the printed years, summed over 2019-2050; percentage = cumulative cut / cumulative reference"
+Waste,2015:2000;2050:4000,GUA-P066;GUA-R066,99657.1,186000,GUA-T066,1.866399,"straight line between the printed years, summed over 2019-2050; percentage = cumulative cut / cumulative reference"
+AFOLU (agriculture + LULUCF),,GUA-P060 to GUA-P065,3927900.0,1989000,GUA-T064+GUA-T065,0.506377,"sum of the two sectors, as GUA_AFOLU has one co2e label for both"

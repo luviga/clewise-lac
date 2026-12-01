@@ -1,0 +1,19 @@
+file,why
+Guatemala/GUA_AFOLU/1_Parameters/BAU/CapitalCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/BAU/EmissionActivityRatio.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/BAU/FixedCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/BAU/SpecifiedAnnualDemand.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/BAU/TotalTechnologyAnnualActivityLowerLimit.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/BAU/TotalTechnologyAnnualActivityUpperLimit.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/BAU/VariableCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/LTS/CapitalCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/LTS/EmissionActivityRatio.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/LTS/FixedCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/LTS/SpecifiedAnnualDemand.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/LTS/VariableCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/NDC/CapitalCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/NDC/EmissionActivityRatio.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/NDC/FixedCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/NDC/SpecifiedAnnualDemand.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/1_Parameters/NDC/VariableCost.csv,same keyed values within 1e-12 relative
+Guatemala/GUA_AFOLU/SelectedResults.csv,run summary of the last solve

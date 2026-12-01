@@ -1,0 +1,16 @@
+check,scenario,what,result,detail
+translation,BAU,glpsol --check -m Long_Model.txt -d data_land.txt,pass,Number of non-zeros (objrow) =       35
+translation,NDC,glpsol --check -m Long_Model.txt -d data_land.txt,pass,Number of non-zeros (objrow) =       35
+translation,LTS,glpsol --check -m Long_Model.txt -d data_land.txt,pass,Number of non-zeros (objrow) =       35
+history identical,NDC,keys up to 2024 differing from BAU,pass,0
+history identical,LTS,keys up to 2024 differing from BAU,pass,0
+LTS equals NDC through 2035,LTS,keys up to 2035 differing from NDC,pass,0
+every EmissionsPenalty 0,BAU,non-zero EmissionsPenalty values,pass,0
+every EmissionsPenalty 0,NDC,non-zero EmissionsPenalty values,pass,0
+every EmissionsPenalty 0,LTS,non-zero EmissionsPenalty values,pass,0
+same cost in every scenario,NDC,cost values differing from BAU,pass,0
+same cost in every scenario,LTS,cost values differing from BAU,pass,0
+every policy difference in the register,"NDC, LTS",differences with no register row,pass,0
+solves OPTIMAL,BAU,glpsol status of the data file,pass,OPTIMAL objective 6450.390903
+solves OPTIMAL,LTS,glpsol status of the data file,pass,OPTIMAL objective 6532.001161
+solves OPTIMAL,NDC,glpsol status of the data file,pass,OPTIMAL objective 6515.149307

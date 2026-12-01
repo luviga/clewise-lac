@@ -551,15 +551,23 @@ for d in range( len( list_dicts ) ):
     df_to_print = overall_param_df_dict[ list_dicts[d] ]    
     df_to_print.to_csv( './A2_Output_Params/BAU/' + list_dicts[d] + '.csv', index=False, header=True)
 #
+# LAC_SECTORS_GUA: the policy tables go to one folder per policy scenario that B1_Scenario_Config.xlsx activates
+# (sheet Scenarios, rows with Activated YES and Base not YES), named by the Reference column the B1 runner reads. A
+# policy folder also gets the header-only tables of A2_Output_Params/Default that this compiler never writes.
+import os as _os
+import shutil as _shutil
+_scen_sheet = pd.read_excel( './B1_Scenario_Config.xlsx', sheet_name='Scenarios' )
+_policy_scenarios = [ str( r ) for r, a, b in zip( _scen_sheet['Reference'], _scen_sheet['Activated'], _scen_sheet['Base'] )
+                      if str( a ).strip().upper() == 'YES' and str( b ).strip().upper() != 'YES' ]
 list_dicts = list( overall_param_df_dict_ndp.keys() )
-for d in range( len( list_dicts ) ):
-    df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ]
-    df_to_print = df_to_print.replace( { 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:"NDP"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDP/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"NDP":"NDPhigh"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDPhigh/' + list_dicts[d] + '.csv', index=False, header=True)
-    df_to_print = df_to_print.replace( { 'Scenario':{"NDPhigh":"NDPlow"} } )
-    df_to_print.to_csv( './A2_Output_Params/NDPlow/' + list_dicts[d] + '.csv', index=False, header=True)
+for _scen in _policy_scenarios:
+    _os.makedirs( './A2_Output_Params/' + _scen, exist_ok=True )
+    for d in range( len( list_dicts ) ):
+        df_to_print = overall_param_df_dict_ndp[ list_dicts[d] ].replace( { 'Scenario':{ other_setup_params[ 'Main_Scenario' ]:_scen } } )
+        df_to_print.to_csv( './A2_Output_Params/' + _scen + '/' + list_dicts[d] + '.csv', index=False, header=True)
+    for _f in _os.listdir( './A2_Output_Params/Default' ):
+        if not _os.path.exists( './A2_Output_Params/' + _scen + '/' + _f ):
+            _shutil.copy2( './A2_Output_Params/Default/' + _f, './A2_Output_Params/' + _scen + '/' + _f )
 #
 end_2 = time.time()   
 time_elapsed_2 = -start1 + end_2

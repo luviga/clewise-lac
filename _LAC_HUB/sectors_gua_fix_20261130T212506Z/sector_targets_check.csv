@@ -1,0 +1,13 @@
+model,scenario,year,value_id,quantity,labels,model_value,published_value,cells_differing,result
+GUA_AFOLU,NDC,2025-2050,GUA-M01,"measure loaded: gross deforestation (Mha), lower and upper limit, straight line from 0.038674 in 2024 to 0.020833 in 2035, held after",Deforestacion,0.020833,0.020833,0,equal
+GUA_AFOLU,NDC,2035,GUA-M02,check: forest gain at or above 0.022994 Mha,Restauracion,0.032933809031054,0.022994,,pass
+GUA_AFOLU,NDC,2035,GUA-M03,check: net deforestation at or below 0 (gain minus gross deforestation at or above 0),Restauracion - Deforestacion,0.012101,0,,pass
+GUA_AFOLU,LTS,2025-2035,GUA-M01,"measure loaded: gross deforestation (Mha), lower and upper limit, straight line from 0.038674 in 2024 to 0.020833 in 2035, held after",Deforestacion,0.020833,0.020833,0,equal
+GUA_AFOLU,LTS,2035,GUA-M02,check: forest gain at or above 0.022994 Mha,Restauracion,0.032933809031054,0.022994,,pass
+GUA_AFOLU,LTS,2035,GUA-M03,check: net deforestation at or below 0 (gain minus gross deforestation at or above 0),Restauracion - Deforestacion,0.012101,0,,pass
+GUA_IPPU,NDC,2024,GUA-M04,"check: HFC use in CO2e at or below 1.0 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.5541,1.218,,pass
+GUA_IPPU,NDC,2029,GUA-M04,"check: HFC use in CO2e at or below 0.9 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.5049,1.0962,,pass
+GUA_IPPU,NDC,2035,GUA-M04,"check: HFC use in CO2e at or below 0.7 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.3614,0.8526,,pass
+GUA_IPPU,LTS,2024,GUA-M04,"check: HFC use in CO2e at or below 1.0 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.5541,1.218,,pass
+GUA_IPPU,LTS,2029,GUA-M04,"check: HFC use in CO2e at or below 0.9 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.5049,1.0962,,pass
+GUA_IPPU,LTS,2035,GUA-M04,"check: HFC use in CO2e at or below 0.7 of the Kigali baseline 1.218 Mt (model quantity: emissions, not consumption)",HFC demand x emission factor,0.3614,0.8526,,pass
