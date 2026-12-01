@@ -1,5 +1,7 @@
 # REPORT LAC_RULES_FIX (stamp 20261130T070102Z)
 
+The scaling results of this report are superseded by `_LAC_HUB/rules_fix2_20261130T212454Z/`: since 30 November 2026 no input is scaled to a published total and no scenario carries an emissions cap.
+
 Pull request #28 (draft), on main after #21. The merged energy and sector inputs now follow the rules of 30 November
 (hubs 20 and 21). The check suite reports 0 FAIL at b1 and at final for the eleven models this job may change, and R11
 (new) reports 0 FAIL over the tracked input tables. The energy chain was not solved: its data files were only

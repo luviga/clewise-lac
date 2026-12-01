@@ -1,5 +1,7 @@
 # REPORT LAC_SECTORS_DR (stamp 20261129T231051Z)
 
+The scaling results of this report are superseded by `_LAC_HUB/rules_fix2_20261130T212454Z/`: since 30 November 2026 no input is scaled to a published total and no scenario carries an emissions cap.
+
 Pull request: #24 (draft), branch `job/sectors-dr`, from `main` at #20 (start check: tree as the brief names it; main
 had not moved when the branch was pushed). Energy models untouched and never solved.
 

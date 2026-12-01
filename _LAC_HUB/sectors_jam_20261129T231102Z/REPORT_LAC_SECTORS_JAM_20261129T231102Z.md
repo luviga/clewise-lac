@@ -1,5 +1,7 @@
 # REPORT LAC_SECTORS_JAM 20261129T231102Z
 
+The scaling results of this report are superseded by `_LAC_HUB/rules_fix2_20261130T212454Z/`: since 30 November 2026 no input is scaled to a published total and no scenario carries an emissions cap.
+
 Pull request: #21 (draft), on `main` after #20.
 
 The Jamaica sector models JAM_AFOLU and JAM_WASTE now carry BAU, NDC and LTS only, built from NDC 3.0 (JAM-01) and the 2050 long-term strategy (JAM-02). History up to 2024 is the same in every scenario, LTS equals NDC through 2035, every scenario solves OPTIMAL, and the check suite at `b1` finds no FAIL for these models. Judgement calls are in GAPS, file changes in CHANGES.

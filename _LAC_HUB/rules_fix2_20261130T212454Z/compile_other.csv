@@ -1,0 +1,31 @@
+model,scenario,data_file_written,data_file_mb,written_after_start,translation,rows,columns,check_seconds,model_seconds,steps,round
+RD_AFOLU,BAU,yes,0.58,yes,translated,11789033,11742115,172.3,425.2,a2 exit 0 (30.0s); b1 exit 0 (395.0s),step 6 (rule 6.4)
+RD_AFOLU,NDC,yes,0.57,yes,translated,11789116,11742141,128.5,425.2,a2 exit 0 (30.0s); b1 exit 0 (395.0s),step 6 (rule 6.4)
+RD_AFOLU,LTS,yes,0.57,yes,translated,11789116,11742141,172.1,425.2,a2 exit 0 (30.0s); b1 exit 0 (395.0s),step 6 (rule 6.4)
+RD_IPPU,BAU,yes,0.04,yes,translated,209746,204368,3.6,33.6,a2 exit 0 (21.3s); b1 exit 0 (12.1s),step 6
+RD_IPPU,NDC,yes,0.04,yes,translated,209746,204368,3.5,33.6,a2 exit 0 (21.3s); b1 exit 0 (12.1s),step 6
+RD_IPPU,LTS,yes,0.04,yes,translated,209746,204368,3.6,33.6,a2 exit 0 (21.3s); b1 exit 0 (12.1s),step 6
+RD_WASTE,BAU,yes,0.07,yes,translated,398424,390612,6.2,62.9,a2 exit 0 (47.9s); b1 exit 0 (14.8s),step 6
+RD_WASTE,NDC,yes,0.07,yes,translated,398369,390612,6.3,62.9,a2 exit 0 (47.9s); b1 exit 0 (14.8s),step 6
+RD_WASTE,LTS,yes,0.07,yes,translated,398369,390612,6.2,62.9,a2 exit 0 (47.9s); b1 exit 0 (14.8s),step 6
+ECU_AGR,BAU,yes,0.31,yes,translated,2731881,2712992,45.7,123.6,a2 exit 0 (18.1s); b1 exit 0 (105.3s),"step 6 (rule 6.4, LTS-only row)"
+ECU_AGR,NDC,yes,0.31,yes,translated,2731881,2712992,45.6,123.6,a2 exit 0 (18.1s); b1 exit 0 (105.3s),"step 6 (rule 6.4, LTS-only row)"
+ECU_AGR,LTS,yes,0.31,yes,translated,2731881,2712992,45.7,123.6,a2 exit 0 (18.1s); b1 exit 0 (105.3s),"step 6 (rule 6.4, LTS-only row)"
+ECU_IPPU,BAU,yes,0.05,yes,translated,340892,334276,9.2,73.0,a2 exit 0 (46.8s); b1 exit 0 (25.8s),round 1 (step 5)
+ECU_IPPU,NDC,yes,0.05,yes,translated,340892,334276,10.0,73.0,a2 exit 0 (46.8s); b1 exit 0 (25.8s),round 1 (step 5)
+ECU_IPPU,LTS,yes,0.05,yes,translated,340892,334276,10.0,73.0,a2 exit 0 (46.8s); b1 exit 0 (25.8s),round 1 (step 5)
+ECU_USCUSS,BAU,yes,0.58,yes,translated,7663672,7632896,282.2,452.7,a2 exit 0 (64.7s); b1 exit 0 (387.7s),round 1 (step 5)
+ECU_USCUSS,NDC,yes,0.58,yes,translated,7663698,7632922,275.4,452.7,a2 exit 0 (64.7s); b1 exit 0 (387.7s),round 1 (step 5)
+ECU_USCUSS,LTS,yes,0.58,yes,translated,7663698,7632922,282.0,452.7,a2 exit 0 (64.7s); b1 exit 0 (387.7s),round 1 (step 5)
+ECU_WASTE,BAU,yes,0.05,yes,translated,164093,159279,3.2,54.0,a2 exit 0 (39.6s); b1 exit 0 (14.2s),round 1 (step 5)
+ECU_WASTE,NDC,yes,0.06,yes,translated,164117,159279,3.1,54.0,a2 exit 0 (39.6s); b1 exit 0 (14.2s),round 1 (step 5)
+ECU_WASTE,LTS,yes,0.06,yes,translated,164117,159279,3.2,54.0,a2 exit 0 (39.6s); b1 exit 0 (14.2s),round 1 (step 5)
+JAM_AFOLU,BAU,yes,0.16,yes,translated,1680631,1663583,42.5,130.8,a2 exit 0 (18.4s); b1 exit 0 (112.1s),round 1 (step 5)
+JAM_AFOLU,LTS,yes,0.16,yes,translated,1680631,1663583,42.5,130.8,a2 exit 0 (18.4s); b1 exit 0 (112.1s),round 1 (step 5)
+JAM_AFOLU,NDC,yes,0.16,yes,translated,1680631,1663583,39.6,130.8,a2 exit 0 (18.4s); b1 exit 0 (112.1s),round 1 (step 5)
+JAM_TRANSPORT,BAU,yes,0.13,yes,translated,1366575,1351276,24.4,50.1,a2 exit 0 (10.5s); b1 exit 0 (39.4s),round 2 (runner patch n4b)
+JAM_TRANSPORT,NDC,yes,0.13,yes,translated,1366709,1351307,24.8,50.1,a2 exit 0 (10.5s); b1 exit 0 (39.4s),round 2 (runner patch n4b)
+JAM_TRANSPORT,LTS,yes,0.13,yes,translated,1366685,1351307,24.4,50.1,a2 exit 0 (10.5s); b1 exit 0 (39.4s),round 2 (runner patch n4b)
+JAM_WASTE,BAU,yes,0.1,yes,translated,207743,201679,4.1,42.4,a2 exit 0 (11.8s); b1 exit 0 (30.1s),round 1 (step 5)
+JAM_WASTE,LTS,yes,0.1,yes,translated,207857,201679,4.1,42.4,a2 exit 0 (11.8s); b1 exit 0 (30.1s),round 1 (step 5)
+JAM_WASTE,NDC,yes,0.1,yes,translated,207743,201679,2.9,42.4,a2 exit 0 (11.8s); b1 exit 0 (30.1s),round 1 (step 5)
