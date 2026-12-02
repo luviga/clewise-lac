@@ -1,0 +1,11 @@
+model,scenario,file,translation,output
+CR_ENERGY,OPT,CostaRica/CR_ENERGY/t1_confection/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,translated,glpsol check: translated rows=2842970 columns=2822927 (50.9s) CostaRica\CR_ENERGY\t1_confection\Executables\OPT_FINAL_0\OPT_FINAL_0.txt
+CR_ENERGY,LTSOPT,CostaRica/CR_ENERGY/t1_confection/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,translated,glpsol check: translated rows=2842970 columns=2822927 (51.1s) CostaRica\CR_ENERGY\t1_confection\Executables\LTSOPT_FINAL_0\LTSOPT_FINAL_0.txt
+RD_ENERGY,OPT,DominicanRepublic/RD_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,translated,glpsol check: translated rows=3630190 columns=3605498 (68.6s) DominicanRepublic\RD_ENERGY\Executables\OPT_FINAL_0\OPT_FINAL_0.txt
+RD_ENERGY,LTSOPT,DominicanRepublic/RD_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,translated,glpsol check: translated rows=3630190 columns=3605498 (68.2s) DominicanRepublic\RD_ENERGY\Executables\LTSOPT_FINAL_0\LTSOPT_FINAL_0.txt
+ECU_Energy,OPT,Ecuador/ECU_Energy/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,translated,glpsol check: translated rows=3106146 columns=3085332 (55.9s) Ecuador\ECU_Energy\Executables\OPT_FINAL_0\OPT_FINAL_0.txt
+ECU_Energy,LTSOPT,Ecuador/ECU_Energy/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,translated,glpsol check: translated rows=3106146 columns=3085332 (56.4s) Ecuador\ECU_Energy\Executables\LTSOPT_FINAL_0\LTSOPT_FINAL_0.txt
+GUA_ENERGY,OPT,Guatemala/GUA_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,translated,glpsol check: translated rows=2332531 columns=2313175 (38.3s) Guatemala\GUA_ENERGY\Executables\OPT_FINAL_0\OPT_FINAL_0.txt
+GUA_ENERGY,LTSOPT,Guatemala/GUA_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,translated,glpsol check: translated rows=2332531 columns=2313175 (38.4s) Guatemala\GUA_ENERGY\Executables\LTSOPT_FINAL_0\LTSOPT_FINAL_0.txt
+HON_ENERGY,OPT,Honduras/HON_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,translated,glpsol check: translated rows=2985568 columns=2964283 (59.7s) Honduras\HON_ENERGY\Executables\OPT_FINAL_0\OPT_FINAL_0.txt
+HON_ENERGY,LTSOPT,Honduras/HON_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,translated,glpsol check: translated rows=2985568 columns=2964283 (58.6s) Honduras\HON_ENERGY\Executables\LTSOPT_FINAL_0\LTSOPT_FINAL_0.txt
