@@ -1,0 +1,87 @@
+country,sector,model,scenario,year,published_value,unit,source_id,value_id,modelled_value,difference,scope,percentage,origin_table
+Dominican Republic,AFOLU,RD_AFOLU,NDC,2030,2010.0,kt CO2e,Dominican Republic NDC 3.0 (2025) p.42; p.57,DR-T038,4107.98,2097.98,measure beside sector total,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Dominican Republic,AFOLU,RD_AFOLU,NDC,2030,29.24,kt CO2e,Dominican Republic NDC 3.0 (2025) p.42; p.53; p.54 and p.55,DR-SF-AGR,4107.98,4078.74,measure beside sector total,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Dominican Republic,AFOLU,RD_AFOLU,NDC,2030,2039.24,kt CO2e,Dominican Republic NDC 3.0 (2025) p.42,DR-SF-AFOLU,4107.98,2068.74,same scope,101.45,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Dominican Republic,IPPU,RD_IPPU,NDC,2030,191.71,kt CO2e,Dominican Republic NDC 3.0 (2025) p.41; p.50; p.52; p.163,DR-SF-IPPU,149.5,-42.21,same scope,-22.02,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Dominican Republic,waste,RD_WASTE,NDC,2030,138.54623,kt CO2e,Dominican Republic NDC 3.0 (2025) p.175; p.42; p.59,DR-T040,288.58,150.0338,measure beside sector total,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Dominican Republic,waste,RD_WASTE,NDC,2030,150.65,kt CO2e,Dominican Republic NDC 3.0 (2025) p.42; p.60,DR-T042,288.58,137.93,measure beside sector total,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Dominican Republic,waste,RD_WASTE,NDC,2030,289.2,kt CO2e,Dominican Republic NDC 3.0 (2025) p.42; p.58; p.59 and p.60,DR-SF-WASTE,288.58,-0.62,same scope,-0.21,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,agriculture,ECU_AGR,LTS,2035,16591.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.115;p.117,ECU-T044,12484.19,-4106.81,same scope,-24.75,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,agriculture,ECU_AGR,LTS,2035,16591.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.115,ECU-P111,12484.19,-4106.81,same scope,-24.75,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,agriculture,ECU_AGR,LTS,2050,17257.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.115,ECU-P112,12484.19,-4772.81,same scope,-27.66,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,agriculture,ECU_AGR,LTS,2070,19162.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.115,ECU-P113,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,land use (LULUCF),ECU_USCUSS,LTS,2035,-611.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.125,ECU-T047,-6622.7,-6011.7,same scope,983.91,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,land use (LULUCF),ECU_USCUSS,LTS,2035,-611.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.125,ECU-P116,-6622.7,-6011.7,same scope,983.91,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,land use (LULUCF),ECU_USCUSS,LTS,2050,-20547.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.125,ECU-P117,-6622.7,13924.3,same scope,-67.77,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,land use (LULUCF),ECU_USCUSS,LTS,2070,-26970.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.125,ECU-P118,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,IPPU,ECU_IPPU,LTS,2035,3050.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.133,ECU-T052,3445.17,395.17,same scope,12.96,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,IPPU,ECU_IPPU,LTS,2035,3050.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.133,ECU-P121,3445.17,395.17,same scope,12.96,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,IPPU,ECU_IPPU,LTS,2050,4245.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.133,ECU-P122,4440.51,195.51,same scope,4.61,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,IPPU,ECU_IPPU,LTS,2070,5792.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.133,ECU-P123,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2035,2347.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.143,ECU-T056,14214.8,11867.8,same scope,505.66,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2035,2347.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.143,ECU-P126,14214.8,11867.8,same scope,505.66,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2050,2785.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.143,ECU-P127,14214.8,11429.8,same scope,410.41,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2070,3650.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.143,ECU-P128,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2035,31838.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P082,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2050,21358.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P083,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2035,-32449.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P102,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2050,-41905.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P103,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2035,9921.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P086,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2050,9147.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P087,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2035,7109.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P090,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,,,LTS,2050,8654.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P091,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,IPPU,ECU_IPPU,LTS,2035,3050.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P094,3445.17,395.17,same scope,12.96,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,IPPU,ECU_IPPU,LTS,2050,4245.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P095,4440.51,195.51,same scope,4.61,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2035,2643.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P098,14214.8,11571.8,same scope,437.83,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2050,3255.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.97,ECU-P099,14214.8,10959.8,same scope,336.71,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Ecuador,waste,ECU_WASTE,LTS,2050,6948.0,kt CO2e,Ecuador PLANMICC 2024-2070 p.142; p.143,ECU-D4 (derived),14214.8,7266.8,same scope,104.59,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2030,0.263,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T005,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2030,0.262,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T006,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2035,0.271,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T007,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2035,0.338,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T008,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,0.283,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T011,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,0.36,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T012,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2030,0.306,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T013,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2030,0.305,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T014,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2035,0.417,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T015,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,land use (LULUCF),,NDC,2035,0.471,fraction,Jamaica NDC 3.0 (2025) p.2;p.5,JAM-T016,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,40.0,kt CO2e,Jamaica NDC 3.0 (2025) p.2,JAM-T033,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2030,6200.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P008,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,6100.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P009,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2030,5900.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P010,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,5300.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P011,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2030,4200.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P012,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,4000.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P013,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,IPPU,,NDC,2035,3300.0,kt CO2e,Jamaica NDC 3.0 (2025) p.21,JAM-P014,,,,,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Jamaica,waste,JAM_WASTE,reference,2050,1.3,Mt CO2e,Jamaica LT-LEDS 2050 p.89,JAM-LTS-p89,1.3054,0.0054,same scope,0.42,rules_fix2_20261130T212454Z/published_totals_comparison.csv
+Costa Rica,IPPU,CR_IPPU,NDC,2030,168.0,kt CO2e,NDC 3.0 of Costa Rica (2025) p.54; p.55,CR-SF-IPPU-2030,168.32,0.32,same scope,0.19,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,IPPU,CR_IPPU,NDC,2035,385.0,kt CO2e,NDC 3.0 of Costa Rica (2025) p.54; p.55,CR-SF-IPPU-2035,384.68,-0.32,same scope,-0.08,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,AFOLU,CR_AFOLU,NDC,2030,2331.0,kt CO2e,NDC 3.0 of Costa Rica (2025) p.60 to p.72,CR-SF-AFOLU-2030,1919.03,-411.97,same scope,-17.67,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,AFOLU,CR_AFOLU,NDC,2035,3426.0,kt CO2e,NDC 3.0 of Costa Rica (2025) p.60 to p.72,CR-SF-AFOLU-2035,2683.15,-742.85,same scope,-21.68,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,waste,CR_WASTE,NDC,2030,748.0,kt CO2e,NDC 3.0 of Costa Rica (2025) p.74 to p.76,CR-SF-WASTE-2030,671.64,-76.36,same scope,-10.21,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,waste,CR_WASTE,NDC,2035,1298.0,kt CO2e,NDC 3.0 of Costa Rica (2025) p.74 to p.76,CR-SF-WASTE-2035,1153.95,-144.05,same scope,-11.1,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,IPPU,CR_IPPU,LTS,2050,390.0,kt CO2e,National Decarbonization Plan 2018-2050 (2019) p.34 (printed page 25),CR-T078,2050.42,1660.42,same scope,425.75,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,AFOLU,CR_AFOLU,LTS,2050,1640.0,kt CO2e,National Decarbonization Plan 2018-2050 (2019) p.34 (printed page 25),CR-T079,2689.96,1049.96,same scope,64.02,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,waste,CR_WASTE,LTS,2050,830.0,kt CO2e,National Decarbonization Plan 2018-2050 (2019) p.34 (printed page 25),CR-T080,1920.59,1090.59,same scope,131.4,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Costa Rica,AFOLU,CR_AFOLU,LTS,2050,-5500.0,kt CO2e,National Decarbonization Plan 2018-2050 (2019) p.34 (printed page 25),CR-T081,-5843.95,-343.95,same scope,6.25,sectors_cr_fix_20261130T212450Z/published_totals_comparison.csv
+Guatemala,IPPU,GUA_IPPU,NDC,2035,894.4,kt CO2e,GUA-01 NDC 3.0 p.26;p.27,GUA-T026,365.6,-528.8,same scope,-59.12,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,AFOLU,GUA_AFOLU,NDC,2035,15895.0,kt CO2e,GUA-01 NDC 3.0 p.26;p.27;p.29,GUA-T031,8623.9,-7271.1,same scope,-45.74,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,AFOLU,GUA_AFOLU,NDC,2035,49.0,percent,GUA-01 NDC 3.0 p.33;p.94,GUA-T030,30.4904,-18.5096,same scope,-37.77,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,agriculture,,NDC,2035,0.0,kt CO2e,GUA-01 NDC 3.0 p.29,Cuadro 2 agriculture,,,,,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,waste,GUA_WASTE,NDC,2035,0.0,kt CO2e,GUA-01 NDC 3.0 p.29,Cuadro 2 waste,1619.5,1619.5,same scope,,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,IPPU,GUA_IPPU,LTS,2019-2050,103.0,Mt CO2e (cumulative 2019-2050),GUA-04 ENDBE p.35,GUA-T063,12.5468,-90.4532,same scope,-87.82,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,agriculture,,LTS,2019-2050,753.0,Mt CO2e (cumulative 2019-2050),GUA-04 ENDBE p.41,GUA-T064,,,,,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,land use (LULUCF),,LTS,2019-2050,1236.0,Mt CO2e (cumulative 2019-2050),GUA-04 ENDBE p.46,GUA-T065,,,,,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,AFOLU,GUA_AFOLU,LTS,2019-2050,1989.0,Mt CO2e (cumulative 2019-2050),GUA-04 ENDBE p.41;p.46,GUA-T064+GUA-T065,245.1436,-1743.8564,same scope,-87.68,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,waste,GUA_WASTE,LTS,2019-2050,186.0,Mt CO2e (cumulative 2019-2050),GUA-04 ENDBE p.50,GUA-T066,54.833,-131.167,same scope,-70.52,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Guatemala,IPPU and waste and AFOLU,GUA_IPPU+GUA_WASTE+GUA_AFOLU,LTS,2050,59.0,percent,GUA-04 ENDBE p.58,GUA-T056,65.8905,6.8905,same scope,11.68,sectors_gua_fix_20261130T212506Z/published_totals_comparison.csv
+Honduras,AFOLU,HON_AFOLU,NDC,2030,4534.3,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T010,1312.57,-3221.73,same scope,-71.05,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,AFOLU,HON_AFOLU,NDC,2035,6801.5,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T011,2199.08,-4602.42,same scope,-67.67,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,IPPU,HON_IPPU,NDC,2030,503.8,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T012,386.69,-117.11,same scope,-23.25,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,IPPU,HON_IPPU,NDC,2035,755.7,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T013,596.43,-159.27,same scope,-21.08,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,waste,HON_WASTE,NDC,2030,503.8,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T014,459.3,-44.5,same scope,-8.83,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,waste,HON_WASTE,NDC,2035,755.7,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T015,816.45,60.75,same scope,8.04,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,AFOLU,HON_AFOLU,NDC,2030,503.8,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T016,2500.62,1996.82,same scope,396.35,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,AFOLU,HON_AFOLU,NDC,2035,755.7,kt CO2e,"HON-01 NDC 3.0 (SERNA, 2026) p.25",HON-T017,5027.28,4271.58,same scope,565.25,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,AFOLU,HON_AFOLU,NDC,2030,0.01,fraction,"HON-01 NDC 3.0 (SERNA, 2026) p.30",HON-T043,0.4494,0.4394,same scope,4394.43,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
+Honduras,AFOLU,HON_AFOLU,NDC,2035,2100.0,kt CO2e (cumulative 2021-2035),"HON-01 NDC 3.0 (SERNA, 2026) p.29",HON-T036,3854.14,1754.14,same scope,83.53,sectors_hon_fix_20261130T212507Z/published_totals_comparison.csv
