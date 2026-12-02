@@ -3,7 +3,7 @@ rel_tol,1e-6,all bound checks,relative tolerance: a bound fails only when it exc
 abs_tol,1e-7,all bound checks,absolute tolerance added to the relative one so that values near zero do not fail on float noise
 b1_compare_tol,1e-6,b1 point,relative tolerance when the parsed data file is compared with B1_Output_Params (the runners round on print)
 sum_tol,1e-3,S6,tolerance of the YearSplit sum and of the SpecifiedDemandProfile sum around 1
-no_limit_at_or_above,99999,R7 R8,a limit value at or above this is read as no limit (the defaults the runners declare are 99999 or 9999999999)
+no_limit_at_or_above,99999,R6 R7 R8,"a limit value at or above this is read as no limit by R6 (published target written with a maximum), R7 (an upper limit this large needs no origin) and R8 (a technology with such a limit counts as unlimited); R4, R5 and R12 do not use it: they read the declared no-limit values of the no-limit table of the check suite"
 propagation_max_rounds,100,P1 P2 P3 P4,most rounds of the limit propagation along the chain before it stops
 propagation_change,1e-9,P1 P2 P3 P4,the propagation stops when no bound moves by more than this share
 history_end_year_key,history_end_year,R4 X3,name of the controller value of the stage controller table (config/scenarios/rules) that holds the last history year

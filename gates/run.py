@@ -1,7 +1,7 @@
 """Command line of the check suite.
 
     py -I -m gates --point <b1|final|results> [--models ...] [--scenarios ...] [--out DIR]
-                   [--data-dir DIR] [--b1-data-dir DIR] [--results-file FILE] [--jobs N]
+                   [--data-dir DIR] [--b1-data-dir DIR] [--results-file FILE] [--jobs N] [--stage4]
 
 b1       every Executables/<scenario>_0/<scenario>_0.txt the A2 and B1 compile wrote (the scenarios each model's
          configuration lists); the parsed values are also compared with B1_Output_Params/<scenario>.
@@ -10,6 +10,13 @@ final    every Executables/<stage3 folder>/<stage3 folder>.txt that stage3_apply
 results  the extracted results of a solved run (results_summary.csv format).
 --data-dir reads the data files from a copy of the model folders (same relative paths) instead of the repository;
 --b1-data-dir names where the compiled _0 files are, for the provenance of FINAL values (default: the data dir).
+--stage4 (final point) adds the Stage 4 files of the energy-chain models found on disk: OPT and LTSOPT (scenario
+         catalogue group stage4) and <scenario>_<case> of config/scenarios/stage4_cases.csv. R5 compares each with
+         the file it starts from (OPT with BAU, LTSOPT with OPT, a case with its scenario); R4 compares its history with
+         BAU; R7 reads the A2 tables of the Stage 0 to 3 scenario it starts from. A model without Stage 3
+         (JAM_TRANSPORT) is read from its compiled files.
+R1 prints two unchecked counts per model (r1_unchecked_register_rows, r1_unchecked_scenario_years) and the rows of
+retired scenarios (r1_retired_register_rows, config/gates/scenario_renames.csv); gate_summary.csv lists them.
 Writes gate_results.csv, gate_summary.csv and provenance.csv in --out and exits with 1 when any FAIL is found.
 """
 from __future__ import annotations
@@ -39,8 +46,32 @@ def data_file(base: Path, m, scen, point, finals):
     d = base / m["path"] / "Executables"
     if point == "b1":
         return d / f"{scen}_0" / f"{scen}_0.txt"
-    f = finals[scen]
-    return d / f / f"{f}.txt"
+    f = finals.get(scen, f"{scen}_FINAL_0")
+    p = d / f / f"{f}.txt"
+    if m["stage3"] != "yes" and not p.exists():
+        return d / f"{scen}_0" / f"{scen}_0.txt"  # a model without Stage 3: its compiled file is its final file
+    return p
+
+
+def stage4_scenarios(root, m, data_dir, finals):
+    """{name: source} of the Stage 4 files of an energy-chain model found on disk (LAC_STAGE4_INPUTS): the scenarios
+    of group stage4 of the scenario catalogue (OPT from the base scenario, LTSOPT from OPT) and the cases of
+    config/scenarios/stage4_cases.csv on any scenario (<scenario>_<case>, from that scenario)."""
+    if m["kind"] not in ("energy", "transport"):
+        return {}
+    cat = C.catalogue(root)
+    roles = {r["role"]: r["scenario"] for r in cat}
+    src = {}
+    for r in cat:
+        if "stage4" in r.get("groups", "").split("|"):
+            src[r["scenario"]] = roles.get("base", "BAU") if r["role"] == "opt" else roles.get("opt", "OPT")
+    f = root / "config" / "scenarios" / "stage4_cases.csv"
+    cases = [r["case"] for r in C.read_csv(f)] if f.exists() else []
+    names = [s for s in m["scenarios"].split("|") if s] + list(src)
+    for s in names:
+        for c in cases:
+            src[f"{s}_{c}"] = s
+    return {k: v for k, v in src.items() if data_file(data_dir, m, k, "final", finals).exists()}
 
 
 def b1_consistency(m, scen, data, ctx, root, thr):
@@ -84,19 +115,25 @@ def b1_consistency(m, scen, data, ctx, root, thr):
 
 
 def check_model(args):
-    m, point, scen_filter, data_dir, b1_dir, root = args
+    m, point, scen_filter, data_dir, b1_dir, root, with_stage4 = (tuple(args) + (False,))[:7]
     thr = C.thresholds(root)
     finals = C.final_folder(root)
     base = m.get("base_scenario") or "BAU"
     out, prov, info = [], [], {}
     ctx0 = dict(model=m["model"], point=point, thr=thr, root=root, base=base)
     scen = [s for s in m["scenarios"].split("|") if s]
+    s4 = stage4_scenarios(root, m, data_dir, finals) if (point == "final" and with_stage4) else {}
     if point == "final":
-        if m["stage3"] != "yes":
+        if m["stage3"] != "yes" and not s4:
             return out, prov, info
-        scen = [s for s in scen if s in finals]
+        scen = [s for s in scen if s in finals] + list(s4)
     if scen_filter:
         scen = [s for s in scen if s in scen_filter]
+
+    def origin(s):  # the Stage 0 to 3 scenario a Stage 4 file starts from (its A2 tables and compiled file)
+        while s in s4:
+            s = s4[s]
+        return s
     dims = gmpl.model_dims(str(root / m["path"] / "OSeMOSYS_Model.txt"))
     datas, views = {}, {}
     t0 = time.time()
@@ -127,24 +164,35 @@ def check_model(args):
     if views:
         regs = load_value_registers(root, thr)
         diffreg, _ = load_difference_register(root, thr)
-        out.extend(history_identity(m, views, dict(ctx0), m["stage3"] == "yes"))
-        out.extend(lts_equals_ndc(m, views, dict(ctx0), m["stage3"] == "yes"))
-        out.extend(bau_differences(m["path"], views, dict(ctx0), diffreg))
+        cr = dict(ctx0)  # R4, R12 and R5 record here the parameters that no file or table gives a default
+        main_views = {s: v for s, v in views.items() if s not in s4}
+        out.extend(history_identity(m, views, cr, m["stage3"] == "yes"))
+        out.extend(lts_equals_ndc(m, main_views, cr, m["stage3"] == "yes"))
+        out.extend(bau_differences(m["path"], main_views, cr, diffreg))
+        for s, src in s4.items():  # a Stage 4 file differs from the file it starts from only by its rule
+            if s in views and src in views:
+                out.extend(bau_differences(m["path"], {src: views[src], s: views[s]}, dict(cr, base=src), diffreg))
+        views_for_targets = main_views
+        if cr.get("_no_default"):
+            info["no_default_read_as_0"] = "|".join(sorted(cr["_no_default"]))
         if point == "b1":
             c = dict(ctx0)
             out.extend(value_register_check(m, views, c, regs, diffreg))
-            info["r1_unchecked"] = c.get("_r1_unchecked", {}).get(m["path"], 0)
+            u = c.get("_r1_unchecked", {}).get(m["path"], {})
+            info["r1_unchecked_register_rows"] = u.get("register_rows", 0)
+            info["r1_unchecked_scenario_years"] = u.get("scenario_years", 0)
+            info["r1_retired_register_rows"] = u.get("retired_rows", 0)
             out.extend(published_targets_exact(m, views, dict(ctx0), root))
-        out.extend(published_values_compiled(m, views, dict(ctx0), root))
-        out.extend(lts_not_below_ndc(m, views, dict(ctx0), root))
+        out.extend(published_values_compiled(m, views_for_targets, dict(ctx0), root))
+        out.extend(lts_not_below_ndc(m, views_for_targets, dict(ctx0), root))
         b1_views = None
         if point == "final":
             b1_views = {}
             for s in views:
-                f = data_file(b1_dir, m, s, "b1", finals)
+                f = data_file(b1_dir, m, origin(s), "b1", finals)
                 if f.exists():
                     b1_views[s] = View(gmpl.read_data(str(f), dims), views[s].r, thr)
-        c = dict(ctx0)
+        c = dict(ctx0, a2_scenario={s: origin(s) for s in s4})
         out.extend(provenance(m, views, c, regs, b1_views, root))
         prov = c.get("_prov", [])
     info["seconds"] = round(time.time() - t0, 1)
@@ -162,6 +210,9 @@ def main(argv=None):
     ap.add_argument("--b1-data-dir", default="")
     ap.add_argument("--results-file", default="")
     ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--stage4", action="store_true",
+                    help="at the final point, also read the Stage 4 files of the energy-chain models (OPT, LTSOPT and "
+                         "the stress cases written by stage4_apply.py); each is compared with the file it starts from")
     a = ap.parse_args(argv)
     root = Path(a.root).resolve()
     out = Path(a.out)
@@ -178,7 +229,7 @@ def main(argv=None):
         data_dir = Path(a.data_dir) if a.data_dir else root
         b1_dir = Path(a.b1_data_dir) if a.b1_data_dir else data_dir
         ms = [m for m in C.models(root) if not a.models or m["model"] in a.models]
-        jobs = [(m, a.point, a.scenarios, data_dir, b1_dir, root) for m in ms]
+        jobs = [(m, a.point, a.scenarios, data_dir, b1_dir, root, a.stage4) for m in ms]
         if a.jobs > 1:
             with ProcessPoolExecutor(max_workers=a.jobs) as ex:
                 results = list(ex.map(check_model, jobs))
@@ -193,7 +244,13 @@ def main(argv=None):
             rows.extend(renewable_rule_outputs(root, dict(point="final", thr=thr, root=root)))
         # R11 reads the tracked input tables once for the whole repository (no model or scenario)
         rows.extend(process_word_findings(root, dict(point=a.point, thr=thr, root=root)))
-    write(rows, out / "gate_results.csv", out / "gate_summary.csv")
+    counts = []
+    if a.point != "results":
+        for m, (r, p, info) in zip(ms, results):
+            for k in ("r1_unchecked_register_rows", "r1_unchecked_scenario_years", "r1_retired_register_rows"):
+                if k in info:
+                    counts.append(("R1", k, m["model"], a.point, info[k]))
+    write(rows, out / "gate_results.csv", out / "gate_summary.csv", counts)
     if prov:
         import csv
         with open(out / "provenance.csv", "w", newline="", encoding="utf-8") as fh:
