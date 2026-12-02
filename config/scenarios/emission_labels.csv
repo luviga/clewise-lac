@@ -58,6 +58,12 @@ gasoline_blend,17,DIST_GSL,CO2e_sources,Honduras,B1 runner,emissions of the gaso
 co2_token,1,,CO2,all,B1 runner,name token of carbon dioxide emissions
 energy_cap,1,,CO2e_sources,DominicanRepublic,stage3_emission_cap.py,energy emission label of the LTS cap: emissions of the fuels supplied to the energy system
 energy_cap,1,,CO2e_sources,Honduras,stage3_emission_cap.py,energy emission label of the LTS cap: emissions of the fuels supplied to the energy system
+energy_cap,1,,CO2e_sources,Ecuador,stage4_apply.py,energy emission label of the LTS-OPT limit (the Stage 4 rule): the label of group energy_report of the country, emissions of the fuels supplied to the energy system
+energy_cap,1,,CO2e_sources,Guatemala,stage4_apply.py,energy emission label of the LTS-OPT limit (the Stage 4 rule): the label of group energy_report of the country, emissions of the fuels supplied to the energy system
+energy_cap,1,,CO2e_sources,Jamaica,stage4_apply.py,energy emission label of the LTS-OPT limit (the Stage 4 rule): the label of group energy_report of the country, emissions of the fuels supplied to the energy system
+energy_cap,1,,CO2e_DE,CostaRica,stage4_apply.py,"energy emission labels of the LTS-OPT limit (the Stage 4 rule): the labels of group energy_report of the country (demand, power and transport; the model has no total label), one limit per label"
+energy_cap,2,,CO2e_PWR,CostaRica,stage4_apply.py,"energy emission labels of the LTS-OPT limit (the Stage 4 rule): the labels of group energy_report of the country (demand, power and transport; the model has no total label), one limit per label"
+energy_cap,3,,CO2e_TRN,CostaRica,stage4_apply.py,"energy emission labels of the LTS-OPT limit (the Stage 4 rule): the labels of group energy_report of the country (demand, power and transport; the model has no total label), one limit per label"
 energy_report,1,,CO2e_sources,DominicanRepublic,results tables of the job,energy emission label reported against published energy emission levels (emissions of the fuels supplied to the energy system)
 energy_report,1,,CO2e_sources,Ecuador,results tables of the job,energy emission label reported against published energy emission levels (emissions of the fuels supplied to the energy system)
 energy_report,1,,CO2e_sources,Guatemala,results tables of the job,energy emission label reported against published energy emission levels (emissions of the fuels supplied to the energy system)

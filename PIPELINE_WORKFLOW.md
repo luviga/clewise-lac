@@ -16,7 +16,7 @@ Stage 2 v7 (done)  Research-corrected historical shares + rules-based forward re
     ↓
 Stage 3 (done)     Patch .txt files + orphan capping + ReserveMargin + GLPK runs + results extraction
     ↓
-Stage 4 (next)     LTSOPT variants (fuel price / hydro drought) + B1 data_processor + final reporting
+Stage 4 (inputs)   OPT, LTS-OPT, fuel prices high and low, dry hydro year (stage4_apply.py; solved by LAC_RUN)
 ```
 
 Input gates (LAC_INPUT_GATES, `FEASIBILITY_PROTOCOL.md`): run `py -I gates --point b1` after the A2 and B1 compile of every model, before any solve.
@@ -259,11 +259,62 @@ Thresholds: PASS ≤0.3pp, WARN 0.3–1pp, FAIL >1pp. All 20 failures are 1.0–
 
 ---
 
-## Stage 4 — LTSOPT Variants + Final Reporting (NEXT)
+## Stage 4: OPT, LTS-OPT and stress cases (inputs written, solved by LAC_RUN)
 
-**Purpose**: Generate LTSOPT scenario variants (hydro drought, fuel price sensitivity), run B1 data_processor for full output CSVs, produce final emission trajectory plots.
+Since LAC_STAGE4_INPUTS (December 2026) Stage 4 is written as data and rules; `HANDOFF_STAGE4.md` describes an
+older plan and is not used. `stage4_apply.py` writes data files from the FINAL files of Stage 3 (the compiled `_0`
+file for JAM_TRANSPORT, which Stage 3 does not patch) and never solves:
 
-**See**: `HANDOFF_STAGE4.md` for full specification.
+```
+py stage4_apply.py opt                                   # OPT_FINAL_0 from BAU_FINAL_0
+py stage4_apply.py ltsopt                                # LTSOPT_FINAL_0 from OPT_FINAL_0, placeholder limits
+py stage4_apply.py case fuel_high --scenarios BAU NDC LTS   # <scenario>_fuel_high_FINAL_0
+py stage4_apply.py case fuel_low --scenarios BAU NDC LTS
+py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS
+py stage4_apply.py ltsopt-limits --lts-output <solved LTS -o file> --country <Country>   # by the run, after LTS
+py -I gates --point final --stage4                       # the suite on the base FINAL files and every Stage 4 file
+```
+
+| Table | What it holds |
+|---|---|
+| `config/scenarios/scenario_catalogue.csv` | OPT (role `opt`) and LTSOPT (role `lts_optimal`), group `stage4`, folders `OPT_FINAL_0`, `LTSOPT_FINAL_0` |
+| `config/scenarios/opt_limit_classes.csv` | class `pin` or `physical` of every limit key of the BAU FINAL file after `history_end_year`, by model, parameter and technology pattern, with its basis; OPT releases the `pin` keys (upper limits to the declared default, lower limits to 0, power plant lower limits to the Stage 2 FLOOR_LOWER) |
+| `config/scenarios/stage4_cases.csv` | the cases `fuel_high`, `fuel_low`, `dry_hydro`: parameter, technologies and value table |
+| `inputs/scenarios/fuel_prices_cases.csv` | central, high (WEO 2025 Current Policies) and low (WEO 2025 Net Zero) fuel prices of every row of the central build |
+| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor of 2000 to 2024 over the mean (Ember yearly data) |
+| `config/scenarios/emission_labels.csv` group `energy_cap` | the labels of the LTS-OPT limit for each country |
+
+LTS-OPT limit: AnnualEmissionLimit of each `energy_cap` label in every year after `history_end_year` equals the
+solved LTS energy emissions of the label and year of the same run (read with `stage3_results.parse_glpk_output`).
+The LTSOPT file holds the no-limit default there, marked by a comment line, until the run writes the values.
+Which scenarios each case runs on, the solver and the run order belong to LAC_RUN.
+
+---
+
+## Check suite commands and tables (LAC_STAGE4_INPUTS, December 2026)
+
+From the repository root:
+
+```
+py -I gates --point b1 [--models ...] --out <folder>
+py -I gates --point final [--stage4] [--models ...] --out <folder>
+py -I gates/models_table.py            # and --check
+py -I test_gates.py
+py -I test_ao_safe_save.py
+py -I test_ao_cost_repair_manager.py
+py -I test_stage4.py
+```
+
+- `config/gates/no_limit_values.csv`: every value a runner or compiler declares as "no limit" for a limit parameter
+  (the defaults of each model's B1 runner, from `B1_Default_Param.xlsx` or the runner's yaml, and the Stage 3 open
+  value), with the file and line that declare it. R4, R5 and R12 count two values as equal only within the suite's
+  tolerance or when both are declared no-limit values of the model; a key absent from a file reads as the declared
+  default of its parameter.
+- `config/gates/scenario_renames.csv`: old scenario names of the merged registers and their new name or `retired`;
+  R1 maps a register row through it, counts rows of retired scenarios apart and reports two unchecked counts per
+  model (register rows and scenario-years) in the printed line and in `gate_summary.csv`.
+- R7 reports one FAIL per model and scenario whose `A2_Output_Params/<scenario>` folder is missing ("cannot trace:
+  folder missing") instead of one WARN per untraced value.
 
 ---
 

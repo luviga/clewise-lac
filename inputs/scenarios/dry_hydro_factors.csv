@@ -1,0 +1,7 @@
+country,dataset,years_used,number_of_years,mean_capacity_factor,lowest_capacity_factor,lowest_year,factor,flag,source_id
+CostaRica,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.47525,0.378078,2019,0.7955,,EMBER-YEARLY-2025
+DominicanRepublic,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.298044,0.166476,2001,0.5586,,EMBER-YEARLY-2025
+Ecuador,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.515364,0.402237,2016,0.7805,,EMBER-YEARLY-2025
+Guatemala,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.462076,0.322958,2019,0.6989,,EMBER-YEARLY-2025
+Honduras,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.481448,0.323828,2004,0.6726,,EMBER-YEARLY-2025
+Jamaica,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.644597,0.342466,2001,0.5313,,EMBER-YEARLY-2025
