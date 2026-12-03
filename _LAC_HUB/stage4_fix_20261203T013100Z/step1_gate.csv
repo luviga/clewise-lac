@@ -1,0 +1,111 @@
+file,result,detail
+CostaRica/CR_AFOLU/t1_confection/Executables/BAU_0/BAU_0.txt,identical bytes,
+CostaRica/CR_AFOLU/t1_confection/Executables/NDC_0/NDC_0.txt,identical bytes,
+CostaRica/CR_AFOLU/t1_confection/Executables/LTS_0/LTS_0.txt,identical bytes,
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_0/BAU_0.txt,identical bytes,
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_0/NDC_0.txt,identical bytes,
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_0/LTS_0.txt,identical bytes,
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,identical bytes,
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,identical bytes,
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,identical bytes,
+CostaRica/CR_IPPU/Executables/BAU_0/BAU_0.txt,identical bytes,
+CostaRica/CR_IPPU/Executables/NDC_0/NDC_0.txt,identical bytes,
+CostaRica/CR_IPPU/Executables/LTS_0/LTS_0.txt,identical bytes,
+CostaRica/CR_WASTE/Executables/BAU_0/BAU_0.txt,identical bytes,
+CostaRica/CR_WASTE/Executables/NDC_0/NDC_0.txt,identical bytes,
+CostaRica/CR_WASTE/Executables/LTS_0/LTS_0.txt,identical bytes,
+DominicanRepublic/RD_AFOLU/Executables/BAU_0/BAU_0.txt,identical bytes,
+DominicanRepublic/RD_AFOLU/Executables/NDC_0/NDC_0.txt,identical bytes,
+DominicanRepublic/RD_AFOLU/Executables/LTS_0/LTS_0.txt,identical bytes,
+DominicanRepublic/RD_ENERGY/Executables/BAU_0/BAU_0.txt,identical bytes,
+DominicanRepublic/RD_ENERGY/Executables/NDC_0/NDC_0.txt,identical bytes,
+DominicanRepublic/RD_ENERGY/Executables/LTS_0/LTS_0.txt,identical bytes,
+DominicanRepublic/RD_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,identical bytes,
+DominicanRepublic/RD_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,identical bytes,
+DominicanRepublic/RD_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,identical bytes,
+DominicanRepublic/RD_IPPU/Executables/BAU_0/BAU_0.txt,identical bytes,
+DominicanRepublic/RD_IPPU/Executables/NDC_0/NDC_0.txt,identical bytes,
+DominicanRepublic/RD_IPPU/Executables/LTS_0/LTS_0.txt,identical bytes,
+DominicanRepublic/RD_WASTE/Executables/BAU_0/BAU_0.txt,identical bytes,
+DominicanRepublic/RD_WASTE/Executables/NDC_0/NDC_0.txt,identical bytes,
+DominicanRepublic/RD_WASTE/Executables/LTS_0/LTS_0.txt,identical bytes,
+Ecuador/ECU_AGR/Executables/BAU_0/BAU_0.txt,identical bytes,
+Ecuador/ECU_AGR/Executables/NDC_0/NDC_0.txt,identical bytes,
+Ecuador/ECU_AGR/Executables/LTS_0/LTS_0.txt,identical bytes,
+Ecuador/ECU_Energy/Executables/BAU_0/BAU_0.txt,identical bytes,
+Ecuador/ECU_Energy/Executables/NDC_0/NDC_0.txt,identical bytes,
+Ecuador/ECU_Energy/Executables/LTS_0/LTS_0.txt,identical bytes,
+Ecuador/ECU_Energy/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,identical bytes,
+Ecuador/ECU_Energy/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,identical bytes,
+Ecuador/ECU_Energy/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,identical bytes,
+Ecuador/ECU_IPPU/Executables/BAU_0/BAU_0.txt,identical bytes,
+Ecuador/ECU_IPPU/Executables/NDC_0/NDC_0.txt,identical bytes,
+Ecuador/ECU_IPPU/Executables/LTS_0/LTS_0.txt,identical bytes,
+Ecuador/ECU_USCUSS/Executables/BAU_0/BAU_0.txt,identical bytes,
+Ecuador/ECU_USCUSS/Executables/NDC_0/NDC_0.txt,identical bytes,
+Ecuador/ECU_USCUSS/Executables/LTS_0/LTS_0.txt,identical bytes,
+Ecuador/ECU_WASTE/Executables/BAU_0/BAU_0.txt,identical bytes,
+Ecuador/ECU_WASTE/Executables/NDC_0/NDC_0.txt,identical bytes,
+Ecuador/ECU_WASTE/Executables/LTS_0/LTS_0.txt,identical bytes,
+Guatemala/GUA_ENERGY/Executables/BAU_0/BAU_0.txt,only the Guatemala cells,99 allowed keys; 0 other keys
+Guatemala/GUA_ENERGY/Executables/NDC_0/NDC_0.txt,only the Guatemala cells,99 allowed keys; 0 other keys
+Guatemala/GUA_ENERGY/Executables/LTS_0/LTS_0.txt,only the Guatemala cells,99 allowed keys; 0 other keys
+Guatemala/GUA_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,only the Guatemala cells,99 allowed keys; 0 other keys
+Guatemala/GUA_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,only the Guatemala cells,99 allowed keys; 0 other keys
+Guatemala/GUA_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,only the Guatemala cells,99 allowed keys; 0 other keys
+Guatemala/GUA_IPPU/Executables/BAU_0/BAU_0.txt,identical bytes,
+Guatemala/GUA_IPPU/Executables/NDC_0/NDC_0.txt,identical bytes,
+Guatemala/GUA_IPPU/Executables/LTS_0/LTS_0.txt,identical bytes,
+Guatemala/GUA_WASTE/Executables/BAU_0/BAU_0.txt,identical bytes,
+Guatemala/GUA_WASTE/Executables/NDC_0/NDC_0.txt,identical bytes,
+Guatemala/GUA_WASTE/Executables/LTS_0/LTS_0.txt,identical bytes,
+Honduras/HON_AFOLU/HON_AFOLU/Executables/BAU_0/BAU_0.txt,identical bytes,
+Honduras/HON_AFOLU/HON_AFOLU/Executables/NDC_0/NDC_0.txt,identical bytes,
+Honduras/HON_AFOLU/HON_AFOLU/Executables/LTS_0/LTS_0.txt,identical bytes,
+Honduras/HON_ENERGY/Executables/BAU_0/BAU_0.txt,identical bytes,
+Honduras/HON_ENERGY/Executables/NDC_0/NDC_0.txt,identical bytes,
+Honduras/HON_ENERGY/Executables/LTS_0/LTS_0.txt,identical bytes,
+Honduras/HON_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,identical bytes,
+Honduras/HON_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,identical bytes,
+Honduras/HON_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,identical bytes,
+Honduras/HON_IPPU/Executables/BAU_0/BAU_0.txt,identical bytes,
+Honduras/HON_IPPU/Executables/NDC_0/NDC_0.txt,identical bytes,
+Honduras/HON_IPPU/Executables/LTS_0/LTS_0.txt,identical bytes,
+Honduras/HON_WASTE/Executables/BAU_0/BAU_0.txt,identical bytes,
+Honduras/HON_WASTE/Executables/NDC_0/NDC_0.txt,identical bytes,
+Honduras/HON_WASTE/Executables/LTS_0/LTS_0.txt,identical bytes,
+Jamaica/JAM_AFOLU/Executables/BAU_0/BAU_0.txt,identical bytes,
+Jamaica/JAM_AFOLU/Executables/LTS_0/LTS_0.txt,identical bytes,
+Jamaica/JAM_AFOLU/Executables/NDC_0/NDC_0.txt,identical bytes,
+Jamaica/JAM_ENERGY/Executables/BAU_0/BAU_0.txt,identical bytes,
+Jamaica/JAM_ENERGY/Executables/NDC_0/NDC_0.txt,identical bytes,
+Jamaica/JAM_ENERGY/Executables/LTS_0/LTS_0.txt,identical bytes,
+Jamaica/JAM_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,identical bytes,
+Jamaica/JAM_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,identical bytes,
+Jamaica/JAM_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,identical bytes,
+Jamaica/JAM_TRANSPORT/Executables/BAU_0/BAU_0.txt,identical bytes,
+Jamaica/JAM_TRANSPORT/Executables/NDC_0/NDC_0.txt,identical bytes,
+Jamaica/JAM_TRANSPORT/Executables/LTS_0/LTS_0.txt,identical bytes,
+Jamaica/JAM_WASTE/Executables/BAU_0/BAU_0.txt,identical bytes,
+Jamaica/JAM_WASTE/Executables/LTS_0/LTS_0.txt,identical bytes,
+Jamaica/JAM_WASTE/Executables/NDC_0/NDC_0.txt,identical bytes,
+(compiled files),pass,BAU equals the workbook cell: 99 cells
+(compiled files),pass,LTS DIST_FOI equals the workbook cell: 33 cells
+(compiled files),pass,LTS DIST_GSL ratio new/old equals cell ratio: 7 cells
+(compiled files),pass,LTS DIST_GSL ratio new/old equals cell ratio within the 4-decimal rounding of the file: 26 cells
+(compiled files),pass,LTS DIST_LPG equals the workbook cell: 33 cells
+(compiled files),pass,NDC DIST_FOI equals the workbook cell: 33 cells
+(compiled files),pass,NDC DIST_GSL ratio new/old equals cell ratio: 7 cells
+(compiled files),pass,NDC DIST_GSL ratio new/old equals cell ratio within the 4-decimal rounding of the file: 26 cells
+(compiled files),pass,NDC DIST_LPG equals the workbook cell: 33 cells
+(compiled files),pass,history equal to BAU: 63 cells
+(final files),pass,BAU equals the workbook cell: 99 cells
+(final files),pass,LTS DIST_FOI equals the workbook cell: 33 cells
+(final files),pass,LTS DIST_GSL ratio new/old equals cell ratio: 7 cells
+(final files),pass,LTS DIST_GSL ratio new/old equals cell ratio within the 4-decimal rounding of the file: 26 cells
+(final files),pass,LTS DIST_LPG equals the workbook cell: 33 cells
+(final files),pass,NDC DIST_FOI equals the workbook cell: 33 cells
+(final files),pass,NDC DIST_GSL ratio new/old equals cell ratio: 7 cells
+(final files),pass,NDC DIST_GSL ratio new/old equals cell ratio within the 4-decimal rounding of the file: 26 cells
+(final files),pass,NDC DIST_LPG equals the workbook cell: 33 cells
+(final files),pass,history equal to BAU: 63 cells
