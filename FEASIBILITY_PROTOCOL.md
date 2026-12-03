@@ -71,6 +71,11 @@ Layer S (structure and connectivity), layer B (pairs of limits), layer P (limits
   equal; an absent key counts as the default of its parameter). At `b1` the power plant limits from
   `first_patch_year` on (Stage 3 writes them) and the history years of the models R4 warns about are left out; at
   `final` nothing is left out.
+- R13 no placeholder cost left open (`final` with `--stage4`, the scenarios of roles `opt` and `lts_optimal`): a
+  power plant or vehicle type with a limit key released against BAU after `history_end_year` (an upper-type limit
+  above, or a lower-type limit below, its BAU value), usable in the file (activity upper limit and maximum capacity
+  above 0 in some year) and with CapitalCost absent or at or below `placeholder_cost_at_or_below` of
+  `config/gates/thresholds.csv` in any of those years is a FAIL. OPT rule 3 keeps such a technology at its BAU limits.
 - X1 one-year jumps; X2 loaded targets met; X3 solved history identical across scenarios; X4 LTS energy emissions at
   most NDC in every year after `lts_equals_ndc_until`, within `x2_tolerance` as a share of the NDC value.
 - Since 30 November 2026 no scenario carries an energy emission cap: no `AnnualEmissionLimit` is written, so P2 has

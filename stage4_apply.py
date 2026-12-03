@@ -4,7 +4,11 @@ table:
 
   config/scenarios/scenario_catalogue.csv   OPT (role opt) and LTSOPT (role lts_optimal) and their folders
   config/scenarios/stage4_cases.csv         the stress cases: what each changes and its value table
-  config/scenarios/opt_limit_classes.csv    the class (pin or physical) of every limit key of the BAU FINAL file
+  config/scenarios/opt_limit_classes.csv    the class (pin, physical or kept) of every limit key of the BAU FINAL file,
+                                            by technology pattern or by a set computed every run (OPT rules 2, 3, 6
+                                            and 7 of the decisions of 1 and 2 December 2026)
+  config/scenarios/rules/build_rate_limits.csv the largest single-year addition per plant group (OPT rule 7)
+  config/gates/thresholds.csv               placeholder_cost_at_or_below (OPT rule 3), limit_parameters
   config/gates/no_limit_values.csv          the declared default ("no limit") of each limit parameter
   inputs/scenarios/fuel_prices_cases.csv    fuel prices of the cases fuel_high and fuel_low
   inputs/scenarios/dry_hydro_factors.csv    the dry hydro year factor of each country
@@ -219,20 +223,184 @@ def no_limit_default(root, model, param, df):
 
 
 def load_classes(root):
+    """Rows of opt_limit_classes.csv. A row of selection `pattern` selects by its technology pattern; a row of
+    selection `computed` selects the technologies its computed_set computes for each model (computed_sets), among the
+    candidates its technology_pattern names (see candidates)."""
     rows = _csv(root / "config" / "scenarios" / "opt_limit_classes.csv")
     for r in rows:
-        r["_rx"] = re.compile(r["technology_pattern"])
+        r.setdefault("selection", "pattern")
+        r["_rx"] = re.compile(r["technology_pattern"]) if r["selection"] != "computed" else None
+        r["_set"] = None
     return rows
 
 
 def classify(classes, model, param, tech):
-    """First row of opt_limit_classes.csv whose model (or all), parameter (or all) and technology pattern match."""
+    """First row of opt_limit_classes.csv whose model (or all), parameter (or all) and technology selection match.
+    A computed row matches only once its set is computed for the model (computed_sets)."""
     for r in classes:
         if r["model"] not in (model, "all") or r["parameter"] not in (param, "all"):
+            continue
+        if r.get("selection") == "computed":
+            if r.get("_set") is not None and r.get("_set_model") == model and (tech or "") in r["_set"]:
+                return r
             continue
         if r["_rx"].fullmatch(tech or ""):
             return r
     return None
+
+
+# ------------------------------------------------------------------------------------------------ computed sets
+def technologies(df):
+    m = re.search(r"set TECHNOLOGY\s*:=\s*([^;]+);", "\n".join(df.lines))
+    return m.group(1).split() if m else []
+
+
+def value_of(df, cells, param, key):
+    """Explicit value of a key, else the declared default of the block (None when the block is absent)."""
+    if key in cells:
+        return cells[key][2]
+    return df.default(param)
+
+
+def is_power_plant(tech):
+    return tech.upper().startswith(tuple(LT.techs("power_plant_prefix")))
+
+
+def placeholder_cost(root):
+    """Capital cost at or below which a cost is read as a placeholder (config/gates/thresholds.csv)."""
+    return float(thresholds(root)["placeholder_cost_at_or_below"])
+
+
+def compiled_base_path(root, m):
+    """The compiled base data file of a model (Executables/<base>_0), the file before Stage 3."""
+    b = LT.scenario("base")
+    return root / m["path"] / "Executables" / f"{b}_0" / f"{b}_0.txt"
+
+
+def candidates(spec, ctx):
+    """Technologies a computed row may select, from its technology_pattern written as terms joined by '+':
+    group:<group> names of a group of config/scenarios/technology_types.csv (prefix or token match as the group
+    says, power_plant_prefix by prefix); rule:<rule_id> technologies with at least one limit key after
+    history_end_year in the base file whose first matching pattern row has that rule id."""
+    out = set()
+    for term in [t.strip() for t in spec.split("+") if t.strip()]:
+        kind, _, name = term.partition(":")
+        if kind == "group":
+            toks = tuple(LT.techs(name))
+            out |= {t for t in ctx["techs"] if t.upper().startswith(toks)}
+        elif kind == "rule":
+            out |= ctx["rule_techs"].get(name, set())
+        else:
+            raise ValueError(f"unknown candidate term {term}")
+    return out
+
+
+def _rule_techs(ctx):
+    """{rule_id: technologies} of the limit keys after history_end_year, by the pattern rows alone."""
+    out = defaultdict(set)
+    pattern_rows = [r for r in ctx["classes"] if r.get("selection") != "computed"]
+    for p, key, tech, year, v in ctx["keys"]:
+        r = classify(pattern_rows, ctx["m"]["model"], p, tech)
+        if r:
+            out[r["rule_id"]].add(tech)
+    return out
+
+
+def _zero_in_compiled_base(row, ctx):
+    """Technologies whose value of the row's parameter in the compiled base file is 0 in every year after
+    history_end_year (OPT rule 2: plants the model does not offer)."""
+    c0 = ctx["compiled"]
+    if c0 is None:
+        return {}
+    p = row["parameter"]
+    cells = c0.cells(p)
+    years = [y for y in c0.years if int(y) > ctx["last"]]
+    out = {}
+    for t in ctx["cand"]:
+        vals = [value_of(c0, cells, p, (c0.region, t, y)) for y in years]
+        if years and all(v is not None and v == 0 for v in vals):
+            out[t] = dict(compiled_value=0.0)
+    return out
+
+
+def _capital_cost_placeholder(row, ctx):
+    """Technologies whose CapitalCost in the base file is absent or at or below placeholder_cost_at_or_below in any
+    year after history_end_year (OPT rule 3: no sourced cost)."""
+    df, lim = ctx["df"], placeholder_cost(ctx["root"])
+    cells = df.cells("CapitalCost")
+    years = [y for y in df.years if int(y) > ctx["last"]]
+    out = {}
+    for t in ctx["cand"]:
+        vals = [cells[(df.region, t, y)][2] if (df.region, t, y) in cells else None for y in years]
+        if all(v is None for v in vals):
+            out[t] = dict(lowest_capital_cost="absent")
+            continue
+        d = df.default("CapitalCost") or 0.0
+        low = min(v if v is not None else d for v in vals)
+        if low <= lim:
+            out[t] = dict(lowest_capital_cost=low)
+    return out
+
+
+def _output_fuel_has_demand(row, ctx):
+    """Technologies with an output fuel that carries SpecifiedAnnualDemand or AccumulatedAnnualDemand above 0 in
+    the compiled base file (OPT rule 6: class and mode technologies of transport)."""
+    c0 = ctx["compiled"] or ctx["df"]
+    dem = set()
+    for p in ("SpecifiedAnnualDemand", "AccumulatedAnnualDemand"):
+        for k, (_, _, v) in c0.cells(p).items():
+            if v > 0:
+                dem.add(k[1])
+    outs = defaultdict(set)
+    for k, (_, _, v) in ctx["df"].cells("OutputActivityRatio").items():
+        if v > 0:
+            outs[k[1]].add(k[2])
+    return {t: dict(demand_fuel="|".join(sorted(outs[t] & dem))) for t in ctx["cand"] if outs[t] & dem}
+
+
+def _build_rate_table(row, ctx):
+    """Power plants named in a row of config/scenarios/rules/build_rate_limits.csv of the model's country that holds
+    a value (stage3_apply.build_rate_limits, GW per year; OPT rule 7)."""
+    from stage3_apply import build_rate_limits
+    lim = build_rate_limits(ctx["m"]["country"])
+    return {t: dict(limit_gw=lim[t]) for t in ctx["cand"] if t in lim}
+
+
+COMPUTED = {"zero_in_compiled_base": _zero_in_compiled_base,
+            "capital_cost_at_or_below_placeholder": _capital_cost_placeholder,
+            "output_fuel_has_demand": _output_fuel_has_demand,
+            "build_rate_table": _build_rate_table}
+
+
+def computed_sets(root, m, df, classes, compiled=None):
+    """Compute, for model m, the technology set of every computed row of the class table (stored on the row) and
+    return {rule_id: {tech: details}}. A technology that an earlier row of parameter `all` already selects (a pattern
+    row matching it or an earlier computed set) is not selected again, so each technology has one rule for all of its
+    keys. compiled: the compiled base file (DataFile), read from disk when not given."""
+    last = history_end()
+    if compiled is None:
+        p = compiled_base_path(root, m)
+        compiled = DataFile(p) if p.exists() else None
+    techs = technologies(df)
+    ctx = dict(root=root, m=m, df=df, compiled=compiled, classes=classes, last=last, techs=techs,
+               keys=limit_keys(df, limit_parameters(root), last))
+    ctx["rule_techs"] = _rule_techs(ctx)
+    out = {}
+    taken = set()
+    for r in classes:
+        if r["model"] not in (m["model"], "all"):
+            continue
+        if r.get("selection") != "computed":
+            if r["parameter"] == "all":  # rows after the last computed row never reach a computed row
+                taken |= {t for t in techs if r["_rx"].fullmatch(t)}
+            continue
+        ctx["cand"] = candidates(r["technology_pattern"], ctx) - taken
+        sel = COMPUTED[r["computed_set"]](r, ctx)
+        r["_set"], r["_set_model"] = set(sel), m["model"]
+        out[r["rule_id"]] = sel
+        if r["parameter"] == "all":
+            taken |= set(sel)
+    return out
 
 
 def floor_lower(root, country, scenario):
@@ -263,37 +431,100 @@ def limit_keys(df, params, last):
     return out
 
 
-def opt_release(root, m, df, classes, digits):
-    """Release every pin key of the BAU FINAL data of model m; return the classification rows."""
+def build_limit_value(limit, min_inv, file_max):
+    """OPT rule 7 for one technology and year: the record limit, except where the base file commits a larger build
+    (TotalAnnualMinCapacityInvestment above the limit: the committed build) or already holds a smaller maximum
+    (TotalAnnualMaxCapacityInvestment below the limit: the file's value). Returns (value, guard)."""
+    if file_max is not None and file_max < limit:
+        return file_max, "file maximum below the limit kept"
+    if min_inv is not None and min_inv > limit:
+        return min_inv, "committed build above the limit"
+    return limit, ""
+
+
+def opt_release(root, m, df, classes, digits, compiled=None):
+    """OPT from the BAU FINAL data of model m: every pin key released, every kept and physical key as in BAU, the
+    computed rules applied (rule 2: plants at 0 in the compiled base keep 0; rule 7: build limits); return the
+    classification rows (one per limit key after history_end_year of the base file, plus the keys the computed rules
+    add)."""
     last = history_end()
     base = LT.scenario("base")
     params = limit_parameters(root)
+    sets = computed_sets(root, m, df, classes, compiled)
     floors = floor_lower(root, m["country"], base) if m.get("stage3") == "yes" else {}
+    keys = limit_keys(df, params, last)
+    have = {(p, key) for p, key, *_ in keys}
+    # keys the computed rules write that the base file does not hold (the block default applies there)
+    for r in classes:
+        if r.get("selection") == "computed" and r.get("release_to") and r.get("_set") and r["parameter"] in params \
+                and r.get("_set_model") == m["model"]:
+            for t in sorted(r["_set"]):
+                for y in df.years:
+                    k = (df.region, t, y)
+                    if int(y) > last and (r["parameter"], k) not in have and r["parameter"] in df.blocks:
+                        keys.append((r["parameter"], k, t, y, df.default(r["parameter"])))
+                        have.add((r["parameter"], k))
+    c0 = compiled
+    if c0 is None:
+        p0 = compiled_base_path(root, m)
+        c0 = DataFile(p0) if p0.exists() else None
+    cache = {}
+
+    def cells(p, f=df):
+        if (id(f), p) not in cache:
+            cache[(id(f), p)] = f.cells(p)
+        return cache[(id(f), p)]
     rows = []
-    for p, key, tech, year, v in limit_keys(df, params, last):
+    for p, key, tech, year, v in keys:
         cls = classify(classes, m["model"], p, tech)
         c = cls["class"] if cls else "physical"
         basis = cls["basis"] if cls else "no traceable origin: kept as physical"
-        new = v
+        rel = cls.get("release_to", "") if cls else ""
+        new, guard = v, ""
         if c == "pin":
-            rel = cls.get("release_to", "default")
             if rel == "floor_lower":
                 new = round(floors.get(tech, {}).get(int(year), 0.0), digits) if year else 0.0
             elif is_upper(p):
                 new = no_limit_default(root, m["model"], p, df)
             else:
                 new = 0.0
+        elif rel == "compiled_base" and c0 is not None:
+            new = value_of(c0, cells(p, c0), p, key)
+        elif rel == "build_rate_limit":
+            lim = sets[cls["rule_id"]][tech]["limit_gw"]
+            mi = value_of(df, cells("TotalAnnualMinCapacityInvestment"), "TotalAnnualMinCapacityInvestment", key)
+            fm = cells(p)[key][2] if key in cells(p) else None
+            new, guard = build_limit_value(lim, mi, fm)
         rows.append(dict(model=m["model"], parameter=p, technology=tech, year=year, key="|".join(key), value=v,
                          cls=c, basis=basis, rule=cls.get("rule_id", "") if cls else "none", opt_value=new,
-                         traced="yes" if cls else "no"))
-    cache = {}
-    for r in rows:
-        if r["cls"] == "pin" and abs(r["opt_value"] - r["value"]) > 1e-12:
-            p = r["parameter"]
-            if p not in cache:
-                cache[p] = df.cells(p)  # edits in place keep line numbers
-            df.set(p, tuple(r["key"].split("|")), r["opt_value"], cache[p])
-    return rows
+                         traced="yes" if cls else "no", selection=cls.get("selection", "pattern") if cls else "",
+                         in_base_file="yes" if key in cells(p) else "no", guard=guard))
+    write_values(df, [(r["parameter"], tuple(r["key"].split("|")), r["opt_value"]) for r in rows
+                      if abs(r["opt_value"] - r["value"]) > 1e-12])
+    return rows, sets
+
+
+def write_values(df, items):
+    """Set [(param, key, value)] in the data file: cells the file holds are edited in place first (line numbers
+    stay), then the missing ones are added (a row or slice inserted; the cells are read again after each insert)."""
+    edit = {}
+    later = []
+    for p, k, v in items:
+        if p not in edit:
+            edit[p] = df.cells(p)
+        if k in edit[p]:
+            df.set(p, k, v, edit[p])
+        else:
+            later.append((p, k, v))
+    cur = {}
+    for p, k, v in later:
+        if p not in cur:
+            cur[p] = df.cells(p)
+        if k in cur[p]:
+            df.set(p, k, v, cur[p])
+        else:
+            df.set(p, k, v)
+            cur = {}
 
 
 # ------------------------------------------------------------------------------------------------ LTSOPT
@@ -401,13 +632,68 @@ def hydro_techs(techs, country):
             and not any(k in t.upper() for k in sw) and t not in h2]
 
 
-def apply_dry_hydro(root, m, df):
+def fossil_techs(techs, country):
+    """Fossil power plants: a power plant name (group power_plant_prefix) holding a token of group fossil_token, no
+    token of groups hydro_token and solar_wind_token, and not a technology of group hydrogen."""
+    pre = tuple(LT.techs("power_plant_prefix"))
+    fos = tuple(LT.techs("fossil_token"))
+    hyd, sw = tuple(LT.techs("hydro_token")), tuple(LT.techs("solar_wind_token"))
+    try:
+        h2 = set(LT.techs("hydrogen", country))
+    except KeyError:
+        h2 = set()
+    return [t for t in techs if t.upper().startswith(pre) and any(k in t.upper() for k in fos)
+            and not any(k in t.upper() for k in hyd + sw) and t not in h2]
+
+
+def plants_held_at_zero(root, m, df, classes=None):
+    """The power plants of OPT rule 2 for model m (the computed row of opt_limit_classes.csv whose computed_set is
+    zero_in_compiled_base): 0 in every year after history_end_year in the compiled base file. Empty when the model
+    has no compiled base file."""
+    if "path" not in m or not compiled_base_path(root, m).exists():
+        return set()
+    classes = classes if classes is not None else load_classes(root)
+    sets = computed_sets(root, m, df, classes)
+    return {t for r in classes if r.get("computed_set") == "zero_in_compiled_base"
+            for t in sets.get(r["rule_id"], {})}
+
+
+def apply_dry_hydro(root, m, df, cells_out=None, zero=None):
+    """The dry hydro case on any base file, in every year after history_end_year: CapacityFactor of every hydro plant
+    times the country factor; the activity lower and upper limits of every hydro plant times the same factor (a
+    limit at or above the declared no-limit value of its parameter stays), rounded to the Stage 2 limit digits; the
+    activity upper limit of every fossil power plant set to the declared no-limit value, except the plants of OPT rule
+    2 (zero: held at capacity 0), which keep their limits. Lower limits of fossil plants do not change.
+    cells_out: a list that receives (technology, parameter, year, before, after) of every changed limit cell."""
     fac = {r["country"]: float(r["factor"]) for r in _csv(root / "inputs" / "scenarios" / "dry_hydro_factors.csv")}
     f = fac[m["country"]]
-    techs = re.search(r"set TECHNOLOGY\s*:=\s*([^;]+);", "\n".join(df.lines))
-    techs = techs.group(1).split() if techs else []
+    techs = technologies(df)
     hyd = hydro_techs(techs, m["country"])
     last = history_end()
+    digits = int(LT.controller("limit_digits", "2"))
+    zero = set(zero) if zero is not None else plants_held_at_zero(root, m, df)
+    fos = [t for t in fossil_techs(techs, m["country"]) if t not in zero]
+    changes = []
+    lo_p, up_p = "TotalTechnologyAnnualActivityLowerLimit", "TotalTechnologyAnnualActivityUpperLimit"
+    for p in (lo_p, up_p):
+        if p not in df.blocks:
+            continue
+        nolim = no_limit_default(root, m.get("model", ""), p, df)
+        cl = df.cells(p)
+        for (r, t, y), (_, _, v) in cl.items():
+            if int(y) <= last:
+                continue
+            if t in hyd and not (is_upper(p) and v >= nolim):
+                new = round(v * f, digits)
+            elif t in fos and p == up_p:
+                new = nolim
+            else:
+                continue
+            if abs(new - v) > 1e-12:
+                changes.append((p, (r, t, y), new, v))
+    write_values(df, [(p, k, new) for p, k, new, v in changes])
+    if cells_out is not None:
+        cells_out.extend((k[1], p, k[2], v, new) for p, k, new, v in changes)
     cells = df.cells("CapacityFactor")
     slices = re.search(r"set TIMESLICE\s*:=\s*([^;]+);", "\n".join(df.lines)).group(1).split()
     d = df.default("CapacityFactor")
@@ -453,6 +739,8 @@ def main(argv=None):
     ap.add_argument("--country", default="")
     ap.add_argument("--root", default=str(ROOT))
     ap.add_argument("--classes-out", default="")
+    ap.add_argument("--sets-out", default="", help="opt: CSV of the technologies of every computed rule")
+    ap.add_argument("--cells-out", default="", help="case dry_hydro: CSV of every changed activity limit cell")
     ap.add_argument("--log", default="", help="CSV file to append one line per file written")
     a = ap.parse_args(argv)
     root = Path(a.root).resolve()
@@ -463,24 +751,29 @@ def main(argv=None):
     if a.command == "opt":
         classes = load_classes(root)
         digits = int(LT.controller("limit_digits", "2"))
-        allrows = []
+        allrows, allsets = [], []
         for m in ms:
             src = data_path(root, m, base)
             df = DataFile(src)
-            rows = opt_release(root, m, df, classes, digits)
+            rows, sets = opt_release(root, m, df, classes, digits)
             allrows += rows
+            for rule, sel in sets.items():
+                for t, det in sorted(sel.items()):
+                    allsets.append(dict(model=m["model"], rule=rule, technology=t,
+                                        details=";".join(f"{k}={v}" for k, v in det.items())))
             dst = out_path(root, m, opt)
             df.write(dst)
-            n = sum(1 for r in rows if r["cls"] == "pin" and abs(r["opt_value"] - r["value"]) > 1e-12)
+            n = sum(1 for r in rows if abs(r["opt_value"] - r["value"]) > 1e-12)
+            cnt = {c: sum(r["cls"] == c for r in rows) for c in ("pin", "physical", "kept")}
             out.append(dict(command="opt", model=m["model"], scenario=opt, file=dst.relative_to(root).as_posix(),
-                            changed=n, note=f"{sum(r['cls'] == 'pin' for r in rows)} pin keys, "
-                                            f"{sum(r['cls'] == 'physical' for r in rows)} physical keys"))
+                            changed=n, note=", ".join(f"{v} {k} keys" for k, v in cnt.items())))
             print(out[-1], flush=True)
-        if a.classes_out:
-            with open(a.classes_out, "w", newline="", encoding="utf-8") as fh:
-                w = csv.DictWriter(fh, fieldnames=list(allrows[0]), lineterminator="\n")
-                w.writeheader()
-                w.writerows(allrows)
+        for f, data in ((a.classes_out, allrows), (a.sets_out, allsets)):
+            if f and data:
+                with open(f, "w", newline="", encoding="utf-8") as fh:
+                    w = csv.DictWriter(fh, fieldnames=list(data[0]), lineterminator="\n")
+                    w.writeheader()
+                    w.writerows(data)
     elif a.command == "ltsopt":
         for m in ms:
             df = DataFile(out_path(root, m, opt))
@@ -503,6 +796,7 @@ def main(argv=None):
         case = a.case
         if case not in case_table(root):
             raise SystemExit(f"unknown case {case}")
+        cells_rows = []
         for m in ms:
             for sc in a.scenarios:
                 src = data_path(root, m, sc)
@@ -515,14 +809,22 @@ def main(argv=None):
                     n, missing = apply_fuel(root, m, df, case, sc)
                     note = f"{len(missing)} table cells missing from the file" if missing else ""
                 else:
-                    n, hyd, no_row, f = apply_dry_hydro(root, m, df)
-                    note = f"factor {f}; hydro {'|'.join(hyd)}" + (f"; no CapacityFactor row: {'|'.join(no_row)}"
-                                                                    if no_row else "")
+                    ch = []
+                    n, hyd, no_row, f = apply_dry_hydro(root, m, df, ch)
+                    note = f"factor {f}; hydro {'|'.join(hyd)}; {len(ch)} activity limit cells" + (
+                        f"; no CapacityFactor row: {'|'.join(no_row)}" if no_row else "")
+                    cells_rows += [dict(model=m["model"], scenario=sc, technology=t, parameter=p, year=y, before=b,
+                                        after=v) for t, p, y, b, v in ch]
                 dst = out_path(root, m, f"{sc}_{case}")
                 df.write(dst)
                 out.append(dict(command=f"case {case}", model=m["model"], scenario=f"{sc}_{case}",
                                 file=dst.relative_to(root).as_posix(), changed=n, note=note))
                 print(out[-1], flush=True)
+        if a.cells_out and cells_rows:
+            with open(a.cells_out, "w", newline="", encoding="utf-8") as fh:
+                w = csv.DictWriter(fh, fieldnames=list(cells_rows[0]), lineterminator="\n")
+                w.writeheader()
+                w.writerows(cells_rows)
     log(a.log, out)
 
 

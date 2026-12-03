@@ -205,6 +205,63 @@ def _power_plant_prefixes(root):
                  if r.get("group") == "power_plant_prefix" and r.get("technology"))
 
 
+def opt_placeholder_cost_open(views, ctx, roles):
+    """R13 (final point, the Stage 4 scenarios of roles opt and lts_optimal): FAIL for a power plant or vehicle type
+    (any other technology) that has at least one released limit key against the base scenario (an upper-type limit
+    above, or a lower-type limit below, its base value after history_end_year), can be used in the file (activity
+    upper limit and maximum capacity above 0 in some year after history_end_year) and has CapitalCost absent or at or
+    below placeholder_cost_at_or_below in any of those years. Such a technology must keep its BAU limits (OPT rule 3).
+    roles: {scenario: role} of the scenario catalogue."""
+    thr, root = ctx["thr"], ctx["root"]
+    base = ctx["base"]
+    if base not in views:
+        return
+    last = int(C.controller(root, thr["history_end_year_key"]))
+    lim = float(thr["placeholder_cost_at_or_below"])
+    params = [p for p in str(thr["limit_parameters"]).split("|") if p]
+    pre = _power_plant_prefixes(root)
+    vb = views[base]
+    rd = ValueReader(ctx)
+    for sc, v in views.items():
+        if roles.get(sc) not in ("opt", "lts_optimal"):
+            continue
+        released = defaultdict(list)
+        for name in params:
+            dims = v.d.dims.get(name, [])
+            if "TECHNOLOGY" not in dims:
+                continue
+            ti, yi = dims.index("TECHNOLOGY"), (dims.index("YEAR") if "YEAR" in dims else None)
+            pb, ps = vb.d.params.get(name), v.d.params.get(name)
+            keys = set(pb.values if pb else {}) | set(ps.values if ps else {})
+            up = any(w in name for w in ("Max", "Upper"))
+            for k in keys:
+                if yi is not None and int(k[yi]) <= last:
+                    continue
+                a, b = rd.get(pb, name, k), rd.get(ps, name, k)
+                if rd.equal(name, a, b):
+                    continue
+                if (up and b > a) or (not up and b < a):
+                    released[k[ti]].append((name, k[yi] if yi is not None else "", a, b))
+        for t, items in sorted(released.items()):
+            years = [y for y in v.years if int(y) > last
+                     and (v.val("TotalTechnologyAnnualActivityUpperLimit", t, y) or 0) > 0
+                     and (v.val("TotalAnnualMaxCapacity", t, y) or 0) > 0]
+            low = [(y, v.val("CapitalCost", t, y) or 0.0) for y in years]
+            low = [(y, c) for y, c in low if c <= lim]
+            if not low:
+                continue
+            kind = "power plant" if t.upper().startswith(pre) else "vehicle type"
+            items.sort()
+            c2 = dict(ctx, scenario=sc)
+            yield row(c2, "R13", FAIL, parameter=items[0][0], technology=t, year=low[0][0],
+                      values=f"CapitalCost {low[0][1]:.6g} (at or below {lim:g}); {base} {items[0][2]:.6g} vs "
+                             f"{sc} {items[0][3]:.6g} in {items[0][1]}",
+                      message=f"{kind} with a released limit ({len(items)} keys), usable in "
+                              f"{_years_text(years)} and with a placeholder or absent capital cost in "
+                              f"{_years_text([y for y, _ in low])}: it must keep its BAU limits (OPT rule 3)")
+    _record_no_default(ctx, rd)
+
+
 def lts_equals_ndc(model, views, ctx, stage3_model):
     """R12: every compiled key of a year up to lts_equals_ndc_until has the same value in LTS and NDC. Two values at or
     above no_limit_at_or_above count as equal; an absent key counts as the default of its parameter. At the b1 point

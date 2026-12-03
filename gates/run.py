@@ -15,6 +15,8 @@ results  the extracted results of a solved run (results_summary.csv format).
          the file it starts from (OPT with BAU, LTSOPT with OPT, a case with its scenario); R4 compares its history with
          BAU; R7 reads the A2 tables of the Stage 0 to 3 scenario it starts from. A model without Stage 3
          (JAM_TRANSPORT) is read from its compiled files.
+R13 (final point with --stage4) reads OPT and LTSOPT against the base scenario: no technology with a released limit
+         and a placeholder or absent capital cost stays usable.
 R1 prints two unchecked counts per model (r1_unchecked_register_rows, r1_unchecked_scenario_years) and the rows of
 retired scenarios (r1_retired_register_rows, config/gates/scenario_renames.csv); gate_summary.csv lists them.
 Writes gate_results.csv, gate_summary.csv and provenance.csv in --out and exits with 1 when any FAIL is found.
@@ -33,8 +35,8 @@ from .findings import row, write
 from .layers import layer_b, layer_p, layer_s
 from .results import layer_x
 from .standard import (bau_differences, history_identity, layer_r_scenario, load_difference_register,
-                       load_value_registers, lts_equals_ndc, provenance, renewable_rule_outputs,
-                       value_register_check)
+                       load_value_registers, lts_equals_ndc, opt_placeholder_cost_open, provenance,
+                       renewable_rule_outputs, value_register_check)
 from .targets import lts_not_below_ndc, published_targets_exact, published_values_compiled
 from .view import View
 from .wording import process_word_findings
@@ -66,7 +68,7 @@ def stage4_scenarios(root, m, data_dir, finals):
         if "stage4" in r.get("groups", "").split("|"):
             src[r["scenario"]] = roles.get("base", "BAU") if r["role"] == "opt" else roles.get("opt", "OPT")
     f = root / "config" / "scenarios" / "stage4_cases.csv"
-    cases = [r["case"] for r in C.read_csv(f)] if f.exists() else []
+    cases = list(dict.fromkeys(r["case"] for r in C.read_csv(f))) if f.exists() else []  # a case may have several rows
     names = [s for s in m["scenarios"].split("|") if s] + list(src)
     for s in names:
         for c in cases:
@@ -172,6 +174,9 @@ def check_model(args):
         for s, src in s4.items():  # a Stage 4 file differs from the file it starts from only by its rule
             if s in views and src in views:
                 out.extend(bau_differences(m["path"], {src: views[src], s: views[s]}, dict(cr, base=src), diffreg))
+        if s4:  # R13: OPT and LTSOPT leave no technology with a placeholder cost open
+            roles = {r["scenario"]: r["role"] for r in C.catalogue(root)}
+            out.extend(opt_placeholder_cost_open(views, cr, roles))
         views_for_targets = main_views
         if cr.get("_no_default"):
             info["no_default_read_as_0"] = "|".join(sorted(cr["_no_default"]))

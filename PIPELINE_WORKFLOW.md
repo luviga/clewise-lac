@@ -278,11 +278,43 @@ py -I gates --point final --stage4                       # the suite on the base
 | Table | What it holds |
 |---|---|
 | `config/scenarios/scenario_catalogue.csv` | OPT (role `opt`) and LTSOPT (role `lts_optimal`), group `stage4`, folders `OPT_FINAL_0`, `LTSOPT_FINAL_0` |
-| `config/scenarios/opt_limit_classes.csv` | class `pin` or `physical` of every limit key of the BAU FINAL file after `history_end_year`, by model, parameter and technology pattern, with its basis; OPT releases the `pin` keys (upper limits to the declared default, lower limits to 0, power plant lower limits to the Stage 2 FLOOR_LOWER) |
-| `config/scenarios/stage4_cases.csv` | the cases `fuel_high`, `fuel_low`, `dry_hydro`: parameter, technologies and value table |
+| `config/scenarios/opt_limit_classes.csv` | class `pin`, `physical` or `kept` of every limit key of the BAU FINAL file after `history_end_year`, by model, parameter and technology selection, with its basis; the first matching row decides. Column `selection`: `pattern` (the technology pattern decides) or `computed` (the set is computed every run; `computed_set` names the computation, `technology_pattern` its candidates: `group:<group>` and `rule:<rule id>` joined by `+`). OPT releases the `pin` keys (upper limits to the declared default, lower limits to 0, power plant lower limits to the Stage 2 FLOOR_LOWER) and keeps `physical` and `kept` keys, except the computed values of rows OPT2 and OPT7 |
+| `config/gates/thresholds.csv` key `placeholder_cost_at_or_below` | the capital cost at or below which a cost is a placeholder (OPT rule 3 and suite check R13) |
+| `config/scenarios/rules/build_rate_limits.csv` | per country and plant group the largest single-year addition of installed capacity, 2000 to 2024, with its source and locator (OPT rule 7) |
+| `config/scenarios/stage4_cases.csv` | the cases `fuel_high`, `fuel_low`, `dry_hydro` (three rows, one per change): parameter, technologies and value table |
 | `inputs/scenarios/fuel_prices_cases.csv` | central, high (WEO 2025 Current Policies) and low (WEO 2025 Net Zero) fuel prices of every row of the central build |
-| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor of 2000 to 2024 over the mean (Ember yearly data) |
+| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor of 2001 to 2024 over the mean, each year on mid-year capacity (Ember yearly data) |
 | `config/scenarios/emission_labels.csv` group `energy_cap` | the labels of the LTS-OPT limit for each country |
+
+OPT definition (decisions of 1 and 2 December 2026): OPT is the least-cost way to meet the BAU demand with the
+technologies the country's BAU model offers. LTS-OPT is OPT plus the run-written emission limit, so every rule holds
+for both.
+
+1. Same as BAU: demands, history through `history_end_year`, costs, existing plants and their retirement (OPT starts
+   from the BAU FINAL file and changes only keys after `history_end_year`).
+2. Menu of power plants: a power plant whose maximum capacity is 0 in every year after `history_end_year` in the
+   compiled BAU (the file before Stage 3) keeps 0; hydrogen stays out. Rows `OPT2` (computed) and `R02`, `R02b`.
+3. Cost: a power plant or vehicle type with no capital cost above `placeholder_cost_at_or_below` in any year after
+   `history_end_year` keeps every limit it has in BAU. Row `OPT3` (computed); suite check R13 fails when an OPT or
+   LTSOPT file leaves such a technology open.
+4. Released: the Stage 3 share limits of power plants and the limits of vehicle types inside a vehicle class. Rows
+   `R06`, `R07`, `R09`.
+5. Kept: the frozen output of existing hydro as a floor (row `R06`, released to the Stage 2 sheet FLOOR_LOWER); the
+   BAU upper limit of biomass, bagasse, biogas and geothermal plants (`R05`); residual capacity (`R01`); committed
+   builds (`R03`, `R03b`).
+6. Transport structure: the limits of vehicle class and mode technologies stay as in BAU (row `OPT6a`, computed: a
+   technology with `R09` keys whose output fuel carries a demand), so OPT chooses the vehicle type inside each class
+   and never moves travel between classes or modes. JAM_TRANSPORT keeps every BAU limit (row `OPT6b`).
+7. Pace: no plant group is built faster than the country's largest single-year addition on record, 2000 to 2024
+   (row `OPT7`, computed from `build_rate_limits.csv`, written as TotalAnnualMaxCapacityInvestment in every year after
+   `history_end_year`; a larger committed build of the BAU FINAL file or a smaller maximum it already holds stays).
+
+Dry hydro case (`stage4_cases.csv`, three rows), in every year after `history_end_year`, on any base file: the
+CapacityFactor of every hydro plant times the country factor; the activity lower and upper limits of every hydro plant
+times the same factor (a limit at or above the declared no-limit value stays); the activity upper limit of every
+fossil power plant released to the declared no-limit value, while its lower limit stays. A fossil plant held at
+capacity 0 by OPT rule 2 keeps its limits; every other technology keeps its limits. On BAU, NDC and LTS it scales the
+Stage 3 pins; on OPT it scales the hydro floor and finds the fossil upper limits already released.
 
 LTS-OPT limit: AnnualEmissionLimit of each `energy_cap` label in every year after `history_end_year` equals the
 solved LTS energy emissions of the label and year of the same run (read with `stage3_results.parse_glpk_output`).

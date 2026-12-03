@@ -22,7 +22,8 @@ from gates.findings import FIELDS  # noqa: E402
 from gates.layers import layer_b, layer_p, layer_s  # noqa: E402
 from gates.results import layer_x  # noqa: E402
 from gates.standard import (bau_differences, history_identity, layer_r_scenario,  # noqa: E402
-                            lts_equals_ndc, provenance, renewable_rule_outputs, value_register_check)
+                            lts_equals_ndc, opt_placeholder_cost_open, provenance, renewable_rule_outputs,
+                            value_register_check)
 from gates.targets import lts_not_below_ndc, published_targets_exact, published_values_compiled  # noqa: E402
 from gates.view import View  # noqa: E402
 
@@ -447,6 +448,54 @@ def test_R12_lts_equals_ndc_through_until():
         rb = list(lts_equals_ndc({}, {"NDC": vn, "LTS": bad}, ctx(root=t), stage3_model=False))
         rg = list(lts_equals_ndc({}, {"NDC": vn, "LTS": good}, ctx(root=t), stage3_model=False))
     assert found(rb, "R12", "FAIL") and not found(rg, "R12"), (rb, rg)
+
+
+def _r13_spec(names, **changes):
+    """BASE with SRC renamed (a power plant PPX or a vehicle type TRVEH), plus the given parameter values."""
+    s = copy.deepcopy(BASE)
+    s["sets"]["TECHNOLOGY"] = [names.get(t, t) for t in s["sets"]["TECHNOLOGY"]]
+    s["params"] = {n: {tuple(names.get(x, x) for x in k): v for k, v in vals.items()} for n, vals in s["params"].items()}
+    for n, vals in changes.items():
+        s["params"].setdefault(n, {}).update(vals)
+    return s
+
+
+def test_R13_plant_with_placeholder_cost_and_open_limit():
+    """R13 fails on a power plant with CapitalCost 1 (at the placeholder threshold) whose activity upper limit OPT
+    released (BAU 5 in 2025, OPT the no-limit default) and whose capacity is open; the same plant held at maximum
+    capacity 0 passes."""
+    p = {"SRC": "PPX"}
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        bau = view_of(t, _r13_spec(p, TotalTechnologyAnnualActivityUpperLimit={("R", "PPX", "2025"): 5}), "BAU.txt")
+        opt_open = view_of(t, _r13_spec(p), "OPT.txt")
+        opt_zero = view_of(t, _r13_spec(p, TotalAnnualMaxCapacity={("R", "PPX", "2025"): 0}), "OPT0.txt")
+        c = ctx(point="final")
+        bad = list(opt_placeholder_cost_open({"BAU": bau, "OPT": opt_open}, c, {"OPT": "opt"}))
+        good = list(opt_placeholder_cost_open({"BAU": bau, "OPT": opt_zero}, c, {"OPT": "opt"}))
+    assert found(bad, "R13", "FAIL") and bad[0]["technology"] == "PPX", bad
+    assert not found(good, "R13"), good
+
+
+def test_R13_vehicle_without_cost_that_keeps_bau_limits_passes():
+    """A vehicle type with no CapitalCost whose limits OPT keeps as in BAU has no released key: R13 passes. The same
+    vehicle with its upper limit released fails (control)."""
+    v = {"SRC": "TRVEH"}
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        lim = {"TotalTechnologyAnnualActivityUpperLimit": {("R", "TRVEH", "2025"): 5}}
+        s = _r13_spec(v, **lim)
+        s["params"]["CapitalCost"] = {k: x for k, x in s["params"]["CapitalCost"].items() if k[1] != "TRVEH"}
+        bau = view_of(t, s, "BAU.txt")
+        kept = view_of(t, s, "OPT.txt")
+        s2 = copy.deepcopy(s)
+        del s2["params"]["TotalTechnologyAnnualActivityUpperLimit"][("R", "TRVEH", "2025")]
+        opened = view_of(t, s2, "OPT1.txt")
+        c = ctx(point="final")
+        good = list(opt_placeholder_cost_open({"BAU": bau, "LTSOPT": kept}, c, {"LTSOPT": "lts_optimal"}))
+        bad = list(opt_placeholder_cost_open({"BAU": bau, "LTSOPT": opened}, c, {"LTSOPT": "lts_optimal"}))
+    assert not found(good, "R13"), good
+    assert found(bad, "R13", "FAIL") and "vehicle type" in bad[0]["message"], bad
 
 
 def test_D1_large_values_that_differ_are_flagged():

@@ -34,3 +34,4 @@ r10_tol,0.002,R10,an LTS value lower than the NDC value of the same year by more
 models_table_transport_marker,TRANSPORT,models table,text in a model path (upper case) that makes the model of kind transport
 models_table_a2_skip_markers,UNROUND|_ECU,models table,texts in the name of an A2 compiler that leave it out when the model folder holds the plain A2 compiler (variants of the compiler)
 models_table_b1_skip_markers,TESTEOS,models table,texts in the name of a B1 runner that leave it out (test copies of the runner)
+placeholder_cost_at_or_below,1,OPT rule 3 R13,"the value at or below which a capital cost is read as a placeholder by the OPT rule (a power plant or vehicle type with such a cost, or none, in any year after history_end_year keeps every limit it has in BAU) and by the suite check R13"
