@@ -305,9 +305,15 @@ for both.
 6. Transport structure: the limits of vehicle class and mode technologies stay as in BAU (row `OPT6a`, computed: a
    technology with `R09` keys whose output fuel carries a demand), so OPT chooses the vehicle type inside each class
    and never moves travel between classes or modes. JAM_TRANSPORT keeps every BAU limit (row `OPT6b`).
-7. Pace: no plant group is built faster than the country's largest single-year addition on record, 2000 to 2024
-   (row `OPT7`, computed from `build_rate_limits.csv`, written as TotalAnnualMaxCapacityInvestment in every year after
-   `history_end_year`; a larger committed build of the BAU FINAL file or a smaller maximum it already holds stays).
+7. Pace (decision of 2 December 2026): no plant group is built faster than the country's largest single-year
+   addition on record, 2000 to 2024, or than its own BAU, NDC and LTS pathways build it, whichever is larger (row
+   `OPT7`, computed set `record_or_pathway_pace`). The pathway pace of a group is the largest yearly build it needs in
+   the FINAL files of the `in_use` scenarios of the catalogue, over every year after the first projection year: the
+   increase of the capacity that produces the sum of its activity lower limits, where that increase exceeds the fall
+   of its residual capacity (`stage4_apply.pathway_pace`, computed every run, stored in no table). A group with no
+   record takes the pathway pace; a group with neither gets no limit. The limit is written as
+   TotalAnnualMaxCapacityInvestment on every power plant of the group in every year after `history_end_year`; a larger
+   committed build of the BAU FINAL file or a smaller maximum it already holds stays.
 
 Dry hydro case (`stage4_cases.csv`, three rows), in every year after `history_end_year`, on any base file: the
 CapacityFactor of every hydro plant times the country factor; the activity lower and upper limits of every hydro plant

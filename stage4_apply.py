@@ -7,7 +7,10 @@ table:
   config/scenarios/opt_limit_classes.csv    the class (pin, physical or kept) of every limit key of the BAU FINAL file,
                                             by technology pattern or by a set computed every run (OPT rules 2, 3, 6
                                             and 7 of the decisions of 1 and 2 December 2026)
-  config/scenarios/rules/build_rate_limits.csv the largest single-year addition per plant group (OPT rule 7)
+  config/scenarios/rules/build_rate_limits.csv the plant groups and their largest single-year addition on record
+                                            (OPT rule 7: the limit of a group is the larger of the record and the
+                                            pathway pace, the fastest build the FINAL files of the scenarios of group
+                                            in_use need, computed every run)
   config/gates/thresholds.csv               placeholder_cost_at_or_below (OPT rule 3), limit_parameters
   config/gates/no_limit_values.csv          the declared default ("no limit") of each limit parameter
   inputs/scenarios/fuel_prices_cases.csv    fuel prices of the cases fuel_high and fuel_low
@@ -33,6 +36,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import math
 import re
 import sys
 from collections import defaultdict
@@ -43,6 +47,8 @@ import lac_tables as LT  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 UPPER_WORDS = ("Max", "Upper", "EmissionLimit")
+FILE_DIGITS = 6  # decimals of the values this script writes (fmt)
+PACE_TIE = 1e-9  # builds of two scenarios within this many GW reach the same pathway pace
 
 
 # ------------------------------------------------------------------------------------------------ tables
@@ -199,7 +205,7 @@ def fmt(v):
     v = float(v)
     if v == int(v) and abs(v) < 1e12:
         return str(int(v))
-    return f"{v:.6f}".rstrip("0").rstrip(".")
+    return f"{v:.{FILE_DIGITS}f}".rstrip("0").rstrip(".")
 
 
 def history_end():
@@ -358,18 +364,153 @@ def _output_fuel_has_demand(row, ctx):
     return {t: dict(demand_fuel="|".join(sorted(outs[t] & dem))) for t in ctx["cand"] if outs[t] & dem}
 
 
-def _build_rate_table(row, ctx):
-    """Power plants named in a row of config/scenarios/rules/build_rate_limits.csv of the model's country that holds
-    a value (stage3_apply.build_rate_limits, GW per year; OPT rule 7)."""
-    from stage3_apply import build_rate_limits
-    lim = build_rate_limits(ctx["m"]["country"])
-    return {t: dict(limit_gw=lim[t]) for t in ctx["cand"] if t in lim}
+def build_rate_groups(root, country):
+    """{group: (technologies, record GW or None)} of the rows of config/scenarios/rules/build_rate_limits.csv of a
+    country: the largest single-year addition on record (MW / capacity_mw_per_gw), None where the row holds none."""
+    out = {}
+    f = root / "config" / "scenarios" / "rules" / "build_rate_limits.csv"
+    if not f.exists():
+        return out
+    per_gw = float(LT.controller("capacity_mw_per_gw", "1"))
+    for r in _csv(f):
+        if r["country"] != country:
+            continue
+        mw = str(r["largest_addition_mw"]).strip()
+        techs = [t.strip() for t in str(r["technologies"]).split("|") if t.strip()]
+        out[r["technology_group"]] = (techs, float(mw) / per_gw if mw else None)
+    return out
+
+
+def pace_view(path, dims, root=ROOT):
+    """A gates.view.View of one data file (gates.gmpl reader; dims: {parameter: [set, ...]} of the model file)."""
+    from gates import config as GC
+    from gates import gmpl
+    from gates.view import View
+    d = gmpl.read_data(str(path), dims)
+    return View(d, d.sets["REGION"][0], GC.thresholds(root))
+
+
+def _output_per_capacity(v, t, y):
+    """Yearly output of one unit of capacity: CapacityToActivityUnit x sum over time slices of CapacityFactor x
+    YearSplit x AvailabilityFactor (held within 0 and 1; 1 where the file has no such parameter)."""
+    af = v.val("AvailabilityFactor", t, y)
+    af = 1.0 if af is None else af
+    return (v.val("CapacityToActivityUnit", t) or 0.0) * v.cfys(t, y) * min(max(af, 0.0), 1.0)
+
+
+def pathway_builds(v, groups, last):
+    """Rows of the build each plant group needs in one data file (View v), per year after the last history year: the
+    capacity the group needs to produce the sum of its activity lower limits (lower limit / output per unit of
+    capacity, per plant), its increase from the year before, the fall of the group's residual capacity, and the build
+    needed (increase plus fall, where the increase is above 0 and the sum above 0; else 0). groups: as
+    build_rate_groups. The first row of a group (the first projection year) measures the step from the last history
+    year."""
+    years = [y for y in v.years if int(y) >= last]
+    rows = []
+    for g, (techs, rec) in groups.items():
+        need, res = {}, {}
+        for y in years:
+            n = r = 0.0
+            for t in techs:
+                if t not in v.techs:
+                    continue
+                lo = v.val("TotalTechnologyAnnualActivityLowerLimit", t, y) or 0.0
+                pu = _output_per_capacity(v, t, y)
+                if lo > 0 and pu > 0:
+                    n += lo / pu
+                r += v.val("ResidualCapacity", t, y) or 0.0
+            need[y], res[y] = n, r
+        for i, y in enumerate(years[1:], 1):
+            p = years[i - 1]
+            inc = need[y] - need[p]
+            fall = max(0.0, res[p] - res[y])
+            rows.append(dict(group=g, year=y, first_projection_year=(i == 1), capacity_needed_gw=need[y],
+                             increase_gw=inc, residual_fall_gw=fall,
+                             build_needed_gw=max(0.0, inc + fall) if inc > 0 else 0.0, record_limit_gw=rec))
+    return rows
+
+
+def pathway_pace(views, groups, last):
+    """OPT rule 7, pathway pace: {group: (GW, scenarios, year)}, the largest build needed of the group over the
+    scenarios (views: {scenario: View} of their FINAL files) and every year after the first projection year, with
+    the scenarios that reach it and the first year it is reached. A group whose pathways need no build has no pace.
+    Also returns the rows of every scenario (pathway_builds plus the scenario)."""
+    best, rows = {}, []
+    for sc, v in views.items():
+        for r in pathway_builds(v, groups, last):
+            rows.append(dict(scenario=sc, **r))
+            if r["first_projection_year"] or r["build_needed_gw"] <= 0:
+                continue
+            b = r["build_needed_gw"]
+            cur = best.get(r["group"])
+            if cur is None or b > cur[0] + PACE_TIE:
+                best[r["group"]] = [b, [sc], r["year"]]
+            elif abs(b - cur[0]) <= PACE_TIE:
+                if sc not in cur[1]:
+                    cur[1].append(sc)
+                cur[2] = min(cur[2], r["year"], key=int)
+    return {g: (b, "|".join(s), y) for g, (b, s, y) in best.items()}, rows
+
+
+def group_limit(record, pace):
+    """OPT rule 7 for one plant group: (limit GW, basis), the larger of the record and the pathway pace (basis
+    'record' or 'pathway'); the pace alone where there is no record; (None, '') where there is neither. A pace is
+    rounded up to the digits the data file writes, so the written limit is never below it."""
+    if pace is not None and pace > 0:
+        pace = math.ceil(round(pace * 10 ** FILE_DIGITS, 3)) / 10 ** FILE_DIGITS
+    else:
+        pace = None
+    if record is None and pace is None:
+        return None, ""
+    if pace is None or (record is not None and record >= pace):
+        return record, "record"
+    return pace, "pathway"
+
+
+_PACE = {}
+
+
+def build_rate_detail(root, m, techs):
+    """{technology: details} of OPT rule 7 for model m among techs: every power plant of a plant group of the build
+    rate table of its country, with the group's record, its pathway pace over the FINAL files of the scenarios of
+    group in_use of the scenario catalogue (pathway_pace), and the limit (group_limit). A group with neither record
+    nor pace is left out. The FINAL files are read only when a plant of a group is among techs."""
+    groups = build_rate_groups(root, m["country"])
+    if not any(t in techs for g in groups.values() for t in g[0]):
+        return {}
+    key = (str(root), m["model"])
+    if key not in _PACE:
+        from gates import gmpl
+        dims = gmpl.model_dims(str(root / m["path"] / "OSeMOSYS_Model.txt"))
+        views = {sc: pace_view(data_path(root, m, sc), dims, root) for sc in LT.scenarios("in_use")}
+        _PACE[key] = pathway_pace(views, groups, history_end())
+    pace = _PACE[key][0]
+    out = {}
+    for g, (members, rec) in groups.items():
+        pc = pace.get(g)
+        lim, basis = group_limit(rec, pc[0] if pc else None)
+        if lim is None:
+            continue
+        for t in members:
+            if t in techs:
+                out[t] = dict(limit_gw=lim, group=g, record_gw="" if rec is None else rec,
+                              pathway_pace_gw=round(pc[0], FILE_DIGITS) if pc else "",
+                              pathway_scenario=pc[1] if pc else "", pathway_year=pc[2] if pc else "",
+                              limit_basis=basis)
+    return out
+
+
+def _record_or_pathway_pace(row, ctx):
+    """Power plants of a plant group of config/scenarios/rules/build_rate_limits.csv of the model's country, with
+    the group's limit: the larger of the record and the pathway pace of the country's BAU, NDC and LTS FINAL files
+    (build_rate_detail; GW per year; OPT rule 7)."""
+    return build_rate_detail(ctx["root"], ctx["m"], ctx["cand"])
 
 
 COMPUTED = {"zero_in_compiled_base": _zero_in_compiled_base,
             "capital_cost_at_or_below_placeholder": _capital_cost_placeholder,
             "output_fuel_has_demand": _output_fuel_has_demand,
-            "build_rate_table": _build_rate_table}
+            "record_or_pathway_pace": _record_or_pathway_pace}
 
 
 def computed_sets(root, m, df, classes, compiled=None):
@@ -432,8 +573,9 @@ def limit_keys(df, params, last):
 
 
 def build_limit_value(limit, min_inv, file_max):
-    """OPT rule 7 for one technology and year: the record limit, except where the base file commits a larger build
-    (TotalAnnualMinCapacityInvestment above the limit: the committed build) or already holds a smaller maximum
+    """OPT rule 7 for one technology and year: the limit of its group (group_limit), except where the base file
+    commits a larger build (TotalAnnualMinCapacityInvestment above the limit: the committed build) or already holds a
+    smaller maximum
     (TotalAnnualMaxCapacityInvestment below the limit: the file's value). Returns (value, guard)."""
     if file_max is not None and file_max < limit:
         return file_max, "file maximum below the limit kept"

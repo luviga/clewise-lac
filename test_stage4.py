@@ -320,6 +320,155 @@ def test_dry_hydro_limits_and_fossil_release():
                                                 ("PPHDAM", "TotalTechnologyAnnualActivityUpperLimit")], ch
 
 
+PACE_MODEL = """set REGION; set TECHNOLOGY; set YEAR; set TIMESLICE;
+param YearSplit{l in TIMESLICE, y in YEAR};
+param CapacityToActivityUnit{r in REGION, t in TECHNOLOGY};
+param CapacityFactor{r in REGION, t in TECHNOLOGY, l in TIMESLICE, y in YEAR};
+param AvailabilityFactor{r in REGION, t in TECHNOLOGY, y in YEAR};
+param ResidualCapacity{r in REGION, t in TECHNOLOGY, y in YEAR};
+param TotalAnnualMaxCapacityInvestment{r in REGION, t in TECHNOLOGY, y in YEAR};
+param TotalTechnologyAnnualActivityLowerLimit{r in REGION, t in TECHNOLOGY, y in YEAR};
+end;
+"""
+
+# Five plant groups, one plant each; capacity factor, year split and capacity to activity unit 1, so the capacity a
+# plant needs equals its activity lower limit. 2025 is the first projection year (history ends in 2024). Keys of
+# PACE_LOWER are the roles of the scenarios of group in_use of the scenario catalogue (BAU, NDC, LTS).
+#   PPA (record 0.5 GW): builds 1 (2025), 2 (2026), 0.5 (2027): the pathway pace 2 is above the record.
+#   PPB (record 1 GW): builds 0.1 a year: the record is above the pathway pace.
+#   PPC (no record): no build in BAU; NDC builds 0.4 (2027) and 0.3 (2028); its residual capacity falls 0.4 in 2028
+#       in NDC, so the build of 2028 is 0.3 + 0.4 = 0.7: the pathway pace 0.7 (NDC, 2028) is the limit.
+#   PPD (no record): no lower limit, no build: no limit.
+#   PPE (no record): builds 5 in 2025 only, then 0.2 (2026): the first projection year is left out (pace 0.2).
+PACE_LOWER = {
+    "base": {"PPA": "0 1 3 3.5 3.5", "PPB": "0 0.1 0.2 0.3 0.4", "PPC": "0 0 0 0 0", "PPE": "0 5 5.2 5.2 5.2"},
+    "ndc": {"PPA": "0 1 2 2.5 2.5", "PPB": "0 0.1 0.2 0.3 0.4", "PPC": "0 0 0 0.4 0.7", "PPE": "0 5 5.2 5.2 5.2"},
+    "lts": {"PPA": "0 1 2.9 3 3", "PPB": "0 0.1 0.2 0.3 0.4", "PPC": "0 0 0 0 0", "PPE": "0 5 5.2 5.2 5.2"},
+}
+
+
+def _pace_data(role):
+    rows = "\n".join(f"{t} {v}" for t, v in PACE_LOWER[role].items())
+    res = "PPC 0.4 0.4 0.4 0.4 0" if role == "ndc" else "PPC 0 0 0 0 0"
+    return f"""set REGION := TL ;
+set YEAR := 2024 2025 2026 2027 2028 ;
+set TECHNOLOGY := PPA PPB PPC PPD PPE ;
+set TIMESLICE := All ;
+set MODE_OF_OPERATION := 1 ;
+param YearSplit default 0 :
+2024 2025 2026 2027 2028 :=
+All 1 1 1 1 1
+;
+param CapacityToActivityUnit default 1 :=
+;
+param CapacityFactor default 1 :=
+;
+param AvailabilityFactor default 1 :=
+;
+param ResidualCapacity default 0 :=
+[TL,*,*]:
+2024 2025 2026 2027 2028 :=
+{res}
+;
+param TotalAnnualMaxCapacityInvestment default 99999 :=
+;
+param TotalTechnologyAnnualActivityLowerLimit default 0 :=
+[TL,*,*]:
+2024 2025 2026 2027 2028 :=
+{rows}
+;
+end;
+"""
+
+
+_PACE_RESULT = {}
+
+
+def _pace_run():
+    """Rule 7 on a synthetic root (build rate table, scenario catalogue, model file and the BAU, NDC and LTS FINAL
+    files of one model M of country Testland): the details of build_rate_detail and the written OPT file."""
+    if _PACE_RESULT:
+        return _PACE_RESULT
+    import re
+    import shutil
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        for rel in ("config/scenarios/scenario_catalogue.csv", "config/gates/thresholds.csv",
+                    "config/gates/no_limit_values.csv"):
+            (t / rel).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(HERE / rel, t / rel)
+        (t / "config" / "scenarios" / "rules").mkdir(parents=True, exist_ok=True)
+        (t / "config" / "scenarios" / "rules" / "build_rate_limits.csv").write_text(
+            "country,technology_group,technologies,largest_addition_mw,year_of_addition,years_examined,source_id,note\n"
+            "Testland,a,PPA,500,2010,2000-2024,T,test\n"
+            "Testland,b,PPB,1000,2010,2000-2024,T,test\n"
+            "Testland,c,PPC,,,2000-2024,T,test\n"
+            "Testland,d,PPD,,,2000-2024,T,test\n"
+            "Testland,e,PPE,,,2000-2024,T,test\n", encoding="utf-8")
+        (t / "M").mkdir()
+        (t / "M" / "OSeMOSYS_Model.txt").write_text(PACE_MODEL, encoding="utf-8")
+        for role in PACE_LOWER:
+            f = S4.folder_of(t, LT.scenario(role))
+            (t / "M" / "Executables" / f).mkdir(parents=True)
+            (t / "M" / "Executables" / f / f"{f}.txt").write_text(_pace_data(role), encoding="utf-8")
+        m = {"model": "M", "country": "Testland", "path": "M", "stage3": "no"}
+        S4._PACE.pop((str(t), "M"), None)
+        base = S4.data_path(t, m, LT.scenario("base"))
+        df, c0 = S4.DataFile(base), S4.DataFile(base)
+        opt7 = dict(model="all", parameter="TotalAnnualMaxCapacityInvestment",
+                    technology_pattern="group:power_plant_prefix", release_to="build_rate_limit", rule_id="OPT7",
+                    selection="computed", computed_set="record_or_pathway_pace", basis="test", _rx=None, _set=None, **{"class": "physical"})
+        rest = dict(model="all", parameter="all", technology_pattern=".*", release_to="", rule_id="R10", basis="test",
+                    selection="pattern", computed_set="", _rx=re.compile(".*"), _set=None, **{"class": "physical"})
+        rows, sets = S4.opt_release(t, m, df, [opt7, rest], 4, compiled=c0)
+        out = t / "opt.txt"
+        df.write(out)
+        _PACE_RESULT.update(sets=sets["OPT7"], mx=S4.DataFile(out).cells("TotalAnnualMaxCapacityInvestment"))
+    return _PACE_RESULT
+
+
+def _written(r, tech):
+    return [r["mx"][("TL", tech, y)][2] if ("TL", tech, y) in r["mx"] else None for y in ("2025", "2026", "2028")]
+
+
+def test_pace_above_record_is_written():
+    r = _pace_run()
+    d = r["sets"]["PPA"]
+    assert d["limit_basis"] == "pathway" and d["pathway_pace_gw"] == 2, d
+    assert d["pathway_scenario"] == LT.scenario("base"), d
+    assert d["pathway_year"] == "2026" and _written(r, "PPA") == [2, 2, 2], r["mx"]
+
+
+def test_record_above_pace_is_written():
+    r = _pace_run()
+    d = r["sets"]["PPB"]
+    assert d["limit_basis"] == "record" and abs(d["pathway_pace_gw"] - 0.1) < 1e-9, d
+    assert _written(r, "PPB") == [1, 1, 1]
+
+
+def test_no_record_takes_pathway_pace():
+    r = _pace_run()
+    d = r["sets"]["PPC"]
+    assert d["record_gw"] == "" and d["limit_basis"] == "pathway", d
+    assert d["pathway_scenario"] == LT.scenario("ndc") and d["pathway_year"] == "2028", d
+    assert abs(d["pathway_pace_gw"] - 0.7) < 1e-9, d
+    assert _written(r, "PPC") == [0.7, 0.7, 0.7]
+
+
+def test_neither_record_nor_pace_no_limit():
+    r = _pace_run()
+    assert "PPD" not in r["sets"] and _written(r, "PPD") == [None, None, None]
+    assert S4.group_limit(None, None) == (None, "") and S4.group_limit(None, 0.0) == (None, "")
+
+
+def test_first_projection_year_left_out():
+    r = _pace_run()
+    d = r["sets"]["PPE"]
+    assert abs(d["pathway_pace_gw"] - 0.2) < 1e-9 and d["pathway_year"] == "2026", d
+    assert _written(r, "PPE") == [0.2, 0.2, 0.2]
+    assert S4.group_limit(None, 0.1234561) == (0.123457, "pathway")  # a pace is rounded up, never down
+
+
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 
 if __name__ == "__main__":
