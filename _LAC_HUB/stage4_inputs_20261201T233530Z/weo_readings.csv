@@ -1,0 +1,22 @@
+source_id,series,unit,scenario,year,reading_1,reading_2,reading_3,value,agree
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),history,2024,79,79,79,79,yes
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),CPS,2035,89,89,89,89,yes
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),CPS,2050,106,106,106,106,yes
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),STEPS,2035,80,80,80,80,yes
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),STEPS,2050,76,76,76,76,yes
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),NZE,2035,33,33,33,33,yes
+WEO2025-T2.3,IEA crude oil,USD/barrel (MER 2024),NZE,2050,25,25,25,25,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),history,2024,2.2,2.2,2.2,2.2,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),CPS,2035,4.5,4.5,4.5,4.5,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),CPS,2050,5.0,5.0,5.0,5.0,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),STEPS,2035,3.9,3.9,3.9,3.9,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),STEPS,2050,4.6,4.6,4.6,4.6,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),NZE,2035,2.1,2.1,2.1,2.1,yes
+WEO2025-T2.3,Natural gas United States,USD/MBtu gross (MER 2024),NZE,2050,2.2,2.2,2.2,2.2,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),history,2024,112,112,112,112,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),CPS,2035,92,92,92,92,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),CPS,2050,82,82,82,82,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),STEPS,2035,78,78,78,78,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),STEPS,2050,66,66,66,66,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),NZE,2035,47,47,47,47,yes
+WEO2025-T2.3,Steam coal European Union,USD/tonne 6000 kcal/kg (MER 2024),NZE,2050,39,39,39,39,yes

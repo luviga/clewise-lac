@@ -1,5 +1,5 @@
 country,technology_group,technologies,largest_addition_mw,year_of_addition,years_examined,source_id,note
-DominicanRepublic,solar,PPPVT|PPPVD,269.60,2023,2000-2024,OC_MEM2024,OC Memoria Anual 2024 Tabla 36 p.126
+DominicanRepublic,solar,PPPVT|PPPVD|PPPVTHYD,269.60,2023,2000-2024,OC_MEM2024,OC Memoria Anual 2024 Tabla 36 p.126; PPPVTHYD (solar plant feeding hydrogen production) added to the group of its energy source
 DominicanRepublic,wind,PPWNDON,187.00,2019,2000-2024,OC_MEM2024,Tabla 36 p.126
 DominicanRepublic,hydro,PPHDAM|PPDHYD,89.62,2012,2000-2024,OC_MEM2024,Tabla 36 p.126
 DominicanRepublic,biomass,PPBIM|PPDBIM,30.00,2017,2000-2024,OC_MEM2024,Tabla 36 p.126 (San Pedro Bio-Energy)
@@ -7,11 +7,45 @@ DominicanRepublic,coal,PPCOA,782.00,2019,2000-2024,OC_MEM2024,Tabla 36 p.126 (Pu
 DominicanRepublic,oil engines and turbines,PPICEFOI|PPICEGASFOI|PPAFOI|PPADSL|PPDDSL|PPDFOI|PPDGSL|PPDGLP|PPCCFOIDSL|PPCCTDSL,225.20,2013,2000-2024,OC_MEM2024,Tabla 36 p.126 internal combustion engines; the 376.05 MW step of 2012 crosses the break between Tablas 35 and 36 (new market participants enter) and is not used
 DominicanRepublic,natural gas,PPCCTNGS|PPCCTNGSDSL|PPANGS|PPDNGS,359.25,2017,2000-2024,OC_MEM2024,Tabla 36 p.125 combined cycle
 DominicanRepublic,biogas,PPDBGS,,,2000-2024,OC_MEM2024,no limit: the record does not report biogas apart
-Honduras,solar,PPPVT|PPPVD,59.9,2018,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71 (from ENEE December bulletins)
-Honduras,wind,PPWNDON,50.0,2017,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
-Honduras,hydro,PPHDAM|PPHROR,110.8,2020,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
-Honduras,biomass,PPBIM,37.5,2016,2015-2024,CEPAL_SICA2023,Cuadro 53 p.71 Cogeneracion
-Honduras,geothermal,PPGEO,35.0,2017,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71
-Honduras,fossil,PPCOA|PPCOK|PPFOI|PPGTDSL|PPGTGLP|PPICEDSL|PPNGS,234.9,2024,2015-2024,CEPAL_SICA2024,Cuadro 53 p.71 Termica
-Honduras,biogas,PPBGS,,,2015-2024,CEPAL_SICA2024,no limit: the record does not report biogas apart
-Honduras,nuclear,PPNUC,,,2015-2024,CEPAL_SICA2024,no limit: no nuclear plant in the record
+CostaRica,solar,PWRSPVTRN|PWRSPVDTR|PP_SPV_DG,10.1,2024,2000-2024,CEPAL_SICA2024,Cuadro 28 p.46: 5.4 (2023) to 15.5 (2024); CENCE 2024 Tabla 1 gives 15.487 MW; the series leaves out distributed (rooftop) solar
+CostaRica,wind,PWRWNONS,81.6,2015,2000-2024,CEPAL_SICA2015,Cuadro 25 p.47: 196.5 (2014) to 278.1 (2015)
+CostaRica,hydro,PWRHYDDAM|PWRHYDROR,392.7,2016,2000-2024,CEPAL_SICA2023,Cuadro 28 p.46: 1935.4 (2015) to 2328.1 (2016)
+CostaRica,geothermal,PWRGEO,55.0,2019,2000-2024,CEPAL_SICA2024,Cuadro 28 p.46: 206.9 (2018) to 261.9 (2019)
+CostaRica,biomass,PWRBMS,20.0,2009,2000-2024,CEPAL_CA2012,Cuadro 13 p.30 Cogeneracion: 20.0 (2008) to 40.0 (2009)
+CostaRica,oil engines and turbines,PWRFOI|PWRDSL,240.8,2008,2000-2024,CEPAL_CA2012,"Cuadro 13 p.30 Diesel plus Gas (Vapor blank): 422.2 (2007) to 663.0 (2008); after 2012 only Termica is given, largest later rise 140.0 in 2024 (CEPAL_SICA2024 Cuadro 28)"
+Guatemala,solar,PPPVT|PPPVT2|PPPVTS|PPPVD|PPPVDS,80.0,2015,2000-2024,CEPAL_SICA2015,"Cuadro 40 p.62: 5.0 (2014) to 85.0 (2015), Horus 1 and Horus 2 in Grafico 7 p.65"
+Guatemala,wind,PPWNDON,75.9,2015,2000-2024,CEPAL_SICA2015,Cuadro 40 p.62: none (2014) to 75.9 (2015)
+Guatemala,hydro,PPHDAM|PPHROR,263.3,2016,2000-2024,CEPAL_SICA2023,Cuadro 45 p.63: 1087.0 (2015) to 1350.3 (2016)
+Guatemala,geothermal,PPGEO,15.0,2007,2000-2024,CEPAL_CA2012,Cuadro 26 p.44 Geo: 29.0 (2006) to 44.0 (2007)
+Guatemala,biomass,PPBIM,178.5,2016,2000-2024,CEPAL_SICA2023,Cuadro 45 p.63 Cogeneracion: 870.7 (2015) to 1049.2 (2016)
+Guatemala,biogas,PPBGS,3.6,2017,2000-2024,CEPAL_SICA2023,Cuadro 45 p.63 Biogas: 2.3 (2016) to 5.9 (2017)
+Guatemala,coal,PPCOA,300.0,2015,2000-2024,CEPAL_SICA2015,"Grafico 7 p.65, plant additions of 2015: Jaguar Energy 300 MW; coal is not given apart in 2013 and 2014 (242.0 in 2012 in CEPAL_CA2012 Cuadro 26, 572.2 in 2015 in Cuadro 42 p.64)"
+Guatemala,oil engines and turbines,PPDSL|PPFOI,113.5,2003,2000-2024,CEPAL_CA2012,"Cuadro 26 p.44 Vapor plus Diesel plus Gas: 787.2 (2002) to 900.7 (2003); oil is not given apart in 2013, 2014 and after 2016"
+Guatemala,natural gas,PPNGS,,,2000-2024,CEPAL_SICA2023,"no limit: no addition on record (Cuadro 47 p.65 shows gas turbines of 4.0 MW in 2022 and 2023, year of entry not given)"
+Honduras,solar,PPPVT|PPPVT2|PPPVTS|PPPVD|PPPVDS,388.0,2015,2000-2024,CEPAL_SICA2015,Cuadro 49 p.73: none (2014) to 388 (2015); Cuadro 51 p.75 lists the 12 plants of 2015; replaces 59.9 (2018) of the earlier 2015-2024 window
+Honduras,wind,PPWNDON|PPWNDS,102.0,2011,2000-2024,CEPAL_SICA2015,Cuadro 49 p.73: 0.0 (2010) to 102.0 (2011)
+Honduras,hydro,PPHDAM|PPHROR,110.8,2020,2000-2024,CEPAL_SICA2024,Cuadro 53 p.71: 727.0 (2019) to 837.8 (2020)
+Honduras,biomass,PPBIM,44.0,2011,2000-2024,CEPAL_SICA2015,Cuadro 49 p.73 Cogeneracion: 93.5 (2010) to 137.5 (2011)
+Honduras,geothermal,PPGEO,35.0,2017,2000-2024,CEPAL_SICA2024,Cuadro 53 p.71: 0.0 (2016) to 35.0 (2017)
+Honduras,oil engines and turbines,PPICEDSL|PPFOI|PPGTDSL|PPGTGLP,322.9,2004,2000-2024,CEPAL_CA2012,"Cuadro 33 p.52 Diesel plus Gas: 558.6 (2003) to 881.5 (2004), coal 0 in both years"
+Honduras,coal,PPCOA|PPCOK,60.0,2016,2000-2024,CEPAL_SICA2016,"Cuadro 47 p.73 steam turbines 81.0 (2016) against 21.0 (2015, CEPAL_SICA2015 Cuadro 51 p.75); the same page names Becosa 60.0 MW in 2016"
+Honduras,natural gas,PPNGS,,,2000-2024,CEPAL_SICA2024,no limit: no natural gas plant in the record
+Honduras,biogas,PPBGS,,,2000-2024,CEPAL_SICA2024,no limit: the record does not report biogas apart
+Honduras,nuclear,PPNUC,,,2000-2024,CEPAL_SICA2024,no limit: no nuclear plant in the record
+Ecuador,solar,PPPVT|PPPVTS|PPPVD|PPPVDS,22.50,2014,2000-2024,ECU-ARC-2015,"effective capacity, Tabla No. 94 PDF p180: 3.87 (2013) to 26.37 (2014)"
+Ecuador,wind,PPWNDON|PPWNDONS|PPWNDOFF|PPWNDD,28.57,2022,2000-2024,ECU-ARC-2024,"effective capacity, Tabla Nro. 29 PDF p45: 21.15 (2021) to 49.72 (2022)"
+Ecuador,hydro,PPHD|PPIHD|PPHDAMAB|PPHDAMAM|PPHDAMAS|PPHDAMPM|PPHDAMPS|PPHRORAB|PPHRORAM|PPHRORAS|PPHRORPM|PPHRORPS,2016.66,2016,2000-2024,ECU-ARC-2024,"effective capacity, Tabla Nro. 29 PDF p45: 2401.52 (2015) to 4418.18 (2016), Coca Codo Sinclair and Sopladora; next largest 550.02 in 2018"
+Ecuador,biomass,PPBIM|PPIBIM,43.00,2014,2000-2024,ECU-ARC-2015,"effective capacity, bagasse, Tabla No. 94 PDF p180: 93.40 (2013) to 136.40 (2014)"
+Ecuador,biogas,PPBGS,4.74,2017,2000-2024,ECU-ARC-2024,"effective capacity, Tabla Nro. 29 PDF p45: 1.76 (2016) to 6.50 (2017)"
+Ecuador,geothermal,PPGEO,,,2000-2024,ECU-ARC-2024,no limit: no geothermal plant in any edition
+Ecuador,natural gas,PPNGS|PPRNGS,145.75,2002,2000-2024,ECU-ARC-2002,"effective capacity, Termica Gas Natural PDF p74 (none in the 2001 edition, PDF p38): Machala; gas turbines are not split by fuel after 2006"
+Ecuador,oil engines and turbines,PPDSL|PPFOI|PPCRU|PPRDSL|PPDFOI|PPDDSL|PPILPG,243.05,2006,2000-2024,ECU-ARC-2015,"effective capacity, No Renovable Termica of Tabla No. 94 PDF p180 and of the 2013 edition PDF p37: 1675.07 (2005) to 1918.12 (2006); the natural gas turbines fell in 2006 (151.37 to 130.00, ECU-ARC-2006 PDF p49), so the rise is oil; next largest 237.77 in 2012"
+Jamaica,solar,PPPVT|PPPVTS|PPPVD|PPPVDS,37.5,2019,2000-2024,JAM-IRP2022,printed p38 (PDF p39): 37.5 MW solar plant in 2019 (Eight Rivers); first solar 20 MW in 2016
+Jamaica,wind,PPWNDON|PPWNDONS|PPWNDOFF,60.3,2016,2000-2024,JAM-IRP2018,Figure 63 PDF p139 plant list with in-service years: BMR 36.3 and Wigton III 24.0 in 2016
+Jamaica,hydro,PPHDAM|PPHROR,6.3,2014,2000-2024,JAM-IRP2018,"Figure 63 PDF p139: Maggotty Falls 1 and 2, 3.15 MW each, in service 2014"
+Jamaica,biomass,PPBIM,5.0,2016,2000-2024,JAM-IRP2018,"Figure 63 PDF p139: Frome biomass 5 MW in 2016, the only grid biomass plant listed"
+Jamaica,geothermal,PPGEO,,,2000-2024,JAM-IRP2018,no limit: no geothermal plant on record
+Jamaica,biogas,PPBGS,,,2000-2024,JAM-IRP2018,no limit: no biogas plant on record
+Jamaica,natural gas,PPNGS,194.0,2019,2000-2024,JAM-IRP2022,"printed p38 (PDF p39) and Table 5-1 PDF p40: 194 MW combined cycle on natural gas in 2019; the Bogue conversion from diesel to gas is a fuel switch, not new capacity"
+Jamaica,oil diesel turbines and combined cycle,PPDSL,114.0,2003,2000-2024,JAM-OUR-GEP2010,"Table 6.7-1 PDF p72: Bogue combined cycle on automotive diesel oil, 114.0 MW, commercial operation 2003"
+Jamaica,oil heavy fuel oil engines and steam,PPFOI,65.5,2012,2000-2024,JAM-OUR-GEP2010,"PDF p27: 65.5 MW medium-speed diesel engines on heavy fuel oil (JEP, West Kingston), due end 2011; year 2012 from the 20-year contract ending 2032 (JAM-IRP2022 Table 5-3 PDF p41)"

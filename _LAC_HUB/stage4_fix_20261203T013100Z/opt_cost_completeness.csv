@@ -1,0 +1,89 @@
+model,technology,in_list_of_30,finding_of_30,now,r13_findings
+CR_ENERGY,PP_SPV_US_H2,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,PP_WNDOFS,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 2: capacity 0 as in the compiled BAU; rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,PP_WND_OF_H2,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,PP_WND_US_H2,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,PWRSUG,no,,rule 2: capacity 0 as in the compiled BAU; rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,TRNBUS,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNFREHEA,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNFRELIG,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNFRERAI,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNFRERAIDSL,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,TRNFRERAIELE,no,,rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,TRNFRERAIHYBDSL,no,,rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,TRNMIC,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNMOT,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNPASRAI,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNPASRAIDSL,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,TRNPASRAIHYBDSL,no,,rule 3: every limit key of BAU kept (lowest capital cost absent),0
+CR_ENERGY,TRNSED,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNSUV,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+CR_ENERGY,TRNTAX,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+ECU_Energy,PPGEO,no,,rule 2: capacity 0 as in the compiled BAU; rule 3: every limit key of BAU kept (lowest capital cost 1.0),0
+ECU_Energy,PPPVDS,no,,rule 2: capacity 0 as in the compiled BAU; rule 3: every limit key of BAU kept (lowest capital cost 1.0),0
+ECU_Energy,PPWNDOFF,no,,rule 3: every limit key of BAU kept (lowest capital cost absent),0
+ECU_Energy,PPWNDONS,no,,rule 3: every limit key of BAU kept (lowest capital cost absent),0
+ECU_Energy,TRXTRAIELE,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 3: every limit key of BAU kept (lowest capital cost absent),0
+ECU_Energy,Techs_Rail,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Auto,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Buses_Micro,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Buses_Pri,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Buses_Pub,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_He_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Li_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Motos,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Telef,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Trains,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+GUA_ENERGY,Techs_Trains_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,PPBGS,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPCOA,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPNGS,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPNUC,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPPVDS,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPPVT2,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPPVTS,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,PPWNDS,no,,rule 2: capacity 0 as in the compiled BAU,0
+HON_ENERGY,Techs_Auto,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_Buses_Micro,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_Buses_Pub,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_Buses_Tur,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_He_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_Li_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_Motos,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_SUV,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+HON_ENERGY,Techs_Taxi,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_ENERGY,PPPVTS,no,,rule 2: capacity 0 as in the compiled BAU,0
+JAM_ENERGY,PPWNDOFF,no,,rule 2: capacity 0 as in the compiled BAU,0
+JAM_TRANSPORT,TRAVKER,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,TRMAMFREFOI,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,TRMARFOI,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Auto,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Aviation,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Buses_Micro,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Buses_Pub,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_He_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Li_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Maritime,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Maritime_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Motos,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_SUV,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+JAM_TRANSPORT,Techs_Taxi,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,PPCCFOIDSL,no,,rule 2: capacity 0 as in the compiled BAU,0
+RD_ENERGY,PPCCTNGSDSL,no,,rule 2: capacity 0 as in the compiled BAU,0
+RD_ENERGY,PPGEO,no,,rule 2: capacity 0 as in the compiled BAU,0
+RD_ENERGY,PPHROR,no,,rule 2: capacity 0 as in the compiled BAU,0
+RD_ENERGY,PPPVTS,no,,rule 2: capacity 0 as in the compiled BAU,0
+RD_ENERGY,PPWNDOFF,no,,rule 2: capacity 0 as in the compiled BAU,0
+RD_ENERGY,Techs_Auto,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Bus_Efi,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Buses_Micro,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Buses_Pub,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Buses_Tur,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_He_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Li_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Motos,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_SUV,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Taxi,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Telef,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Trains,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0
+RD_ENERGY,Techs_Trains_Freight,yes,"freed by OPT, no capital, fixed or variable cost after history_end_year",rule 6: kept,0

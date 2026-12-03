@@ -1,0 +1,4 @@
+model,scenario,data_file_written,data_file_mb,written_after_start,translation,rows,columns,check_seconds,model_seconds,steps
+GUA_ENERGY,BAU,yes,0.26,yes,translated,2333376,2313175,35.8,398.7,a2+b1 exit 0 (398.7s)
+GUA_ENERGY,NDC,yes,0.26,yes,translated,2333418,2313208,36.6,398.7,a2+b1 exit 0 (398.7s)
+GUA_ENERGY,LTS,yes,0.26,yes,translated,2333433,2313208,36.8,398.7,a2+b1 exit 0 (398.7s)

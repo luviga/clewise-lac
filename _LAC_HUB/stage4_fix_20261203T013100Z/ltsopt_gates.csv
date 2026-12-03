@@ -1,0 +1,8 @@
+model,labels,limit_keys,expected,other_keys_differ,penalties_nonzero,result
+CR_ENERGY,CO2e_DE|CO2e_PWR|CO2e_TRN,78,78,0,0,pass
+RD_ENERGY,CO2e_sources,26,26,0,0,pass
+ECU_Energy,CO2e_sources,26,26,0,0,pass
+GUA_ENERGY,CO2e_sources,26,26,0,0,pass
+HON_ENERGY,CO2e_sources,26,26,0,0,pass
+JAM_ENERGY,CO2e_sources,31,31,0,0,pass
+JAM_TRANSPORT,,0,0,0,0,pass

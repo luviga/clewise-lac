@@ -1,0 +1,8 @@
+model,scenario,year,technology,parameter,before,after
+CR_ENERGY,BAU,2030,PWRHYDDAM,TotalTechnologyAnnualActivityLowerLimit,16.2293,12.714
+CR_ENERGY,BAU,2030,PWRHYDDAM,TotalTechnologyAnnualActivityUpperLimit,17.0408,13.3498
+CR_ENERGY,BAU,2030,PWRHYDROR,TotalTechnologyAnnualActivityLowerLimit,19.0522,14.9255
+CR_ENERGY,BAU,2030,PWRDSL,TotalTechnologyAnnualActivityLowerLimit,2.039,2.039
+CR_ENERGY,BAU,2030,PWRDSL,TotalTechnologyAnnualActivityUpperLimit,2.141,99999.0
+CR_ENERGY,BAU,2030,PWRFOI,TotalTechnologyAnnualActivityLowerLimit,4.1394,4.1394
+CR_ENERGY,BAU,2030,PWRFOI,TotalTechnologyAnnualActivityUpperLimit,4.3464,99999.0

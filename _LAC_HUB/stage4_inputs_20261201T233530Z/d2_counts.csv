@@ -1,0 +1,8 @@
+model,rows,register_rows,before,after_renamed,after_retired
+CR_ENERGY,names no model parameter,1,not counted (R1 skips rows that name no model parameter),0,1
+ECU_WASTE,names a model parameter,240,unchecked (counted in r1_unchecked),120,120
+GUA_ENERGY,names no model parameter,36,not counted (R1 skips rows that name no model parameter),0,36
+GUA_WASTE,names a model parameter,495,unchecked (counted in r1_unchecked),165,330
+HON_WASTE,names a model parameter,330,unchecked (counted in r1_unchecked),165,165
+JAM_TRANSPORT,names no model parameter,293,not counted (R1 skips rows that name no model parameter),124,169
+RD_AFOLU,names a model parameter,165,unchecked (counted in r1_unchecked),0,165

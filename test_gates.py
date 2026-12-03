@@ -22,7 +22,8 @@ from gates.findings import FIELDS  # noqa: E402
 from gates.layers import layer_b, layer_p, layer_s  # noqa: E402
 from gates.results import layer_x  # noqa: E402
 from gates.standard import (bau_differences, history_identity, layer_r_scenario,  # noqa: E402
-                            lts_equals_ndc, provenance, renewable_rule_outputs, value_register_check)
+                            lts_equals_ndc, opt_placeholder_cost_open, provenance, renewable_rule_outputs,
+                            value_register_check)
 from gates.targets import lts_not_below_ndc, published_targets_exact, published_values_compiled  # noqa: E402
 from gates.view import View  # noqa: E402
 
@@ -420,17 +421,173 @@ def test_R4_history_identical():
     assert found(bad, "R4", "FAIL") and not found(good, "R4")
 
 
+def _no_limit_root(t: Path, rows):
+    """A temporary root with the tables R4, R5 and R12 read and a config/gates/no_limit_values.csv of the given rows
+    (model, parameter, value, is_default)."""
+    for rel in ("config/gates/thresholds.csv", "config/scenarios/rules/stage_controller.csv",
+                "config/scenarios/scenario_catalogue.csv", "config/scenarios/technology_types.csv"):
+        (t / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(HERE / rel, t / rel)
+    with open(t / "config" / "gates" / "no_limit_values.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["model", "parameter", "value", "is_default", "declared_in", "line_text", "read_by"])
+        for m, p, v, d in rows:
+            w.writerow([m, p, v, d, "test", "test", "test"])
+    return t
+
+
 def test_R12_lts_equals_ndc_through_until():
-    """R12 fails on an LTS value that differs from NDC in a year up to lts_equals_ndc_until; a pair of no-limit values
-    and an absent key read as its default pass."""
+    """R12 fails on an LTS value that differs from NDC in a year up to lts_equals_ndc_until; a pair of declared
+    no-limit values and an absent key read as its default pass."""
     with tempfile.TemporaryDirectory() as tmp:
-        t = Path(tmp)
+        t = _no_limit_root(Path(tmp), [("TEST", "TotalAnnualMaxCapacity", 99999, "yes"),
+                                       ("TEST", "TotalAnnualMaxCapacity", 9999999999, "no")])
         vn = view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "CONV", "2025"): 99999}), "NDC_0.txt")
         bad = view_of(t, spec_with(CapitalCost={("R", "SRC", "2025"): 5}), "LTS_0.txt")
         good = view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "CONV", "2024"): 9999999999}), "LTS_0.txt")
-        rb = list(lts_equals_ndc({}, {"NDC": vn, "LTS": bad}, ctx(), stage3_model=False))
-        rg = list(lts_equals_ndc({}, {"NDC": vn, "LTS": good}, ctx(), stage3_model=False))
+        rb = list(lts_equals_ndc({}, {"NDC": vn, "LTS": bad}, ctx(root=t), stage3_model=False))
+        rg = list(lts_equals_ndc({}, {"NDC": vn, "LTS": good}, ctx(root=t), stage3_model=False))
     assert found(rb, "R12", "FAIL") and not found(rg, "R12"), (rb, rg)
+
+
+def _r13_spec(names, **changes):
+    """BASE with SRC renamed (a power plant PPX or a vehicle type TRVEH), plus the given parameter values."""
+    s = copy.deepcopy(BASE)
+    s["sets"]["TECHNOLOGY"] = [names.get(t, t) for t in s["sets"]["TECHNOLOGY"]]
+    s["params"] = {n: {tuple(names.get(x, x) for x in k): v for k, v in vals.items()} for n, vals in s["params"].items()}
+    for n, vals in changes.items():
+        s["params"].setdefault(n, {}).update(vals)
+    return s
+
+
+def test_R13_plant_with_placeholder_cost_and_open_limit():
+    """R13 fails on a power plant with CapitalCost 1 (at the placeholder threshold) whose activity upper limit OPT
+    released (BAU 5 in 2025, OPT the no-limit default) and whose capacity is open; the same plant held at maximum
+    capacity 0 passes."""
+    p = {"SRC": "PPX"}
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        bau = view_of(t, _r13_spec(p, TotalTechnologyAnnualActivityUpperLimit={("R", "PPX", "2025"): 5}), "BAU.txt")
+        opt_open = view_of(t, _r13_spec(p), "OPT.txt")
+        opt_zero = view_of(t, _r13_spec(p, TotalAnnualMaxCapacity={("R", "PPX", "2025"): 0}), "OPT0.txt")
+        c = ctx(point="final")
+        bad = list(opt_placeholder_cost_open({"BAU": bau, "OPT": opt_open}, c, {"OPT": "opt"}))
+        good = list(opt_placeholder_cost_open({"BAU": bau, "OPT": opt_zero}, c, {"OPT": "opt"}))
+    assert found(bad, "R13", "FAIL") and bad[0]["technology"] == "PPX", bad
+    assert not found(good, "R13"), good
+
+
+def test_R13_vehicle_without_cost_that_keeps_bau_limits_passes():
+    """A vehicle type with no CapitalCost whose limits OPT keeps as in BAU has no released key: R13 passes. The same
+    vehicle with its upper limit released fails (control)."""
+    v = {"SRC": "TRVEH"}
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        lim = {"TotalTechnologyAnnualActivityUpperLimit": {("R", "TRVEH", "2025"): 5}}
+        s = _r13_spec(v, **lim)
+        s["params"]["CapitalCost"] = {k: x for k, x in s["params"]["CapitalCost"].items() if k[1] != "TRVEH"}
+        bau = view_of(t, s, "BAU.txt")
+        kept = view_of(t, s, "OPT.txt")
+        s2 = copy.deepcopy(s)
+        del s2["params"]["TotalTechnologyAnnualActivityUpperLimit"][("R", "TRVEH", "2025")]
+        opened = view_of(t, s2, "OPT1.txt")
+        c = ctx(point="final")
+        good = list(opt_placeholder_cost_open({"BAU": bau, "LTSOPT": kept}, c, {"LTSOPT": "lts_optimal"}))
+        bad = list(opt_placeholder_cost_open({"BAU": bau, "LTSOPT": opened}, c, {"LTSOPT": "lts_optimal"}))
+    assert not found(good, "R13"), good
+    assert found(bad, "R13", "FAIL") and "vehicle type" in bad[0]["message"], bad
+
+
+def test_D1_large_values_that_differ_are_flagged():
+    """A CR_IPPU-like case: two HFC values at or above 99,999 that differ (a demand, not a limit) are flagged by R4 and
+    R5; the same pair on a limit parameter, both declared no-limit values of the model, counts as equal."""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _no_limit_root(Path(tmp), [("TEST", "TotalTechnologyAnnualActivityUpperLimit", 150000, "no"),
+                                       ("TEST", "TotalTechnologyAnnualActivityUpperLimit", 400000, "no")])
+        demand = two_scenarios(t, {"SpecifiedAnnualDemand": {("R", "DEM", y): 400000 for y in YEARS}},
+                               {"SpecifiedAnnualDemand": {("R", "DEM", y): 150000 for y in YEARS}})
+        r5 = list(bau_differences("M", demand, ctx(root=t), {}))
+        r4 = list(history_identity({}, demand, ctx(root=t), stage3_model=False))
+        limit = two_scenarios(t, {"TotalTechnologyAnnualActivityUpperLimit": {("R", "SRC", y): 400000 for y in YEARS}},
+                              {"TotalTechnologyAnnualActivityUpperLimit": {("R", "SRC", y): 150000 for y in YEARS}})
+        r5l = list(bau_differences("M", limit, ctx(root=t), {}))
+        undeclared = two_scenarios(t, {"TotalTechnologyAnnualActivityUpperLimit": {("R", "SRC", "2025"): 400001}},
+                                   {"TotalTechnologyAnnualActivityUpperLimit": {("R", "SRC", "2025"): 150000}})
+        r5u = list(bau_differences("M", undeclared, ctx(root=t), {}))
+    assert found(r5, "R5", "FAIL") and found(r4, "R4", "FAIL"), (r5, r4)
+    assert not found(r5l, "R5"), r5l
+    assert found(r5u, "R5", "FAIL"), r5u
+
+
+def test_D1_absent_key_reads_declared_default():
+    """A key absent from a file reads as the default the file declares, else the default of no_limit_values.csv;
+    with neither it reads 0 and the parameter is recorded."""
+    from gates.standard import ValueReader
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _no_limit_root(Path(tmp), [("TEST", "TotalAnnualMaxCapacity", 9999999999, "yes")])
+        rd = ValueReader(ctx(root=t))
+        declared = gmpl.Param("TotalAnnualMaxCapacity", default=99999.0)
+        silent = gmpl.Param("TotalAnnualMaxCapacity", default=None)
+        none = gmpl.Param("ResidualCapacity", default=None)
+        key = ("R", "SRC", "2025")
+        assert rd.get(declared, "TotalAnnualMaxCapacity", key) == 99999.0
+        assert rd.get(silent, "TotalAnnualMaxCapacity", key) == 9999999999.0
+        assert rd.get(None, "TotalAnnualMaxCapacity", key) == 9999999999.0
+        assert rd.get(none, "ResidualCapacity", key) == 0.0 and rd.no_default == {"ResidualCapacity"}
+        # BAU holds a maximum of 0 that the policy file lacks: the policy reads its declared default, so R5 sees it
+        vs = two_scenarios(t, {}, {"TotalAnnualMaxCapacity": {("R", "SRC", "2025"): 0}})
+        vs["NDC"].d.params["TotalAnnualMaxCapacity"].values.clear()
+        rows = list(bau_differences("M", vs, ctx(root=t), {}))
+    assert found(rows, "R5", "FAIL"), rows
+
+
+def test_D2_old_scenario_names_mapped_or_retired():
+    """R1 maps a register row's scenario through config/gates/scenario_renames.csv: a renamed scenario is checked under
+    its new name (a stale value fails), a retired one is counted as retired, not as unchecked."""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _no_limit_root(Path(tmp), [])
+        (t / "config" / "gates" / "scenario_renames.csv").write_text(
+            "model,old_name,new_name,basis\nM,NDCcond,NDC,test\nM,NDCincond,retired,test\n", encoding="utf-8")
+        vs = two_scenarios(t, {})
+        reg = [{"model": "M", "parameter": "CapitalCost", "tech": "NDCcond|SRC", "year": "2024", "before": "1",
+                "after": "2", "unit": "", "_where": "job/value_register.csv line 2"},
+               {"model": "M", "parameter": "CapitalCost", "tech": "NDCincond|SRC", "year": "2024", "before": "1",
+                "after": "2", "unit": "", "_where": "job/value_register.csv line 3"}]
+        c = ctx(root=t)
+        rows = list(value_register_check({"path": "M"}, vs, c, reg, {}))
+    u = c["_r1_unchecked"]["M"]
+    assert [r["scenario"] for r in found(rows, "R1", "FAIL")] == ["NDC"], rows
+    assert u["retired_rows"] == 1 and u["register_rows"] == 0, u
+
+
+def test_R1_unchecked_counts_rows_and_scenario_years():
+    """r1_unchecked is reported twice: register rows (once per row) and scenario-years (once per cell)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _no_limit_root(Path(tmp), [])
+        vs = two_scenarios(t, {})
+        reg = [{"model": "M", "parameter": "CapitalCost", "tech": "SRC", "year": "", "before": "3", "after": "4",
+                "unit": "", "_where": "job/value_register.csv line 2"},
+               {"model": "M", "parameter": "CapitalCost", "tech": "SRC", "year": "2024", "before": "x", "after": "4",
+                "unit": "", "_where": "job/value_register.csv line 3"}]
+        c = ctx(root=t)
+        list(value_register_check({"path": "M"}, vs, c, reg, {}))
+    u = c["_r1_unchecked"]["M"]
+    # row 2: 3 years x 2 scenarios neither before nor after; row 3: not a number
+    assert u["register_rows"] == 2 and u["scenario_years"] == 6, u
+
+
+def test_R7_folder_missing_is_one_fail():
+    """R7 reports one FAIL row per scenario whose A2_Output_Params folder is missing, and no UNTRACED rows for it."""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _no_limit_root(Path(tmp), [])
+        vs = {"BAU": view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "SRC", "2024"): 7,
+                                                                  ("R", "CONV", "2024"): 8}))}
+        m = {"model": "M", "path": "M", "a2_compiler": "a2.py", "b1_runner": "b1.py"}
+        missing = list(provenance(m, vs, ctx(root=t), [], None, t))
+        (t / "M" / "A2_Output_Params" / "BAU").mkdir(parents=True)
+        present = list(provenance(m, vs, ctx(root=t), [], None, t))
+    assert len(found(missing, "R7", "FAIL")) == 1 and not found(missing, "R7", "WARN"), missing
+    assert len(found(present, "R7", "WARN")) == 2 and not found(present, "R7", "FAIL"), present
 
 
 def test_R5_difference_registered():
@@ -513,6 +670,7 @@ def test_R7_untraced_limit():
             shutil.copy(HERE / rel, t / rel)
         vs = {"BAU": view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "SRC", "2024"): 7}))}
         m = {"model": "M", "path": "M", "a2_compiler": "a2.py", "b1_runner": "b1.py"}
+        (t / "M" / "A2_Output_Params" / "BAU").mkdir(parents=True)  # present but without the value
         bad = list(provenance(m, vs, ctx(root=t), [], None, t))
         reg = [{"model": "M", "parameter": "TotalAnnualMaxCapacity", "tech": "SRC", "year": "2024", "after": "7",
                 "_where": "job/value_register.csv line 2"}]
