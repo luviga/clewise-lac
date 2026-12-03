@@ -1,7 +1,7 @@
 country,dataset,years_used,number_of_years,mean_capacity_factor,lowest_capacity_factor,lowest_year,factor,flag,source_id
-CostaRica,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.47525,0.378078,2019,0.7955,,EMBER-YEARLY-2025
-DominicanRepublic,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.298044,0.166476,2001,0.5586,,EMBER-YEARLY-2025
-Ecuador,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.515364,0.402237,2016,0.7805,,EMBER-YEARLY-2025
-Guatemala,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.462076,0.322958,2019,0.6989,,EMBER-YEARLY-2025
-Honduras,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.481448,0.323828,2004,0.6726,,EMBER-YEARLY-2025
-Jamaica,Ember yearly electricity data (release_generation_yearly_global.csv),2000-2024,25,0.644597,0.342466,2001,0.5313,,EMBER-YEARLY-2025
+CostaRica,Ember yearly electricity data; capacity factor on mid-year capacity (mean of the capacity of the year and of the year before),2001-2024,24,0.479553,0.37567,2019,0.7834,,EMBER-YEARLY-2025
+DominicanRepublic,Ember yearly electricity data; capacity factor on mid-year capacity (mean of the capacity of the year and of the year before),2001-2024,24,0.303938,0.168229,2001,0.5535,,EMBER-YEARLY-2025
+Ecuador,Ember yearly electricity data; capacity factor on mid-year capacity (mean of the capacity of the year and of the year before),2001-2024,24,0.526425,0.442961,2005,0.8415,,EMBER-YEARLY-2025
+Guatemala,Ember yearly electricity data; capacity factor on mid-year capacity (mean of the capacity of the year and of the year before),2001-2024,24,0.468667,0.331347,2019,0.707,,EMBER-YEARLY-2025
+Honduras,Ember yearly electricity data; capacity factor on mid-year capacity (mean of the capacity of the year and of the year before),2001-2024,24,0.483608,0.327167,2004,0.6765,,EMBER-YEARLY-2025
+Jamaica,Ember yearly electricity data; capacity factor on mid-year capacity (mean of the capacity of the year and of the year before),2001-2024,24,0.649099,0.342466,2001,0.5276,,EMBER-YEARLY-2025
