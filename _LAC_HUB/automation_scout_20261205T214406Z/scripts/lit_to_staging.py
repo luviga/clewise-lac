@@ -65,6 +65,18 @@ def main():
                  "relative_to": "AEO2018 Reference case", "method": "modelled", "peer_reviewed": "no",
                  "read_level": "full text",
                  "note": "almost 3.8 trillion miles against 3.3 trillion in the Reference case; NEMS national model"})
+    rows.append({"source_id": "LIT-W7225418876", "locator": "page 10 section on comparisons",
+                 "channel": "D2", "quantity": "global electricity consumption projected for 2030 (cited from the IEA)",
+                 "low": "", "central": "33 600", "high": "", "unit": "TWh", "geography": "World",
+                 "base_year": "2025", "target_year": "2030", "scenario": "IEA projection",
+                 "relative_to": "", "method": "modelled", "peer_reviewed": "no", "read_level": "full text",
+                 "note": "28 200 TWh in 2025; used as the world denominator for the humanoid electricity share"})
+    rows.append({"source_id": "LIT-W7164532680", "locator": "page 6",
+                 "channel": "D2;D3", "quantity": "total world electricity demand projected for 2050 (cited from the IEA Stated Policies Scenario)",
+                 "low": "", "central": "50,000", "high": "", "unit": "TWh", "geography": "World",
+                 "base_year": "2024", "target_year": "2050", "scenario": "IEA Stated Policies Scenario",
+                 "relative_to": "", "method": "modelled", "peer_reviewed": "yes", "read_level": "full text",
+                 "note": "used as the world denominator for 2050 shares"})
     for o in out:
         o["country_or_region"] = "; ".join(sorted(g for g in geo.get(o["id"], set()) if g)) or "not stated"
     cols = list(out[0])
