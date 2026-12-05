@@ -10,8 +10,8 @@ Started from `origin/main` at the merge of pull request #30 (not the commit the 
 | A2 agency reports | done | 23 documents staged; 73 values checked on their pages (72 of 72 before the generation row was added) |
 | A3 country documents | done | 19 documents; C2 answer no in all six countries; values checked on their pages (9 of 9) |
 | A4 NDC and LTS term hits | done | 25 documents, 60 rows |
-| A5 sources | in progress | literature download two ways done (31 files); third way and agency reports in background |
-| B evidence | to do | |
+| A5 sources | done | 101 sources, 21 pending; every value checked on its cited page by check_values.py |
+| B evidence | B1 done (200 rows); B3 spot check to do |
 | C model levers | done | 310 rows; C2 answers in REPORT |
 | D sizing | to do | |
 | E proposal and verdict | to do | |

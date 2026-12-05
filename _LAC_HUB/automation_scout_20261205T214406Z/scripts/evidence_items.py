@@ -17,8 +17,10 @@ def main():
         if s is None:
             print("no source", r["source_id"])
             continue
-        m = re.search(r"page (\d+)", r["locator"])
-        page = m.group(1) if m and s["file"].lower().endswith(".pdf") else ""
+        pages = []
+        for a, b in re.findall(r"page (\d+)(?: to (\d+))?", r["locator"]):
+            pages += [str(x) for x in range(int(a), int(b or a) + 1)]
+        page = ";".join(pages) if pages and s["file"].lower().endswith(".pdf") else ""
         for lvl in ("low", "central", "high"):
             v = r[lvl].strip()
             if v and re.search(r"\d", v):

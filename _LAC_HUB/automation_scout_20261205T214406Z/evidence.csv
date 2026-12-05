@@ -1,0 +1,201 @@
+evidence_id,source_id,locator,channel,quantity,low,central,high,unit,geography,base_year,target_year,scenario,relative_to,method,peer_reviewed,read_level,note
+E001,AG-01,page 260 Table A.4,D3,data centre electricity consumption,,416,,TWh,World,2024,2024,historical estimate,,modelled,no,full text,
+E002,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,946,,TWh,World,2024,2030,Base Case,,modelled,no,full text,the report text rounds it to around 945
+E003,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,1 193,,TWh,World,2024,2035,Base Case,,modelled,no,full text,2035 values are exploratory in the report
+E004,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,1 264,,TWh,World,2024,2030,Lift-Off Case,,modelled,no,full text,
+E005,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,1 719,,TWh,World,2024,2035,Lift-Off Case,,modelled,no,full text,
+E006,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,792,,TWh,World,2024,2030,High Efficiency Case,,modelled,no,full text,
+E007,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,972,,TWh,World,2024,2035,High Efficiency Case,,modelled,no,full text,
+E008,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,669,,TWh,World,2024,2030,Headwinds Case,,modelled,no,full text,
+E009,AG-01,page 258 Table A.1,D3,data centre electricity consumption,,707,,TWh,World,2024,2035,Headwinds Case,,modelled,no,full text,
+E010,AG-01,page 258 Table A.1,D3,data centre installed capacity,,226,,GW,World,2024,2030,Base Case,,modelled,no,full text,97 GW in 2024
+E011,AG-01,page 258 Table A.1,D3,data centre load factor,,49,,%,World,2024,2024,historical estimate,,modelled,no,full text,48 in 2030 and 49 in 2035 in the Base Case
+E012,AG-01,page 260 Table A.4,D3,data centre electricity consumption,,1.7,,TWh,Central and South America,2024,2024,historical estimate,,modelled,no,full text,region holds the six countries
+E013,AG-01,page 260 Table A.4,D3,data centre electricity consumption,,3.3,,TWh,Central and South America,2024,2030,Base Case,,modelled,no,full text,no regional value for 2035 or other cases
+E014,AG-01,page 259 Table A.2,D3,data centre installed capacity,,0.4,,GW,Central and South America,2024,2024,historical estimate,,modelled,no,full text,0.8 GW in 2030 Base Case
+E015,AG-01,page 259 Table A.3,D3,data centre load factor,,47,,%,Central and South America,2024,2024,historical estimate,,modelled,no,full text,46 in 2030 Base Case
+E016,AG-01,page 137,D1,industry energy saving from wide adoption of existing AI applications,,8,,EJ,World,2024,2035,AI adoption case,industry energy demand without the adoption,modelled,no,full text,printed as around 8 EJ; a saving and so the opposite direction to added robot load
+E017,AG-01,page 86,P1,electricity generation to supply data centres represented in the IEA power model,,1 000,,TWh,World,2024,2030,Base Case,,modelled,no,full text,printed as over 1 000 TWh; data centre load added as demand and supplied by the power model
+E018,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,485,,TWh,World,2025,2025,historical estimate,,modelled,no,full text,
+E019,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,945,,TWh,World,2025,2030,Base Case,,modelled,no,full text,
+E020,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,1 193,,TWh,World,2025,2035,Base Case,,modelled,no,full text,
+E021,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,1 008,,TWh,World,2025,2030,Lift-Off Case,,modelled,no,full text,
+E022,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,1 637,,TWh,World,2025,2035,Lift-Off Case,,modelled,no,full text,
+E023,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,868,,TWh,World,2025,2030,High Efficiency Case,,modelled,no,full text,
+E024,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,1 013,,TWh,World,2025,2035,High Efficiency Case,,modelled,no,full text,
+E025,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,833,,TWh,World,2025,2030,Headwinds Case,,modelled,no,full text,
+E026,AG-02,page 108 Table A.1,D3,data centre electricity consumption,,942,,TWh,World,2025,2035,Headwinds Case,,modelled,no,full text,
+E027,AG-02,page 108 Table A.1,D3,data centre capacity factor,,48,,%,World,2025,2025,historical estimate,,modelled,no,full text,
+E028,AG-02,page 110 Table A.4,D3,data centre electricity consumption,,1.4,,TWh,Central and South America,2025,2024,historical estimate,,modelled,no,full text,revised down from 1.7 in the 2025 report
+E029,AG-02,page 110 Table A.4,D3,data centre electricity consumption,,1.5,,TWh,Central and South America,2025,2025,historical estimate,,modelled,no,full text,
+E030,AG-02,page 110 Table A.4,D3,data centre electricity consumption,,2.7,,TWh,Central and South America,2025,2030,Base Case,,modelled,no,full text,revised down from 3.3 in the 2025 report
+E031,AG-02,page 109 Table A.3,D3,data centre capacity factor,,47,,%,Central and South America,2025,2025,historical estimate,,modelled,no,full text,46 in 2030
+E032,AG-02,page 34,D3,data centre share of global electricity consumption,,1.5,,%,World,2025,2025,historical estimate,,modelled,no,full text,around 3 percent by 2030 (page 10)
+E033,AG-03,page 2,D3,AI share of regional electricity consumption,,1.6,,%,Latin America and the Caribbean,2023,2023,,,expert judgement,no,full text,a count of 455 centres times a world average use per centre
+E034,AG-03,page 2,D3,AI share of regional electricity consumption,,5,,%,Latin America and the Caribbean,2023,2035,OLADE projection,total regional electricity consumption,expert judgement,no,full text,equal to just over 120 TWh; the technical document behind it is not published
+E035,AG-03,page 2,D3,number of data centres in the region,,455,,count,Latin America and the Caribbean,2025,2025,,,expert judgement,no,full text,the count matches all data centres in a commercial directory and not only AI centres
+E036,AG-03,page 2,D3,average annual consumption per AI data centre,,50,,GWh per centre,World,2023,2023,,,expert judgement,no,full text,printed as about 50 GWh
+E037,AG-04,web page paragraph 2,D3,AI share of regional electricity consumption,,5,,%,Latin America and the Caribbean,2023,2035,OLACDE technical document,total regional electricity consumption,expert judgement,no,press release,Spanish press release of the same figure
+E038,AG-07,page 514 (printed 513),D3,data centre share of total regional electricity consumption,,10,,%,Latin America and the Caribbean,2025,2050,NET0,total electricity consumption,modelled,no,full text,also 40 percent of commercial and services electricity; BAU has no data centre driver
+E039,AG-07,page 514 (printed 513),D3,data centre share of total final energy consumption,,4,,%,Latin America and the Caribbean,2025,2050,NET0,total final energy consumption,modelled,no,full text,
+E040,AG-07,page 463 (printed 462),P1,data centre growth represented as a premise of the NET0 scenario of the OLACDE SAME model,,,,,Latin America and the Caribbean,2025,2050,NET0,BAU,modelled,no,full text,BAU holds no explicit data centre driver; no subregion data centre values printed
+E041,AG-08,page 13 (printed 12),D3,data centre electricity consumption,,30,,TWh,Latin America and the Caribbean,2025,2025,,,vendor claim,no,full text,figure given by an equipment maker speaker; projected to quadruple in ten years
+E042,AG-09,page 53 (printed 31) Table 14,D3,colocation data centre inventory,,650.2,,MW,Latin America and the Caribbean (top markets),2024,2024,first quarter 2024,,measured,no,full text,citing a real estate firm; no figure for the six countries
+E043,AG-09,page 29 (printed 7),D3,minimum size of a hyperscale data centre,,40,,MW IT,World,2025,2025,definition,,expert judgement,no,full text,50 MW total load
+E044,AG-12,Figure 2 data,D3,Caribbean share of data centres of the region,,1.982378855,,%,The Caribbean,2025,2025,,regional count,measured,no,full text,blog prints 2 percent
+E045,AG-12,Figure 2 data,D3,Central America without Panama share of data centres of the region,,5.50660793,,%,Central America without Panama,2025,2025,,regional count,measured,no,full text,no value for a single country of the six
+E046,AG-13,page 4 (printed 13),D1,operational stock of industrial robots,,4 663 698,,units,World,2024,2024,,,measured,no,full text,
+E047,AG-13,page 5 (printed 14),D1,operational stock of industrial robots,,542 464,,units,Americas,2024,2024,,,measured,no,full text,
+E048,AG-13,page 5 (printed 14),D1,annual industrial robot installations,,5 594,,units,Mexico,2024,2024,,,measured,no,full text,
+E049,AG-13,page 7 (printed 16),D1,robot density in manufacturing,,177,,robots per 10 000 employees,World,2024,2024,,,measured,no,full text,Americas 131
+E050,AG-13,page 8 (printed 17),D1,forecast annual installations,,575 000,,units,World,2024,2025,IFR outlook,,expert judgement,no,full text,
+E051,AG-14,page 4 (printed 13),D1,operational stock of industrial robots,,4 281 585,,units,World,2023,2023,,,measured,no,full text,
+E052,AG-14,page 7 (printed 16),D1,robot density in manufacturing,,162,,robots per 10 000 employees,World,2023,2023,,,measured,no,full text,
+E053,AG-17,press release paragraph 1,D1,operational stock of industrial robots,,5 million,,units,World,2025,2025,,,measured,no,press release,
+E054,AG-17,press release outlook paragraph,D1,forecast annual installations,,806 000,,units,World,2025,2029,IFR outlook,,expert judgement,no,press release,655 000 in 2026
+E055,AG-17,press release Brazil paragraph,D1,annual industrial robot installations,,4 300,,units,Brazil,2025,2025,,,measured,no,press release,printed as almost 4 300
+E056,AG-19,press release paragraph 4,D1,robot density in manufacturing,,64,,robots per 10 000 employees,Mexico,2025,2025,new baseline,,measured,no,press release,world 152 on the new baseline
+E057,AG-20,page 23,D1,forecast annual growth of installations,,2,,%,Americas,2025,2029,IFR outlook,,expert judgement,no,press release,compound growth 2027 to 2029
+E058,AG-15,page 1 (printed 11),D2,professional service robot unit sales,,199 000,,units,World,2024,2024,,,measured,no,full text,printed as more than 199 000
+E059,AG-15,page 2 (printed 12),D2,consumer service robot unit sales,,20.1,,million units,World,2024,2024,,,measured,no,full text,printed as close to 20.1 million
+E060,AG-16,page 4 (printed 11),D2,professional service robot unit sales,,205 000,,units,World,2023,2023,,,measured,no,full text,printed as more than 205 000
+E061,AG-18,press release paragraph 1,D2,professional service robot unit sales,,250 000,,units,World,2025,2025,,,measured,no,press release,printed as almost 250 000
+E062,AG-18,press release consumer paragraph,D2,consumer service robot unit sales,,34.2,,million units,World,2025,2025,,,measured,no,press release,printed as almost 34.2 million; humanoids about 7 000 units
+E063,AG-21,page 18 (printed 17),D3,data centre electricity consumption,,194,,TWh,World,2014,2014,,,modelled,no,full text,about 1 percent of world demand
+E064,AG-21,page 106 (printed 105),D3,data centre electricity consumption,,200,,TWh,World,2014,2020,IEA outlook,,modelled,no,full text,an earlier projection of near flat use
+E065,AG-22,page 32 (printed 24) Table 2.1,D3,colocation data centre electricity,,109,,TWh,World,2022,2022,,,measured,no,full text,
+E066,AG-23,page 6 (printed 5),D3,data centre electricity consumption,,176,,TWh,United States,2023,2023,,,modelled,yes,full text,4.4 percent of United States electricity
+E067,AG-23,page 7 (printed 6),D3,data centre electricity consumption,325,,580,TWh,United States,2023,2028,scenario range,,modelled,yes,full text,6.7 to 12.0 percent of United States electricity
+E068,AG-23,page 7 (printed 6),P1,data centre power demand at 50 percent average utilisation,74,,132,GW,United States,2023,2028,scenario range,,modelled,yes,full text,energy to capacity conversion precedent
+E069,AG-24,page 12 (printed 9) Table 2,D3,data centre electricity consumption,521,649,843,TWh,United States,2024,2030,Compounded Uncertainty Low / Reference / High,,modelled,no,full text,9.5 to 15.3 percent of United States electricity
+E070,AG-07,page 41 figure of electricity generation by source,D3,electricity generation of Latin America and the Caribbean,,"1,817",,TWh,Latin America and the Caribbean,2024,2024,historical,,measured,no,full text,used as the regional electricity denominator for the IEA data centre growth; includes Mexico
+E071,CTY-CR-03,page 36 (printed 34),D1,processes run with robotic process automation at the state fuel company,2,5,,count of processes,Costa Rica,2025,2027,Plan de Accion ENIA,,expert judgement,no,full text,software automation and not physical robots; low is the 2025 baseline and central the 2027 target; no energy figure
+E072,CTY-ECU-01,page 263,D3,national data centres of the distribution utilities,,2,,count,Ecuador,2023,2023,,,measured,no,full text,utility IT centres; no MW or energy figure
+E073,CTY-ECU-02,page 24 (printed 20),D3,certified data centres,,12,,count,Ecuador,2025,2025,,,measured,no,full text,no MW or energy figure
+E074,CTY-ECU-02,page 43 (printed 39),D3,cumulative investment in AI enabling infrastructure (data centres; connectivity; cloud),9.6,200,,million USD,Ecuador,2023,,ENIA target,2023 investment,expert judgement,no,full text,low is the 2023 baseline; central the target for the end of the strategy period; no MW or energy figure
+E075,LIT-W2259684855,page 9 text below Table 2,T1,change in light-duty vehicle km from lower generalized travel cost,4,,60,% increase,USA,2011,2050,low-level automation to level 4,pre-automation VKT,modelled,yes,full text,"elasticity on generalized cost; low = low automation, high = level 4"
+E076,LIT-W2259684855,page 10 sec 4.2,T1,"increase in personal vehicle travel from new user groups (elderly, young)",2,,10,% increase,USA,2009,2050,,current personal vehicle travel,modelled,yes,full text,NHTS 2009 age profile
+E077,LIT-W2259684855,page 10 sec 4.3,T1,"energy use change from shift to shared mobility (car-clubs analogy), upper bound",20,,,% reduction,USA/UK,,,upper bound,current energy use,expert judgement,yes,full text,upper bound of reduction; self-selection caveat
+E078,LIT-W2259684855,page 6 sec 3.4,T1,LDV energy intensity change from higher highway speeds,7,,22,% increase,USA,,,,current speeds,modelled,yes,full text,speeds +20-40% on 33-55% of km
+E079,LIT-W2259684855,page 6 sec 3.3,T1,LDV energy intensity reduction from universal highway platooning,3,,25,% reduction,USA,,,,no platooning,modelled,yes,full text,20-60% drag cut x share of load x share of km
+E080,LIT-W2259684855,page 7 sec 3.7,T1,"energy intensity reduction from vehicle right-sizing (trip-matched cars, current technology)",,21,,% reduction,USA,,,,current fleet mix,modelled,yes,full text,7.49 l/100 km; 45% with single-person vehicles
+E081,LIT-W2259684855,page 13 Table 3 col LDV travel demand: generalized cost,T1,LDV travel demand multiplier from generalized cost,,1.56,,multiplier (ASIF),USA,,,Have our cake & eat it too,no automation = 1.00,modelled,yes,full text,new user groups 1.07; car-sharing 1.00; right-sizing 0.55
+E082,LIT-W2259684855,page 13 Table 3,T1,LDV travel demand multiplier from generalized cost,,1.09,,multiplier (ASIF),USA,,,Stuck in the middle at Level 2,no automation = 1.00,modelled,yes,full text,LDV platooning 0.86; car-sharing 1.02
+E083,LIT-W2259684855,page 13 Table 3,T1,LDV travel demand multiplier from generalized cost,,1.89,,multiplier (ASIF),USA,,,Strong responses,no automation = 1.00,modelled,yes,full text,car-sharing 0.80; highway speeds 1.20; features 1.10
+E084,LIT-W2259684855,page 14 Table 3 (continued),T1,LDV travel demand multiplier from generalized cost,,1.49,,multiplier (ASIF),USA,,,Dystopian nightmare,no automation = 1.00,modelled,yes,full text,all LDV intensity savings 1.00; speeds 1.20
+E085,LIT-W2259684855,page 11 sec 6 (Fig. 2),T1,total road transport energy change,,45,,% reduction,USA,,,Have our cake & eat it too,no automation,modelled,yes,full text,about 40% of all transport energy
+E086,LIT-W2259684855,page 11 sec 6 (Fig. 2),T1,total road transport energy change,,9,,% reduction,USA,,,Stuck in the middle at Level 2,no automation,modelled,yes,full text,7% of all transport energy
+E087,LIT-W2259684855,page 11 sec 6 (Fig. 2),T1,total road transport energy change,,more than doubling,,% increase,USA,,,Dystopian nightmare,no automation,modelled,yes,full text,Strong responses: essentially unchanged
+E088,LIT-L-TAIEBAT2018,page 6 (printed 11454),T1,fleet fuel efficiency gain from trip-specific (right-sized) automated taxis,30,,35,% improvement,USA,,,,conventional fleet,modelled,yes,full text,cited study ref 13
+E089,LIT-L-TAIEBAT2018,page 8 (printed 11456),T1,VMT change SAV-only fleet vs private-vehicle-only fleet,4.5,,8.7,% more VMT,USA (Austin),,,with / without dynamic ride-sharing,private-vehicle-only fleet,modelled,yes,full text,cites Fagnant and Kockelman
+E090,LIT-L-TAIEBAT2018,page 9 (printed 11457),T1,total VMT increase from relocation of privately owned CAVs,,30,,% increase,USA,,,,current private VMT,modelled,yes,full text,around 30%
+E091,LIT-L-TAIEBAT2018,page 11 (printed 11459),T1,extra VMT from travel-restricted populations,,14,,% increase,USA,,,,current VMT,modelled,yes,full text,295 billion miles per year; cites Harper et al.
+E092,LIT-L-TAIEBAT2018,page 12 (printed 11460),T1,vehicle-level fuel savings reported across CAV studies,2,,25,% saving,various,,,,conventional vehicle,modelled,yes,full text,occasionally as high as 40%
+E093,LIT-R-STEPHENS2016,page 15 Table 2,T1,"US LDV VMT, Full-With Rideshare",2.7,,8.5,trillion mi/yr,USA,,,Full-With Rideshare,Conventional 2.8,modelled,no,full text,PMT 5.1-13.8 vs 4.7 trillion; occupancy 1.6-1.9
+E094,LIT-R-STEPHENS2016,page 15 Table 2,T1,"US LDV VMT, Full-No Rideshare",3.1,,8.8,trillion mi/yr,USA,,,Full-No Rideshare,Conventional 2.8,modelled,no,full text,occupancy 1.6-1.7 vs 1.7
+E095,LIT-R-STEPHENS2016,page 27 sec 3.1.1,T1,city VMT increase from empty driving by automated vehicles,0,,11,% of city VMT,USA,,,full automation no ridesharing,base city VMT,expert judgement,no,full text,0-5% with ridesharing
+E096,LIT-R-STEPHENS2016,page 22 sec 3.1.1,T1,VMT increase from easier travel,20,,160,% increase,USA,,,full automation,base VMT,expert judgement,no,full text,partial automation 4-13%
+E097,LIT-R-STEPHENS2016,page 26 sec 3.1.1,T1,VMT reduction from ridesharing,0,,12,% reduction,USA,,,full automation,total VMT,expert judgement,no,full text,applied to city driving
+E098,LIT-R-FAGNANT2014,page 14,T1,conventional vehicles replaced per shared autonomous vehicle,,nearly 12,,vehicles per SAV,USA (Austin-like grid),,,base case,privately owned vehicles,modelled,no,full text,abstract says around eleven
+E099,LIT-R-FAGNANT2014,page 13,T1,share of total SAV VMT that is unoccupied relocation,,11,,% of VMT,USA (Austin-like grid),,,base case,,modelled,no,full text,3.5% of trips served by SAV
+E100,LIT-W4321851637,page 2 results,T1,induced vehicle km traveled with lowest SAV fare,,101.1,,% increase,China (Jiangyin),2010,2040,S1 (0.02 USD/km),S0 no SAV,modelled,yes,full text,transit share falls to 1.7%
+E101,LIT-W4321851637,page 4 results,T1,transport energy consumption with lowest SAV fare,,6.0,,% increase,China (Jiangyin),2025,2040,S1,S0 no SAV,modelled,yes,full text,PM2.5 +1.1%
+E102,LIT-W4321851637,page 3 results,T1,transport energy consumption under other SAV pricing,40,,60,% reduction,China (Jiangyin),2025,2040,S2-S5,S0 no SAV,modelled,yes,full text,abstract: 53-61% under appropriate pricing
+E103,LIT-W7161597741,page 3,T1,share of Waymo miles with a passenger onboard,,53.6,,% of VMT,USA (California),2023-08,2025-12,observed,,measured,yes,full text,55-57% since mid-2025; 36% first month
+E104,LIT-W7161597741,page 3 Fig. 3,T1,deadheading miles per completed trip,2.8,,5.1,miles per trip,USA (California),2023-08,2025-12,observed,,measured,yes,full text,fell from 5.1 to 2.8; passengers per trip about 1.4
+E105,LIT-W7221446002,page 2 abstract,T1,Waymo deadhead share of VMT,41.9,,53,% of VMT,USA (California),2025-01,2026-06,observed,,measured,no,full text,still exceeds human ride-hailing by more than 50%
+E106,LIT-W7221446002,page 23 Fig. 9,T1,charging-implied energy use of Waymo robotaxis,,0.907,,kWh per reported mile,USA (California),2025,2026,central charge window,EPA rating 0.443 kWh/mi,modelled,no,full text,"overhead 91-121% by quarter, 105% weighted"
+E107,LIT-W7221446002,page 24,T1,charging-implied energy use of Zoox robotaxis,,1.94,,kWh per reported mile,USA (California),2026-Q2,,central,0.443 kWh/mi benchmark,modelled,no,full text,about twice Waymo 0.981 in same quarter
+E108,LIT-W7214747620,page 2 abstract,T1,robotaxi deadheading share,45.06,,50.73,% of VMT,USA (California),2024,2025,observed,,measured,yes,full text,fell from 50.73% to 45.06%
+E109,LIT-W7214747620,page 2 abstract,T1,passenger-stage occupancy (distance-weighted),1.316,,1.455,passengers per occupied mile,USA (California),2024,2025,observed,,measured,yes,full text,fell; VMT/PMT down only 0.83%
+E110,LIT-W3126407732,page 13 sec 4.1,T1,empty distance share of automated taxi fleet,20,,35,% of fleet km,Switzerland (Zurich),,,"fleet 2,000 to large fleets",,modelled,yes,full text,almost 40% in some cases (p20)
+E111,LIT-W2259684855,page 6 sec 3.3,T2,heavy-truck energy intensity reduction from platooning,10,,25,% reduction,USA,,,upper range,no platooning,expert judgement,yes,full text,Tsugawa 2013: 4/10/14% by truck position
+E112,LIT-W2259684855,page 13 Table 3 col HDV platooning,T2,HDV energy intensity multiplier from platooning,,0.75,,multiplier (ASIF),USA,,,Have our cake / Strong responses,1.00,modelled,yes,full text,0.83 in Stuck in the middle; 1.00 Dystopian
+E113,LIT-W2259684855,page 13 Table 3 col HDV demand: generalized cost,T2,HDV travel demand multiplier from generalized cost,,1.43,,multiplier (ASIF),USA,,,Have our cake & eat it too,1.00,modelled,yes,full text,1.11 Stuck; 1.68 Strong; 1.45 Dystopian
+E114,LIT-W2259684855,page 13 Table 3,T2,HDV travel demand multiplier from generalized cost,,1.68,,multiplier (ASIF),USA,,,Strong responses,1.00,modelled,yes,full text,freight demand rises with driverless cost cut
+E115,LIT-L-TAIEBAT2018,page 7 (printed 11455),T2,energy reduction of 3-truck platoon at 80 km/h,10,,15,% reduction,Japan,,,20 m gap / 5 m gap,trucks alone,measured,yes,full text,cites Tsugawa
+E116,LIT-L-EIA2018AV,Commercial trucks paragraph,T2,truck energy use from widespread HDV platooning,,4,,% reduction,USA,2017,,,today's levels,expert judgement,no,full text,cites US DOE
+E117,LIT-L-EIA2017CAV,page 51 (printed 37),T2,platooning fuel saving lead / following truck,4.5,,10,% saving,,,,two-truck test,trucks alone,measured,no,full text,team saving 7.25%
+E118,LIT-L-EIA2017CAV,page 74 (printed 60),T2,fuel saving single automated truck / long-haul platooning,3,,10,% saving,USA,,,,conventional truck,expert judgement,no,full text,single truck 3%; platooning up to 10%
+E119,LIT-L-EIA2017CAV,page 83 (printed 69),T2,freight truck fuel consumption reduction by 2050,6.7,,18.6,% reduction,USA,2017,2050,low/high technology cases,AEO2017 Reference,modelled,no,full text,"Level 1-3 only: 4.5% 2030, 13.9% 2040, 18.6% 2050"
+E120,LIT-W4406628722,page 11 sec 4 and Table 4,T2,fuel savings in 2-3 truck platoons at 75-90 km/h,2,,15,% saving,various,,,gaps 3-15 m or 1-5 s,trucks alone,measured,yes,full text,review of on-road and track tests
+E121,LIT-W4406628722,page 11,T2,"4-truck platoon average fuel savings, loaded trucks",8,,15,% saving,Japan,,,loaded trucks,trucks alone,measured,yes,full text,empty trucks 13-18%; gaps 4-30 m
+E122,LIT-W4406628722,page 12,T2,fuel savings 2-3 truck platoon at 10 m and 80 km/h,7.5,14,18,% saving,Japan,,,,trucks alone,measured,yes,full text,average 14% (Tsugawa et al.)
+E123,LIT-W2936987956,page 7 results,T2,share of long-haul distance under potential-platooning conditions,0.504,0.56,0.614,ratio of distance,USA,,,"6 trucks, 55 weeks",,measured,no,full text,ratio of distance under potential-platooning conditions to total distance; low and high are the vehicles with the lowest and highest ratio
+E124,LIT-W2936987956,page 7 results,T2,overall fleet fuel efficiency gain from platooning,2.38,,2.94,% gain,USA,,,"p = 0.8, gamma = 7%",no platooning,modelled,no,full text,fleet-level gain about 0.34-0.42 of in-platoon gain
+E125,LIT-W2936987956,page 9 to 10 conclusions,T2,"overall fleet fuel efficiency gain from platooning, full sensitivity",1.7,,5.7,% gain,USA,,,"p 0.7-1.0, gamma 5-12%",no platooning,modelled,no,full text,best scaler for national truck fleet
+E126,LIT-W2936987956,page 16 table (printed TABLE 7),T2,mean overall fuel gain at 7% in-platoon gain,2.3,,3.4,% gain,USA,,,p = 0.70 to 1.00,no platooning,modelled,no,full text,table called Table 3 in text
+E127,LIT-R-LAMMERT2014,page 1 abstract; page 6,T2,"lead truck fuel saving at 65,000 lb",2.7,,5.3,% saving,USA,,,"55-70 mph, 20-75 ft",control truck,measured,yes,full text,SAE J1321 track tests
+E128,LIT-R-LAMMERT2014,page 1 abstract; page 6,T2,trailing truck fuel saving,2.8,,9.7,% saving,USA,,,,control truck,measured,yes,full text,8.4-9.7% when cooling fan did not run
+E129,LIT-R-LAMMERT2014,page 1 abstract,T2,two-truck team fuel saving,3.7,,6.4,% saving,USA,,,,two trucks alone,measured,yes,full text,"best at 55 mph, 30 ft"
+E130,LIT-R-MCAULIFFE2018,page 10 Fig. 11,T2,three-truck CACC net fuel saving,4.5,,13,% saving,Canada (track),,,87 m gap / 4 m gap,trucks alone,measured,yes,full text,decay about 0.3% per 10 m beyond 40 m
+E131,LIT-R-MCAULIFFE2018,page 9,T2,trailing truck fuel saving in 3-truck platoon,11,,13,% saving,Canada (track),,,13% at 12-17 m; 11% at 4 m,truck alone,measured,yes,full text,middle truck highest; lead lowest
+E132,LIT-R-MCAULIFFE2018,page 11,T2,two-truck vs three-truck net saving at 6 m,7,,11.5,% saving,Canada (track),,,two-truck / three-truck,trucks alone,measured,yes,full text,2% difference at 58 m
+E133,LIT-W4387583665,page 7 sec V,D1,energy saved by efficient standstill position,,13.94,,% of energy,lab (Denmark),,,UR3e / KUKA tests,default standstill,measured,yes,full text,
+E134,LIT-W4387583665,page 7-8 Table V,D1,share of robot energy used by electronics (cobot vs industrial),5.94,,47.41,% of energy,lab (Denmark),,,KUKA KR210 / UR3e,,measured,yes,full text,controller + pendant 58.39 W
+E135,LIT-W4387583665,page 7 Table V,D1,energy increase linear vs point-to-point motion (cobot),22.87,,24.13,% increase,lab (Denmark),,,with / without payload,point-to-point,measured,yes,full text,KUKA 4.37%
+E136,LIT-W4378070988,page 8 sec 2-1,D1,energy reduction from energy-efficient motors in industrial robots,,up to 50,,% reduction,,,,,conventional motors,expert judgement,yes,full text,"review claim, no source data"
+E137,LIT-W7223175884,page 14 Table 3 text,D1,carbon emission change per 1% rise in industrial robot penetration,,-0.0265,,% per 1%,38 countries (panel),,,,,modelled,yes,full text,carbon emission intensity regression
+E138,LIT-W7223175884,page 2,D1,global operational stock of industrial robots,,"3,015,300",,units,World,2020,,IFR,,measured,yes,full text,"stock growth 10.34%/yr; installs 384,200 (+18.38%)"
+E139,LIT-W4392716285,"page 6, page 16 col 8",D1,unified (green) efficiency index change per 1 SD more robot installations,,29.20,,% of mean,China manufacturing,,,full controls,mean UEI,modelled,no,full text,"efficiency index, not energy use; stock 25.04%"
+E140,LIT-W4411911382,page 7 sec 6,D1,energy use of shelf shuttles and stacker cranes in automated warehouses,,1.5,,kWh/h,China (case),,,,electric forklift 2.0 kWh/h,measured,yes,full text,case Haitaobei
+E141,LIT-W4411911382,page 7 sec 6,D1,equipment energy reduction from efficient motors and settings,,25,,% reduction,China (case),,,,before retrofit,measured,yes,full text,vendor-style case data
+E142,LIT-W4411911382,page 6,D1,energy reduction from energy management in logistics,25,,40,% reduction,USA (cited DOE),,,,,expert judgement,yes,full text,secondhand
+E143,LIT-W7225418876,page 8 Table 2; page 1,D2,global humanoid electricity demand 2050,103,"1,348","5,427",TWh/yr,World,2025,2050,Constrained / Reference / Abundance,,modelled,no,full text,"718 million units in Reference; Accelerated 2,117"
+E144,LIT-W7225418876,page 11 sec 6,D2,"global humanoid electricity 2050, 5th-95th percentile",377,"1,727","6,356",TWh/yr,World,,2050,hard bounds (median),,modelled,no,full text,
+E145,LIT-W7225418876,page 8 sec 5.1,D2,global humanoid electricity 2035,15.8,22.9,"1,519",TWh/yr,World,,2035,scenario range / Reference,,modelled,no,full text,15 million installed in 2035
+E146,LIT-W7225418876,page 7 sec 4,D2,"electricity per humanoid robot-year, 2050 reference","1,389","2,020","2,275",kWh per robot-year,World,,2050,household / factory / warehouse,,modelled,no,full text,"2025 machine: 1,272 / 1,721 / 1,944"
+E147,LIT-W7210293611,page 10 Table 3,D2,global humanoid electricity 2035,2.5,13.3,79.5,TWh/yr,World,2025,2035,Low / Central / High,,modelled,no,full text,9.93 million installed (central)
+E148,LIT-W7210293611,page 10 Table 3,D2,electricity per installed humanoid,702,"1,674","5,796",kWh/yr per robot,World,,2035,Low / Central / High,,modelled,no,full text,grid-side
+E149,LIT-W7210293611,page 4 Fig. 1,D2,active power of current humanoid platforms,200,,500,W,World,2025,,"Cassie 200, G1 216, F.03 460, Optimus 500",,vendor claim,no,full text,ASIMO 1.8 kW outlier
+E150,LIT-W7210293611,page 6 sec 2.4; page 16,D2,"Unitree G1 energy, 8 h/day operating only",,586,,kWh per robot-year,World,,,Wood Mackenzie cost example,,vendor claim,no,full text,USD 82/yr at 0.14 USD/kWh; WoodMac 6 TWh = 600 kWh
+E151,LIT-W7210293611,page 10 Table 3,D2,regional humanoid charging peak (unmanaged),0.52,2.72,16.29,GW,World,,2035,Low / Central / High,,modelled,no,full text,managed 0.37 / 1.95 / 11.68
+E152,LIT-W7210293611,page 19 and page 21 reference titles,D2,global robotics power demand (all robots),,363,,TWh,World,,2035,Wood Mackenzie,,vendor claim,no,full text,"secondhand forecast, not from this model"
+E153,LIT-W7164934053,page 5,D2,measured electrical power of Unitree G1 arm,,,121.7,W,lab,2026,,validation trajectories,,measured,no,full text,arm only; training max 27 W
+E154,LIT-W7164532680,page 1 abstract,D3,global data centre electricity 2050 across SSPs,"1,800",,"5,000",TWh,World,2024,2050,SSP1-SSP5,,modelled,yes,full text,regional values only in Fig. 3 (no LAM numbers printed)
+E155,LIT-W7164532680,page 6,D3,"global data centre electricity 2050, SSP2",770,"2,500","4,300",TWh,World,2020,2050,SSP2,270 TWh in 2020,modelled,yes,full text,"about 5% of 50,000 TWh demand"
+E156,LIT-W7164532680,page 7,D3,data centre electricity growth 2024-2050,2.4,7,9.6,%/yr,World,2024,2050,SSP range,,modelled,yes,full text,4.9%/yr for 2030-2050
+E157,LIT-W7164532680,page 7,D3,IEA data centre electricity growth 2024-2030,8.3,14.7,20.4,%/yr CAGR,World,2024,2030,IEA cases,,modelled,yes,full text,
+E158,LIT-W7164532680,page 5,D3,global data centre electricity 2035,700,"1,200","1,700",TWh,World,,2035,IEA Headwinds / base / Lift-off,,modelled,yes,full text,
+E159,LIT-W7213929719,page 1,D3,global data centre electricity (IEA),415,,945,TWh,World,2024,2030,IEA base,,modelled,yes,full text,US and China almost 80% of increase
+E160,LIT-W7213929719,page 4,D3,electricity of six leading hyperscale operators 2030,239,,295,TWh,World,2024,2030,conservative / optimistic,118 TWh in 2024,modelled,yes,full text,about 1% of global demand
+E161,LIT-W7135056198,"page 2 (central), page 3 (low and high), page 11",D3,AI share of global electricity 2050,13,23,47,% of global electricity,World,2024,2050,model-scaling scenarios (Baseline central),0.4% in 2024,modelled,yes,full text,"Fewer-Larger 11%, More-Smaller >42%"
+E162,LIT-W2736578080,page 7 Executive Summary,D3,US data centre electricity,70,,73,billion kWh,USA,2014,2020,current trends,1.8% of US use in 2014,modelled,no,full text,efficiency scenarios save up to 33 billion kWh (45%)
+E163,LIT-W4416505845,page 10,D3,global data centre electricity,460,,620,TWh,World,2022,2024,,,measured,yes,full text,"2030: 1,000 / 1,300 / >1,600 TWh (p19)"
+E164,LIT-W4416505845,page 18 Table 1,D3,Brazil data centre electricity,,"19,8",,TWh,Brazil,2024,,,3% of global DC use,measured,yes,full text,only Latin American figure found; table text garbled
+E165,LIT-W7165398521,page 1 abstract,D3,AI data centre electricity in Europe 2050,,450,,TWh,Europe,,2050,high growth,7% of European demand,modelled,yes,full text,about 85 GW installed AI capacity
+E166,LIT-W7213503656,page 1 sec II,D3,data centre load factor and facility size,0.85,,0.95,load factor,Caribbean SIDS,,,,,expert judgement,no,full text,5-50 MW per facility
+E167,LIT-W7213503656,page 1 sec II.B,D3,15 MW data centre at Kingston as share of Jamaica peak,,2.3,,% of peak demand,Jamaica,,,,about 650 MW peak,modelled,no,full text,Caribbean tariffs 0.25-0.45 USD/kWh
+E168,LIT-W7216677454,page 1 abstract,D3,air conditioning share of a Kingston data centre's energy,,50,,% of energy,Jamaica,2014,,energy audit,,measured,yes,abstract,lighting 21%; efficiency cuts bill 35%
+E169,LIT-W2946077977,page 3 introduction,C1,PV efficiency loss from residue accumulation,,up to 40,,% loss,,,,,uncleaned panel,measured,yes,full text,cited solar park experiments
+E170,LIT-W2946077977,page 3 introduction,C1,performance drop after 8 weeks without cleaning,,6.9,,% drop,USA (southeast),,,,clean panel,measured,yes,full text,regular cleaning +9.8%; yearly +0.81%
+E171,LIT-W7211972651,page 2 introduction,C1,annual yield loss from soiling in arid climates,20,,40,% loss,arid regions,,,,,measured,yes,full text,hotspots/connectors a further 15-25%
+E172,LIT-W7211972651,page 2 introduction,C1,traditional O&M as share of revenue,,nearly 25,,% of revenue,,,,,,expert judgement,yes,full text,"meta-analysis gives effect sizes only (cost g = 2.867), no % cost change"
+E173,LIT-R-WALKER2020,page 28 sec 4 (Fig. 6-7),C1,"annualized O&M cost, 10 MW ground-mount tracking PV",,14.36,,USD/kW/yr,USA (Denver),,,model example,,modelled,no,full text,Fig. 7 shows 14.14 USD/kW/yr
+E174,LIT-R-WALKER2020,page 29 Fig. 7,C1,cleaning labour share of lifetime O&M cost,,20,,% of lifetime NPV,USA (Denver),,,model example,,modelled,no,full text,cleaning/vegetation 19% by component; base that robots act on
+E175,LIT-R-WALKER2020,page 11 sec 2,C1,utility-scale PV O&M cost (LBNL),15,,30,USD/kW/yr,USA,2011,2017,,,measured,no,full text,"30 (2011), 15 (2015), 18 (2017); 2019 range 13-25"
+E176,LIT-L-EIA2018AV,Potential obstacles paragraph,C2,price of Level 1-2 automation systems,"1,500",,"3,000",USD per vehicle,USA,2018,,,,vendor claim,no,full text,Level 4 cost not definitive
+E177,LIT-L-EIA2017CAV,page 49 Table 5 (printed 35),C2,price of ADAS packages by manufacturer,"1,000",,"5,050",USD per vehicle,USA,2016,,Dec 2016,,vendor claim,no,full text,"Tesla 2,500 new / 3,000 retrofit"
+E178,LIT-L-EIA2017CAV,page 50 (printed 36),C2,added cost of a Level 4 system (Mobileye/Delphi),,"5,000",,USD per vehicle,World,2016,2019,,new vehicle,vendor claim,no,full text,
+E179,LIT-L-EIA2017CAV,page 30 (printed 16); page 49,C2,sensor package price (Waymo) and lidar unit price (Velodyne),,"7,500","7,999",USD per unit,World,2016,,,,vendor claim,no,full text,central is the Waymo sensor package and high the Velodyne VLP-16; solid-state lidar announced at 10 to 250 USD each
+E180,LIT-L-EIA2017CAV,page 62 (printed 48),C2,per-mile operating cost of ride-hailing with autonomy,,over 80,,% reduction,USA,,,,human-driven Uber,expert judgement,no,full text,would undercut private car cost by 50%
+E181,LIT-L-EIA2017CAV,page 90 (printed 76),C2,retrofit cost for autonomous haul trucks,"200,000",,"250,000",USD per truck,mining,,,,base truck price,vendor claim,no,full text,"20-25% markup plus about 40,000 service"
+E182,LIT-R-STEPHENS2016,page 8; page 19,C2,consumer cost per passenger mile incl. time,,60,,% reduction,USA,,,Full-With Rideshare lower bound,baseline,modelled,no,full text,partial automation: net +3-4%
+E183,LIT-L-TAIEBAT2018,page 7 (printed 11455),C2,fees charged to passengers by shared automated EVs,,up to 80,,% reduction,USA,,,,ride-on-demand trip,modelled,yes,full text,cited
+E184,LIT-L-TAIEBAT2018,page 10 (printed 11458),C2,SAEV fleet operating cost with automated wireless charging,20,,35,% reduction,USA,,,,attendant charging,modelled,yes,full text,cites Chen et al.
+E185,LIT-W3126407732,page 2 abstract,C2,cost-covering automated taxi price,,0.75,,CHF/km,Switzerland (Zurich),,,"fleet 4,000, 4 min wait",car full cost 0.70 CHF/km,modelled,yes,full text,mode share almost 20% of distance
+E186,LIT-W3126407732,page 6 sec 2,C2,taxi service cost conventional vs automated,0.41,,2.73,CHF/pkm,Switzerland,,,automated / conventional,,modelled,yes,full text,cites Boesch et al.; bus 0.53 to 0.24 CHF/pkm
+E187,LIT-W2936987956,page 9 Table 4 text,C2,annual fuel cost saving per platooning truck,"1,864",,"2,277",USD/yr per truck,USA,,,"p = 1.0, gamma = 7%",no platooning,modelled,no,full text,
+E188,LIT-W4406628722,page 2 introduction,C2,operational cost and CO2 reduction from truck platooning,,approximately 20,,% reduction,Europe,,,,traditional methods,expert judgement,yes,full text,cited claim [50]
+E189,LIT-L-EIA2018AV,Table 2,P1,AEO2018 (NEMS): autonomous share of new LDV sales by 2050,1,,31,% of new LDV sales,USA,2017,2050,Reference / Autonomous BEV and HEV cases,,modelled,no,full text,"Reference 100% fleet; AV cases 16% fleet, 84% household"
+E190,LIT-L-EIA2018AV,Table 2,P1,AEO2018: annual mileage of fleet autonomous vehicles,,"65,000",,miles per vehicle-year,USA,,2050,all cases,,modelled,no,full text,household AVs +10% annual miles
+E191,LIT-L-EIA2018AV,Table 2,P1,AEO2018: long-haul truck platooning efficiency,,7,,% efficiency gain,USA,,2050,Autonomous BEV and HEV cases,,modelled,no,full text,limited to 50% of class 7-8 fleet platoonable mileage
+E192,LIT-L-EIA2018AV,Table 2,P1,AEO2018: transit rail use decrease (low) and commuter rail use increase (high) by 2050,35,,48,"% (decrease for low, increase for high)",USA,,2050,Autonomous cases,Reference,modelled,no,full text,transit rail -35%; commuter rail +48%; bus -17% by 2033
+E193,LIT-L-EIA2018AV,Results,P1,AEO2018: transport energy change in 2050,3,,4,% higher,USA,,2050,Autonomous BEV / HEV,Reference case,modelled,no,full text,26.3 and 26.6 quadrillion Btu
+E194,LIT-L-EIA2017CAV,page 83 (printed 69),P1,EIA fuel-impact model: LDV fuel consumption change 2050,-44.4,,42.0,%,USA,2017,2050,low-tech/high-VMT corners,AEO2017 Reference,modelled,no,full text,2030 -2 to 2%; 2040 -16.6 to 16.1%
+E195,LIT-R-STEPHENS2016,page 7 Executive Summary; page 18,P1,"NREL bounds: LDV fuel use, Full-With Rideshare lower bound",,less than 40,,% of base fuel use,USA,,,Full-With Rideshare LB,base scenario,modelled,no,full text,partial automation +/-10%; basis of EIA 2017 inputs
+E196,LIT-W7162789977,page 1 abstract,P1,ERCOT-like expansion model: data centre share of demand,,17.5,,% of annual demand,USA (Texas),2025,2031,,,modelled,no,full text,electrified refining 4.7%; generation capacity +83.6%
+E197,LIT-W7162789977,page 5 sec 2,P1,data centre load factor assumed in capacity expansion,,90,,%,USA (Texas),,,,,modelled,no,full text,PUE 1.4 in 2023 cited
+E198,LIT-W7162789977,page 1,P1,data centres share of US electricity 2028,6.7,,12,% of US electricity,USA,,2028,,,modelled,no,full text,326-578 TWh (LBNL)
+E199,LIT-W7213503656,page 1 abstract,P1,PyPSA optimum for Jamaica with a 15 MW data centre,,42.5,,% renewable penetration,Jamaica,,,co-location optimum,,modelled,no,full text,"405 MW solar, 278 MW wind, 800 MWh BESS"
+E200,LIT-L-EIA2018AV,"Results, light-duty vehicles paragraph (Figure 5)",T1,light-duty vehicle miles travelled in 2050 above the Reference case,,14,,% increase,USA,2017,2050,Autonomous Battery Electric Vehicle and Autonomous Hybrid Electric Vehicle cases,AEO2018 Reference case,modelled,no,full text,almost 3.8 trillion miles against 3.3 trillion in the Reference case; NEMS national model

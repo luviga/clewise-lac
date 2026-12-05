@@ -73,12 +73,13 @@ def main():
     out = []
     for r in rows:
         pg = pages(r["file"])
-        i = int(r["page"]) if r.get("page") else None
+        cited = [int(x) for x in r["page"].split(";")] if r.get("page") else []
+        i = cited[0] if cited else None
         if i is None:
             ok = any(found(x, r["value"]) for x in pg)
             near = ""
         else:
-            ok = 0 < i <= len(pg) and found(pg[i - 1], r["value"])
+            ok = any(0 < j <= len(pg) and found(pg[j - 1], r["value"]) for j in cited)
             near = ";".join(str(j) for j in range(max(1, i - 2), min(len(pg), i + 2) + 1)
                             if j != i and found(pg[j - 1], r["value"]))
         out.append(dict(r, found_on_page="yes" if ok else "no", found_near=near))
