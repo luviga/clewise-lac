@@ -30,8 +30,9 @@ def pages(path):
             pg = [(x.extract_text() or "") for x in PdfReader(str(p)).pages]
         return pg
     raw = p.read_bytes().decode("utf-8", "replace")
-    raw = re.sub(r"<script.*?</script>|<style.*?</style>", " ", raw, flags=re.S | re.I)
-    return [re.sub(r"<[^>]+>", " ", raw)]
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", raw, flags=re.S | re.I)
+    # chart data of embedded figures sits in script blocks: search the visible text and the raw page
+    return [re.sub(r"<[^>]+>", " ", text) + " " + raw]
 
 
 def norm(s):
