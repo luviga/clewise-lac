@@ -16,4 +16,4 @@ Started from `origin/main` at the merge of pull request #30 (not the commit the 
 | D sizing | done | 176 rows; check_sizing passes |
 | E proposal and verdict | done | 11 proposal rows; verdict.md |
 | F gates | done | all six pass |
-| G pull request | in progress | draft opened; number goes into REPORT |
+| G pull request | done | draft #31 |

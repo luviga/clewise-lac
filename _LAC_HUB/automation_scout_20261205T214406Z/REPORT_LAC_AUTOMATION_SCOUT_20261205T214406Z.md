@@ -178,4 +178,4 @@ A load already running in the base years sits inside the history these forecasts
 
 ## Pull request
 
-Draft pull request: PR_NUMBER_PENDING.
+Draft pull request #31 (branch job/automation-scout), opened after the commit of steps E to F; this line came in a further commit.
