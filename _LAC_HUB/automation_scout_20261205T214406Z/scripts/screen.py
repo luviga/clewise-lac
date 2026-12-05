@@ -69,7 +69,7 @@ def main():
             if o:
                 dec, why, chan = o["decision"], o["reason"], o["channel"] or ch
             out.append({"search_id": sid, "rank": r["rank"], "openalex_id": r["openalex_id"],
-                        "doi": r["doi"], "title": t, "year": r["year"], "decision": dec,
+                        "doi": r["doi"], "title": t.replace(chr(0x2014), " - "), "year": r["year"], "decision": dec,
                         "channel": chan, "reason": why})
     with open(JOB / "screening.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator="\n")
