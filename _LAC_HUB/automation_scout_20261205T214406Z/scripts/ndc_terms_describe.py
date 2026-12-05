@@ -70,13 +70,13 @@ def main():
     for doc in docs:
         keys = sorted([k for k in hits if k[0] == doc], key=lambda k: (int(k[1]), k[2]))
         if not keys:
-            rows.append({"document_id": doc, "page": "", "term": "none",
+            rows.append({"document_id": "NDC-" + doc, "page": "", "term": "none",
                          "matches_on_page": 0,
                          "passage": "None of the six terms (English or Spanish) appears in the document.",
                          "carries_number": "no"})
         for k in keys:
             d, num = DESC[k]
-            rows.append({"document_id": doc, "page": k[1], "term": k[2],
+            rows.append({"document_id": "NDC-" + doc, "page": k[1], "term": k[2],
                          "matches_on_page": hits[k], "passage": d, "carries_number": num})
     with open(JOB / "ndc_lts_term_hits.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")

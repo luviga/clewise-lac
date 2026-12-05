@@ -8,11 +8,11 @@ Started from `origin/main` at the merge of pull request #30 (not the commit the 
 | A1 searches | done | 15 searches (S13b added, still above 1,000, skipped with S13) |
 | A1 screening | in progress | rule and manual pass done (67 records kept); reference lists to do |
 | A2 agency reports | in progress | background task |
-| A3 country documents | in progress | background task |
+| A3 country documents | done | 19 documents; C2 answer no in all six countries; values checked on their pages (9 of 9) |
 | A4 NDC and LTS term hits | done | 25 documents, 60 rows |
-| A5 sources | to do | |
+| A5 sources | in progress | literature download two ways done (31 files); third way and agency reports in background |
 | B evidence | to do | |
-| C model levers | C1 done, C2 waits for A3 | 310 rows |
+| C model levers | done | 310 rows; C2 answers in REPORT |
 | D sizing | to do | |
 | E proposal and verdict | to do | |
 | F gates | to do | |
