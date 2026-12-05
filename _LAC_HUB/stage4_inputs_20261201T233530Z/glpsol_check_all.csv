@@ -1,0 +1,96 @@
+model,scenario,kind,translation,detail
+CR_ENERGY,BAU,base FINAL,translated,glpsol check: translated rows=2843813 columns=2822927 (41.7s) CostaRica/CR_ENERGY/t1_confection/Executables/BAU_FINAL_0/BAU_FINAL_0.txt
+CR_ENERGY,NDC,base FINAL,translated,glpsol check: translated rows=2843911 columns=2822953 (38.7s) CostaRica/CR_ENERGY/t1_confection/Executables/NDC_FINAL_0/NDC_FINAL_0.txt
+CR_ENERGY,LTS,base FINAL,translated,glpsol check: translated rows=2843926 columns=2822953 (40.8s) CostaRica/CR_ENERGY/t1_confection/Executables/LTS_FINAL_0/LTS_FINAL_0.txt
+RD_ENERGY,BAU,base FINAL,translated,glpsol check: translated rows=3631526 columns=3605498 (49.4s) DominicanRepublic/RD_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt
+RD_ENERGY,NDC,base FINAL,translated,glpsol check: translated rows=3631727 columns=3605524 (50.7s) DominicanRepublic/RD_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt
+RD_ENERGY,LTS,base FINAL,translated,glpsol check: translated rows=3631721 columns=3605524 (54.1s) DominicanRepublic/RD_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt
+ECU_Energy,BAU,base FINAL,translated,glpsol check: translated rows=3106499 columns=3085332 (46.1s) Ecuador/ECU_Energy/Executables/BAU_FINAL_0/BAU_FINAL_0.txt
+ECU_Energy,NDC,base FINAL,translated,glpsol check: translated rows=3106499 columns=3085332 (47.4s) Ecuador/ECU_Energy/Executables/NDC_FINAL_0/NDC_FINAL_0.txt
+ECU_Energy,LTS,base FINAL,translated,glpsol check: translated rows=3106499 columns=3085332 (44.6s) Ecuador/ECU_Energy/Executables/LTS_FINAL_0/LTS_FINAL_0.txt
+GUA_ENERGY,BAU,base FINAL,translated,glpsol check: translated rows=2333398 columns=2313175 (32.9s) Guatemala/GUA_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt
+GUA_ENERGY,NDC,base FINAL,translated,glpsol check: translated rows=2333432 columns=2313201 (37.0s) Guatemala/GUA_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt
+GUA_ENERGY,LTS,base FINAL,translated,glpsol check: translated rows=2333447 columns=2313201 (34.8s) Guatemala/GUA_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt
+HON_ENERGY,BAU,base FINAL,translated,glpsol check: translated rows=2986506 columns=2964283 (45.1s) Honduras/HON_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt
+HON_ENERGY,NDC,base FINAL,translated,glpsol check: translated rows=2986783 columns=2964309 (46.3s) Honduras/HON_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt
+HON_ENERGY,LTS,base FINAL,translated,glpsol check: translated rows=2986776 columns=2964309 (42.7s) Honduras/HON_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt
+JAM_ENERGY,BAU,base FINAL,translated,glpsol check: translated rows=4859817 columns=4832548 (68.2s) Jamaica/JAM_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt
+JAM_ENERGY,NDC,base FINAL,translated,glpsol check: translated rows=4859860 columns=4832548 (68.4s) Jamaica/JAM_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt
+JAM_ENERGY,LTS,base FINAL,translated,glpsol check: translated rows=4859842 columns=4832548 (82.0s) Jamaica/JAM_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt
+CR_ENERGY,BAU_fuel_high,Stage 4,translated,eck: translated rows=2843813 columns=2822927 (49.0s) CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+CR_ENERGY,BAU_fuel_low,Stage 4,translated,check: translated rows=2843813 columns=2822927 (48.5s) CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+CR_ENERGY,BAU_dry_hydro,Stage 4,translated,eck: translated rows=2843813 columns=2822927 (43.0s) CostaRica/CR_ENERGY/t1_confection/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+CR_ENERGY,NDC_fuel_high,Stage 4,translated,eck: translated rows=2843911 columns=2822953 (43.1s) CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+CR_ENERGY,NDC_fuel_low,Stage 4,translated,check: translated rows=2843911 columns=2822953 (44.0s) CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+CR_ENERGY,NDC_dry_hydro,Stage 4,translated,eck: translated rows=2843911 columns=2822953 (43.6s) CostaRica/CR_ENERGY/t1_confection/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+CR_ENERGY,LTS_fuel_high,Stage 4,translated,eck: translated rows=2843926 columns=2822953 (48.7s) CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+CR_ENERGY,LTS_fuel_low,Stage 4,translated,check: translated rows=2843926 columns=2822953 (48.3s) CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+CR_ENERGY,LTS_dry_hydro,Stage 4,translated,eck: translated rows=2843926 columns=2822953 (45.0s) CostaRica/CR_ENERGY/t1_confection/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+RD_ENERGY,BAU_fuel_high,Stage 4,translated,sol check: translated rows=3631526 columns=3605498 (57.8s) DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+RD_ENERGY,BAU_fuel_low,Stage 4,translated,lpsol check: translated rows=3631526 columns=3605498 (74.2s) DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+RD_ENERGY,BAU_dry_hydro,Stage 4,translated,sol check: translated rows=3631526 columns=3605498 (71.6s) DominicanRepublic/RD_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+RD_ENERGY,NDC_fuel_high,Stage 4,translated,sol check: translated rows=3631727 columns=3605524 (55.9s) DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+RD_ENERGY,NDC_fuel_low,Stage 4,translated,lpsol check: translated rows=3631727 columns=3605524 (59.1s) DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+RD_ENERGY,NDC_dry_hydro,Stage 4,translated,sol check: translated rows=3631727 columns=3605524 (62.9s) DominicanRepublic/RD_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+RD_ENERGY,LTS_fuel_high,Stage 4,translated,sol check: translated rows=3631721 columns=3605524 (59.5s) DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+RD_ENERGY,LTS_fuel_low,Stage 4,translated,lpsol check: translated rows=3631721 columns=3605524 (70.8s) DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+RD_ENERGY,LTS_dry_hydro,Stage 4,translated,sol check: translated rows=3631721 columns=3605524 (69.5s) DominicanRepublic/RD_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+ECU_Energy,BAU_fuel_high,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (44.6s) Ecuador/ECU_Energy/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+ECU_Energy,BAU_fuel_low,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (44.3s) Ecuador/ECU_Energy/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+ECU_Energy,BAU_dry_hydro,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (41.8s) Ecuador/ECU_Energy/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+ECU_Energy,NDC_fuel_high,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (41.3s) Ecuador/ECU_Energy/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+ECU_Energy,NDC_fuel_low,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (42.5s) Ecuador/ECU_Energy/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+ECU_Energy,NDC_dry_hydro,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (42.8s) Ecuador/ECU_Energy/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+ECU_Energy,LTS_fuel_high,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (42.4s) Ecuador/ECU_Energy/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+ECU_Energy,LTS_fuel_low,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (43.0s) Ecuador/ECU_Energy/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+ECU_Energy,LTS_dry_hydro,Stage 4,translated,glpsol check: translated rows=3106499 columns=3085332 (44.1s) Ecuador/ECU_Energy/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+GUA_ENERGY,BAU_fuel_high,Stage 4,translated,glpsol check: translated rows=2333398 columns=2313175 (32.6s) Guatemala/GUA_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+GUA_ENERGY,BAU_fuel_low,Stage 4,translated,glpsol check: translated rows=2333398 columns=2313175 (32.9s) Guatemala/GUA_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+GUA_ENERGY,BAU_dry_hydro,Stage 4,translated,glpsol check: translated rows=2333398 columns=2313175 (32.8s) Guatemala/GUA_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+GUA_ENERGY,NDC_fuel_high,Stage 4,translated,glpsol check: translated rows=2333432 columns=2313201 (35.5s) Guatemala/GUA_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+GUA_ENERGY,NDC_fuel_low,Stage 4,translated,glpsol check: translated rows=2333432 columns=2313201 (35.4s) Guatemala/GUA_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+GUA_ENERGY,NDC_dry_hydro,Stage 4,translated,glpsol check: translated rows=2333432 columns=2313201 (42.4s) Guatemala/GUA_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+GUA_ENERGY,LTS_fuel_high,Stage 4,translated,glpsol check: translated rows=2333447 columns=2313201 (42.5s) Guatemala/GUA_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+GUA_ENERGY,LTS_fuel_low,Stage 4,translated,glpsol check: translated rows=2333447 columns=2313201 (37.5s) Guatemala/GUA_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+GUA_ENERGY,LTS_dry_hydro,Stage 4,translated,glpsol check: translated rows=2333447 columns=2313201 (38.3s) Guatemala/GUA_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+HON_ENERGY,BAU_fuel_high,Stage 4,translated,glpsol check: translated rows=2986506 columns=2964283 (42.1s) Honduras/HON_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+HON_ENERGY,BAU_fuel_low,Stage 4,translated,glpsol check: translated rows=2986506 columns=2964283 (41.6s) Honduras/HON_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+HON_ENERGY,BAU_dry_hydro,Stage 4,translated,glpsol check: translated rows=2986506 columns=2964283 (43.7s) Honduras/HON_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+HON_ENERGY,NDC_fuel_high,Stage 4,translated,glpsol check: translated rows=2986783 columns=2964309 (42.3s) Honduras/HON_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+HON_ENERGY,NDC_fuel_low,Stage 4,translated,glpsol check: translated rows=2986783 columns=2964309 (39.7s) Honduras/HON_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+HON_ENERGY,NDC_dry_hydro,Stage 4,translated,glpsol check: translated rows=2986783 columns=2964309 (39.7s) Honduras/HON_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+HON_ENERGY,LTS_fuel_high,Stage 4,translated,glpsol check: translated rows=2986776 columns=2964309 (46.8s) Honduras/HON_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+HON_ENERGY,LTS_fuel_low,Stage 4,translated,glpsol check: translated rows=2986776 columns=2964309 (47.8s) Honduras/HON_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+HON_ENERGY,LTS_dry_hydro,Stage 4,translated,glpsol check: translated rows=2986776 columns=2964309 (40.8s) Honduras/HON_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+JAM_ENERGY,BAU_fuel_high,Stage 4,translated,glpsol check: translated rows=4859817 columns=4832548 (67.3s) Jamaica/JAM_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+JAM_ENERGY,BAU_fuel_low,Stage 4,translated,glpsol check: translated rows=4859817 columns=4832548 (71.6s) Jamaica/JAM_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+JAM_ENERGY,BAU_dry_hydro,Stage 4,translated,glpsol check: translated rows=4859817 columns=4832548 (72.4s) Jamaica/JAM_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+JAM_ENERGY,NDC_fuel_high,Stage 4,translated,glpsol check: translated rows=4859860 columns=4832548 (67.7s) Jamaica/JAM_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+JAM_ENERGY,NDC_fuel_low,Stage 4,translated,glpsol check: translated rows=4859860 columns=4832548 (69.5s) Jamaica/JAM_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+JAM_ENERGY,NDC_dry_hydro,Stage 4,translated,glpsol check: translated rows=4859860 columns=4832548 (68.1s) Jamaica/JAM_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+JAM_ENERGY,LTS_fuel_high,Stage 4,translated,glpsol check: translated rows=4859842 columns=4832548 (69.0s) Jamaica/JAM_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+JAM_ENERGY,LTS_fuel_low,Stage 4,translated,glpsol check: translated rows=4859842 columns=4832548 (71.5s) Jamaica/JAM_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+JAM_ENERGY,LTS_dry_hydro,Stage 4,translated,glpsol check: translated rows=4859842 columns=4832548 (71.0s) Jamaica/JAM_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+JAM_TRANSPORT,BAU_fuel_high,Stage 4,translated,glpsol check: translated rows=1366575 columns=1351276 (18.3s) Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt
+JAM_TRANSPORT,BAU_fuel_low,Stage 4,translated,glpsol check: translated rows=1366575 columns=1351276 (17.0s) Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt
+JAM_TRANSPORT,BAU_dry_hydro,Stage 4,translated,glpsol check: translated rows=1366575 columns=1351276 (17.5s) Jamaica/JAM_TRANSPORT/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt
+JAM_TRANSPORT,NDC_fuel_high,Stage 4,translated,glpsol check: translated rows=1366709 columns=1351307 (17.2s) Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt
+JAM_TRANSPORT,NDC_fuel_low,Stage 4,translated,glpsol check: translated rows=1366709 columns=1351307 (17.3s) Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt
+JAM_TRANSPORT,NDC_dry_hydro,Stage 4,translated,glpsol check: translated rows=1366709 columns=1351307 (17.6s) Jamaica/JAM_TRANSPORT/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt
+JAM_TRANSPORT,LTS_fuel_high,Stage 4,translated,glpsol check: translated rows=1366685 columns=1351307 (18.2s) Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt
+JAM_TRANSPORT,LTS_fuel_low,Stage 4,translated,glpsol check: translated rows=1366685 columns=1351307 (18.6s) Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt
+JAM_TRANSPORT,LTS_dry_hydro,Stage 4,translated,glpsol check: translated rows=1366685 columns=1351307 (14.8s) Jamaica/JAM_TRANSPORT/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt
+CR_ENERGY,OPT,Stage 4,translated,glpsol check: translated rows=2842970 columns=2822927 (50.9s) CostaRica/CR_ENERGY/t1_confection/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+CR_ENERGY,LTSOPT,Stage 4,translated,glpsol check: translated rows=2842970 columns=2822927 (51.1s) CostaRica/CR_ENERGY/t1_confection/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt
+RD_ENERGY,OPT,Stage 4,translated,glpsol check: translated rows=3630190 columns=3605498 (68.6s) DominicanRepublic/RD_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+RD_ENERGY,LTSOPT,Stage 4,translated,glpsol check: translated rows=3630190 columns=3605498 (68.2s) DominicanRepublic/RD_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt
+ECU_Energy,OPT,Stage 4,translated,glpsol check: translated rows=3106146 columns=3085332 (55.9s) Ecuador/ECU_Energy/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+ECU_Energy,LTSOPT,Stage 4,translated,glpsol check: translated rows=3106146 columns=3085332 (56.4s) Ecuador/ECU_Energy/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt
+GUA_ENERGY,OPT,Stage 4,translated,glpsol check: translated rows=2332531 columns=2313175 (38.3s) Guatemala/GUA_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+GUA_ENERGY,LTSOPT,Stage 4,translated,glpsol check: translated rows=2332531 columns=2313175 (38.4s) Guatemala/GUA_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt
+HON_ENERGY,OPT,Stage 4,translated,glpsol check: translated rows=2985568 columns=2964283 (59.7s) Honduras/HON_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+HON_ENERGY,LTSOPT,Stage 4,translated,glpsol check: translated rows=2985568 columns=2964283 (58.6s) Honduras/HON_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt
+JAM_ENERGY,OPT,Stage 4,translated,translated rows=4859689 columns=4832548 (71.6s) Jamaica/JAM_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+JAM_ENERGY,LTSOPT,Stage 4,translated,ated rows=4859689 columns=4832548 (85.6s) Jamaica/JAM_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt
+JAM_TRANSPORT,OPT,Stage 4,translated,nslated rows=1365687 columns=1351276 (20.6s) Jamaica/JAM_TRANSPORT/Executables/OPT_FINAL_0/OPT_FINAL_0.txt
+JAM_TRANSPORT,LTSOPT,Stage 4,translated,d rows=1365687 columns=1351276 (20.9s) Jamaica/JAM_TRANSPORT/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt

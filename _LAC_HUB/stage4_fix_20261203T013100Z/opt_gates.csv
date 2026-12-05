@@ -1,0 +1,8 @@
+model,keys_differ,history_keys_differ,expected_keys,differ_not_expected,expected_not_differ,released_pin_keys,rule2_capacity_keys,rule7_build_limit_keys,class_mode_tech_keys_differ,no_cost_tech_keys_differ,penalties_nonzero,result
+CR_ENERGY,1987,0,1987,0,0,1701,26,260,0,0,0,pass
+RD_ENERGY,3052,0,3052,0,0,2402,52,598,0,0,0,pass
+ECU_Energy,1809,0,1809,0,0,1003,52,754,0,0,0,pass
+GUA_ENERGY,2311,0,2311,0,0,1947,0,364,0,0,0,pass
+HON_ENERGY,2394,0,2394,0,0,1848,104,442,0,0,0,pass
+JAM_ENERGY,919,0,919,0,0,516,0,403,0,0,0,pass
+JAM_TRANSPORT,0,0,0,0,0,0,0,0,0,0,0,pass

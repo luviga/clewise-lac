@@ -1,0 +1,168 @@
+file,kind,result,keys_differ,by_category
+CostaRica/CR_AFOLU/t1_confection/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+CostaRica/CR_AFOLU/t1_confection/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+CostaRica/CR_AFOLU/t1_confection/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,962,kept by rule 3 or 6 at the BAU FINAL value 676; rule 2 capacity 0 26; rule 7 build limit 260
+CostaRica/CR_ENERGY/t1_confection/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,962,kept by rule 3 or 6 at the BAU FINAL value 676; rule 2 capacity 0 26; rule 7 build limit 260
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,explained,208,dry hydro limit cell 156; hydro CapacityFactor at the new factor 52
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,explained,208,dry hydro limit cell 156; hydro CapacityFactor at the new factor 52
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,explained,208,dry hydro limit cell 156; hydro CapacityFactor at the new factor 52
+CostaRica/CR_IPPU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+CostaRica/CR_IPPU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+CostaRica/CR_IPPU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+CostaRica/CR_WASTE/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+CostaRica/CR_WASTE/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+CostaRica/CR_WASTE/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_AFOLU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_AFOLU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_AFOLU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,1274,kept by rule 3 or 6 at the BAU FINAL value 624; rule 2 capacity 0 52; rule 7 build limit 598
+DominicanRepublic/RD_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,1274,kept by rule 3 or 6 at the BAU FINAL value 624; rule 2 capacity 0 52; rule 7 build limit 598
+DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,explained,520,dry hydro limit cell 442; hydro CapacityFactor at the new factor 78
+DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,explained,520,dry hydro limit cell 442; hydro CapacityFactor at the new factor 78
+DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+DominicanRepublic/RD_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,explained,520,dry hydro limit cell 442; hydro CapacityFactor at the new factor 78
+DominicanRepublic/RD_IPPU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_IPPU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_IPPU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_WASTE/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_WASTE/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+DominicanRepublic/RD_WASTE/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_AGR/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_AGR/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_AGR/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_Energy/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_Energy/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_Energy/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_Energy/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,identical bytes,0,
+Ecuador/ECU_Energy/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,identical bytes,0,
+Ecuador/ECU_Energy/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,identical bytes,0,
+Ecuador/ECU_Energy/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,910,kept by rule 3 or 6 at the BAU FINAL value 104; rule 2 capacity 0 52; rule 7 build limit 754
+Ecuador/ECU_Energy/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,910,kept by rule 3 or 6 at the BAU FINAL value 104; rule 2 capacity 0 52; rule 7 build limit 754
+Ecuador/ECU_Energy/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Ecuador/ECU_Energy/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Ecuador/ECU_Energy/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,explained,1170,dry hydro limit cell 858; hydro CapacityFactor at the new factor 312
+Ecuador/ECU_Energy/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Ecuador/ECU_Energy/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Ecuador/ECU_Energy/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,explained,1170,dry hydro limit cell 858; hydro CapacityFactor at the new factor 312
+Ecuador/ECU_Energy/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Ecuador/ECU_Energy/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Ecuador/ECU_Energy/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,explained,1170,dry hydro limit cell 858; hydro CapacityFactor at the new factor 312
+Ecuador/ECU_IPPU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_IPPU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_IPPU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_USCUSS/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_USCUSS/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_USCUSS/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_WASTE/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_WASTE/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Ecuador/ECU_WASTE/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Guatemala/GUA_ENERGY/Executables/BAU_0/BAU_0.txt,compiled,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/NDC_0/NDC_0.txt,compiled,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/LTS_0/LTS_0.txt,compiled,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,905,Guatemala cells 99; kept by rule 3 or 6 at the BAU FINAL value 442; rule 7 build limit 364
+Guatemala/GUA_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,905,Guatemala cells 99; kept by rule 3 or 6 at the BAU FINAL value 442; rule 7 build limit 364
+Guatemala/GUA_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,explained,359,Guatemala cells 99; dry hydro limit cell 208; hydro CapacityFactor at the new factor 52
+Guatemala/GUA_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,explained,359,Guatemala cells 99; dry hydro limit cell 208; hydro CapacityFactor at the new factor 52
+Guatemala/GUA_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,explained,99,Guatemala cells 99
+Guatemala/GUA_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,explained,359,Guatemala cells 99; dry hydro limit cell 208; hydro CapacityFactor at the new factor 52
+Guatemala/GUA_IPPU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Guatemala/GUA_IPPU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Guatemala/GUA_IPPU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Guatemala/GUA_WASTE/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Guatemala/GUA_WASTE/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Guatemala/GUA_WASTE/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Honduras/HON_AFOLU/HON_AFOLU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Honduras/HON_AFOLU/HON_AFOLU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Honduras/HON_AFOLU/HON_AFOLU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Honduras/HON_ENERGY/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Honduras/HON_ENERGY/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Honduras/HON_ENERGY/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Honduras/HON_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,identical bytes,0,
+Honduras/HON_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,identical bytes,0,
+Honduras/HON_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,identical bytes,0,
+Honduras/HON_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,1014,kept by rule 3 or 6 at the BAU FINAL value 468; rule 2 capacity 0 104; rule 7 build limit 442
+Honduras/HON_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,1014,kept by rule 3 or 6 at the BAU FINAL value 468; rule 2 capacity 0 104; rule 7 build limit 442
+Honduras/HON_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Honduras/HON_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Honduras/HON_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,explained,286,dry hydro limit cell 234; hydro CapacityFactor at the new factor 52
+Honduras/HON_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Honduras/HON_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Honduras/HON_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,explained,286,dry hydro limit cell 234; hydro CapacityFactor at the new factor 52
+Honduras/HON_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Honduras/HON_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Honduras/HON_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,explained,286,dry hydro limit cell 234; hydro CapacityFactor at the new factor 52
+Honduras/HON_IPPU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Honduras/HON_IPPU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Honduras/HON_IPPU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Honduras/HON_WASTE/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Honduras/HON_WASTE/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Honduras/HON_WASTE/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_AFOLU/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_AFOLU/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_AFOLU/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,403,rule 7 build limit 403
+Jamaica/JAM_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,403,rule 7 build limit 403
+Jamaica/JAM_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,explained,275,dry hydro limit cell 213; hydro CapacityFactor at the new factor 62
+Jamaica/JAM_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,explained,275,dry hydro limit cell 213; hydro CapacityFactor at the new factor 62
+Jamaica/JAM_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,explained,275,dry hydro limit cell 213; hydro CapacityFactor at the new factor 62
+Jamaica/JAM_TRANSPORT/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,explained,2066,kept by rule 6 (JAM_TRANSPORT) at the BAU value 2066
+Jamaica/JAM_TRANSPORT/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,explained,2066,kept by rule 6 (JAM_TRANSPORT) at the BAU value 2066
+Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_TRANSPORT/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,identical bytes,0,
+Jamaica/JAM_WASTE/Executables/BAU_0/BAU_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_WASTE/Executables/LTS_0/LTS_0.txt,compiled,identical bytes,0,
+Jamaica/JAM_WASTE/Executables/NDC_0/NDC_0.txt,compiled,identical bytes,0,

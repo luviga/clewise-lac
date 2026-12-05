@@ -1,0 +1,7 @@
+gate,result
+1 central rows with both cases,1969
+2 history or unprojected years equal to central,398
+3 projected rows in order (high >= central >= low),1571
+4 Ecuador T5CRUEXP = minus EXTT_CRU in every year and case,yes
+4 Ecuador crude rows on one WEO crude factor per year and case,yes
+5 blended NDC and LTS cells not equal to the blend rule on the central value,0

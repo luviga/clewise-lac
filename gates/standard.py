@@ -90,12 +90,74 @@ def layer_r_scenario(v, ctx):
                           "capital and variable cost (a free unlimited source)")
 
 
+# ---------------------------------------------------------------------------------------------- value reading
+class ValueReader:
+    """How R4, R5 and R12 read and compare two compiled values of one model (LAC_STAGE4_INPUTS, defect D1).
+
+    * A key absent from a data file reads as the default the file declares for its parameter (the runner writes it
+      from its declared defaults); when the file declares none, as the default of config/gates/no_limit_values.csv
+      for the model (rows with is_default = yes, model name or `all`); when neither declares one, as 0, and the
+      parameter is listed in `no_default` (reported by the run).
+    * Two values are equal when they agree within rel_tol and abs_tol, or when the parameter is one of
+      limit_parameters and both values are declared "no limit" values of that model and parameter in
+      config/gates/no_limit_values.csv. Values at or above no_limit_at_or_above are no longer equal by size alone.
+    """
+
+    def __init__(self, ctx):
+        thr, root = ctx["thr"], ctx["root"]
+        self.model = ctx.get("model", "")
+        self.rel, self.abs = thr["rel_tol"], thr["abs_tol"]
+        self.limits = {p for p in str(thr.get("limit_parameters", "") or "").split("|") if p}
+        self.declared = defaultdict(set)
+        self.defaults = {}
+        f = Path(root) / "config" / "gates" / "no_limit_values.csv"
+        if f.exists():
+            for r in C.read_csv(f):
+                if r.get("model") not in (self.model, "all"):
+                    continue
+                try:
+                    v = float(r["value"])
+                except (KeyError, ValueError):
+                    continue
+                self.declared[r["parameter"]].add(v)
+                if str(r.get("is_default", "")).strip().lower() == "yes" and \
+                        (r["model"] == self.model or r["parameter"] not in self.defaults):
+                    self.defaults[r["parameter"]] = v
+        self.no_default = set()
+
+    def default(self, name, p):
+        if p is not None and p.default is not None:
+            return p.default
+        if name in self.defaults:
+            return self.defaults[name]
+        self.no_default.add(name)
+        return 0.0
+
+    def get(self, p, name, key):
+        v = p.values.get(key) if p is not None else None
+        return v if v is not None else self.default(name, p)
+
+    def near(self, a, b):
+        return abs(a - b) <= self.rel * max(abs(a), abs(b)) + self.abs
+
+    def no_limit(self, name, x):
+        return name in self.limits and any(self.near(x, d) for d in self.declared.get(name, ()))
+
+    def equal(self, name, a, b):
+        return self.near(a, b) or (self.no_limit(name, a) and self.no_limit(name, b))
+
+
+def _record_no_default(ctx, reader):
+    if reader.no_default:
+        ctx.setdefault("_no_default", set()).update(reader.no_default)
+
+
 # ---------------------------------------------------------------------------------------------- per model
 def history_identity(model, views, ctx, stage3_model):
     """R4: inputs of years up to the history cut-off identical across the scenarios of a model."""
     thr = ctx["thr"]
     last = int(C.controller(ctx["root"], thr["history_end_year_key"]))
-    nolim = thr["no_limit_at_or_above"]
+    rd = ValueReader(ctx)
     scen = list(views)
     if len(scen) < 2:
         return
@@ -121,11 +183,9 @@ def history_identity(model, views, ctx, stage3_model):
             for k in keys:
                 if int(k[yi]) > last:
                     continue
-                a = pb.get(k, 0.0) if pb else 0.0
-                b = ps.get(k, 0.0) if ps else 0.0
-                if a >= nolim and b >= nolim:
-                    continue  # two "no limit" sentinels
-                if abs(a - b) > thr["rel_tol"] * max(abs(a), abs(b)) + thr["abs_tol"]:
+                a = rd.get(pb, name, k)
+                b = rd.get(ps, name, k)
+                if not rd.equal(name, a, b):
                     grp[k[:yi] + k[yi + 1:]].append((k[yi], a, b))
             for k, items in grp.items():
                 items.sort()
@@ -135,6 +195,7 @@ def history_identity(model, views, ctx, stage3_model):
                 yield row(c2, "R4", cls, parameter=name, technology=t, fuel=f, emission=e, year=items[0][0], timeslice=l,
                           values=f"{base} {items[0][1]:.6g} vs {sc} {items[0][2]:.6g}" + (f" [{other}]" if other else ""),
                           message=f"history input differs from {base} in {_years_text([i[0] for i in items])}{note}")
+    _record_no_default(ctx, rd)
 
 
 def _power_plant_prefixes(root):
@@ -142,6 +203,63 @@ def _power_plant_prefixes(root):
     return tuple(r["technology"].strip().upper() for r in
                  C.read_csv(root / "config" / "scenarios" / "technology_types.csv")
                  if r.get("group") == "power_plant_prefix" and r.get("technology"))
+
+
+def opt_placeholder_cost_open(views, ctx, roles):
+    """R13 (final point, the Stage 4 scenarios of roles opt and lts_optimal): FAIL for a power plant or vehicle type
+    (any other technology) that has at least one released limit key against the base scenario (an upper-type limit
+    above, or a lower-type limit below, its base value after history_end_year), can be used in the file (activity
+    upper limit and maximum capacity above 0 in some year after history_end_year) and has CapitalCost absent or at or
+    below placeholder_cost_at_or_below in any of those years. Such a technology must keep its BAU limits (OPT rule 3).
+    roles: {scenario: role} of the scenario catalogue."""
+    thr, root = ctx["thr"], ctx["root"]
+    base = ctx["base"]
+    if base not in views:
+        return
+    last = int(C.controller(root, thr["history_end_year_key"]))
+    lim = float(thr["placeholder_cost_at_or_below"])
+    params = [p for p in str(thr["limit_parameters"]).split("|") if p]
+    pre = _power_plant_prefixes(root)
+    vb = views[base]
+    rd = ValueReader(ctx)
+    for sc, v in views.items():
+        if roles.get(sc) not in ("opt", "lts_optimal"):
+            continue
+        released = defaultdict(list)
+        for name in params:
+            dims = v.d.dims.get(name, [])
+            if "TECHNOLOGY" not in dims:
+                continue
+            ti, yi = dims.index("TECHNOLOGY"), (dims.index("YEAR") if "YEAR" in dims else None)
+            pb, ps = vb.d.params.get(name), v.d.params.get(name)
+            keys = set(pb.values if pb else {}) | set(ps.values if ps else {})
+            up = any(w in name for w in ("Max", "Upper"))
+            for k in keys:
+                if yi is not None and int(k[yi]) <= last:
+                    continue
+                a, b = rd.get(pb, name, k), rd.get(ps, name, k)
+                if rd.equal(name, a, b):
+                    continue
+                if (up and b > a) or (not up and b < a):
+                    released[k[ti]].append((name, k[yi] if yi is not None else "", a, b))
+        for t, items in sorted(released.items()):
+            years = [y for y in v.years if int(y) > last
+                     and (v.val("TotalTechnologyAnnualActivityUpperLimit", t, y) or 0) > 0
+                     and (v.val("TotalAnnualMaxCapacity", t, y) or 0) > 0]
+            low = [(y, v.val("CapitalCost", t, y) or 0.0) for y in years]
+            low = [(y, c) for y, c in low if c <= lim]
+            if not low:
+                continue
+            kind = "power plant" if t.upper().startswith(pre) else "vehicle type"
+            items.sort()
+            c2 = dict(ctx, scenario=sc)
+            yield row(c2, "R13", FAIL, parameter=items[0][0], technology=t, year=low[0][0],
+                      values=f"CapitalCost {low[0][1]:.6g} (at or below {lim:g}); {base} {items[0][2]:.6g} vs "
+                             f"{sc} {items[0][3]:.6g} in {items[0][1]}",
+                      message=f"{kind} with a released limit ({len(items)} keys), usable in "
+                              f"{_years_text(years)} and with a placeholder or absent capital cost in "
+                              f"{_years_text([y for y, _ in low])}: it must keep its BAU limits (OPT rule 3)")
+    _record_no_default(ctx, rd)
 
 
 def lts_equals_ndc(model, views, ctx, stage3_model):
@@ -156,7 +274,7 @@ def lts_equals_ndc(model, views, ctx, stage3_model):
     if ndc not in views or lts not in views:
         return
     until = int(float(C.controller(root, "lts_equals_ndc_until")))
-    nolim = thr["no_limit_at_or_above"]
+    rd = ValueReader(ctx)
     b1_rules = ctx["point"] == "b1" and stage3_model
     last = int(float(C.controller(root, thr["history_end_year_key"])))
     first_patch = int(float(C.controller(root, "first_patch_year")))
@@ -173,10 +291,6 @@ def lts_equals_ndc(model, views, ctx, stage3_model):
         pn, pl = vn.d.params.get(name), vl.d.params.get(name)
         if pn is None and pl is None:
             continue
-        dn = pn.default if pn is not None and pn.default is not None else (pl.default if pl is not None else None)
-        dl = pl.default if pl is not None and pl.default is not None else dn
-        dn = 0.0 if dn is None else dn
-        dl = 0.0 if dl is None else dl
         grp = defaultdict(list)
         for k in set(pn.values if pn else {}) | set(pl.values if pl else {}):
             y = int(k[yi])
@@ -188,12 +302,9 @@ def lts_equals_ndc(model, views, ctx, stage3_model):
                 if (name in patched and y >= first_patch and ti is not None
                         and str(k[ti]).strip().upper().startswith(plants)):
                     continue
-            a = pn.values.get(k, dn) if pn else dn
-            b = pl.values.get(k, dl) if pl else dl
-            a, b = (a or 0.0), (b or 0.0)
-            if a >= nolim and b >= nolim:
-                continue
-            if abs(a - b) > thr["rel_tol"] * max(abs(a), abs(b)) + thr["abs_tol"]:
+            a = rd.get(pn, name, k)
+            b = rd.get(pl, name, k)
+            if not rd.equal(name, a, b):
                 grp[k[:yi] + k[yi + 1:]].append((k[yi], a, b))
         for k, items in grp.items():
             items.sort()
@@ -203,6 +314,7 @@ def lts_equals_ndc(model, views, ctx, stage3_model):
                       timeslice=l,
                       values=f"{ndc} {items[0][1]:.6g} vs {lts} {items[0][2]:.6g}" + (f" [{other}]" if other else ""),
                       message=f"LTS differs from {ndc} up to {until} in {_years_text([i[0] for i in items])}")
+    _record_no_default(ctx, rd)
 
 
 def load_difference_register(root, thr):
@@ -222,8 +334,7 @@ def load_difference_register(root, thr):
 
 def bau_differences(model_path, views, ctx, reg):
     """R5: every input of a policy scenario that differs from the base scenario has a register row."""
-    thr = ctx["thr"]
-    nolim = thr["no_limit_at_or_above"]
+    rd = ValueReader(ctx)
     base = ctx["base"]
     if base not in views:
         return
@@ -239,11 +350,9 @@ def bau_differences(model_path, views, ctx, reg):
             yi = sets.index("YEAR") if "YEAR" in sets else None
             grp = defaultdict(list)
             for k in keys:
-                a = pb.get(k, 0.0) if pb else 0.0
-                b = ps.get(k, 0.0) if ps else 0.0
-                if a >= nolim and b >= nolim:
-                    continue  # two "no limit" sentinels
-                if abs(a - b) > thr["rel_tol"] * max(abs(a), abs(b)) + thr["abs_tol"]:
+                a = rd.get(pb, name, k)
+                b = rd.get(ps, name, k)
+                if not rd.equal(name, a, b):
                     gk = k[:yi] + k[yi + 1:] if yi is not None else k
                     grp[gk].append((k[yi] if yi is not None else "", a, b, k))
             for gk, items in grp.items():
@@ -259,6 +368,7 @@ def bau_differences(model_path, views, ctx, reg):
                           + (f" [{other}]" if other else ""),
                           message=f"input differs from {base} with no row in the scenario difference register "
                                   f"({len(missing)} cells, {_years_text([i[0] for i in missing])})")
+    _record_no_default(ctx, rd)
 
 
 def published_as_maximum(model_row, views, ctx, root):
@@ -399,7 +509,10 @@ def value_register_check(model_row, views, ctx, regs, diffreg):
     path = model_row["path"]
     scen = list(views)
     out = defaultdict(list)
-    unchecked = 0
+    unchecked_rows = 0       # register rows left unchecked (whole row, or at least one of its scenario-years)
+    unchecked_cells = 0      # scenario-years of readable rows whose compiled value is neither before nor after
+    retired = 0              # register rows that name only scenarios retired by a merged job (scenario_renames.csv)
+    renames = scenario_renames(ctx["root"], path)
 
     def near(x, a):
         return abs(x - a) <= tol * max(abs(a), abs(x)) + thr["abs_tol"]
@@ -411,24 +524,34 @@ def value_register_check(model_row, views, ctx, regs, diffreg):
         any_v = views[scen[0]]
         if name not in any_v.d.dims:
             continue
+        if renames:
+            toks = [x.strip() for x in re.split(r"[|;]", str(r.get("tech", ""))) if x.strip()]
+            named_old = [x for x in toks if x in renames]
+            if named_old:
+                new = [renames[x] for x in named_old]
+                if all(n == "retired" for n in new):
+                    retired += 1
+                    continue
+                r = dict(r, tech="|".join(renames.get(x, x) for x in toks if renames.get(x, x) != "retired"))
         try:
             after = float(r.get("after", ""))
             before = float(r.get("before", ""))
         except ValueError:
-            unchecked += 1
+            unchecked_rows += 1
             continue
         if near(before, after):
             continue
         marker = str(thr.get("r1_conversion_marker", "") or "")
         if marker and marker in str(r.get("unit", "")):
-            unchecked += 1  # the compiler converts the workbook unit: compiled and register values differ by design
+            unchecked_rows += 1  # the compiler converts the workbook unit: compiled and register values differ by design
             continue
         it = _register_items(r, any_v, scen)
         if it is None:
-            unchecked += 1
+            unchecked_rows += 1
             continue
         scs, tech, emi, fuel, years = it
         named_scen = any(x in scen for x in str(r.get("tech", "")).split("|"))
+        row_unchecked = 0
         dims = any_v.d.dims[name]
         # a name that is both a technology and a fuel (DWW_DC in ECU_WASTE) is read as the set the parameter has
         tech = tech if "TECHNOLOGY" in dims else ""
@@ -453,7 +576,9 @@ def value_register_check(model_row, views, ctx, regs, diffreg):
                 if any(near(x, before) for x in vals):
                     out[(sc, name, tech, emi, fuel)].append((y, before, after, r["_where"]))
                 else:
-                    unchecked += 1
+                    row_unchecked += 1
+        unchecked_cells += row_unchecked
+        unchecked_rows += 1 if row_unchecked else 0
     for (sc, name, tech, emi, fuel), items in out.items():
         items.sort()
         c2 = dict(ctx, scenario=sc)
@@ -462,7 +587,16 @@ def value_register_check(model_row, views, ctx, regs, diffreg):
                   values=f"compiled {b:g} = register before; register after {a:g}",
                   message=f"compiled file still holds the value the register replaced, in "
                           f"{_years_text([i[0] for i in items])} ({where})")
-    ctx.setdefault("_r1_unchecked", {})[path] = unchecked
+    ctx.setdefault("_r1_unchecked", {})[path] = dict(register_rows=unchecked_rows, scenario_years=unchecked_cells,
+                                                     retired_rows=retired)
+
+
+def scenario_renames(root, model_path):
+    """{old name: new name or 'retired'} of a model (config/gates/scenario_renames.csv, model by path)."""
+    f = Path(root) / "config" / "gates" / "scenario_renames.csv"
+    if not f.exists():
+        return {}
+    return {r["old_name"]: r["new_name"] for r in C.read_csv(f) if r.get("model") in (model_path, "all")}
 
 
 # ---------------------------------------------------------------------------------------------- provenance
@@ -524,10 +658,19 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
             runner_rules.append(dict(models=set(r["model"].split("|")), params=set(r["parameter"].split("|")),
                                      rx=re.compile(r["technology_regex"]), sheet=r.get("sheet", "").strip(),
                                      block=r["runner_block"], rule=r["rule"]))
+    a2_of = ctx.get("a2_scenario", {})  # Stage 4 scenarios and cases read the A2 tables of the scenario they start from
     for sc, v in views.items():
+        a2sc = a2_of.get(sc, sc)
+        if not (root / path / "A2_Output_Params" / a2sc).is_dir():
+            # without the A2 tables every value they hold would read as UNTRACED; say so once instead
+            c2 = dict(ctx, scenario=sc)
+            yield row(c2, "R7", FAIL, values=f"A2_Output_Params/{a2sc}",
+                      message="cannot trace: folder missing (the model folder holds no A2_Output_Params for this "
+                              "scenario, so the origin of its limit values cannot be checked)")
+            continue
         a2 = {}
         for name in params:
-            f = root / path / "A2_Output_Params" / sc / f"{name}.csv"
+            f = root / path / "A2_Output_Params" / a2sc / f"{name}.csv"
             if f.exists():
                 for r in C.read_csv(f):
                     a2[(name, r.get("TECHNOLOGY", ""), r.get("EMISSION", ""), r.get("YEAR", ""))] = r.get("Value")
@@ -576,7 +719,7 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
                     a = a2.get((name, t, e, y))
                     try:
                         if a is not None and abs(float(a) - val) <= 1e-6 * max(abs(val), 1.0):
-                            kind, origin = "A2 table", f"A2_Output_Params/{sc}/{name}.csv (compiled by "\
+                            kind, origin = "A2 table", f"A2_Output_Params/{a2sc}/{name}.csv (compiled by "\
                                                        f"{model_row['a2_compiler']} from the A1 workbooks)"
                     except ValueError:
                         pass

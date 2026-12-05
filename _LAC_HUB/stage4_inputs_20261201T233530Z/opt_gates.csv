@@ -1,0 +1,8 @@
+model,keys_differ,history_keys_differ,released_pin_keys,differ_not_released,released_not_differ,penalties_nonzero,result
+CR_ENERGY,2377,0,2377,0,0,0,pass
+RD_ENERGY,3026,0,3026,0,0,0,pass
+ECU_Energy,1107,0,1107,0,0,0,pass
+GUA_ENERGY,2389,0,2389,0,0,0,pass
+HON_ENERGY,2316,0,2316,0,0,0,pass
+JAM_ENERGY,516,0,516,0,0,0,pass
+JAM_TRANSPORT,2066,0,2066,0,0,0,pass

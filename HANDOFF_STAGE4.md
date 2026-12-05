@@ -1,3 +1,5 @@
+> Note (LAC_STAGE4_INPUTS, December 2026): this plan is replaced. Stage 4 is now the OPT and LTS-OPT scenarios and the stress cases fuel_high, fuel_low and dry_hydro, written by `stage4_apply.py` from the tables named in `PIPELINE_WORKFLOW.md` (section Stage 4) and solved by the final run. Nothing below is used for values or steps.
+
 # HANDOFF_STAGE4.md — Stage 4: LTSOPT Variants + Final Reporting
 
 **Date**: 2026-05-16

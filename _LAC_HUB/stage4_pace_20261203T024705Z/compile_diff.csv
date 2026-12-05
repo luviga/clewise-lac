@@ -1,0 +1,96 @@
+file,kind,scenario,result,keys_differ,keys_explained
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,BAU,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,NDC,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,LTS,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,only build limits differ,104,104
+CostaRica/CR_ENERGY/t1_confection/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,only build limits differ,104,104
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+CostaRica/CR_ENERGY/t1_confection/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,BAU,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,NDC,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,LTS,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,only build limits differ,364,364
+DominicanRepublic/RD_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,only build limits differ,364,364
+DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+DominicanRepublic/RD_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,BAU,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,NDC,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,LTS,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,only build limits differ,130,130
+Ecuador/ECU_Energy/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,only build limits differ,130,130
+Ecuador/ECU_Energy/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+Ecuador/ECU_Energy/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,BAU,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,NDC,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,LTS,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,only build limits differ,260,260
+Guatemala/GUA_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,only build limits differ,260,260
+Guatemala/GUA_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+Guatemala/GUA_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,BAU,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,NDC,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,LTS,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,only build limits differ,156,156
+Honduras/HON_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,only build limits differ,156,156
+Honduras/HON_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+Honduras/HON_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/BAU_FINAL_0/BAU_FINAL_0.txt,final,BAU,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/NDC_FINAL_0/NDC_FINAL_0.txt,final,NDC,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/LTS_FINAL_0/LTS_FINAL_0.txt,final,LTS,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,only build limits differ,278,278
+Jamaica/JAM_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,only build limits differ,278,278
+Jamaica/JAM_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+Jamaica/JAM_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,stage4,OPT,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,stage4,LTSOPT,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,stage4,BAU_fuel_high,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,stage4,BAU_fuel_low,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,stage4,BAU_dry_hydro,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,stage4,NDC_fuel_high,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,stage4,NDC_fuel_low,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,stage4,NDC_dry_hydro,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,stage4,LTS_fuel_high,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,stage4,LTS_fuel_low,byte-identical,0,0
+Jamaica/JAM_TRANSPORT/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,stage4,LTS_dry_hydro,byte-identical,0,0

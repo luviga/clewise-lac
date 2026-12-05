@@ -1,0 +1,85 @@
+model,rule,technology,demand_fuel,keys_kept
+CR_ENERGY,OPT6a,TRNBUS,DEMTRNPASPUB,52
+CR_ENERGY,OPT6a,TRNFREHEA,DEMTRNFREHEA,52
+CR_ENERGY,OPT6a,TRNFRELIG,DEMTRNFRELIG,52
+CR_ENERGY,OPT6a,TRNFRERAI,DEMTRNFREHEA,52
+CR_ENERGY,OPT6a,TRNMIC,DEMTRNPASPUB,52
+CR_ENERGY,OPT6a,TRNMOT,DEMTRNPASPRI,52
+CR_ENERGY,OPT6a,TRNPASRAI,DEMTRNPASPUB,52
+CR_ENERGY,OPT6a,TRNSED,DEMTRNPASPRI,52
+CR_ENERGY,OPT6a,TRNSUV,DEMTRNPASPRI,52
+CR_ENERGY,OPT6a,TRNTAX,DEMTRNPASPUB,52
+RD_ENERGY,OPT6a,Techs_Auto,E6TDPASPRI,52
+RD_ENERGY,OPT6a,Techs_Bus_Efi,E6TDPASPUB,52
+RD_ENERGY,OPT6a,Techs_Buses_Micro,E6TDPASPUB,52
+RD_ENERGY,OPT6a,Techs_Buses_Pub,E6TDPASPUB,52
+RD_ENERGY,OPT6a,Techs_Buses_Tur,E6TDPASTUR,52
+RD_ENERGY,OPT6a,Techs_He_Freight,E6TDFREHEA,52
+RD_ENERGY,OPT6a,Techs_Li_Freight,E6TDFRELIG,52
+RD_ENERGY,OPT6a,Techs_Motos,E6TDPASPRI,52
+RD_ENERGY,OPT6a,Techs_SUV,E6TDPASPRI,52
+RD_ENERGY,OPT6a,Techs_Taxi,E6TDPASPRI,52
+RD_ENERGY,OPT6a,Techs_Telef,E6TDPASPUB,52
+RD_ENERGY,OPT6a,Techs_Trains,E6TDPASPUB,52
+RD_ENERGY,OPT6a,Techs_Trains_Freight,E6TDFREHEA,52
+ECU_Energy,OPT6a,Techs_Rail,E6TDFREHEA,52
+GUA_ENERGY,OPT6a,Techs_Auto,E6TDPASPRI,52
+GUA_ENERGY,OPT6a,Techs_Buses_Micro,E6TDPASPRI,52
+GUA_ENERGY,OPT6a,Techs_Buses_Pri,E6TDPASPRI,52
+GUA_ENERGY,OPT6a,Techs_Buses_Pub,E6TDPASPUB,52
+GUA_ENERGY,OPT6a,Techs_He_Freight,E6TDFREHEA,52
+GUA_ENERGY,OPT6a,Techs_Li_Freight,E6TDFRELIG,52
+GUA_ENERGY,OPT6a,Techs_Motos,E6TDPASPRI,52
+GUA_ENERGY,OPT6a,Techs_Telef,E6TDPASPUB,52
+GUA_ENERGY,OPT6a,Techs_Trains,E6TDPASPUB,52
+GUA_ENERGY,OPT6a,Techs_Trains_Freight,E6TDFREHEA,52
+HON_ENERGY,OPT6a,Techs_Auto,E6TDPASPRI,52
+HON_ENERGY,OPT6a,Techs_Buses_Micro,E6TDPASPUB,52
+HON_ENERGY,OPT6a,Techs_Buses_Pub,E6TDPASPUB,52
+HON_ENERGY,OPT6a,Techs_Buses_Tur,E6TDPASPRI,52
+HON_ENERGY,OPT6a,Techs_He_Freight,E6TDFREHEA,52
+HON_ENERGY,OPT6a,Techs_Li_Freight,E6TDFRELIG,52
+HON_ENERGY,OPT6a,Techs_Motos,E6TDPASPRI,52
+HON_ENERGY,OPT6a,Techs_SUV,E6TDPASPRI,52
+HON_ENERGY,OPT6a,Techs_Taxi,E6TDPASPUB,52
+JAM_TRANSPORT,OPT6b,TRAUTDSL,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRAUTELE,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRAUTGSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRAUTHG,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRAVKER,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRBPUDSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRBPUELE,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRBPUGSL,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRMAMFREDSL,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRMAMFREFOI,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRMARDSL,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRMARFOI,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRMBSDSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRMBSELE,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRMBSGSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRMOTELE,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRMOTGSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRSUVDSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRSUVELE,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRSUVGSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRTAXELE,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRTAXGSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRYLFDSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRYLFELE,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRYLFGSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRYLFHD,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRYTKDSL,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,TRYTKELE,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRYTKFOI,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,TRYTKHD,(every technology of the model),31
+JAM_TRANSPORT,OPT6b,Techs_Auto,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Aviation,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Buses_Micro,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Buses_Pub,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_He_Freight,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Li_Freight,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Maritime,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Maritime_Freight,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Motos,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_SUV,(every technology of the model),62
+JAM_TRANSPORT,OPT6b,Techs_Taxi,(every technology of the model),62

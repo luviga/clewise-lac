@@ -1,0 +1,2822 @@
+model,technology,group,year,record_limit_gw,committed_build_gw,value_written_gw,guard
+CR_ENERGY,PP_SPV_DG,solar,2025,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2026,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2027,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2028,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2029,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2030,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2031,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2032,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2033,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2034,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2035,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2036,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2037,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2038,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2039,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2040,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2041,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2042,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2043,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2044,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2045,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2046,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2047,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2048,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2049,0.0101,0.0,0.0101,none
+CR_ENERGY,PP_SPV_DG,solar,2050,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRBMS,biomass,2025,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2026,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2027,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2028,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2029,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2030,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2031,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2032,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2033,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2034,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2035,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2036,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2037,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2038,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2039,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2040,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2041,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2042,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2043,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2044,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2045,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2046,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2047,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2048,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2049,0.02,0.0,0.02,none
+CR_ENERGY,PWRBMS,biomass,2050,0.02,0.0,0.02,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2025,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2026,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2027,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2028,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2029,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2030,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2031,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2032,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2033,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2034,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2035,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2036,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2037,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2038,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2039,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2040,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2041,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2042,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2043,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2044,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2045,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2046,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2047,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2048,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2049,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRDSL,oil engines and turbines,2050,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2025,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2026,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2027,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2028,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2029,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2030,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2031,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2032,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2033,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2034,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2035,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2036,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2037,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2038,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2039,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2040,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2041,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2042,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2043,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2044,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2045,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2046,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2047,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2048,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2049,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRFOI,oil engines and turbines,2050,0.2408,0.0,0.2408,none
+CR_ENERGY,PWRGEO,geothermal,2025,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2026,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2027,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2028,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2029,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2030,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2031,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2032,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2033,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2034,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2035,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2036,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2037,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2038,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2039,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2040,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2041,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2042,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2043,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2044,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2045,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2046,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2047,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2048,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2049,0.055,0.0,0.055,none
+CR_ENERGY,PWRGEO,geothermal,2050,0.055,0.0,0.055,none
+CR_ENERGY,PWRHYDDAM,hydro,2025,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2026,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2027,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2028,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2029,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2030,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2031,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2032,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2033,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2034,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2035,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2036,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2037,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2038,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2039,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2040,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2041,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2042,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2043,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2044,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2045,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2046,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2047,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2048,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2049,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDDAM,hydro,2050,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2025,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2026,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2027,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2028,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2029,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2030,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2031,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2032,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2033,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2034,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2035,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2036,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2037,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2038,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2039,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2040,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2041,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2042,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2043,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2044,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2045,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2046,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2047,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2048,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2049,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRHYDROR,hydro,2050,0.3927,0.0,0.3927,none
+CR_ENERGY,PWRSPVDTR,solar,2025,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2026,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2027,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2028,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2029,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2030,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2031,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2032,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2033,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2034,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2035,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2036,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2037,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2038,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2039,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2040,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2041,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2042,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2043,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2044,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2045,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2046,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2047,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2048,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2049,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVDTR,solar,2050,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2025,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2026,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2027,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2028,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2029,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2030,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2031,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2032,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2033,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2034,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2035,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2036,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2037,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2038,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2039,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2040,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2041,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2042,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2043,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2044,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2045,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2046,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2047,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2048,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2049,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRSPVTRN,solar,2050,0.0101,0.0,0.0101,none
+CR_ENERGY,PWRWNONS,wind,2025,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2026,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2027,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2028,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2029,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2030,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2031,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2032,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2033,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2034,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2035,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2036,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2037,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2038,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2039,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2040,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2041,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2042,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2043,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2044,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2045,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2046,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2047,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2048,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2049,0.0816,0.0,0.0816,none
+CR_ENERGY,PWRWNONS,wind,2050,0.0816,0.0,0.0816,none
+RD_ENERGY,PPADSL,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPADSL,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPAFOI,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPANGS,natural gas,2025,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2026,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2027,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2028,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2029,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2030,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2031,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2032,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2033,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2034,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2035,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2036,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2037,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2038,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2039,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2040,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2041,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2042,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2043,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2044,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2045,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2046,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2047,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2048,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2049,0.35925,0.0,0.35925,none
+RD_ENERGY,PPANGS,natural gas,2050,0.35925,0.0,0.35925,none
+RD_ENERGY,PPBIM,biomass,2025,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2026,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2027,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2028,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2029,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2030,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2031,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2032,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2033,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2034,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2035,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2036,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2037,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2038,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2039,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2040,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2041,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2042,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2043,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2044,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2045,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2046,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2047,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2048,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2049,0.03,0.0,0.03,none
+RD_ENERGY,PPBIM,biomass,2050,0.03,0.0,0.03,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCFOIDSL,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTDSL,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPCCTNGS,natural gas,2025,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2026,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2027,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2028,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2029,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2030,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2031,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2032,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2033,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2034,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2035,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2036,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2037,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2038,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2039,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2040,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2041,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2042,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2043,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2044,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2045,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2046,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2047,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2048,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2049,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGS,natural gas,2050,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2025,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2026,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2027,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2028,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2029,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2030,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2031,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2032,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2033,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2034,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2035,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2036,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2037,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2038,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2039,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2040,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2041,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2042,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2043,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2044,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2045,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2046,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2047,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2048,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2049,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCCTNGSDSL,natural gas,2050,0.35925,0.0,0.35925,none
+RD_ENERGY,PPCOA,coal,2025,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2026,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2027,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2028,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2029,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2030,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2031,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2032,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2033,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2034,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2035,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2036,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2037,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2038,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2039,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2040,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2041,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2042,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2043,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2044,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2045,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2046,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2047,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2048,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2049,0.782,0.0,0.782,none
+RD_ENERGY,PPCOA,coal,2050,0.782,0.0,0.782,none
+RD_ENERGY,PPDBIM,biomass,2025,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2026,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2027,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2028,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2029,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2030,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2031,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2032,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2033,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2034,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2035,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2036,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2037,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2038,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2039,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2040,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2041,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2042,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2043,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2044,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2045,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2046,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2047,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2048,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2049,0.03,0.0,0.03,none
+RD_ENERGY,PPDBIM,biomass,2050,0.03,0.0,0.03,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDDSL,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDFOI,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGLP,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDGSL,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPDHYD,hydro,2025,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2026,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2027,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2028,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2029,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2030,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2031,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2032,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2033,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2034,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2035,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2036,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2037,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2038,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2039,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2040,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2041,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2042,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2043,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2044,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2045,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2046,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2047,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2048,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2049,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDHYD,hydro,2050,0.08962,0.0,0.08962,none
+RD_ENERGY,PPDNGS,natural gas,2025,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2026,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2027,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2028,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2029,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2030,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2031,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2032,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2033,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2034,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2035,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2036,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2037,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2038,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2039,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2040,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2041,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2042,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2043,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2044,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2045,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2046,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2047,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2048,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2049,0.35925,0.0,0.35925,none
+RD_ENERGY,PPDNGS,natural gas,2050,0.35925,0.0,0.35925,none
+RD_ENERGY,PPHDAM,hydro,2025,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2026,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2027,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2028,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2029,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2030,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2031,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2032,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2033,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2034,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2035,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2036,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2037,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2038,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2039,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2040,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2041,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2042,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2043,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2044,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2045,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2046,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2047,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2048,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2049,0.08962,0.0,0.08962,none
+RD_ENERGY,PPHDAM,hydro,2050,0.08962,0.0,0.08962,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEFOI,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2025,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2026,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2027,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2028,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2029,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2030,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2031,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2032,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2033,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2034,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2035,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2036,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2037,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2038,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2039,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2040,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2041,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2042,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2043,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2044,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2045,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2046,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2047,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2048,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2049,0.2252,0.0,0.2252,none
+RD_ENERGY,PPICEGASFOI,oil engines and turbines,2050,0.2252,0.0,0.2252,none
+RD_ENERGY,PPPVD,solar,2025,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2026,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2027,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2028,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2029,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2030,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2031,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2032,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2033,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2034,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2035,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2036,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2037,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2038,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2039,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2040,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2041,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2042,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2043,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2044,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2045,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2046,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2047,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2048,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2049,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVD,solar,2050,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2025,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2026,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2027,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2028,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2029,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2030,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2031,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2032,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2033,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2034,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2035,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2036,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2037,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2038,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2039,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2040,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2041,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2042,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2043,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2044,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2045,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2046,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2047,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2048,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2049,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVT,solar,2050,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2025,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2026,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2027,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2028,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2029,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2030,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2031,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2032,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2033,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2034,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2035,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2036,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2037,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2038,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2039,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2040,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2041,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2042,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2043,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2044,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2045,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2046,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2047,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2048,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2049,0.2696,0.0,0.2696,none
+RD_ENERGY,PPPVTHYD,solar,2050,0.2696,0.0,0.2696,none
+RD_ENERGY,PPWNDON,wind,2025,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2026,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2027,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2028,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2029,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2030,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2031,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2032,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2033,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2034,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2035,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2036,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2037,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2038,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2039,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2040,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2041,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2042,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2043,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2044,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2045,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2046,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2047,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2048,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2049,0.187,0.0,0.187,none
+RD_ENERGY,PPWNDON,wind,2050,0.187,0.0,0.187,none
+ECU_Energy,PPBGS,biogas,2025,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2026,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2027,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2028,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2029,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2030,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2031,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2032,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2033,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2034,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2035,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2036,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2037,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2038,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2039,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2040,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2041,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2042,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2043,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2044,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2045,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2046,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2047,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2048,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2049,0.00474,0.0,0.00474,none
+ECU_Energy,PPBGS,biogas,2050,0.00474,0.0,0.00474,none
+ECU_Energy,PPBIM,biomass,2025,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2026,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2027,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2028,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2029,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2030,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2031,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2032,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2033,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2034,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2035,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2036,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2037,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2038,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2039,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2040,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2041,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2042,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2043,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2044,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2045,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2046,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2047,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2048,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2049,0.043,0.0,0.043,none
+ECU_Energy,PPBIM,biomass,2050,0.043,0.0,0.043,none
+ECU_Energy,PPCRU,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPCRU,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPDDSL,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPDFOI,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPDSL,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPFOI,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPHD,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHD,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAB,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAM,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2026,2.01666,0.0024,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2027,2.01666,0.0024,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2028,2.01666,0.0024,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMAS,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2025,2.01666,0.0685,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2026,2.01666,0.0685,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2027,2.01666,0.0685,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPM,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHDAMPS,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAB,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAM,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORAS,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPM,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPHRORPS,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPIBIM,biomass,2025,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2026,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2027,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2028,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2029,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2030,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2031,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2032,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2033,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2034,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2035,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2036,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2037,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2038,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2039,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2040,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2041,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2042,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2043,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2044,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2045,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2046,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2047,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2048,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2049,0.043,0.0,0.043,none
+ECU_Energy,PPIBIM,biomass,2050,0.043,0.0,0.043,none
+ECU_Energy,PPIHD,hydro,2025,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2026,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2027,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2028,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2029,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2030,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2031,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2032,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2033,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2034,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2035,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2036,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2037,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2038,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2039,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2040,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2041,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2042,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2043,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2044,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2045,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2046,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2047,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2048,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2049,2.01666,0.0,2.01666,none
+ECU_Energy,PPIHD,hydro,2050,2.01666,0.0,2.01666,none
+ECU_Energy,PPILPG,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPILPG,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPNGS,natural gas,2025,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2026,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2027,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2028,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2029,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2030,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2031,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2032,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2033,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2034,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2035,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2036,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2037,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2038,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2039,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2040,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2041,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2042,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2043,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2044,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2045,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2046,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2047,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2048,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2049,0.14575,0.0,0.14575,none
+ECU_Energy,PPNGS,natural gas,2050,0.14575,0.0,0.14575,none
+ECU_Energy,PPPVD,solar,2025,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2026,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2027,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2028,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2029,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2030,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2031,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2032,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2033,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2034,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2035,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2036,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2037,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2038,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2039,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2040,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2041,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2042,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2043,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2044,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2045,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2046,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2047,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2048,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2049,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVD,solar,2050,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2025,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2026,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2027,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2028,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2029,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2030,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2031,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2032,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2033,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2034,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2035,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2036,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2037,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2038,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2039,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2040,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2041,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2042,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2043,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2044,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2045,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2046,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2047,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2048,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2049,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVT,solar,2050,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2025,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2026,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2027,0.0225,0.0053,0.0225,none
+ECU_Energy,PPPVTS,solar,2028,0.0225,0.0053,0.0225,none
+ECU_Energy,PPPVTS,solar,2029,0.0225,0.0053,0.0225,none
+ECU_Energy,PPPVTS,solar,2030,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2031,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2032,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2033,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2034,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2035,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2036,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2037,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2038,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2039,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2040,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2041,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2042,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2043,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2044,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2045,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2046,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2047,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2048,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2049,0.0225,0.0,0.0225,none
+ECU_Energy,PPPVTS,solar,2050,0.0225,0.0,0.0225,none
+ECU_Energy,PPRDSL,oil engines and turbines,2025,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2026,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2027,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2028,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2029,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2030,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2031,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2032,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2033,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2034,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2035,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2036,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2037,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2038,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2039,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2040,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2041,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2042,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2043,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2044,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2045,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2046,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2047,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2048,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2049,0.24305,0.0,0.24305,none
+ECU_Energy,PPRDSL,oil engines and turbines,2050,0.24305,0.0,0.24305,none
+ECU_Energy,PPRNGS,natural gas,2025,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2026,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2027,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2028,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2029,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2030,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2031,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2032,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2033,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2034,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2035,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2036,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2037,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2038,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2039,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2040,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2041,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2042,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2043,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2044,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2045,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2046,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2047,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2048,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2049,0.14575,0.0,0.14575,none
+ECU_Energy,PPRNGS,natural gas,2050,0.14575,0.0,0.14575,none
+ECU_Energy,PPWNDD,wind,2025,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2026,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2027,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2028,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2029,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2030,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2031,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2032,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2033,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2034,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2035,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2036,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2037,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2038,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2039,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2040,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2041,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2042,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2043,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2044,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2045,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2046,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2047,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2048,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2049,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDD,wind,2050,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2025,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2026,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2027,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2028,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2029,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2030,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2031,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2032,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2033,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2034,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2035,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2036,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2037,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2038,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2039,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2040,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2041,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2042,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2043,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2044,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2045,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2046,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2047,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2048,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2049,0.02857,0.0,0.02857,none
+ECU_Energy,PPWNDON,wind,2050,0.02857,0.0,0.02857,none
+GUA_ENERGY,PPGEO,geothermal,2025,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2026,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2027,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2028,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2029,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2030,0.015,0.1,0.1,committed build above the limit
+GUA_ENERGY,PPGEO,geothermal,2031,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2032,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2033,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2034,0.015,0.115,0.115,committed build above the limit
+GUA_ENERGY,PPGEO,geothermal,2035,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2036,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2037,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2038,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2039,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2040,0.015,0.235,0.235,committed build above the limit
+GUA_ENERGY,PPGEO,geothermal,2041,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2042,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2043,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2044,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2045,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2046,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2047,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2048,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2049,0.015,0.0,0.015,none
+GUA_ENERGY,PPGEO,geothermal,2050,0.015,0.0,0.015,none
+GUA_ENERGY,PPBGS,biogas,2025,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2026,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2027,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2028,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2029,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2030,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2031,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2032,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2033,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2034,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2035,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2036,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2037,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2038,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2039,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2040,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2041,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2042,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2043,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2044,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2045,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2046,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2047,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2048,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2049,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBGS,biogas,2050,0.0036,0.0,0.0036,none
+GUA_ENERGY,PPBIM,biomass,2025,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2026,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2027,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2028,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2029,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2030,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2031,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2032,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2033,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2034,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2035,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2036,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2037,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2038,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2039,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2040,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2041,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2042,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2043,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2044,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2045,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2046,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2047,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2048,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2049,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPBIM,biomass,2050,0.1785,0.0,0.1785,none
+GUA_ENERGY,PPCOA,coal,2025,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2026,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2027,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2028,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2029,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2030,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2031,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2032,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2033,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2034,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2035,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2036,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2037,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2038,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2039,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2040,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2041,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2042,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2043,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2044,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2045,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2046,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2047,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2048,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2049,0.3,0.0,0.3,none
+GUA_ENERGY,PPCOA,coal,2050,0.3,0.0,0.3,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2025,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2026,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2027,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2028,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2029,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2030,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2031,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2032,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2033,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2034,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2035,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2036,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2037,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2038,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2039,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2040,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2041,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2042,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2043,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2044,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2045,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2046,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2047,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2048,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2049,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPDSL,oil engines and turbines,2050,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2025,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2026,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2027,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2028,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2029,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2030,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2031,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2032,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2033,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2034,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2035,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2036,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2037,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2038,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2039,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2040,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2041,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2042,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2043,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2044,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2045,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2046,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2047,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2048,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2049,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPFOI,oil engines and turbines,2050,0.1135,0.0,0.1135,none
+GUA_ENERGY,PPHDAM,hydro,2025,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2026,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2027,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2028,0.2633,0.052,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2029,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2030,0.2633,0.13,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2031,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2032,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2033,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2034,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2035,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2036,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2037,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2038,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2039,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2040,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2041,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2042,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2043,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2044,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2045,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2046,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2047,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2048,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2049,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHDAM,hydro,2050,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2025,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2026,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2027,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2028,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2029,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2030,0.2633,0.02,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2031,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2032,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2033,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2034,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2035,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2036,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2037,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2038,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2039,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2040,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2041,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2042,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2043,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2044,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2045,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2046,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2047,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2048,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2049,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPHROR,hydro,2050,0.2633,0.0,0.2633,none
+GUA_ENERGY,PPPVD,solar,2025,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2026,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2027,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2028,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2029,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2030,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2031,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2032,0.08,0.05,0.08,none
+GUA_ENERGY,PPPVD,solar,2033,0.08,0.2,0.2,committed build above the limit
+GUA_ENERGY,PPPVD,solar,2034,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2035,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2036,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2037,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2038,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2039,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2040,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2041,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2042,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2043,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2044,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2045,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2046,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2047,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2048,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2049,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVD,solar,2050,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2025,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2026,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2027,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2028,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2029,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2030,0.08,0.02,0.08,none
+GUA_ENERGY,PPPVDS,solar,2031,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2032,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2033,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2034,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2035,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2036,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2037,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2038,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2039,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2040,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2041,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2042,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2043,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2044,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2045,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2046,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2047,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2048,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2049,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVDS,solar,2050,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2025,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2026,0.08,0.05,0.08,none
+GUA_ENERGY,PPPVT,solar,2027,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2028,0.08,0.295,0.295,committed build above the limit
+GUA_ENERGY,PPPVT,solar,2029,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2030,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2031,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2032,0.08,0.05,0.08,none
+GUA_ENERGY,PPPVT,solar,2033,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2034,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2035,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2036,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2037,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2038,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2039,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2040,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2041,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2042,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2043,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2044,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2045,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2046,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2047,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2048,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2049,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT,solar,2050,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2025,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2026,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2027,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2028,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2029,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2030,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2031,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2032,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2033,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2034,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2035,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2036,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2037,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2038,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2039,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2040,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2041,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2042,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2043,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2044,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2045,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2046,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2047,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2048,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2049,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVT2,solar,2050,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2025,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2026,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2027,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2028,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2029,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2030,0.08,0.13,0.13,committed build above the limit
+GUA_ENERGY,PPPVTS,solar,2031,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2032,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2033,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2034,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2035,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2036,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2037,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2038,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2039,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2040,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2041,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2042,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2043,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2044,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2045,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2046,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2047,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2048,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2049,0.08,0.0,0.08,none
+GUA_ENERGY,PPPVTS,solar,2050,0.08,0.0,0.08,none
+GUA_ENERGY,PPWNDON,wind,2025,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2026,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2027,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2028,0.0759,0.06,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2029,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2030,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2031,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2032,0.0759,0.1,0.1,committed build above the limit
+GUA_ENERGY,PPWNDON,wind,2033,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2034,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2035,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2036,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2037,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2038,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2039,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2040,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2041,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2042,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2043,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2044,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2045,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2046,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2047,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2048,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2049,0.0759,0.0,0.0759,none
+GUA_ENERGY,PPWNDON,wind,2050,0.0759,0.0,0.0759,none
+HON_ENERGY,PPBIM,biomass,2025,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2026,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2027,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2028,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2029,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2030,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2031,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2032,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2033,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2034,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2035,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2036,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2037,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2038,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2039,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2040,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2041,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2042,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2043,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2044,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2045,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2046,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2047,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2048,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2049,0.044,0.0,0.044,none
+HON_ENERGY,PPBIM,biomass,2050,0.044,0.0,0.044,none
+HON_ENERGY,PPCOA,coal,2025,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2026,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2027,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2028,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2029,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2030,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2031,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2032,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2033,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2034,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2035,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2036,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2037,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2038,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2039,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2040,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2041,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2042,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2043,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2044,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2045,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2046,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2047,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2048,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2049,0.06,0.0,0.06,none
+HON_ENERGY,PPCOA,coal,2050,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2025,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2026,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2027,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2028,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2029,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2030,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2031,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2032,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2033,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2034,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2035,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2036,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2037,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2038,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2039,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2040,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2041,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2042,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2043,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2044,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2045,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2046,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2047,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2048,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2049,0.06,0.0,0.06,none
+HON_ENERGY,PPCOK,coal,2050,0.06,0.0,0.06,none
+HON_ENERGY,PPFOI,oil engines and turbines,2025,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2026,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2027,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2028,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2029,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2030,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2031,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2032,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2033,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2034,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2035,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2036,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2037,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2038,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2039,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2040,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2041,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2042,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2043,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2044,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2045,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2046,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2047,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2048,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2049,0.3229,0.0,0.3229,none
+HON_ENERGY,PPFOI,oil engines and turbines,2050,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGEO,geothermal,2025,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2026,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2027,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2028,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2029,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2030,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2031,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2032,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2033,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2034,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2035,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2036,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2037,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2038,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2039,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2040,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2041,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2042,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2043,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2044,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2045,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2046,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2047,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2048,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2049,0.035,0.0,0.035,none
+HON_ENERGY,PPGEO,geothermal,2050,0.035,0.0,0.035,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2025,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2026,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2027,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2028,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2029,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2030,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2031,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2032,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2033,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2034,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2035,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2036,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2037,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2038,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2039,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2040,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2041,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2042,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2043,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2044,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2045,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2046,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2047,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2048,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2049,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTDSL,oil engines and turbines,2050,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2025,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2026,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2027,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2028,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2029,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2030,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2031,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2032,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2033,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2034,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2035,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2036,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2037,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2038,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2039,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2040,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2041,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2042,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2043,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2044,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2045,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2046,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2047,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2048,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2049,0.3229,0.0,0.3229,none
+HON_ENERGY,PPGTGLP,oil engines and turbines,2050,0.3229,0.0,0.3229,none
+HON_ENERGY,PPHDAM,hydro,2025,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2026,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2027,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2028,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2029,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2030,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2031,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2032,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2033,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2034,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2035,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2036,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2037,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2038,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2039,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2040,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2041,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2042,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2043,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2044,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2045,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2046,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2047,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2048,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2049,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHDAM,hydro,2050,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2025,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2026,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2027,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2028,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2029,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2030,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2031,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2032,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2033,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2034,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2035,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2036,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2037,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2038,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2039,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2040,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2041,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2042,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2043,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2044,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2045,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2046,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2047,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2048,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2049,0.1108,0.0,0.1108,none
+HON_ENERGY,PPHROR,hydro,2050,0.1108,0.0,0.1108,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2025,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2026,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2027,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2028,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2029,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2030,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2031,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2032,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2033,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2034,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2035,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2036,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2037,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2038,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2039,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2040,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2041,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2042,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2043,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2044,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2045,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2046,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2047,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2048,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2049,0.3229,0.0,0.3229,none
+HON_ENERGY,PPICEDSL,oil engines and turbines,2050,0.3229,0.0,0.3229,none
+HON_ENERGY,PPPVD,solar,2025,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2026,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2027,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2028,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2029,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2030,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2031,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2032,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2033,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2034,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2035,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2036,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2037,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2038,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2039,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2040,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2041,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2042,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2043,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2044,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2045,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2046,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2047,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2048,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2049,0.388,0.0,0.388,none
+HON_ENERGY,PPPVD,solar,2050,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2025,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2026,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2027,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2028,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2029,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2030,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2031,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2032,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2033,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2034,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2035,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2036,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2037,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2038,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2039,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2040,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2041,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2042,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2043,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2044,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2045,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2046,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2047,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2048,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2049,0.388,0.0,0.388,none
+HON_ENERGY,PPPVDS,solar,2050,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2025,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2026,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2027,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2028,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2029,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2030,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2031,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2032,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2033,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2034,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2035,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2036,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2037,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2038,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2039,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2040,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2041,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2042,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2043,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2044,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2045,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2046,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2047,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2048,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2049,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT,solar,2050,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2025,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2026,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2027,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2028,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2029,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2030,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2031,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2032,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2033,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2034,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2035,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2036,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2037,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2038,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2039,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2040,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2041,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2042,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2043,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2044,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2045,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2046,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2047,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2048,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2049,0.388,0.0,0.388,none
+HON_ENERGY,PPPVT2,solar,2050,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2025,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2026,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2027,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2028,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2029,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2030,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2031,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2032,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2033,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2034,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2035,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2036,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2037,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2038,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2039,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2040,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2041,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2042,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2043,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2044,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2045,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2046,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2047,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2048,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2049,0.388,0.0,0.388,none
+HON_ENERGY,PPPVTS,solar,2050,0.388,0.0,0.388,none
+HON_ENERGY,PPWNDON,wind,2025,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2026,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2027,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2028,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2029,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2030,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2031,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2032,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2033,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2034,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2035,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2036,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2037,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2038,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2039,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2040,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2041,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2042,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2043,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2044,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2045,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2046,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2047,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2048,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2049,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDON,wind,2050,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2025,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2026,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2027,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2028,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2029,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2030,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2031,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2032,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2033,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2034,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2035,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2036,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2037,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2038,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2039,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2040,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2041,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2042,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2043,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2044,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2045,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2046,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2047,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2048,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2049,0.102,0.0,0.102,none
+HON_ENERGY,PPWNDS,wind,2050,0.102,0.0,0.102,none
+JAM_ENERGY,PPBIM,biomass,2025,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2026,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2027,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2028,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2029,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2030,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2031,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2032,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2033,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2034,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2035,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2036,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2037,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2038,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2039,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2040,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2041,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2042,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2043,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2044,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2045,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2046,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2047,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2048,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2049,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2050,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2051,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2052,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2053,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2054,0.005,0.0,0.005,none
+JAM_ENERGY,PPBIM,biomass,2055,0.005,0.0,0.005,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2025,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2026,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2027,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2028,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2029,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2030,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2031,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2032,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2033,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2034,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2035,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2036,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2037,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2038,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2039,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2040,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2041,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2042,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2043,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2044,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2045,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2046,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2047,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2048,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2049,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2050,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2051,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2052,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2053,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2054,0.114,0.0,0.114,none
+JAM_ENERGY,PPDSL,oil diesel turbines and combined cycle,2055,0.114,0.0,0.114,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2025,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2026,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2027,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2028,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2029,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2030,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2031,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2032,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2033,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2034,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2035,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2036,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2037,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2038,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2039,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2040,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2041,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2042,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2043,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2044,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2045,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2046,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2047,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2048,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2049,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2050,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2051,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2052,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2053,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2054,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPFOI,oil heavy fuel oil engines and steam,2055,0.0655,0.0,0.0655,none
+JAM_ENERGY,PPHDAM,hydro,2025,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2026,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2027,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2028,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2029,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2030,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2031,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2032,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2033,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2034,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2035,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2036,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2037,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2038,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2039,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2040,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2041,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2042,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2043,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2044,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2045,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2046,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2047,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2048,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2049,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2050,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2051,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2052,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2053,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2054,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHDAM,hydro,2055,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2025,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2026,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2027,0.0063,0.0129,0.0129,committed build above the limit
+JAM_ENERGY,PPHROR,hydro,2028,0.0063,0.0071,0.0071,committed build above the limit
+JAM_ENERGY,PPHROR,hydro,2029,0.0063,0.0111,0.0111,committed build above the limit
+JAM_ENERGY,PPHROR,hydro,2030,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2031,0.0063,0.0021,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2032,0.0063,0.0011,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2033,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2034,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2035,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2036,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2037,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2038,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2039,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2040,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2041,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2042,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2043,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2044,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2045,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2046,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2047,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2048,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2049,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2050,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2051,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2052,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2053,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2054,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPHROR,hydro,2055,0.0063,0.0,0.0063,none
+JAM_ENERGY,PPNGS,natural gas,2025,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2026,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2027,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2028,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2029,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2030,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2031,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2032,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2033,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2034,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2035,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2036,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2037,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2038,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2039,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2040,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2041,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2042,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2043,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2044,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2045,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2046,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2047,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2048,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2049,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2050,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2051,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2052,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2053,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2054,0.194,0.0,0.194,none
+JAM_ENERGY,PPNGS,natural gas,2055,0.194,0.0,0.194,none
+JAM_ENERGY,PPPVD,solar,2025,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2026,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2027,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2028,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2029,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2030,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2031,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2032,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2033,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2034,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2035,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2036,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2037,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2038,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2039,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2040,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2041,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2042,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2043,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2044,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2045,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2046,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2047,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2048,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2049,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2050,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2051,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2052,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2053,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2054,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVD,solar,2055,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2025,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2026,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2027,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2028,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2029,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2030,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2031,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2032,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2033,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2034,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2035,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2036,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2037,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2038,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2039,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2040,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2041,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2042,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2043,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2044,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2045,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2046,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2047,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2048,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2049,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2050,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2051,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2052,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2053,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2054,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVDS,solar,2055,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2025,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2026,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2027,0.0375,0.0998,0.0998,committed build above the limit
+JAM_ENERGY,PPPVT,solar,2028,0.0375,0.133,0.133,committed build above the limit
+JAM_ENERGY,PPPVT,solar,2029,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2030,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2031,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2032,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2033,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2034,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2035,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2036,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2037,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2038,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2039,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2040,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2041,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2042,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2043,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2044,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2045,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2046,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2047,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2048,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2049,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2050,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2051,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2052,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2053,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2054,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVT,solar,2055,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2025,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2026,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2027,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2028,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2029,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2030,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2031,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2032,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2033,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2034,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2035,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2036,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2037,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2038,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2039,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2040,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2041,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2042,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2043,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2044,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2045,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2046,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2047,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2048,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2049,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2050,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2051,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2052,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2053,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2054,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPPVTS,solar,2055,0.0375,0.0,0.0375,none
+JAM_ENERGY,PPWNDOFF,wind,2025,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2026,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2027,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2028,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2029,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2030,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2031,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2032,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2033,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2034,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2035,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2036,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2037,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2038,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2039,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2040,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2041,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2042,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2043,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2044,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2045,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2046,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2047,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2048,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2049,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2050,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2051,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2052,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2053,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2054,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDOFF,wind,2055,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2025,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2026,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2027,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2028,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2029,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2030,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2031,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2032,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2033,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2034,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2035,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2036,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2037,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2038,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2039,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2040,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2041,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2042,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2043,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2044,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2045,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2046,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2047,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2048,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2049,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2050,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2051,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2052,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2053,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2054,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDON,wind,2055,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2025,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2026,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2027,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2028,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2029,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2030,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2031,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2032,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2033,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2034,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2035,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2036,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2037,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2038,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2039,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2040,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2041,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2042,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2043,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2044,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2045,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2046,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2047,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2048,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2049,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2050,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2051,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2052,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2053,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2054,0.0603,0.0,0.0603,none
+JAM_ENERGY,PPWNDONS,wind,2055,0.0603,0.0,0.0603,none
