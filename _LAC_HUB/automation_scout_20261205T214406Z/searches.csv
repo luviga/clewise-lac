@@ -1,0 +1,16 @@
+search_id,title,title_abstract,anywhere,from_year,to_year,extra_filter,note
+S01,(robot OR robots OR robotics OR automation),"(""electricity demand"" OR ""energy demand"" OR ""electricity consumption"") AND (national OR economy OR ""energy system"" OR scenario)",,2015,2027,,D1
+S02,"(""industrial robot"" OR ""industrial robots"")","(""energy consumption"" OR ""electricity consumption"") AND (factory OR plant OR manufacturing)",,2015,2027,,D1
+S03,"(automation OR robotization OR robotisation OR ""robot adoption"")","(""energy intensity"" OR ""energy efficiency"" OR ""energy consumption"") AND (firm OR industry OR country)",,2015,2027,,D1
+S04,(warehouse OR logistics) AND (automation OR automated OR robot OR robots),"(""energy consumption"" OR electricity)",,2015,2027,,D1
+S05,"(humanoid OR ""service robot"" OR ""service robots"")","(""energy consumption"" OR ""electricity demand"" OR ""power consumption"")",,2015,2027,,D2
+S06,"(""data centre"" OR ""data center"" OR ""data centres"" OR ""data centers"" OR ""artificial intelligence"")","(""electricity demand"" OR ""electricity consumption"") AND (projection OR scenario OR forecast)",,2015,2027,,D3
+S07,"(""data centre"" OR ""data center"" OR ""data centres"" OR ""data centers"")","(""Latin America"" OR Caribbean OR ""Costa Rica"" OR ""Dominican Republic"" OR Ecuador OR Guatemala OR Honduras OR Jamaica)",,2015,2027,,D3
+S08,"(""automated vehicles"" OR ""autonomous vehicles"" OR ""self-driving"" OR ""vehicle automation"" OR driverless)","(""energy demand"" OR ""energy consumption"" OR ""travel demand"") AND (scenario OR review)",,2015,2027,,T1
+S09,"(""shared autonomous"" OR robotaxi OR robotaxis OR ""automated taxi"")","(""fleet size"" OR occupancy OR ""empty"" OR ""cost per"")",,2015,2027,,"T1, C2"
+S10,"(""autonomous trucks"" OR ""automated trucks"" OR ""truck platooning"" OR ""automated freight"")","(energy OR ""fuel consumption"") AND (scenario OR cost)",,2015,2027,,"T2, C2"
+S11,(solar OR photovoltaic),"(robot OR robotic OR ""automated installation"" OR ""automated construction"") AND (cost OR LCOE OR ""operation and maintenance"")",,2015,2027,,C1
+S12,"(battery OR batteries OR ""wind turbine"" OR ""electric vehicle"")","(automation OR robot OR robotic) AND manufacturing AND (""cost reduction"" OR ""learning rate"" OR ""learning curve"")",,2015,2027,,"C1, C2"
+S13,"(""automated vehicles"" OR ""autonomous vehicles"" OR automation OR robots OR ""data centres"" OR ""data centers"")","(""energy system model"" OR TIMES OR MARKAL OR OSeMOSYS OR MESSAGE OR ""capacity expansion"" OR ""integrated assessment"")",,2015,2027,,P1
+S13b,"(""automated vehicles"" OR ""autonomous vehicles"" OR automation OR robots OR ""data centres"" OR ""data centers"")","(""energy system model"" OR TIMES OR MARKAL OR OSeMOSYS OR MESSAGE OR ""capacity expansion"" OR ""integrated assessment"") AND (scenario OR projection)",,2015,2027,,P1; tightened: AND (scenario OR projection) added
+S14,(digitalisation OR digitalization OR automation),"(""developing countries"" OR ""Latin America"" OR ""Global South"") AND (""energy demand"" OR ""electricity demand"")",,2015,2027,,"D1, D3"
