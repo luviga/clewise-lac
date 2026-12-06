@@ -1,0 +1,16 @@
+round,evidence_id,source_id,channel,locator,value_checked,unit_checked,year_checked,result,what_was_read
+1,E013,AG-01,D3,page 260 Table A.4,3.3,TWh,2030 Base Case,confirmed,Table A.4 lists Central and South America at 1.5 1.5 1.7 TWh for 2020 2023 2024 and 3.3 TWh in the 2030 Base Case column (printed page 259)
+1,E034,AG-03,D3,page 2,5,% of regional electricity,2035,confirmed,bulletin headline and body give 5 percent of regional electricity in 2035 equal to just over 120 TWh
+1,E070,AG-07,D3,page 41,"1,817",TWh,2024,confirmed,figure of electricity generation by source for the region in 2024 with a printed total of 1 817 TWh
+1,E049,AG-13,D1,page 7 (printed 16),177,robots per 10 000 employees,2024,confirmed,text gives the 2024 world average robot density in manufacturing as 177
+1,E133,LIT-W4387583665,D1,page 7 section V,13.94,% of energy,test year not printed,confirmed,standstill test shows 13.94 percent of energy saved by an efficient standstill position
+1,E145,LIT-W7225418876,D2,page 8 Table 2,15.8 / 22.9 / 1 519,TWh per year,2035,confirmed,Table 2 rows Constrained Reference and Abundance give 2035 electricity 15.8 22.9 and 1 519 TWh; text repeats 22.9 TWh for the reference case
+1,E148,LIT-W7210293611,D2,page 10 Table 3,702 / 1 674 / 5 796,kWh per robot per year,2035,confirmed,Table 3 rows Low Central High give 702 1 674 and 5 796 kWh per year per installed robot
+1,E082,LIT-W2259684855,T1,page 13 Table 3,1.09,multiplier,scenario not dated,confirmed,row Stuck in the middle at Level 2 reads 0.86 1.00 0.95 1.00 1.00 1.00 1.00 1.00 1.09 1.00 1.02 0.83 1.00 1.11; the ninth column is LDV travel demand from generalized cost
+1,E103,LIT-W7161597741,T1,page 3,53.6,% of vehicle miles,2023 to 2025,confirmed,text gives the passenger onboard share of total mileage over the full study period as about 53.6 percent
+1,E124,LIT-W2936987956,T2,page 7,2.38 / 2.94,% fleet fuel efficiency gain,not dated,confirmed,text gives 0.34 and 0.42 of the in-platoon gain (2.38 and 2.94 percent) for p of 0.8 and an in-platoon gain of 7 percent
+1,E115,LIT-L-TAIEBAT2018,T2,page 7 (printed 11455),10 / 15,% energy reduction,not dated,confirmed,text cites a 3-truck platoon at 80 km/h with a 10 percent drop at a 20 m gap and 15 percent at a 5 m gap
+1,E175,LIT-R-WALKER2020,C1,page 11 section 2,15 / 30,USD per kW per year,2011 and 2015,confirmed,text gives utility-scale O&M of 30 USD per kW per year in 2011 and 15 in 2015 (18 in 2017)
+1,E178,LIT-L-EIA2017CAV,C2,page 50 (printed 36),"5,000",USD per vehicle,2019 release,confirmed,text says the Level 4 system for 2019 release will add 5 000 USD to the cost of a new vehicle
+1,E193,LIT-L-EIA2018AV,P1,Results paragraph,3 / 4,% above the Reference case,2050,confirmed,results paragraph gives 26.3 and 26.6 quadrillion Btu in 2050 for the two autonomous cases; 3 and 4 percent above the Reference case
+1,E073,CTY-ECU-02,D3,page 24 (printed 20),12,count of certified data centres,2025 diagnosis,confirmed,diagnosis section lists 12 certified data centres (0.67 per million inhabitants)
