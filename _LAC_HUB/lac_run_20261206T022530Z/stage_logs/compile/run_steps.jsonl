@@ -1,0 +1,8 @@
+{"step": "start", "tracked_changes": 0, "free_gb": 142.4, "time_utc": "2026-12-06T02:40:48Z"}
+{"step": "a2b1_CostaRica", "exit": 0, "seconds": 160.2, "free_gb": 142.1, "time_utc": "2026-12-06T02:43:29Z"}
+{"step": "a2b1_DominicanRepublic", "exit": 0, "seconds": 212.0, "free_gb": 142.5, "time_utc": "2026-12-06T02:47:01Z"}
+{"step": "a2b1_Ecuador", "exit": 0, "seconds": 172.2, "free_gb": 142.9, "time_utc": "2026-12-06T02:49:53Z"}
+{"step": "a2b1_Guatemala", "exit": 0, "seconds": 409.0, "free_gb": 142.9, "time_utc": "2026-12-06T02:56:42Z"}
+{"step": "a2b1_Honduras", "exit": 0, "seconds": 158.5, "free_gb": 142.9, "time_utc": "2026-12-06T02:59:20Z"}
+{"step": "a2b1_Jamaica", "exit": 0, "seconds": 197.2, "free_gb": 142.8, "time_utc": "2026-12-06T03:02:37Z"}
+{"step": "end", "seconds_total": 1309.0, "time_utc": "2026-12-06T03:02:37Z"}

@@ -1,0 +1,101 @@
+$ python.exe stage0_collect_outputs.py
+======================================================================
+STAGE 0: Collect Outputs
+======================================================================
+
+============================================================
+CostaRica
+
+  BAU_S0: parsing BAU_S0_0_output.txt...
+    9 PP techs | 97 total techs | 45.5-85.6 PJ
+
+  NDC_S0: parsing NDC_S0_0_output.txt...
+    10 PP techs | 103 total techs | 45.5-85.5 PJ
+
+  LTS_S0: parsing LTS_S0_0_output.txt...
+    10 PP techs | 110 total techs | 45.5-96.7 PJ
+
+============================================================
+DominicanRepublic
+
+  BAU_S0: parsing BAU_S0_0_output.txt...
+    21 PP techs | 132 total techs | 72.4-227.0 PJ
+
+  NDC_S0: parsing NDC_S0_0_output.txt...
+    21 PP techs | 138 total techs | 72.4-232.1 PJ
+
+  LTS_S0: parsing LTS_S0_0_output.txt...
+    21 PP techs | 138 total techs | 72.4-254.3 PJ
+
+============================================================
+Ecuador
+
+  BAU_S0: parsing BAU_S0_0_output.txt...
+    29 PP techs | 105 total techs | 114.8-203.9 PJ
+
+  NDC_S0: parsing NDC_S0_0_output.txt...
+    30 PP techs | 106 total techs | 114.8-200.6 PJ
+
+  LTS_S0: parsing LTS_S0_0_output.txt...
+    30 PP techs | 106 total techs | 114.8-205.0 PJ
+
+============================================================
+Guatemala
+
+  BAU_S0: parsing BAU_S0_0_output.txt...
+    14 PP techs | 88 total techs | 37.2-118.8 PJ
+
+  NDC_S0: parsing NDC_S0_0_output.txt...
+    14 PP techs | 92 total techs | 37.2-161.5 PJ
+
+  LTS_S0: parsing LTS_S0_0_output.txt...
+    14 PP techs | 94 total techs | 37.2-250.3 PJ
+
+============================================================
+Honduras
+
+  BAU_S0: parsing BAU_S0_0_output.txt...
+    12 PP techs | 104 total techs | 33.5-102.7 PJ
+
+  NDC_S0: parsing NDC_S0_0_output.txt...
+    14 PP techs | 117 total techs | 33.5-100.6 PJ
+
+  LTS_S0: parsing LTS_S0_0_output.txt...
+    14 PP techs | 117 total techs | 33.5-98.8 PJ
+
+============================================================
+Jamaica
+
+  BAU_S0: parsing BAU_S0_0_output.txt...
+    9 PP techs | 88 total techs | 15.3-22.1 PJ
+
+  NDC_S0: parsing NDC_S0_0_output.txt...
+    10 PP techs | 89 total techs | 15.3-26.4 PJ
+
+  LTS_S0: parsing LTS_S0_0_output.txt...
+    10 PP techs | 89 total techs | 15.3-35.4 PJ
+
+======================================================================
+Writing outputs...
+  [Wrote] STAGE0_RUN_STATUS.csv
+  Results: 18 OK, 0 INFEASIBLE, 0 other
+  [Wrote] STAGE0_DENOMINATORS.xlsx
+
+  244 rows with >5% delta:
+    CostaRica/NDC_S0/2035: 5.3%
+    CostaRica/NDC_S0/2036: 5.3%
+    CostaRica/NDC_S0/2037: 5.4%
+    CostaRica/NDC_S0/2038: 5.4%
+    CostaRica/NDC_S0/2039: 5.5%
+    CostaRica/NDC_S0/2040: 5.6%
+    CostaRica/NDC_S0/2041: 5.6%
+    CostaRica/NDC_S0/2042: 5.6%
+  [Wrote] STAGE0_HEADROOM_DECOMPOSITION.csv (8382 rows)
+  [Wrote] STAGE0_SHARES.csv (1392 rows)
+  [OK] All share sums = 100.0% (+/- 0.1%)
+
+======================================================================
+DONE.
+Stage 1 reads:
+  shares = pd.read_csv('_STAGE0_OUTPUT/STAGE0_SHARES.csv')
+  denoms = pd.read_csv('_STAGE0_OUTPUT/{country}/EMPIRICAL_GEN__{country}__BAU_S0.csv')

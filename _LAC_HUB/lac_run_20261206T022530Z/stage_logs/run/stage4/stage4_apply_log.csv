@@ -1,0 +1,99 @@
+command,model,scenario,file,changed,note
+opt,CR_ENERGY,OPT,CostaRica/CR_ENERGY/t1_confection/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,1987,"2392 pin keys, 2678 physical keys, 780 kept keys"
+opt,RD_ENERGY,OPT,DominicanRepublic/RD_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,3078,"2938 pin keys, 3380 physical keys, 676 kept keys"
+opt,ECU_Energy,OPT,Ecuador/ECU_Energy/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,1809,"1430 pin keys, 5980 physical keys, 182 kept keys"
+opt,GUA_ENERGY,OPT,Guatemala/GUA_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,2337,"2418 pin keys, 3328 physical keys, 520 kept keys"
+opt,HON_ENERGY,OPT,Honduras/HON_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,2394,"2106 pin keys, 2808 physical keys, 468 kept keys"
+opt,JAM_ENERGY,OPT,Jamaica/JAM_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,919,"620 pin keys, 2976 physical keys, 0 kept keys"
+opt,JAM_TRANSPORT,OPT,Jamaica/JAM_TRANSPORT/Executables/OPT_FINAL_0/OPT_FINAL_0.txt,0,"0 pin keys, 589 physical keys, 2232 kept keys"
+ltsopt,CR_ENERGY,LTSOPT,CostaRica/CR_ENERGY/t1_confection/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,78,placeholder limits on CO2e_DE|CO2e_PWR|CO2e_TRN
+ltsopt,RD_ENERGY,LTSOPT,DominicanRepublic/RD_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,26,placeholder limits on CO2e_sources
+ltsopt,ECU_Energy,LTSOPT,Ecuador/ECU_Energy/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,26,placeholder limits on CO2e_sources
+ltsopt,GUA_ENERGY,LTSOPT,Guatemala/GUA_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,26,placeholder limits on CO2e_sources
+ltsopt,HON_ENERGY,LTSOPT,Honduras/HON_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,26,placeholder limits on CO2e_sources
+ltsopt,JAM_ENERGY,LTSOPT,Jamaica/JAM_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,31,placeholder limits on CO2e_sources
+ltsopt,JAM_TRANSPORT,LTSOPT,Jamaica/JAM_TRANSPORT/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt,0,no energy_cap label written (transport model)
+case fuel_high,CR_ENERGY,BAU_fuel_high,CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,225,
+case fuel_high,CR_ENERGY,NDC_fuel_high,CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,225,
+case fuel_high,CR_ENERGY,LTS_fuel_high,CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,225,
+case fuel_high,CR_ENERGY,OPT_fuel_high,CostaRica/CR_ENERGY/t1_confection/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,225,
+case fuel_high,RD_ENERGY,BAU_fuel_high,DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,275,
+case fuel_high,RD_ENERGY,NDC_fuel_high,DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,275,
+case fuel_high,RD_ENERGY,LTS_fuel_high,DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,275,
+case fuel_high,RD_ENERGY,OPT_fuel_high,DominicanRepublic/RD_ENERGY/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,275,
+case fuel_high,ECU_Energy,BAU_fuel_high,Ecuador/ECU_Energy/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,304,
+case fuel_high,ECU_Energy,NDC_fuel_high,Ecuador/ECU_Energy/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,304,
+case fuel_high,ECU_Energy,LTS_fuel_high,Ecuador/ECU_Energy/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,304,
+case fuel_high,ECU_Energy,OPT_fuel_high,Ecuador/ECU_Energy/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,304,
+case fuel_high,GUA_ENERGY,BAU_fuel_high,Guatemala/GUA_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,225,
+case fuel_high,GUA_ENERGY,NDC_fuel_high,Guatemala/GUA_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,225,
+case fuel_high,GUA_ENERGY,LTS_fuel_high,Guatemala/GUA_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,225,
+case fuel_high,GUA_ENERGY,OPT_fuel_high,Guatemala/GUA_ENERGY/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,225,
+case fuel_high,HON_ENERGY,BAU_fuel_high,Honduras/HON_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,207,
+case fuel_high,HON_ENERGY,NDC_fuel_high,Honduras/HON_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,207,
+case fuel_high,HON_ENERGY,LTS_fuel_high,Honduras/HON_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,207,
+case fuel_high,HON_ENERGY,OPT_fuel_high,Honduras/HON_ENERGY/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,207,
+case fuel_high,JAM_ENERGY,BAU_fuel_high,Jamaica/JAM_ENERGY/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,335,
+case fuel_high,JAM_ENERGY,NDC_fuel_high,Jamaica/JAM_ENERGY/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,335,
+case fuel_high,JAM_ENERGY,LTS_fuel_high,Jamaica/JAM_ENERGY/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,335,
+case fuel_high,JAM_ENERGY,OPT_fuel_high,Jamaica/JAM_ENERGY/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,335,
+case fuel_high,JAM_TRANSPORT,BAU_fuel_high,Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_high_FINAL_0/BAU_fuel_high_FINAL_0.txt,0,
+case fuel_high,JAM_TRANSPORT,NDC_fuel_high,Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_high_FINAL_0/NDC_fuel_high_FINAL_0.txt,0,
+case fuel_high,JAM_TRANSPORT,LTS_fuel_high,Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_high_FINAL_0/LTS_fuel_high_FINAL_0.txt,0,
+case fuel_high,JAM_TRANSPORT,OPT_fuel_high,Jamaica/JAM_TRANSPORT/Executables/OPT_fuel_high_FINAL_0/OPT_fuel_high_FINAL_0.txt,0,
+case fuel_low,CR_ENERGY,BAU_fuel_low,CostaRica/CR_ENERGY/t1_confection/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,225,
+case fuel_low,CR_ENERGY,NDC_fuel_low,CostaRica/CR_ENERGY/t1_confection/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,225,
+case fuel_low,CR_ENERGY,LTS_fuel_low,CostaRica/CR_ENERGY/t1_confection/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,225,
+case fuel_low,CR_ENERGY,OPT_fuel_low,CostaRica/CR_ENERGY/t1_confection/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,225,
+case fuel_low,RD_ENERGY,BAU_fuel_low,DominicanRepublic/RD_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,275,
+case fuel_low,RD_ENERGY,NDC_fuel_low,DominicanRepublic/RD_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,275,
+case fuel_low,RD_ENERGY,LTS_fuel_low,DominicanRepublic/RD_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,275,
+case fuel_low,RD_ENERGY,OPT_fuel_low,DominicanRepublic/RD_ENERGY/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,275,
+case fuel_low,ECU_Energy,BAU_fuel_low,Ecuador/ECU_Energy/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,304,
+case fuel_low,ECU_Energy,NDC_fuel_low,Ecuador/ECU_Energy/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,304,
+case fuel_low,ECU_Energy,LTS_fuel_low,Ecuador/ECU_Energy/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,304,
+case fuel_low,ECU_Energy,OPT_fuel_low,Ecuador/ECU_Energy/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,304,
+case fuel_low,GUA_ENERGY,BAU_fuel_low,Guatemala/GUA_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,225,
+case fuel_low,GUA_ENERGY,NDC_fuel_low,Guatemala/GUA_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,225,
+case fuel_low,GUA_ENERGY,LTS_fuel_low,Guatemala/GUA_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,225,
+case fuel_low,GUA_ENERGY,OPT_fuel_low,Guatemala/GUA_ENERGY/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,225,
+case fuel_low,HON_ENERGY,BAU_fuel_low,Honduras/HON_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,207,
+case fuel_low,HON_ENERGY,NDC_fuel_low,Honduras/HON_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,207,
+case fuel_low,HON_ENERGY,LTS_fuel_low,Honduras/HON_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,207,
+case fuel_low,HON_ENERGY,OPT_fuel_low,Honduras/HON_ENERGY/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,207,
+case fuel_low,JAM_ENERGY,BAU_fuel_low,Jamaica/JAM_ENERGY/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,335,
+case fuel_low,JAM_ENERGY,NDC_fuel_low,Jamaica/JAM_ENERGY/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,335,
+case fuel_low,JAM_ENERGY,LTS_fuel_low,Jamaica/JAM_ENERGY/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,335,
+case fuel_low,JAM_ENERGY,OPT_fuel_low,Jamaica/JAM_ENERGY/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,335,
+case fuel_low,JAM_TRANSPORT,BAU_fuel_low,Jamaica/JAM_TRANSPORT/Executables/BAU_fuel_low_FINAL_0/BAU_fuel_low_FINAL_0.txt,0,
+case fuel_low,JAM_TRANSPORT,NDC_fuel_low,Jamaica/JAM_TRANSPORT/Executables/NDC_fuel_low_FINAL_0/NDC_fuel_low_FINAL_0.txt,0,
+case fuel_low,JAM_TRANSPORT,LTS_fuel_low,Jamaica/JAM_TRANSPORT/Executables/LTS_fuel_low_FINAL_0/LTS_fuel_low_FINAL_0.txt,0,
+case fuel_low,JAM_TRANSPORT,OPT_fuel_low,Jamaica/JAM_TRANSPORT/Executables/OPT_fuel_low_FINAL_0/OPT_fuel_low_FINAL_0.txt,0,
+case dry_hydro,CR_ENERGY,BAU_dry_hydro,CostaRica/CR_ENERGY/t1_confection/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,52,factor 0.7834; hydro PWRHYDDAM|PWRHYDROR; 156 activity limit cells
+case dry_hydro,CR_ENERGY,NDC_dry_hydro,CostaRica/CR_ENERGY/t1_confection/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,52,factor 0.7834; hydro PWRHYDDAM|PWRHYDROR; 156 activity limit cells
+case dry_hydro,CR_ENERGY,LTS_dry_hydro,CostaRica/CR_ENERGY/t1_confection/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,52,factor 0.7834; hydro PWRHYDDAM|PWRHYDROR; 156 activity limit cells
+case dry_hydro,CR_ENERGY,OPT_dry_hydro,CostaRica/CR_ENERGY/t1_confection/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,52,factor 0.7834; hydro PWRHYDDAM|PWRHYDROR; 48 activity limit cells
+case dry_hydro,RD_ENERGY,BAU_dry_hydro,DominicanRepublic/RD_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,78,factor 0.5535; hydro PPHDAM|PPHROR|PPDHYD; 442 activity limit cells
+case dry_hydro,RD_ENERGY,NDC_dry_hydro,DominicanRepublic/RD_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,78,factor 0.5535; hydro PPHDAM|PPHROR|PPDHYD; 442 activity limit cells
+case dry_hydro,RD_ENERGY,LTS_dry_hydro,DominicanRepublic/RD_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,78,factor 0.5535; hydro PPHDAM|PPHROR|PPDHYD; 442 activity limit cells
+case dry_hydro,RD_ENERGY,OPT_dry_hydro,DominicanRepublic/RD_ENERGY/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,78,factor 0.5535; hydro PPHDAM|PPHROR|PPDHYD; 48 activity limit cells
+case dry_hydro,ECU_Energy,BAU_dry_hydro,Ecuador/ECU_Energy/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,312,factor 0.8415; hydro PPHD|PPIHD|PPHDAMAB|PPHDAMAM|PPHDAMAS|PPHDAMPM|PPHDAMPS|PPHRORAB|PPHRORAM|PPHRORAS|PPHRORPM|PPHRORPS; 858 activity limit cells
+case dry_hydro,ECU_Energy,NDC_dry_hydro,Ecuador/ECU_Energy/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,312,factor 0.8415; hydro PPHD|PPIHD|PPHDAMAB|PPHDAMAM|PPHDAMAS|PPHDAMPM|PPHDAMPS|PPHRORAB|PPHRORAM|PPHRORAS|PPHRORPM|PPHRORPS; 858 activity limit cells
+case dry_hydro,ECU_Energy,LTS_dry_hydro,Ecuador/ECU_Energy/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,312,factor 0.8415; hydro PPHD|PPIHD|PPHDAMAB|PPHDAMAM|PPHDAMAS|PPHDAMPM|PPHDAMPS|PPHRORAB|PPHRORAM|PPHRORAS|PPHRORPM|PPHRORPS; 858 activity limit cells
+case dry_hydro,ECU_Energy,OPT_dry_hydro,Ecuador/ECU_Energy/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,312,factor 0.8415; hydro PPHD|PPIHD|PPHDAMAB|PPHDAMAM|PPHDAMAS|PPHDAMPM|PPHDAMPS|PPHRORAB|PPHRORAM|PPHRORAS|PPHRORPM|PPHRORPS; 300 activity limit cells
+case dry_hydro,GUA_ENERGY,BAU_dry_hydro,Guatemala/GUA_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,52,factor 0.707; hydro PPHDAM|PPHROR; 208 activity limit cells
+case dry_hydro,GUA_ENERGY,NDC_dry_hydro,Guatemala/GUA_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,52,factor 0.707; hydro PPHDAM|PPHROR; 208 activity limit cells
+case dry_hydro,GUA_ENERGY,LTS_dry_hydro,Guatemala/GUA_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,52,factor 0.707; hydro PPHDAM|PPHROR; 208 activity limit cells
+case dry_hydro,GUA_ENERGY,OPT_dry_hydro,Guatemala/GUA_ENERGY/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,52,factor 0.707; hydro PPHDAM|PPHROR; 48 activity limit cells
+case dry_hydro,HON_ENERGY,BAU_dry_hydro,Honduras/HON_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,52,factor 0.6765; hydro PPHDAM|PPHROR; 234 activity limit cells
+case dry_hydro,HON_ENERGY,NDC_dry_hydro,Honduras/HON_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,52,factor 0.6765; hydro PPHDAM|PPHROR; 234 activity limit cells
+case dry_hydro,HON_ENERGY,LTS_dry_hydro,Honduras/HON_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,52,factor 0.6765; hydro PPHDAM|PPHROR; 234 activity limit cells
+case dry_hydro,HON_ENERGY,OPT_dry_hydro,Honduras/HON_ENERGY/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,52,factor 0.6765; hydro PPHDAM|PPHROR; 48 activity limit cells
+case dry_hydro,JAM_ENERGY,BAU_dry_hydro,Jamaica/JAM_ENERGY/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,62,factor 0.5276; hydro PPHDAM|PPHROR; 213 activity limit cells
+case dry_hydro,JAM_ENERGY,NDC_dry_hydro,Jamaica/JAM_ENERGY/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,62,factor 0.5276; hydro PPHDAM|PPHROR; 213 activity limit cells
+case dry_hydro,JAM_ENERGY,LTS_dry_hydro,Jamaica/JAM_ENERGY/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,62,factor 0.5276; hydro PPHDAM|PPHROR; 213 activity limit cells
+case dry_hydro,JAM_ENERGY,OPT_dry_hydro,Jamaica/JAM_ENERGY/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,62,factor 0.5276; hydro PPHDAM|PPHROR; 58 activity limit cells
+case dry_hydro,JAM_TRANSPORT,BAU_dry_hydro,Jamaica/JAM_TRANSPORT/Executables/BAU_dry_hydro_FINAL_0/BAU_dry_hydro_FINAL_0.txt,0,factor 0.5276; hydro ; 0 activity limit cells
+case dry_hydro,JAM_TRANSPORT,NDC_dry_hydro,Jamaica/JAM_TRANSPORT/Executables/NDC_dry_hydro_FINAL_0/NDC_dry_hydro_FINAL_0.txt,0,factor 0.5276; hydro ; 0 activity limit cells
+case dry_hydro,JAM_TRANSPORT,LTS_dry_hydro,Jamaica/JAM_TRANSPORT/Executables/LTS_dry_hydro_FINAL_0/LTS_dry_hydro_FINAL_0.txt,0,factor 0.5276; hydro ; 0 activity limit cells
+case dry_hydro,JAM_TRANSPORT,OPT_dry_hydro,Jamaica/JAM_TRANSPORT/Executables/OPT_dry_hydro_FINAL_0/OPT_dry_hydro_FINAL_0.txt,0,factor 0.5276; hydro ; 0 activity limit cells

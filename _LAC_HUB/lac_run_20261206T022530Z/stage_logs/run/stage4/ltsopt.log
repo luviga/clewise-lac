@@ -1,0 +1,7 @@
+{'command': 'ltsopt', 'model': 'CR_ENERGY', 'scenario': 'LTSOPT', 'file': 'CostaRica/CR_ENERGY/t1_confection/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 78, 'note': 'placeholder limits on CO2e_DE|CO2e_PWR|CO2e_TRN'}
+{'command': 'ltsopt', 'model': 'RD_ENERGY', 'scenario': 'LTSOPT', 'file': 'DominicanRepublic/RD_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 26, 'note': 'placeholder limits on CO2e_sources'}
+{'command': 'ltsopt', 'model': 'ECU_Energy', 'scenario': 'LTSOPT', 'file': 'Ecuador/ECU_Energy/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 26, 'note': 'placeholder limits on CO2e_sources'}
+{'command': 'ltsopt', 'model': 'GUA_ENERGY', 'scenario': 'LTSOPT', 'file': 'Guatemala/GUA_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 26, 'note': 'placeholder limits on CO2e_sources'}
+{'command': 'ltsopt', 'model': 'HON_ENERGY', 'scenario': 'LTSOPT', 'file': 'Honduras/HON_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 26, 'note': 'placeholder limits on CO2e_sources'}
+{'command': 'ltsopt', 'model': 'JAM_ENERGY', 'scenario': 'LTSOPT', 'file': 'Jamaica/JAM_ENERGY/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 31, 'note': 'placeholder limits on CO2e_sources'}
+{'command': 'ltsopt', 'model': 'JAM_TRANSPORT', 'scenario': 'LTSOPT', 'file': 'Jamaica/JAM_TRANSPORT/Executables/LTSOPT_FINAL_0/LTSOPT_FINAL_0.txt', 'changed': 0, 'note': 'no energy_cap label written (transport model)'}
