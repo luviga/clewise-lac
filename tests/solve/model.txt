@@ -1,0 +1,13 @@
+# Small linear model with one unique optimum, for test_solve.py.
+# Two plants serve a demand in each year at least cost; plant P2 has a build limit.
+set TECHNOLOGY;
+set YEAR;
+param Cost{TECHNOLOGY};
+param Demand{YEAR};
+param MaxActivity{TECHNOLOGY, YEAR}, default 1e9;
+var Activity{t in TECHNOLOGY, y in YEAR} >= 0, <= MaxActivity[t, y];
+var TotalCost >= 0;
+minimize cost: TotalCost;
+s.t. DefineCost: TotalCost = sum{t in TECHNOLOGY, y in YEAR} Cost[t] * Activity[t, y];
+s.t. MeetDemand{y in YEAR}: sum{t in TECHNOLOGY} Activity[t, y] >= Demand[y];
+end;

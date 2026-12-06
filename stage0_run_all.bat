@@ -7,7 +7,7 @@ cd /d "%~dp0"
 
 for /f "usebackq tokens=1-4 delims=|" %%a in (`py lac_tables.py solver-runs S0`) do (
     echo Running %%a...
-    glpsol -m "%%b" -d "%%c" -o "%%d"
+    py -I solve.py -m "%%b" -d "%%c" -o "%%d"
     echo.
 )
 
