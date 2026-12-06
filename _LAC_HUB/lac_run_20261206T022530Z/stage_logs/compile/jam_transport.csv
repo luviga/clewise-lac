@@ -1,0 +1,4 @@
+model,scenario,status,objective,seconds_model,steps
+Jamaica/JAM_TRANSPORT,BAU,OPTIMAL,69505.77752,71,a2: exit 0; b1: exit 0; b2: exit 1
+Jamaica/JAM_TRANSPORT,LTS,OPTIMAL,57720.20076,71,a2: exit 0; b1: exit 0; b2: exit 1
+Jamaica/JAM_TRANSPORT,NDC,OPTIMAL,61821.49805,71,a2: exit 0; b1: exit 0; b2: exit 1

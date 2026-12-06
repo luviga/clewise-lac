@@ -1,0 +1,3 @@
+solver,found,status,objective,seconds,objective_rel_difference,tolerance,gate
+glpk,yes,OPTIMAL,160443.1312,82.0,8.943e-07,1e-06,pass
+cplex,yes,OPTIMAL,160443.274681944,135.6,8.943e-07,1e-06,pass

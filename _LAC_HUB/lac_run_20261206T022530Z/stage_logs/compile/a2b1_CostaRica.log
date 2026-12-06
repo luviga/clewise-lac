@@ -1,0 +1,5 @@
+CostaRica A2 exit 0 14 s
+CostaRica B1 exit 0 146 s
+   1_confection\Executables\BAU_0\BAU_0.txt OPTIMAL OFL_Cost = 94344.28217 (MINimum)
+   1_confection\Executables\NDC_0\NDC_0.txt OPTIMAL OFL_Cost = 92574.64637 (MINimum)
+   1_confection\Executables\LTS_0\LTS_0.txt OPTIMAL OFL_Cost = 91556.80907 (MINimum)

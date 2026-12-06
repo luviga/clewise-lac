@@ -1,0 +1,119 @@
+$ python.exe stage0_capacity_check.py
+======================================================================
+STAGE 0: Capacity Ceiling Check
+======================================================================
+Loaded HEADROOM_DECOMPOSITION: 8382 rows
+
+============================================================
+CostaRica
+
+  BAU:
+    10 PP techs × 30 years | 157 violations (Share_A > Share_B)
+
+  NDC:
+    10 PP techs × 30 years | 157 violations (Share_A > Share_B)
+
+  LTS:
+    10 PP techs × 30 years | 156 violations (Share_A > Share_B)
+
+============================================================
+DominicanRepublic
+
+  BAU:
+    29 PP techs × 33 years | 293 violations (Share_A > Share_B)
+
+  NDC:
+    29 PP techs × 33 years | 293 violations (Share_A > Share_B)
+
+  LTS:
+    29 PP techs × 33 years | 293 violations (Share_A > Share_B)
+
+============================================================
+Ecuador
+
+  BAU:
+    31 PP techs × 30 years | 224 violations (Share_A > Share_B)
+
+  NDC:
+    33 PP techs × 30 years | 616 violations (Share_A > Share_B)
+
+  LTS:
+    33 PP techs × 30 years | 574 violations (Share_A > Share_B)
+
+============================================================
+Guatemala
+
+  BAU:
+    15 PP techs × 33 years | 111 violations (Share_A > Share_B)
+
+  NDC:
+    15 PP techs × 33 years | 199 violations (Share_A > Share_B)
+
+  LTS:
+    15 PP techs × 33 years | 191 violations (Share_A > Share_B)
+
+============================================================
+Honduras
+
+  BAU:
+    20 PP techs × 33 years | 91 violations (Share_A > Share_B)
+
+  NDC:
+    20 PP techs × 33 years | 163 violations (Share_A > Share_B)
+
+  LTS:
+    20 PP techs × 33 years | 149 violations (Share_A > Share_B)
+
+============================================================
+Jamaica
+
+  BAU:
+    15 PP techs × 35 years | 109 violations (Share_A > Share_B)
+
+  NDC:
+    15 PP techs × 35 years | 74 violations (Share_A > Share_B)
+
+  LTS:
+    15 PP techs × 35 years | 74 violations (Share_A > Share_B)
+
+[Wrote] STAGE0_CAPACITY_CEILING.csv (8731 rows)
+[Wrote] STAGE0_CEILING_VIOLATIONS.csv (3924 rows)
+
+======================================================================
+VIOLATIONS SUMMARY: 3924 cases where LowerLimit > ProductionPotential
+======================================================================
+          Country Scenario   N
+        CostaRica      BAU 157
+        CostaRica      LTS 156
+        CostaRica      NDC 157
+DominicanRepublic      BAU 293
+DominicanRepublic      LTS 293
+DominicanRepublic      NDC 293
+          Ecuador      BAU 224
+          Ecuador      LTS 574
+          Ecuador      NDC 616
+        Guatemala      BAU 111
+        Guatemala      LTS 191
+        Guatemala      NDC 199
+         Honduras      BAU  91
+         Honduras      LTS 149
+         Honduras      NDC 163
+          Jamaica      BAU 109
+          Jamaica      LTS  74
+          Jamaica      NDC  74
+
+Worst violations (largest Share_A - Share_B):
+  Ecuador/LTS PPWNDON 2050: LL=182.07 PJ > Ceiling=0.07 PJ (Share 88.8% > 0.0%)
+  Ecuador/LTS PPWNDON 2049: LL=172.16 PJ > Ceiling=0.07 PJ (Share 85.2% > 0.0%)
+  Ecuador/LTS PPWNDON 2048: LL=162.98 PJ > Ceiling=0.07 PJ (Share 81.8% > 0.0%)
+  Ecuador/LTS PPWNDON 2047: LL=153.64 PJ > Ceiling=0.07 PJ (Share 78.3% > 0.0%)
+  Ecuador/LTS PPWNDON 2046: LL=144.71 PJ > Ceiling=0.07 PJ (Share 74.9% > 0.0%)
+  Ecuador/LTS PPWNDON 2045: LL=135.15 PJ > Ceiling=0.07 PJ (Share 71.3% > 0.0%)
+  Ecuador/LTS PPWNDON 2044: LL=126.64 PJ > Ceiling=0.07 PJ (Share 67.8% > 0.0%)
+  Ecuador/LTS PPWNDON 2043: LL=117.64 PJ > Ceiling=0.07 PJ (Share 64.2% > 0.0%)
+  Jamaica/LTS PPPVT 2050: LL=21.23 PJ > Ceiling=0.55 PJ (Share 64.8% > 1.7%)
+  Jamaica/LTS PPPVT 2049: LL=20.50 PJ > Ceiling=0.55 PJ (Share 64.4% > 1.7%)
+
+======================================================================
+DONE.
+Stage 1 reads STAGE0_CAPACITY_CEILING.csv as a cap per tech/year.

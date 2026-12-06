@@ -37,3 +37,4 @@ X1,X,WARN,year-to-year change of energy emissions or generation or new capacity 
 X2,X,FAIL,each loaded renewable share target (held after its year) and each energy emission reduction against BAU is met within tolerance,results
 X3,X,WARN,results for history years identical across scenarios within tolerance,results
 X4,X,FAIL,"in every energy model, the energy emissions of LTS in every year after lts_equals_ndc_until are at most those of NDC, within x2_tolerance as a share of the NDC value",results
+X5,X,FAIL,"every power plant (a name of group power_plant_prefix) whose CapitalCost in the solved data file is absent or at or below placeholder_cost_at_or_below in any year after history_end_year has zero activity (within abs_tol) in every year after history_end_year of every solved scenario and case; read from the technology activity table written beside the results summary",results

@@ -1,0 +1,7 @@
+{'command': 'opt', 'model': 'CR_ENERGY', 'scenario': 'OPT', 'file': 'CostaRica/CR_ENERGY/t1_confection/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 1987, 'note': '2392 pin keys, 2678 physical keys, 780 kept keys'}
+{'command': 'opt', 'model': 'RD_ENERGY', 'scenario': 'OPT', 'file': 'DominicanRepublic/RD_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 3078, 'note': '2938 pin keys, 3380 physical keys, 676 kept keys'}
+{'command': 'opt', 'model': 'ECU_Energy', 'scenario': 'OPT', 'file': 'Ecuador/ECU_Energy/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 1809, 'note': '1430 pin keys, 5980 physical keys, 182 kept keys'}
+{'command': 'opt', 'model': 'GUA_ENERGY', 'scenario': 'OPT', 'file': 'Guatemala/GUA_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 2337, 'note': '2418 pin keys, 3328 physical keys, 520 kept keys'}
+{'command': 'opt', 'model': 'HON_ENERGY', 'scenario': 'OPT', 'file': 'Honduras/HON_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 2394, 'note': '2106 pin keys, 2808 physical keys, 468 kept keys'}
+{'command': 'opt', 'model': 'JAM_ENERGY', 'scenario': 'OPT', 'file': 'Jamaica/JAM_ENERGY/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 919, 'note': '620 pin keys, 2976 physical keys, 0 kept keys'}
+{'command': 'opt', 'model': 'JAM_TRANSPORT', 'scenario': 'OPT', 'file': 'Jamaica/JAM_TRANSPORT/Executables/OPT_FINAL_0/OPT_FINAL_0.txt', 'changed': 0, 'note': '0 pin keys, 589 physical keys, 2232 kept keys'}

@@ -1,0 +1,5 @@
+Ecuador A2 exit 0 18 s
+Ecuador B1 exit 0 154 s
+   ECU_Energy\\Executables\\LTS_0\LTS_0.txt OPTIMAL OFL_Cost = 164740.6701 (MINimum)
+   ECU_Energy\\Executables\\BAU_0\BAU_0.txt OPTIMAL OFL_Cost = 143231.6335 (MINimum)
+   ECU_Energy\\Executables\\NDC_0\NDC_0.txt OPTIMAL OFL_Cost = 165724.0839 (MINimum)
