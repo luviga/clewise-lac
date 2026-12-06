@@ -327,6 +327,111 @@ solved LTS energy emissions of the label and year of the same run (read with `st
 The LTSOPT file holds the no-limit default there, marked by a comment line, until the run writes the values.
 Which scenarios each case runs on, the solver and the run order belong to LAC_RUN.
 
+### Stage 4 run order (LAC_RUN, December 2026)
+
+The cases run on BAU, NDC, LTS and OPT, never on LTS-OPT (decision of 2 to 5 December 2026); LTS is solved before
+LTS-OPT and the LTS-OPT limits are written from the solved LTS of the same run:
+
+```
+py stage4_apply.py opt
+py stage4_apply.py ltsopt
+py stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT
+py stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
+py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
+py -I gates --point final --stage4
+py -I stage4_run.py --jobs 3 --log <folder>/stage4_solves.csv
+```
+
+`stage4_run.py` solves through `solve.py`, one step after the other, writing each output beside its data file as
+Stage 3 does (`<folder>_output.txt`). The models are the energy-chain models of `config/gates/models.csv`; the folders
+and the order come from `scenario_catalogue.csv` and `stage4_cases.csv`:
+
+1. `base`: the `in_use` scenarios of the models without Stage 3 (JAM_TRANSPORT), from their compiled `_0` files;
+2. `opt`: OPT of every model;
+3. `ltsopt-limits`: `stage4_apply.py ltsopt-limits` for each country with an energy model, from the solved LTS output
+   of the run; a country whose LTS is not OPTIMAL gets no limits and its LTSOPT is not solved;
+4. `ltsopt`: LTSOPT of every model (an LTSOPT file that still holds its placeholder comment is not solved);
+   JAM_TRANSPORT has no `energy_cap` label and keeps the no-limit value;
+5. `cases`: every case of `stage4_cases.csv` on the `in_use` scenarios and OPT, every model.
+
+`--steps` runs named steps only, `--files` named data files only. A solve that is not OPTIMAL is recorded and the run
+goes on with every solve that does not depend on it.
+
+---
+
+## Solver (LAC_RUN, December 2026)
+
+Every solve of Stages 0, 3 and 4 goes through one entry point, `solve.py`, and the solver is one cell of a table:
+
+```
+py -I solve.py -m <model> -d <data> -o <output>
+```
+
+| Key of `config/execution/solver.csv` | What it holds |
+|---|---|
+| `solver` | `cplex` or `glpk`: the solver of every solve of a run |
+| `cplex_threads`, `cplex_random_seed` | the CPLEX settings of the OSTRAM recipe (Climate-Lead-Group/OSTRAM, LAC execution settings) |
+| `two_solver_objective_rel_tol` | the share by which two solvers of the same linear problem may differ on the objective |
+
+- `glpk`: `glpsol -m <model> -d <data> -o <output>` and nothing else.
+- `cplex` (the OSTRAM recipe): `glpsol --wlp <output>.lp --check` writes the problem, `cplex -c` solves it (logfile,
+  read, threads, randomseed, parallel 1 for a deterministic solve, optimize, write `<output>.sol`), and `solve.py`
+  writes `<output>` in the layout of a GLPK `-o` file: the header lines (`Status:` and `Objective:` with GLPK's words
+  and digits) and the column section with every variable under its MathProg name and its values on the next line, so
+  `stage3_results.parse_glpk_output`, `stage0_collect_outputs.py` and `stage4_apply.py ltsopt-limits` read it
+  unchanged. The columns follow CPLEX's order and the row section is not written. A problem CPLEX finds infeasible
+  gets the status glpsol prints for it (`UNDEFINED`, objective 0) and a conflict from CPLEX's conflict refiner in
+  `<output>.conflict.txt`. The problem file is deleted after the solve; a solution file over 500 MB after its
+  conversion. With `cplex`, the model's own post-solve tables (`SelectedResults.csv`) are not written.
+- The environment variable `LAC_SOLVE_LOG` names a CSV file to which every solve appends one row (time, data file,
+  solver, status, objective, seconds, CPLEX log file).
+- Both solvers are found by name on PATH. `stage0_run_all.bat` and `stage3_run_all.bat` call `solve.py`;
+  `stage0_run.py` writes `stage0_run_all.bat` again with a direct `glpsol` line per run, so a run puts the tracked
+  file back before the Stage 0 solves. The B1 runners keep their own `glpsol` call: no later step reads a B1 solve
+  output.
+- Two-solver gate: before a run with `cplex`, one model is solved with both solvers through `solve.py`; CPLEX must be
+  found, OPTIMAL and within `two_solver_objective_rel_tol` of GLPK on the objective. Otherwise the cell is set to
+  `glpk` and the whole run uses GLPK. Switching the solver is the one cell `solver`.
+- Tests: `py test_solve.py` (the small model of `tests/solve/`; a test that needs CPLEX is skipped when `cplex` is not
+  on PATH).
+
+---
+
+## Result tables (LAC_RUN, December 2026)
+
+```
+py -I results_tables.py <folder> --pace <folder>/pace_limits_by_group.csv
+py -I gates --point results --results-file <folder>/results_summary.csv --out <folder>/gates_results
+```
+
+`results_tables.py` reads the outputs of Stage 3 (BAU, NDC and LTS from the FINAL files), of the models without
+Stage 3 (their compiled files) and of Stage 4 (OPT, LTSOPT and the cases), and writes in the named folder:
+
+| File | What it holds |
+|---|---|
+| `results_summary.csv` | one row per model, scenario, case (empty for the base scenarios) and year: total discounted cost, energy emissions per `energy_report` label and their total, renewable share of power plant generation, generation and new capacity by plant group; the format the `results` point reads |
+| `paper_indicators.csv` | long format (country, model, scenario, case, year, indicator, value, unit): energy emissions by label and in total, generation, new capacity, renewable share, final fuel use by fuel, total and cumulative discounted cost and its parts (capital net of salvage, fixed, variable, fuel, emission penalty) by cost group; every indicator also as its difference from BAU of the same model and case; rows of model `country total` |
+| `technology_activity.csv` | activity and capital cost of every power plant, every year (read by X5) |
+| `build_limit_binding.csv` | OPT, LTSOPT and the cases on OPT: every power plant and year where new capacity reaches TotalAnnualMaxCapacityInvestment, with its plant group and the basis of the OPT rule 7 limit |
+
+Groups come from `config/scenarios/technology_types.csv`: `plant_group` (plant groups by name token, first matching
+row in table order, else `other`), `cost_group` (power plants, fuel supply and imports, vehicles, other, by name
+prefix, first matching row, else `other`), and the renewable share from `hydro_token` and `renewable_token`. Final
+fuel use is the use of a fuel that a fuel supply or import technology, or a transmission or distribution technology,
+produces, by every technology outside those groups and the power plants. Each output read is kept beside it as
+`<output>.extract.pkl` and used again while the output is unchanged.
+
+Country totals: `config/results/country_totals.csv` says which models enter the total of their country (column
+`in_country_total`). Jamaica's energy, emissions and costs come from JAM_ENERGY alone; JAM_TRANSPORT is reported in
+its own rows (country Jamaica, model JAM_TRANSPORT) and never summed into a Jamaica total (decision of 5 December
+2026).
+
+Results point: X1 to X4 read `results_summary.csv` keyed by country, model and scenario label (the scenario, or
+`<scenario>_<case>` for a case), so two models of one country and the cases stay apart. X5 (FAIL): every power plant
+whose capital cost is absent from the solved data file or at or below `placeholder_cost_at_or_below` in any year after
+`history_end_year` has zero activity, within `abs_tol`, in every year after `history_end_year` of every solved
+scenario and case (`technology_activity.csv` beside the results summary).
+
 ---
 
 ## Check suite commands and tables (LAC_STAGE4_INPUTS, December 2026)

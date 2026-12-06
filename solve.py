@@ -109,7 +109,7 @@ def read_lp_bounds(lp_path):
     """{lp column name: (lower, upper)} of the Bounds section of a problem file written by glpsol --wlp; a column
     absent from it has the bounds 0 and +inf. None stands for no bound."""
     num = r'([-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?|[-+]?[Ii]nf(?:inity)?)'
-    pats = [(re.compile(rf'^\s*(\S+)\s+free\s*$'), lambda m: (m.group(1), None, None)),
+    pats = [(re.compile(r'^\s*(\S+)\s+free\s*$'), lambda m: (m.group(1), None, None)),
             (re.compile(rf'^\s*{num}\s*<=\s*(\S+)\s*<=\s*{num}\s*$'),
              lambda m: (m.group(2), _bound(m.group(1)), _bound(m.group(3)))),
             (re.compile(rf'^\s*(\S+)\s*>=\s*{num}\s*$'), lambda m: (m.group(1), _bound(m.group(2)), None)),
@@ -162,8 +162,39 @@ def column_line(j, name, stat, value, lo, up, dual):
     return f'{head}{stat} {g13(value)} {lb} {ub} {marg}' + '\n'
 
 
+_VAR = re.compile(r'^\s*<variable name="([^"]*)" index="(\d+)" status="(\w*)" value="([^"]*)"'
+                  r'(?: reducedCost="([^"]*)")?')
+
+
 def read_sol(sol_path):
-    """Header attributes and [(index, lp name, status, value, reduced cost)] of a CPLEX .sol file."""
+    """Header attributes and [(index, lp name, status, value, reduced cost)] of a CPLEX .sol file. CPLEX writes one
+    variable element per line; those lines are read with a pattern (fast), any other layout with the XML parser."""
+    head, cols = {}, []
+    with open(sol_path, encoding='utf-8') as fh:
+        text_head = []
+        fast = True
+        state = 'before'  # the header element: before, in, after
+        for ln in fh:
+            if state != 'after':
+                if '<header' in ln:
+                    state = 'in'
+                if state == 'in':
+                    text_head.append(ln)
+                    if '/>' in ln:
+                        state = 'after'
+                continue
+            if '<variable ' in ln:
+                m = _VAR.match(ln)
+                if not m or '&' in ln:
+                    fast = False
+                    break
+                cols.append((int(m.group(2)), m.group(1), m.group(3), float(m.group(4)), float(m.group(5) or 0)))
+        if fast:
+            m = re.search(r'<header\s(.*?)/>', ''.join(text_head), re.S)
+            head = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1))) if m else {}
+            if head:
+                cols.sort()
+                return head, cols
     head, cols = {}, []
     for _, el in ET.iterparse(sol_path, events=('end',)):
         if el.tag == 'header':
@@ -187,8 +218,6 @@ def glpk_counts(text):
                      ('nzobj', r'Number of non-zeros \(objrow\)\s*=\s*(\d+)')):
         m = re.search(pat, text)
         c[key] = int(m.group(1)) if m else 0
-    m = re.search(r'Writing problem data to', text)
-    c['written'] = bool(m)
     return c
 
 

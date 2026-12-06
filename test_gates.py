@@ -743,6 +743,72 @@ def test_X3_history_results_identical():
     assert found(bad, "X3", "WARN") and not found(good, "X3")
 
 
+X_HEAD = ["country", "model", "scenario", "case", "year", "energy_emissions_kt", "gen_pj_solar", "newcap_gw_solar",
+          "renewable_share"]
+
+
+def results_case_mc(tmp: Path, rows, activity=None):
+    """A results summary with the columns model and case (rows as X_HEAD) and, when given, a technology activity
+    table beside it (X5)."""
+    results_case(tmp, [], "")
+    (tmp / "config" / "scenarios").mkdir(parents=True, exist_ok=True)
+    shutil.copy(HERE / "config" / "scenarios" / "technology_types.csv",
+                tmp / "config" / "scenarios" / "technology_types.csv")
+    f = tmp / "results_summary.csv"
+    with open(f, "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(X_HEAD)
+        w.writerows(rows)
+    if activity is not None:
+        with open(tmp / "technology_activity.csv", "w", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["country", "model", "scenario", "case", "technology", "year", "plant_group", "activity_pj",
+                        "capital_cost", "capital_cost_in_file"])
+            w.writerows(activity)
+    return list(layer_x(tmp, f, ctx(point="results", root=tmp)))
+
+
+def test_X5_placeholder_cost_plant_produces_nothing():
+    """X5 fails for a power plant with a capital cost at or below placeholder_cost_at_or_below (or absent from the
+    file) after the last history year that produces after it; history output, a sourced cost or no output pass."""
+    summ = [["X", "XM", "BAU", "", 2030, 100, 5, 0, 0.5]]
+    ok = [["X", "XM", "BAU", "", "PPGEO", 2024, "geothermal", 3.0, 1.0, "yes"],      # history year only
+          ["X", "XM", "BAU", "", "PPGEO", 2030, "geothermal", 0.0, 1.0, "yes"],
+          ["X", "XM", "BAU", "", "PPHDAM", 2030, "hydro", 5.0, 2500.0, "yes"],      # sourced cost
+          ["X", "XM", "BAU", "", "DIST_DSL", 2030, "other", 9.0, 0.0, "no"]]        # not a power plant
+    bad_cost = ok + [["X", "XM", "BAU", "fuel_high", "PPPVDS", 2031, "solar", 0.2, 1.0, "yes"]]
+    bad_absent = ok + [["X", "XM", "OPT", "", "PWRSUG", 2040, "bioenergy", 0.5, 0.0, "no"]]
+    with tempfile.TemporaryDirectory() as tmp:
+        good = results_case_mc(Path(tmp), summ, ok)
+    with tempfile.TemporaryDirectory() as tmp:
+        bad1 = results_case_mc(Path(tmp), summ, bad_cost)
+    with tempfile.TemporaryDirectory() as tmp:
+        bad2 = results_case_mc(Path(tmp), summ, bad_absent)
+    assert not found(good, "X5"), good
+    x1 = [r for r in bad1 if r["check"] == "X5"]
+    x2 = [r for r in bad2 if r["check"] == "X5"]
+    assert len(x1) == 1 and x1[0]["technology"] == "PPPVDS" and x1[0]["scenario"] == "BAU_fuel_high", x1
+    assert x1[0]["model"] == "XM" and x1[0]["class"] == "FAIL"
+    assert len(x2) == 1 and x2[0]["technology"] == "PWRSUG" and "absent" in x2[0]["values"], x2
+
+
+def test_X5_without_activity_table_fails():
+    with tempfile.TemporaryDirectory() as tmp:
+        rows = results_case_mc(Path(tmp), [["X", "XM", "BAU", "", 2030, 100, 5, 0, 0.5]])
+    assert found(rows, "X5", "FAIL")
+
+
+def test_X_rows_keyed_by_model_and_case():
+    """With the columns model and case, the rows of two models of one country and of a case are kept apart: a case
+    row does not replace the base row of the same year, and X3 compares a case with BAU of the same model."""
+    rows = [["X", "XE", "BAU", "", 2023, 100, 5, 0, 0.5], ["X", "XE", "BAU", "dry", 2023, 187, 5, 0, 0.5],
+            ["X", "XT", "BAU", "", 2023, 9, 0, 0, ""], ["X", "XT", "NDC", "", 2023, 9, 0, 0, ""]]
+    with tempfile.TemporaryDirectory() as tmp:
+        out = results_case_mc(Path(tmp), rows, [])
+    x3 = [r for r in out if r["check"] == "X3"]
+    assert len(x3) == 1 and x3[0]["model"] == "XE" and x3[0]["scenario"] == "BAU_dry", x3
+
+
 def test_result_fields():
     assert FIELDS[:2] == ["check", "class"]
 
