@@ -83,13 +83,9 @@ def extract_param_block(filepath, param_name):
     return result, default_val
 
 
-def controller_slice(df, country, scenario):
-    sub = df[(df["Country"] == country) & (df["Scenario"] == scenario)]
-    yr_cols = [c for c in sub.columns if isinstance(c, (int, float))]
-    out = {}
-    for _, row in sub.iterrows():
-        out[row["Tech"]] = {int(y): float(row[y]) for y in yr_cols}
-    return out
+# The controller values a FINAL file must hold: the same function as stage3_apply.py, so the LTS-equals-NDC rule
+# (lts_equals_ndc_until) applies here too (LAC_RUN_FIX step 6)
+controller_slice = S3A.controller_slice
 
 
 def main():

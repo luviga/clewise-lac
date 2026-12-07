@@ -2568,6 +2568,7 @@ if __name__ == '__main__':
                 #
                 elif modeshift_params[ scenario_list[s] ][ this_set ][ 'Type' ] == 'Linear':
                     y_ini = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 0 ]
+                    y_ini = LT.policy_start_year( y_ini, scenario_list[s] )  # LAC_RUN_FIX rule D1: the line starts at scenario_start_year at the earliest
                     v_2030 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1 ]
                     v_2040 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 2 ]                
                     v_2050 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 3 ]
@@ -2652,6 +2653,7 @@ if __name__ == '__main__':
                     
                     if modeshift_params[ scenario_list[s] ][ this_set ][ 'Type' ] == 'Linear':
                         y_ini = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 0 ]
+                        y_ini = LT.policy_start_year( y_ini, scenario_list[s] )  # LAC_RUN_FIX rule D1: the line starts at scenario_start_year at the earliest
                         v_2030 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1 ]
                         v_2040 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 2 ]                
                         v_2050 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 3 ]
@@ -3564,6 +3566,9 @@ if __name__ == '__main__':
                 #########################################################################################
                 if this_type == 'Linear':
                     y_ini  = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 0 ] # This is not used / remove in future versions.
+                    y_ini = LT.policy_start_year( y_ini, scenario_list[s] )  # LAC_RUN_FIX rule D1: the line starts at scenario_start_year at the earliest
+                    # LAC_RUN_FIX rule D1: the line of a scenario other than the base starts from the base share of the years up to its start
+                    _ta_anchor = LT.scenario( 'base' ) if LT.scenario( 'base' ) in stable_scenarios else scenario_list[s]
                     v_milestones = adoption_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1: ]
                     #
                     known_years_ini = [e for e in range(BY_INT, int(y_ini)+1)]
@@ -3577,13 +3582,13 @@ if __name__ == '__main__':
                     #
                     ### if this_sector == 'Industry':
                     # Here we must know the initial share (extracting the group values):
-                    group_set_range_indices = [ i for i, x in enumerate(stable_scenarios[scenario_list[s]]['TotalTechnologyAnnualActivityLowerLimit']['t']) if x == str(group_tech_set)]
-                    group_value_list = stable_scenarios[scenario_list[s]]['TotalTechnologyAnnualActivityLowerLimit']['value'][group_set_range_indices[0]:group_set_range_indices[-1]+1]
+                    group_set_range_indices = [ i for i, x in enumerate(stable_scenarios[_ta_anchor]['TotalTechnologyAnnualActivityLowerLimit']['t']) if x == str(group_tech_set)]
+                    group_value_list = stable_scenarios[_ta_anchor]['TotalTechnologyAnnualActivityLowerLimit']['value'][group_set_range_indices[0]:group_set_range_indices[-1]+1]
                     group_value_list = [ float( group_value_list[j] ) for j in range( len( group_value_list ) ) ]
 
-                    this_set_range_indices = [ i for i, x in enumerate(stable_scenarios[scenario_list[s]]['TotalTechnologyAnnualActivityLowerLimit']['t']) if x == str(this_set)]
+                    this_set_range_indices = [ i for i, x in enumerate(stable_scenarios[_ta_anchor]['TotalTechnologyAnnualActivityLowerLimit']['t']) if x == str(this_set)]
                     if len( this_set_range_indices ) != 0:
-                        value_list = stable_scenarios[scenario_list[s]]['TotalTechnologyAnnualActivityLowerLimit']['value'][ this_set_range_indices[0]:this_set_range_indices[-1]+1 ]
+                        value_list = stable_scenarios[_ta_anchor]['TotalTechnologyAnnualActivityLowerLimit']['value'][ this_set_range_indices[0]:this_set_range_indices[-1]+1 ]
                         value_list = [ float( value_list[j] ) for j in range( len( value_list ) ) ]
                         known_value_ini = []
                         for y in range( len( time_range_vector ) ):
@@ -4316,6 +4321,10 @@ if __name__ == '__main__':
         #########################################################################################
 
     print('  finished, now to processing')
+    # LAC_RUN_FIX rule D1 (start year): in every scenario other than the base, every value of a year up to
+    # scenario_start_year (config/scenarios/rules/stage_controller.csv) takes the base value, except the keys of
+    # config/scenarios/rules/start_year_exceptions.csv (lac_tables.apply_start_year_rule)
+    print( '  start year rule, values changed:', LT.apply_start_year_rule( stable_scenarios, LT.model_of_folder( os.path.dirname( os.path.abspath( __file__ ) ) ), dict( zip( list_param_default_value_params, list_param_default_value_value ) ) ) )
     #sys.exit()
 
     scenario_list = list( stable_scenarios.keys() ) # This applies for all other scenarios

@@ -15,8 +15,10 @@ config/gates/models.csv (kind energy or transport); the folders and the order co
                  Stage 3 (models table, stage3 not yes), from their compiled <scenario>_0 files;
   opt            the scenario of role opt, every model;
   ltsopt-limits  for each country with a model of kind energy: stage4_apply.py ltsopt-limits from the solved
-                 output of the scenario of role lts of the same run (the LTS-OPT emission limits); a country whose
-                 LTS output is missing or not OPTIMAL gets no limits and its LTSOPT file is not solved;
+                 output of the scenario of role lts of the same run (the LTS-OPT emission limits, which
+                 stage4_apply.py ltsopt already writes from the same output since LAC_RUN_FIX; the step writes them
+                 again); a country whose LTS output is missing or not OPTIMAL gets no limits and its LTSOPT file is
+                 not solved;
   ltsopt         the scenario of role lts_optimal, every model;
   cases          every case of config/scenarios/stage4_cases.csv (in table order) on the scenarios of group in_use
                  and the scenario of role opt (never on lts_optimal), every model.

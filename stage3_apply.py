@@ -160,6 +160,19 @@ def controller_slice(df, country, scenario):
     return out
 
 
+def start_year_rule(content, base_txt, model_dir, scenario):
+    """Start year (decision D1 of 6 December 2026): every value of a year up to scenario_start_year (stage controller)
+    of a scenario other than the base takes the value of the base FINAL file, except the keys of
+    config/scenarios/rules/start_year_exceptions.csv (scenario_rules.apply_history). Returns (content, log rows)."""
+    with open(base_txt, "r", encoding="utf-8", errors="replace", newline="") as f:
+        base = f.read().replace("\r\n", "\n")
+    exc = LT.start_year_exceptions(LT.model_of_folder(model_dir))
+    keep = lambda par, toks, y: any(  # noqa: E731
+        r["scenario"] == scenario and r["parameter"] == par and int(r["first_year"]) <= y <= int(r["last_year"])
+        and all(not r[c] or r[c] in toks for c in ("technology", "fuel", "emission")) for r in exc)
+    return SR.apply_history(content, base, int(LT.controller("scenario_start_year")), keep=keep)
+
+
 # =====================================================================
 # TXT PARSER / PATCHER
 # =====================================================================
@@ -842,6 +855,17 @@ def main():
                         content, "ReserveMarginTagTechnology", region, txt_years,
                         {t: 1 for t in firm_generators}, log, "technology"
                     )
+
+            # Start year rule (decision D1): through scenario_start_year this scenario equals the base FINAL file
+            if scenario != LT.scenario("base"):
+                base_txt = model_dir / "Executables" / f"{LT.scenario('base')}_FINAL_0" / f"{LT.scenario('base')}_FINAL_0.txt"
+                if not base_txt.exists():
+                    log.append(f"  [ERROR] start year rule: no base FINAL file {base_txt.name}")
+                    summary.append((tag, "ERROR", n_lower, n_upper, log))
+                    continue
+                content, sy_log = start_year_rule(content, base_txt, model_dir, scenario)
+                log.append(f"  Start year rule (through {LT.controller('scenario_start_year')}): "
+                           f"{sum(r[2] for r in sy_log)} values set to the base FINAL file")
 
             # Write patched .txt
             # Write patched .txt (restore original line endings)

@@ -6,10 +6,12 @@ the tables read by lac_tables.py.
   hydrogen   every technology of group `hydrogen` of config/scenarios/technology_types.csv (production,
              distribution, vehicles and end uses that take or give a hydrogen fuel) gets an activity upper limit
              of 0 in every year, and every activity lower limit it has is set to 0 (removed).
-  history    every value of a policy scenario in a year up to history_end_year (stage_controller.csv) equals the
-             BAU value of the same parameter, indices and year (history is the same in every scenario). A row
-             that BAU lacks takes the parameter default in those years; a BAU row that the policy file lacks is
-             added with the BAU history and the default in later years.
+  history    every value of a policy scenario in a year up to scenario_start_year (stage_controller.csv; decision
+             D1 of 6 December 2026: through that year every scenario is BAU) equals the BAU value of the same
+             parameter, indices and year, except the keys of config/scenarios/rules/start_year_exceptions.csv (a
+             published value dated in those years). A row that BAU lacks takes the parameter default in those
+             years; a BAU row that the policy file lacks is added with the BAU values and the default in later
+             years.
 
 Usage:  py scenario_rules.py --root .   [--countries ...]
 Writes _STAGE0_OUTPUT/SCENARIO_RULES_LOG.csv (country, scenario, rule, parameter, values changed).
@@ -152,8 +154,9 @@ def apply_hydrogen(content, country):
                      ('hydrogen', 'TotalTechnologyAnnualActivityLowerLimit', nl)]
 
 
-def apply_history(content, base_content, last_year):
-    """Policy values of years up to last_year take the BAU values (see the module text)."""
+def apply_history(content, base_content, last_year, keep=None):
+    """Policy values of years up to last_year take the BAU values (see the module text). keep(param, tokens, year):
+    True for a key that keeps its own value (tokens: the slice indices and the row label)."""
     log = []
     pb, bb = blocks(content), blocks(base_content)
     for param in sorted(pb, key=lambda p: -pb[p][0]):   # from the end, so earlier offsets stay valid
@@ -210,8 +213,9 @@ def apply_history(content, base_content, last_year):
             if i > 0 and years is not None and len(parts) == len(years) + 1:
                 k, vals = parts[0], parts[1:]
                 bv = bmap.get((cur_slice, k))
+                toks = {t for t in cur_slice.strip('[]:').split(',')[1:] if t != '*'} | {k}
                 for j, y in enumerate(years):
-                    if y > last_year:
+                    if y > last_year or (keep is not None and keep(param, toks, y)):
                         continue
                     want = bv.get(y, dflt) if bv is not None else dflt
                     if abs(float(vals[j]) - float(want)) > 1e-12:
@@ -257,7 +261,7 @@ def main():
     ap.add_argument('--countries', nargs='*', default=[])
     a = ap.parse_args()
     root = Path(a.root).resolve()
-    last = LT.controller('history_end_year')
+    last = LT.controller('scenario_start_year')
     base = LT.scenario('base')
     rows = []
     for c in LT.countries():
@@ -278,7 +282,10 @@ def main():
                 continue
             content, crlf = _read(p)
             content, lg1 = apply_hydrogen(content, c)
-            content, lg2 = apply_history(content, bcontent, last)
+            exc = LT.start_year_exceptions(LT.model_of_folder(ex.parent))
+            content, lg2 = apply_history(content, bcontent, last, keep=lambda par, toks, y, sc=sc, exc=exc: any(
+                r['scenario'] == sc and r['parameter'] == par and int(r['first_year']) <= y <= int(r['last_year'])
+                and all(not r[c] or r[c] in toks for c in ('technology', 'fuel', 'emission')) for r in exc))
             _write(p, content, crlf)
             rows += [(c, sc) + r for r in lg1 + lg2]
         print(c, 'done:', sum(r[4] for r in rows if r[0] == c), 'values changed')

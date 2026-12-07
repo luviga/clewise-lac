@@ -12,4 +12,3 @@ for /f "usebackq tokens=1-4 delims=|" %%a in (`py lac_tables.py solver-runs FINA
 
 echo.
 echo All Stage 3 FINAL runs complete!
-pause
