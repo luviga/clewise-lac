@@ -498,6 +498,33 @@ def test_R13_vehicle_without_cost_that_keeps_bau_limits_passes():
     assert found(bad, "R13", "FAIL") and "vehicle type" in bad[0]["message"], bad
 
 
+def test_R13_rule8_build_limit_up_to_start_year_is_not_a_release():
+    """LAC_RUN_FIX2: a maximum investment that rule 8 writes up to scenario_start_year (the solved base build, here a
+    no-limit build of 99999 written 99999.1) on a technology without a capital cost is not a released limit; the same
+    key after the start year is (control: R13 fails)."""
+    v = {"SRC": "TRVEH"}
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        s = _r13_spec(v)
+        s["params"]["CapitalCost"] = {k: x for k, x in s["params"]["CapitalCost"].items() if k[1] != "TRVEH"}
+        s["params"]["TotalAnnualMaxCapacityInvestment"] = {("R", "TRVEH", "2025"): 99999}
+        bau = view_of(t, s, "BAU.txt")
+        s8 = copy.deepcopy(s)
+        s8["params"]["TotalAnnualMaxCapacityInvestment"] = {("R", "TRVEH", "2025"): 99999.1}
+        held = view_of(t, s8, "OPT.txt")
+        c = ctx(point="final")
+        good = list(opt_placeholder_cost_open({"BAU": bau, "OPT": held}, c, {"OPT": "opt"}))
+        import gates.standard as GS
+        old = GS.C.controller
+        GS.C.controller = lambda root, key: "2024" if key == "scenario_start_year" else old(root, key)
+        try:
+            bad = list(opt_placeholder_cost_open({"BAU": bau, "OPT": held}, c, {"OPT": "opt"}))
+        finally:
+            GS.C.controller = old
+    assert not found(good, "R13"), good
+    assert found(bad, "R13", "FAIL"), bad
+
+
 def test_D1_large_values_that_differ_are_flagged():
     """A CR_IPPU-like case: two HFC values at or above 99,999 that differ (a demand, not a limit) are flagged by R4 and
     R5; the same pair on a limit parameter, both declared no-limit values of the model, counts as equal."""
@@ -646,6 +673,32 @@ def test_R9_published_value_compiled():
     assert found(res["off"], "R9", "FAIL") and not found(res["exact"], "R9")
 
 
+def test_R9_renewable_share_floor_kept_by_base():
+    """LAC_RUN_FIX2: at the final point a scenario whose implied renewable share is above its published share passes
+    where the base scenario implies that share in the year (the scenario keeps the base share); above it without
+    such a base, and below it, it fails."""
+    path = "CostaRica/CR_ENERGY/t1_confection"
+    res = {}
+    for case, ndc_ren, bau_ren in (("kept base", 7, 7), ("above base", 7, 5), ("published", 5, 3), ("below", 4, 3)):
+        with tempfile.TemporaryDirectory() as tmp:
+            t = Path(tmp)
+            _targets_root(t, [])
+            (t / "inputs" / "scenarios" / "scenario_values.csv").write_text(
+                "country,scenario,lever,lever_kind,year,value,unit,source_id,value_id,note\n"
+                "CostaRica,NDC,renewable_share,share of generation,2025,0.5,fraction,S,S-T1,test\n",
+                encoding="utf-8")
+            names = {"SRC": "PPHYD", "CONV": "PPDSL"}
+            vb = view_of(t, _r13_spec(names, TotalTechnologyAnnualActivityLowerLimit={
+                ("R", "PPHYD", "2025"): bau_ren, ("R", "PPDSL", "2025"): 10 - bau_ren}), "BAU.txt")
+            vn = view_of(t, _r13_spec(names, TotalTechnologyAnnualActivityLowerLimit={
+                ("R", "PPHYD", "2025"): ndc_ren, ("R", "PPDSL", "2025"): 10 - ndc_ren}), "NDC.txt")
+            res[case] = [r for r in published_values_compiled({"path": path}, {"BAU": vb, "NDC": vn},
+                                                               ctx(root=t, point="final"), t)
+                         if r["parameter"] == "renewable share"]
+    assert not res["kept base"] and not res["published"], res
+    assert found(res["above base"], "R9", "FAIL") and found(res["below"], "R9", "FAIL"), res
+
+
 def test_R10_lts_not_below_ndc():
     res = {}
     for case, lts_low in (("above", 1.5), ("below", 0.5)):
@@ -775,11 +828,70 @@ def test_R14_stage4_sources_and_build_limits():
                           "OPT.txt")
         case = view_of(t, _r13_spec(p, SpecifiedAnnualDemand={("R", "DEM", "2025"): 9}), "LTS_fuel_high.txt")
         views = {"BAU": bau, "LTS": lts, "LTSOPT": ltsopt, "OPT": opt_bad, "LTS_fuel_high": case}
-        rows = list(start_year_identity({"model": "TEST"}, views, ctx(root=t, point="final"),
+        rows = list(start_year_identity({"model": "TEST"}, views,
+                                        ctx(root=t, point="final", _rule8={"LTSOPT", "OPT", "LTS_fuel_high"}),
                                         {"LTS": "LTS", "LTSOPT": "LTS", "OPT": "BAU", "LTS_fuel_high": "LTS"}))
     r = found(rows, "R14", "FAIL")
     assert [x["scenario"] for x in r] == ["OPT"], rows
     assert r[0]["parameter"] == "TotalTechnologyAnnualActivityUpperLimit", r
+
+
+def test_R14_rule8_build_limits_of_ndc_left_out_only_where_rule8_writes():
+    """LAC_RUN_FIX2 (F1): the build limits up to the start year (maximum and minimum investment, any technology) of a
+    file rule 8 writes (an NDC FINAL file at the final point) are left out of R14; the same keys in a file rule 8 does
+    not write (an NDC compiled file at the b1 point) fail."""
+    p = {"SRC": "TRVEH"}
+    with tempfile.TemporaryDirectory() as tmp:
+        t = _r14_root(Path(tmp))
+        bau = view_of(t, _r13_spec(p), "BAU.txt")
+        ndc = view_of(t, _r13_spec(p, TotalAnnualMaxCapacityInvestment={("R", "TRVEH", "2025"): 0.5},
+                                   TotalAnnualMinCapacityInvestment={("R", "TRVEH", "2025"): 0.4}), "NDC.txt")
+        views = {"BAU": bau, "NDC": ndc}
+        held = list(start_year_identity({"model": "TEST"}, views, ctx(root=t, point="final", _rule8={"NDC"}),
+                                        {"NDC": "BAU"}))
+        not_held = list(start_year_identity({"model": "TEST"}, views, ctx(root=t, point="b1"), {"NDC": "BAU"}))
+    assert not found(held, "R14"), held
+    assert sorted(x["parameter"] for x in found(not_held, "R14", "FAIL")) == [
+        "TotalAnnualMaxCapacityInvestment", "TotalAnnualMinCapacityInvestment"], not_held
+
+
+def test_X8_published_step_is_a_warning():
+    """LAC_RUN_FIX2: X8 reads config/gates/published_steps.csv; a jump of a listed model, scenario and pair of years is
+    a WARN, the same jump in another pair a FAIL."""
+    from gates.results import no_emission_cliff
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        (t / "config" / "scenarios" / "rules").mkdir(parents=True)
+        (t / "config" / "gates").mkdir(parents=True)
+        for f in ("rules/stage_controller.csv", "scenario_catalogue.csv"):
+            shutil.copy(HERE / "config" / "scenarios" / f, t / "config" / "scenarios" / f)
+        (t / "config" / "gates" / "published_steps.csv").write_text(
+            "model,scenario,from_year,to_year,source_id,value_id,description\n"
+            "XM,NDC,2026,2027,S,S-T1,test\n", encoding="utf-8")
+        yrs = {2026: {"energy_emissions_kt": "100"}, 2027: {"energy_emissions_kt": "70"},
+               2028: {"energy_emissions_kt": "40"}}
+        x = list(no_emission_cliff(t, {(("X", "XM"), "NDC"): yrs}, ["energy_emissions_kt"],
+                                   ctx(point="results", root=t)))
+    assert [(r["year"], r["class"]) for r in x] == [("2027", "WARN"), ("2028", "FAIL")], x
+
+
+def test_X11_backstop_idle():
+    """X11 fails when a backstop (a technology of the backstop activity table) runs in a solved file, one row per
+    run and technology; a missing table fails; zero activity passes."""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        rows = results_case_mc(t, [["X", "XM", "BAU", "", 2030, 100, 5, 0, 0.5]], [])
+        assert found(rows, "X11", "FAIL") and "no backstop" in found(rows, "X11")[0]["message"]
+        (t / "backstop_activity.csv").write_text(
+            "country,model,scenario,case,technology,year,activity_pj,largest_cost\n"
+            "X,XM,BAU,,BACK,2049,0,9999999\n"
+            "X,XM,LTS,,BACK,2049,0.3,9999999\n"
+            "X,XM,LTS,,BACK,2050,3,9999999\n"
+            "X,XM,LTS,fuel_high,BACK,2050,1e-9,9999999\n", encoding="utf-8")
+        from gates.results import backstop_idle
+        x = list(backstop_idle(t, t / "results_summary.csv", ctx(point="results", root=t)))
+    assert [(r["scenario"], r["year"]) for r in x] == [("LTS", "2049")], x
+    assert "2 years" in x[0]["values"], x
 
 
 def results_case(tmp: Path, rows, values):

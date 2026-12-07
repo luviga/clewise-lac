@@ -171,8 +171,11 @@ def check_model(args):
         cr = dict(ctx0)  # R4, R12 and R5 record here the parameters that no file or table gives a default
         main_views = {s: v for s, v in views.items() if s not in s4}
         roles_ = {r["scenario"]: r["role"] for r in C.catalogue(root)}
-        cr["_rule8"] = {s for s in s4 if roles_.get(s) in ("opt", "lts_optimal")
-                        or roles_.get(s4.get(s)) in ("opt", "lts_optimal")}  # OPT rule 8 writes history build limits
+        # rule 8 (stage4_apply.hold_base) writes the build limits up to the start year: OPT and LTSOPT, and since
+        # LAC_RUN_FIX2 (F1 of 7 December 2026) the NDC and LTS FINAL files and every case
+        cr["_rule8"] = set(s4) | ({s for s in main_views if s != base} if point == "final" else set())
+        cr["_emission_limit"] = {s for s in s4 if roles_.get(s) in ("opt", "lts_optimal")
+                                 or roles_.get(s4.get(s)) in ("opt", "lts_optimal")}  # LTS-OPT limit (solved LTS)
         out.extend(history_identity(m, views, cr, m["stage3"] == "yes"))
         out.extend(lts_equals_ndc(m, main_views, cr, m["stage3"] == "yes"))
         out.extend(start_year_identity(m, views, cr, dict({s: base for s in main_views}, **s4)))

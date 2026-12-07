@@ -28,8 +28,8 @@ def _model(r):
 
 def layer_x(root, results_file, ctx, models=None, scenarios=None):
     """X1 to X4 and X6 to X8 and X10 on the results summary, keyed by country, model and scenario label (scenario and
-    case), X5 on the technology activity table, X9 on the fuel balance table and X10 also on the paper indicators
-    table beside it."""
+    case), X5 on the technology activity table, X9 on the fuel balance table, X10 also on the paper indicators
+    table and X11 on the backstop activity table beside it."""
     thr = ctx["thr"]
     rows = C.read_csv(results_file)
     by = defaultdict(dict)
@@ -145,6 +145,7 @@ def layer_x(root, results_file, ctx, models=None, scenarios=None):
     yield from no_emission_cliff(root, by, emi_cols, ctx)
     yield from unused_production(root, results_file, ctx, models, scenarios)
     yield from no_limit_values(root, results_file, ctx)
+    yield from backstop_idle(root, results_file, ctx, models, scenarios)
 
 
 ACTIVITY_FILE = "technology_activity.csv"  # written by results_tables.py beside the results summary
@@ -273,11 +274,15 @@ def emissions_not_above_bau(root, by, emi_cols, ctx):
 
 def no_emission_cliff(root, by, emi_cols, ctx):
     """X8 (FAIL): in BAU, NDC, LTS, OPT and LTSOPT (no case), for every pair of consecutive years whose later year is
-    after scenario_start_year, energy emissions change by at most x1_emissions_jump of the earlier year."""
+    after scenario_start_year, energy emissions change by at most x1_emissions_jump of the earlier year. A pair listed
+    in config/gates/published_steps.csv (a step that a published value dates; LAC_RUN_FIX2) is a WARN."""
     thr = ctx["thr"]
     jump = float(thr["x1_emissions_jump"])
     start = int(float(C.controller(root, "scenario_start_year")))
     scen = _x8_scenarios(root)
+    pf = root / "config" / "gates" / "published_steps.csv"
+    steps = {(r["model"], r["scenario"], int(r["from_year"]), int(r["to_year"])): r["value_id"] or r["source_id"]
+             for r in (C.read_csv(pf) if pf.exists() else [])}
     for ((c, mo), sc), yrs in sorted(by.items()):
         if sc not in scen:
             continue
@@ -291,9 +296,12 @@ def no_emission_cliff(root, by, emi_cols, ctx):
                 if x is None or y is None:
                     continue
                 if abs(y - x) > jump * abs(x):
-                    yield row(c2, "X8", FAIL, parameter=col, year=str(b), values=f"{a} {x:g} -> {b} {y:g}",
+                    pub = steps.get((mo, sc, a, b))
+                    yield row(c2, "X8", WARN if pub else FAIL, parameter=col, year=str(b),
+                              values=f"{a} {x:g} -> {b} {y:g}",
                               message=f"energy emissions change by {100 * (y - x) / x if x else float('inf'):.1f} "
-                                      f"percent in one year after the start year {start}")
+                                      f"percent in one year after the start year {start}"
+                                      + (f" (published step {pub}, config/gates/published_steps.csv)" if pub else ""))
 
 
 FUEL_BALANCE_FILE = "fuel_balance.csv"  # written by results_tables.py beside the results summary
@@ -346,3 +354,35 @@ def no_limit_values(root, results_file, ctx):
                                    if r.get("scenario") else ""), "X10", FAIL, parameter=k if k != "value" else
                               r.get("indicator", k), year=r.get("year", ""), values=f"{x:g} in {f.name}",
                               message=f"a result value at or above the no-limit value {big:g}")
+
+
+BACKSTOP_FILE = "backstop_activity.csv"  # written by results_tables.py beside the results summary (LAC_RUN_FIX2)
+
+
+def backstop_idle(root, results_file, ctx, models=None, scenarios=None):
+    """X11 (FAIL): every technology whose VariableCost, FixedCost or CapitalCost in the solved data file is at or above
+    backstop_cost_at_or_above (a backstop) has zero activity (within abs_tol) in every year of every solved scenario
+    and case (backstop activity table beside the results summary: model, scenario, case, technology, year,
+    activity_pj, largest_cost). One row per model, run and technology, with the years it runs."""
+    thr = ctx["thr"]
+    f = results_file.parent / BACKSTOP_FILE
+    if not f.exists():
+        yield row(dict(ctx, model="", scenario=""), "X11", FAIL, parameter=BACKSTOP_FILE,
+                  message="no backstop activity table beside the results summary")
+        return
+    tol = float(thr["abs_tol"])
+    runs = defaultdict(list)
+    for r in C.read_csv(f):
+        if models and r["country"] not in models and _model(r) not in models:
+            continue
+        if scenarios and r["scenario"] not in scenarios:
+            continue
+        if (_f(r["activity_pj"]) or 0.0) > tol:
+            runs[(_model(r), _label(r), r["technology"])].append(r)
+    for (mo, sc, t), rs in sorted(runs.items()):
+        rs.sort(key=lambda r: int(r["year"]))
+        top = max(rs, key=lambda r: _f(r["activity_pj"]))
+        yield row(dict(ctx, model=mo, scenario=sc), "X11", FAIL, technology=t, year=rs[0]["year"],
+                  values=f"activity in {len(rs)} years ({rs[0]['year']} to {rs[-1]['year']}), at most "
+                         f"{_f(top['activity_pj']):g} PJ in {top['year']}; cost {_f(top['largest_cost']):g}",
+                  message="a backstop (a cost at or above backstop_cost_at_or_above) runs in a solved file")

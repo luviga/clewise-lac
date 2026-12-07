@@ -26,6 +26,9 @@ Writes in <out folder>:
                          after history_end_year (the plants check X5 reads), with its new capacity and activity
   smoothness.csv         per model and scenario without a case, the three largest year-to-year changes of energy
                          emissions and of generation by plant group whose later year is after history_end_year
+  backstop_activity.csv  every technology whose VariableCost, FixedCost or CapitalCost in the data file is at or above
+                         backstop_cost_at_or_above in some year (a backstop), every run and year: its activity (PJ)
+                         and its largest such cost; read by check X11
 
 Groups come from config/scenarios/technology_types.csv: plant_group (generation and new capacity by plant group, by
 token, first matching row), cost_group (discounted cost by technology group, by prefix, first matching row),
@@ -97,7 +100,8 @@ def runs(root):
 
 
 # ------------------------------------------------------------------------------------------------ reading
-DATA_PICKS = ('CapitalCost', 'TotalAnnualMaxCapacityInvestment', 'SpecifiedAnnualDemand', 'AccumulatedAnnualDemand')
+DATA_PICKS = ('CapitalCost', 'TotalAnnualMaxCapacityInvestment', 'SpecifiedAnnualDemand', 'AccumulatedAnnualDemand',
+              'VariableCost', 'FixedCost')
 
 
 def data_picks(data):
@@ -137,9 +141,22 @@ def extract(args):
 
 
 # ------------------------------------------------------------------------------------------------ tables of one run
+def backstop_rows(m, scen, case, ex, act, cost_hi):
+    """Rows of backstop_activity.csv of one solved run: every technology with a VariableCost, FixedCost or
+    CapitalCost of the data file at or above cost_hi in some year, every year of the run (LAC_RUN_FIX2 step 1)."""
+    top = defaultdict(float)
+    for p in ('VariableCost', 'FixedCost', 'CapitalCost'):
+        cells, _ = ex['data'].get(p, ({}, None))
+        for k, v in cells.items():
+            if v is not None and v >= cost_hi:
+                top[k[1]] = max(top[k[1]], v)
+    return [dict(country=m['country'], model=m['model'], scenario=scen, case=case, technology=t, year=y,
+                 activity_pj=act.get((t, y), 0.0), largest_cost=top[t]) for t in sorted(top) for y in ex['years']]
+
+
 def run_tables(root, m, scen, case, ex, ctx):
-    """(summary rows, indicator rows, activity rows, binding rows, fuel balance rows, left-out rows) of one solved
-    run."""
+    """(summary rows, indicator rows, activity rows, binding rows, fuel balance rows, left-out rows, backstop rows)
+    of one solved run."""
     c = m['country']
     pre = tuple(LT.techs('power_plant_prefix'))
     hyd, ren = LT.techs('hydro_token'), LT.techs('renewable_token')
@@ -318,7 +335,7 @@ def run_tables(root, m, scen, case, ex, ctx):
                                      group=pg.get('group', ''), technology=t, year=y, limit_gw=lim, new_capacity_gw=b,
                                      group_limit_gw=pg.get('limit_written_gw', ''),
                                      limit_basis=pg.get('limit_basis', 'no plant group of the pace table')))
-    return summ, ind, acts, bind, fbal, lout
+    return summ, ind, acts, bind, fbal, lout, backstop_rows(m, scen, case, ex, act, ctx['backstop_cost'])
 
 
 def smoothness(summ, last, floor, base_scenarios):
@@ -431,6 +448,7 @@ def main(argv=None):
                 pace[(r['model'], t)] = r
     ctx = dict(last=int(LT.controller('history_end_year')), rel_tol=float(thr['rel_tol']),
                placeholder_cost=float(thr['placeholder_cost_at_or_below']),
+               backstop_cost=float(thr['backstop_cost_at_or_above']),
                abs_tol=float(thr['abs_tol']), print_rel=5e-6, no_limit=no_limit, pace=pace,
                roles={r['scenario']: r['role'] for r in _csv(root / 'config' / 'scenarios' / 'scenario_catalogue.csv')})
     todo, info = [], []
@@ -444,9 +462,10 @@ def main(argv=None):
     write(out / 'results_runs.csv', info)
     with ProcessPoolExecutor(max(1, a.jobs)) as ex:
         exs = list(ex.map(extract, [(str(o), str(d)) for _, _, _, d, o in todo]))
-    summ, ind, acts, bind, fbal, lout = [], [], [], [], [], []
+    summ, ind, acts, bind, fbal, lout, back = [], [], [], [], [], [], []
     for (m, s, case, d, o), e in zip(todo, exs):
-        a_, b_, c_, d_, e_, f_ = run_tables(root, m, s, case, e, ctx)
+        a_, b_, c_, d_, e_, f_, g_ = run_tables(root, m, s, case, e, ctx)
+        back += g_
         summ += a_
         ind += b_
         acts += c_
@@ -492,6 +511,8 @@ def main(argv=None):
     write(out / 'capacity_left_out.csv', lout, ['country', 'model', 'scenario', 'case', 'technology', 'plant_group',
                                                 'reason', 'new_capacity_gw_after_history', 'largest_new_capacity_gw',
                                                 'activity_pj_after_history', 'largest_activity_pj'])
+    write(out / 'backstop_activity.csv', back, ['country', 'model', 'scenario', 'case', 'technology', 'year',
+                                                'activity_pj', 'largest_cost'])
     cat = _csv(root / 'config' / 'scenarios' / 'scenario_catalogue.csv')
     base_sc = LT.scenarios() + [r['scenario'] for r in cat if r['role'] in ('opt', 'lts_optimal')]
     write(out / 'smoothness.csv', smoothness(summ, ctx['last'], float(thr['x1_generation_floor']), base_sc),
