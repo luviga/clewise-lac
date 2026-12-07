@@ -17,7 +17,8 @@ Scripts in a model folder find this file by walking up from their own folder. Lo
 number are cached (the tables are read once per process); lookups that return a list or a dict return a new
 object on every call.
 Command line (used by the batch and shell files):
-  python lac_tables.py solver-runs <S0|FINAL>   one line per solver run: label|model|data|output
+  python lac_tables.py solver-runs <S0|FINAL> [scenario ...]   one line per solver run: label|model|data|output
+                                                (only the named scenarios when some are given)
 """
 import copy
 import csv
@@ -581,15 +582,18 @@ def stage_values(stage, country):
 
 
 # ----------------------------------------------------------------------------- solver runs
-def solver_runs(tag):
+def solver_runs(tag, only=None):
     """(label, model file, data file, output file) of every solver run of a stage (S0 or FINAL), relative to the
     repository root with the operating system's separator, for the countries and scenarios of the tables whose
-    data file exists."""
+    data file exists (only the scenarios of only, when given: BAU FINAL is solved before the NDC and LTS FINAL files
+    take its builds, LAC_RUN_FIX2)."""
     runs = []
     for c in countries():
         mdir = Path(*model_path(c).split('/'))
         model = mdir / country(c)['osemosys_file']
         for s in scenarios():
+            if only and s not in only:
+                continue
             name = f'{s}_{tag}_0'
             data = mdir / 'Executables' / name / f'{name}.txt'
             if not _path(data).exists() or not _path(model).exists():
@@ -600,8 +604,8 @@ def solver_runs(tag):
 
 
 def _main(argv):
-    if len(argv) == 3 and argv[1] == 'solver-runs':
-        for r in solver_runs(argv[2]):
+    if len(argv) >= 3 and argv[1] == 'solver-runs':
+        for r in solver_runs(argv[2], argv[3:]):
             print('|'.join(r))
         return 0
     print(__doc__)

@@ -55,6 +55,8 @@ COUNTRY_MODEL_DIR = LT.country_map("model_dir")
 # Policy targets: the curves Stage 1 built from inputs/scenarios/scenario_values.csv
 # (_STAGE1_OUTPUT/RENEWABLE_TARGETS.csv, read in main through renewable_targets.load)
 import renewable_targets as RT
+import normal_hydrology as NHY  # LAC_RUN_FIX2 (F2, F3): normal hydrology after history_end_year
+NORMAL_FREEZE = {}  # (country, scenario) -> {hydro tech: PJ}, filled in main (normal_hydrology.hydro_freeze_pj)
 TARGETS = {}
 
 # Frozen plants and committed builds, filled by apply_stage2 (written to the FROZEN and FLOOR_LOWER sheets)
@@ -511,6 +513,10 @@ def apply_stage2(s1_data, years, overrides, total_gen, audit_log,
                 correction_boundary = last_ov_year
         else:
             correction_boundary = None  # no corrections for this (c, s)
+        if correction_boundary is None and (c, s) in NORMAL_FREEZE:
+            # LAC_RUN_FIX2 (F2, F3): with normal hydrology every country takes the forward rule from cutoff_year (the
+            # Stage 1 shares, which rest on normal hydrology, up to it), also when it has no correction rows
+            correction_boundary = CUTOFF_YEAR
 
         # Classify techs for this country
         fossil_techs = [t for t in techs if cat.get(t) == "FOSSIL"]
@@ -539,6 +545,12 @@ def apply_stage2(s1_data, years, overrides, total_gen, audit_log,
                 else:
                     # Partial: set overridden techs, renormalize rest within group
                     _apply_partial(s1_data, s2_shares, c, s, techs, y, ov, cat)
+
+            elif y in PLATEAU_YEARS and (c, s) in NORMAL_FREEZE:
+                # LAC_RUN_FIX2 (F2, F3): after history_end_year the plateau years take the Stage 1 shares, which
+                # rest on normal hydrology, not the corrected anchor year
+                for t in techs:
+                    s2_shares[(c, s, t)][y] = s1_data[(c, s, t)]["shares"][y]
 
             elif y in PLATEAU_YEARS and last_ov_year is not None and last_ov_year <= ANCHOR_YEAR:
                 # Freeze propagation: 2025/2026 = corrected 2024
@@ -577,6 +589,9 @@ def apply_stage2(s1_data, years, overrides, total_gen, audit_log,
         hydro_pj_floor = {}
         for t in hydro_techs:
             hydro_pj_floor[t] = boundary_shares[t] * tg_boundary
+        if (c, s) in NORMAL_FREEZE:  # LAC_RUN_FIX2 (F2, F3): the normal hydro freeze in every year after the boundary
+            for t in hydro_techs:
+                hydro_pj_floor[t] = NORMAL_FREEZE[(c, s)].get(t, 0.0)
 
         # Locked (biomass/geo) PJ floor — same logic as hydro
         locked_pj_floor = {}
@@ -1252,6 +1267,13 @@ def main(argv=None):
 
     print("\n[4/6] Loading B1 data (MinCapInvest, CF, AF)...")
     b1_data, cum_mci = load_all_b1(args.root.resolve(), years)
+    nh_tab = NHY.table()
+    for (c, s, t) in s1_data:
+        if c in nh_tab and (c, s) not in NORMAL_FREEZE and COUNTRY_MODEL_DIR.get(c):
+            hyd = sorted({tt for (cc, ss, tt) in s1_data if cc == c and ss == s and classify_tech(tt) == "HYDRO"})
+            NORMAL_FREEZE[(c, s)] = NHY.hydro_freeze_pj(
+                c, args.root.resolve() / c / COUNTRY_MODEL_DIR[c] / "B1_Output_Params" / LT.scenario("base"), hyd,
+                nh_tab)
 
     print("\n[5/6] Applying corrections + forward rebase...")
     audit_log = []

@@ -6,6 +6,10 @@ the tables read by lac_tables.py.
   hydrogen   every technology of group `hydrogen` of config/scenarios/technology_types.csv (production,
              distribution, vehicles and end uses that take or give a hydrogen fuel) gets an activity upper limit
              of 0 in every year, and every activity lower limit it has is set to 0 (removed).
+  routes     every technology of config/scenarios/rules/route_rules.csv (rule B of LAC_RUN_FIX2: a domestic
+             production route of a fuel with no production in the national energy balance in any history year; the
+             table gives the balance and its locator) gets an activity upper limit of 0 in every year, and every
+             activity lower limit it has is set to 0 (removed), in every scenario.
   history    every value of a policy scenario in a year up to scenario_start_year (stage_controller.csv; decision
              D1 of 6 December 2026: through that year every scenario is BAU) equals the BAU value of the same
              parameter, indices and year, except the keys of config/scenarios/rules/start_year_exceptions.csv (a
@@ -154,6 +158,29 @@ def apply_hydrogen(content, country):
                      ('hydrogen', 'TotalTechnologyAnnualActivityLowerLimit', nl)]
 
 
+def route_rules(model_path):
+    """Rows of config/scenarios/rules/route_rules.csv of a model (column model: the model folder path)."""
+    f = Path(LT.__file__).resolve().parent / 'config' / 'scenarios' / 'rules' / 'route_rules.csv'
+    if not f.exists():
+        return []
+    with open(f, encoding='utf-8', newline='') as fh:
+        return [r for r in csv.DictReader(fh) if r['model'] == model_path]
+
+
+def apply_routes(content, model_path):
+    """Route rule B: the technologies of the route rules table get activity upper limit 0 in every year and their
+    activity lower limits set to 0."""
+    ts = {r['technology'] for r in route_rules(model_path) if r['rule'] == 'B'} & techs_in_file(content)
+    if not ts:
+        return content, []
+    yrs, reg = years_of(content), region_of(content)
+    zero = {t: {y: 0.0 for y in yrs} for t in sorted(ts)}
+    content, nu = set_rows(content, 'TotalTechnologyAnnualActivityUpperLimit', zero, yrs, reg)
+    content, nl = set_rows(content, 'TotalTechnologyAnnualActivityLowerLimit', zero, yrs, reg, only_existing=True)
+    return content, [('routes', 'TotalTechnologyAnnualActivityUpperLimit', nu),
+                     ('routes', 'TotalTechnologyAnnualActivityLowerLimit', nl)]
+
+
 def apply_history(content, base_content, last_year, keep=None):
     """Policy values of years up to last_year take the BAU values (see the module text). keep(param, tokens, year):
     True for a key that keeps its own value (tokens: the slice indices and the row label)."""
@@ -274,6 +301,8 @@ def main():
             continue
         bcontent, bcrlf = _read(bpath)
         bcontent, lg = apply_hydrogen(bcontent, c)
+        bcontent, lgr = apply_routes(bcontent, LT.model_path(c))
+        lg += lgr
         _write(bpath, bcontent, bcrlf)
         rows += [(c, base) + r for r in lg]
         for sc in LT.scenarios('policy'):
@@ -282,6 +311,8 @@ def main():
                 continue
             content, crlf = _read(p)
             content, lg1 = apply_hydrogen(content, c)
+            content, lgr = apply_routes(content, LT.model_path(c))
+            lg1 += lgr
             exc = LT.start_year_exceptions(LT.model_of_folder(ex.parent))
             content, lg2 = apply_history(content, bcontent, last, keep=lambda par, toks, y, sc=sc, exc=exc: any(
                 r['scenario'] == sc and r['parameter'] == par and int(r['first_year']) <= y <= int(r['last_year'])

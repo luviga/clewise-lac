@@ -14,6 +14,11 @@ Usage (Windows Anaconda cmd):
     py stage3_apply.py --root C:/path/to/MODELS_LAC_4 --dry-run
     py stage3_apply.py --root C:/path/to/MODELS_LAC_4 --countries CostaRica Jamaica
     py stage3_apply.py --root . --clean
+    py stage3_apply.py --root . --hold-base-builds   (after the BAU FINAL files are solved, before NDC and LTS)
+
+Rule 8 of stage4_apply.py, hold_base (decision F1 of 7 December 2026): with --hold-base-builds, the FINAL file of every
+scenario other than the base keeps the solved new capacity of the base FINAL run through scenario_start_year (maximum
+and minimum investment of every technology); the solved BAU FINAL output must be on disk.
 """
 
 import argparse
@@ -36,7 +41,11 @@ PP_PREFIXES = tuple(LT.techs("power_plant_prefix"))
 FIRST_PATCH_YEAR = LT.controller("first_patch_year", "3")
 RESERVE_MARGIN = LT.controller("reserve_margin", "3")
 UPPER_UNCAPPED = LT.controller("upper_limit_sentinel", "3")  # controller sentinel for "no cap"
-LOWER_TO_UPPER_FACTOR = LT.controller("lower_to_upper_factor", "3")  # tight cap = lower * factor when controller says uncapped but lower > 0
+LOWER_TO_UPPER_FACTOR = LT.controller("lower_to_upper_factor", "3")
+# LAC_RUN_FIX2 step 5 (check X9): a plant whose output costs nothing in the year (no VariableCost above 0, no input
+# fuel) gets upper = lower x this smaller factor: the solver is indifferent to its output and may otherwise run it to
+# its upper limit and leave the electricity unused
+FREE_UPPER_FACTOR = LT.controller("free_output_upper_factor", "3")  # tight cap = lower * factor when controller says uncapped but lower > 0
 # Scenarios with an energy emission cap (inputs/scenarios/scenario_values.csv, lever
 # energy_emission_reduction_vs_bau): from cap_start_year their power plant share pins are released (upper limits
 # open, except the locked plants of Stage 1: biomass, biogas, bagasse, geothermal); frozen output and committed builds
@@ -46,6 +55,61 @@ CAP_START_YEAR = LT.controller("cap_start_year", "3")
 CAP_SCENARIOS = {(r["country"], r["scenario"]) for r in LT._value_rows() if r["lever"] == CAP_LEVER}
 
 COUNTRY_CONFIG = LT.country_table("model_dir")
+
+
+def hold_base_builds(root, countries, scenarios):
+    """Rule 8 of stage4_apply.py on the FINAL files (decision F1 of 7 December 2026): every scenario other than the
+    base keeps the solved new capacity of the base FINAL run through scenario_start_year. Returns the exit code (1 when
+    a solved base output is missing)."""
+    import stage4_apply as S4
+    base = LT.scenario("base")
+    bad = 0
+    for country in countries:
+        cfg = COUNTRY_CONFIG.get(country)
+        if cfg is None:
+            continue
+        exe = root / country / cfg["model_dir"] / "Executables"
+        out = exe / f"{base}_FINAL_0" / f"{base}_FINAL_0_output.txt"
+        if not out.exists():
+            print(f"[ERROR] {country}: no solved {base} FINAL output; solve {base} FINAL first")
+            bad += 1
+            continue
+        newcap = S4.base_new_capacity(out)
+        for scenario in scenarios:
+            if scenario == base:
+                continue
+            f = exe / f"{scenario}_FINAL_0" / f"{scenario}_FINAL_0.txt"
+            if not f.exists():
+                print(f"[SKIP] {country}/{scenario}: no FINAL file")
+                continue
+            df = S4.DataFile(f)
+            rows = S4.hold_base(df, newcap, root=root)
+            df.write(f)
+            ch = sum(1 for p, k, v, n in rows if v is None or abs(n - v) > 1e-12)
+            print(f"{country}/{scenario}: rule 8, {len(rows)} build limit cells up to the start year from the solved "
+                  f"{base} FINAL output, {ch} changed")
+    return 1 if bad else 0
+
+
+def free_output_plants(content):
+    """{(tech, year)} of the technologies whose output costs nothing in the year: no VariableCost above 0 in any mode
+    and no InputActivityRatio above 0 (the block defaults counted). Read from the data file text."""
+    bl = SR.blocks(content)
+    costly = set()
+    for par in ("VariableCost", "InputActivityRatio"):
+        if par not in bl:
+            continue
+        start, end, default = bl[par]
+        if default > 0:
+            return None  # every technology carries a cost or an input by default
+        for sl, years, rows in SR.parse_block(content[start:end]):
+            tech = sl.strip("[]:").split(",")[1] if sl else None
+            for key, vals in rows.items():
+                t = tech or key
+                for y, v in zip(years, vals):
+                    if float(v) > 0:
+                        costly.add((t, y))
+    return costly
 
 
 def capacity_target_techs(country, scenario):
@@ -584,12 +648,17 @@ def main():
     parser.add_argument("--reserve-margin", type=float, default=RESERVE_MARGIN)
     parser.add_argument("--clean", action="store_true",
                         help="Remove all existing _FINAL_0 folders before running")
+    parser.add_argument("--hold-base-builds", action="store_true",
+                        help="only rule 8 (F1): the FINAL files of the scenarios other than the base take the solved "
+                             "base new capacity through scenario_start_year (the base FINAL output is read)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
     if not root.exists():
         print(f"ERROR: root dir not found: {root}")
         sys.exit(1)
+    if args.hold_base_builds:
+        sys.exit(hold_base_builds(root, args.countries or list(COUNTRY_CONFIG.keys()), args.scenarios))
 
     ctrl_path = Path(args.controller) if args.controller else root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
     if not ctrl_path.exists():
@@ -778,6 +847,7 @@ def main():
                 # Zero lower → zero upper (prevent unconstrained techs from producing), in every country.
                 zero_lower_upper = 0.0
                 tight_upper = {}
+                costly = free_output_plants(content)
                 for tech, yr_vals in ctrl_lower.items():
                     if is_pp_tech(tech):
                         def _upper(y, v):
@@ -785,7 +855,9 @@ def main():
                                 if not (is_locked_tech(tech) and keeps_locked_upper(country)):
                                     return LT.controller("uncapped_value", "3")
                                 v = pre_release_lower[tech].get(y, 0.0)
-                            return v * LOWER_TO_UPPER_FACTOR if v > LT.controller("change_tolerance") else zero_lower_upper
+                            fac = FREE_UPPER_FACTOR if (costly is not None and (tech, y) not in costly) \
+                                else LOWER_TO_UPPER_FACTOR
+                            return v * fac if v > LT.controller("change_tolerance") else zero_lower_upper
                         tight_upper[tech] = {y: _upper(y, v) for y, v in yr_vals.items()}
 
                 # Also cap orphan PP techs (in model but not in controller) at zero
@@ -799,7 +871,8 @@ def main():
                     tight_upper, FIRST_PATCH_YEAR, log,
                     default_val=LT.controller("uncapped_value", "3"), uncap_sentinel=None
                 )
-                log.append(f"  Patched UpperLimit: {n_upper} values changed (always lower x {LOWER_TO_UPPER_FACTOR})")
+                log.append(f"  Patched UpperLimit: {n_upper} values changed (lower x {LOWER_TO_UPPER_FACTOR}; plants whose "
+                           f"output costs nothing: lower x {FREE_UPPER_FACTOR})")
 
             # Step 4b: Uncap TotalAnnualMaxCapacity for PP techs
             if args.uncap_pp_maxcap:

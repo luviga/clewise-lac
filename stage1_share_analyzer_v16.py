@@ -84,6 +84,7 @@ PP_PREFIXES         = tuple(LT.techs("power_plant_prefix"))
 # Policy renewable target curves: built per country from inputs/scenarios/scenario_values.csv by
 # renewable_targets.build (published shares, and published capacity turned into a share by the capacity rule)
 import renewable_targets as RT
+import normal_hydrology as NHY  # LAC_RUN_FIX2 (F2, F3): normal hydrology after history_end_year
 TARGETS = {}   # {country: {scenario: {year: (value, basis, value_ids, derivation)}}}
 
 # Upper limits
@@ -424,6 +425,28 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
     for t in hydro_techs:
         hydro_pj_floor[t] = anchor_shares[t] * anchor_eg
 
+    # LAC_RUN_FIX2 (decisions F2 and F3 of 7 December 2026): after history_end_year the shares rest on normal
+    # hydrology (normal_hydrology.py, inputs/history): the hydro freeze is the normal hydro capacity factor x the hydro
+    # capacity in service in anchor_year; the other plants take the normal shares of their groups, split by their
+    # anchor-year proportions; the fossil decline starts from these shares. A country without normal hydrology keeps
+    # the anchor-year shares.
+    nh_tab = NHY.table()
+    normal_of = None
+    proj_anchor = anchor_shares
+    if country in nh_tab:
+        hydro_pj_floor = NHY.hydro_freeze_pj(country, b1_dir / BAU_SCENARIO, hydro_techs, nh_tab)
+        nh_log = []
+
+        def normal_of(year):
+            return NHY.normal_shares(country, emp_gen[BAU_SCENARIO].get(year, 0.0), hydro_pj_floor, anchor_shares,
+                                     historical_shares, nh_tab, nh_log)
+        proj_anchor = {t: normal_of(CUTOFF_YEAR).get(t, 0.0) for t in all_techs}
+        for msg in sorted(set(nh_log)):
+            audit_log.append({"Country": country, "Scenario": BAU_SCENARIO, "Year": "", "Event": "NORMAL_HYDROLOGY",
+                              "Note": msg})
+        print(f"  [Normal hydrology] hydro freeze {sum(hydro_pj_floor.values()):.3f} PJ; shares after "
+              f"{ANCHOR_YEAR} from the normal shares")
+
     for year in years:
         # Historical: use actual per-year recommended shares
         if year <= ANCHOR_YEAR:
@@ -437,10 +460,11 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
                 bau_shares[(t, year)] = historical_shares.get((t, src_year), 0.0)
             continue
 
-        # Plateau (2025-2026): frozen at 2024 anchor
+        # Plateau (2025-2026): frozen at 2024 anchor (normal hydrology when the country has it, LAC_RUN_FIX2)
         if year in PLATEAU_YEARS:
+            ys = normal_of(year) if normal_of is not None else anchor_shares
             for t in all_techs:
-                bau_shares[(t, year)] = anchor_shares[t]
+                bau_shares[(t, year)] = ys.get(t, 0.0)
             continue
 
         # Projection (2027+)
@@ -449,7 +473,7 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
         # Fossils: 1%/yr decline, but respect MinCapInvest floor
         eg = emp_gen[BAU_SCENARIO].get(year, 0.0)
         for t in fossil_techs:
-            base = anchor_shares[t] * (1.0 - FOSSIL_DECLINE_RATE) ** decline_exp
+            base = proj_anchor[t] * (1.0 - FOSSIL_DECLINE_RATE) ** decline_exp
             if eg > 0:
                 mf = mincap_floor(t, year, BAU_SCENARIO)
                 mf_share = mf / eg
@@ -465,19 +489,19 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
                 base = max(base, mf_share)
                 bau_shares[(t, year)] = base
             else:
-                bau_shares[(t, year)] = anchor_shares[t]
+                bau_shares[(t, year)] = proj_anchor[t]
 
         # Non-hydro renewables: gap-fill to 100%
         fossil_sum = sum(bau_shares.get((t, year), 0) for t in fossil_techs)
         hydro_sum = sum(bau_shares.get((t, year), 0) for t in hydro_techs)
-        unknown_sum = sum(anchor_shares.get(t, 0) for t in all_techs if cat[t] == "UNKNOWN")
+        unknown_sum = sum(proj_anchor.get(t, 0) for t in all_techs if cat[t] == "UNKNOWN")
         nh_target = 1.0 - fossil_sum - hydro_sum - unknown_sum
 
-        nh_anchor_sum = sum(anchor_shares.get(t, 0) for t in nh_renew_techs)
+        nh_anchor_sum = sum(proj_anchor.get(t, 0) for t in nh_renew_techs)
         if nh_anchor_sum > LT.controller("zero_tolerance") and nh_target > 0:
             scale = nh_target / nh_anchor_sum
             for t in nh_renew_techs:
-                raw = anchor_shares[t] * scale
+                raw = proj_anchor[t] * scale
                 # Mincap floor check
                 eg = emp_gen[BAU_SCENARIO].get(year, 0.0)
                 if eg > 0:
@@ -487,12 +511,12 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
                 bau_shares[(t, year)] = raw
         else:
             for t in nh_renew_techs:
-                bau_shares[(t, year)] = anchor_shares.get(t, 0.0)
+                bau_shares[(t, year)] = proj_anchor.get(t, 0.0)
 
         # UNKNOWN techs: hold at anchor
         for t in all_techs:
             if cat[t] == "UNKNOWN":
-                bau_shares[(t, year)] = anchor_shares[t]
+                bau_shares[(t, year)] = proj_anchor[t]
 
         # Step 2: renormalize if total exceeds 1.0
         # (can happen when hydro/NH-renewable mincap floors inflate shares)

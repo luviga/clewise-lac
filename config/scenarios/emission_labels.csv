@@ -113,3 +113,4 @@ diesel_blend,9,T5DSLAGR,CO2_DE,CostaRica,B1 runner,fossil carbon dioxide of the 
 diesel_blend,10,T5DSLAGR,CO2e_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
 diesel_blend,11,T5DSLIND,CO2_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
 diesel_blend,12,T5DSLIND,CO2e_DE,CostaRica,B1 runner,fossil carbon dioxide of the end-use technology scaled by the fossil share of the blended fuel
+fugitive_token,1,,FUG,all,route rule (scenario_rules.py),"name token of fugitive emission labels: the emissions of the extraction step of a fuel, kept on their label by the route rule; any other label of a supply technology is a combustion label"

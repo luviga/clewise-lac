@@ -29,11 +29,14 @@ Commands (from the repository root; nothing is solved, but OPT and LTSOPT read t
                                               <scenario>_<case>_FINAL_0 from the FINAL file of each named scenario
   py stage4_apply.py base-check [--out FILE]  feasibility gate before the Stage 4 solves: every limit of each OPT and
                                               LTSOPT file is met by the solved values of its base scenario (BAU for OPT,
-                                              LTS for LTSOPT) within rel_tol and solver_abs_tol; exit 1 on a failure
+                                              LTS for LTSOPT) within rel_tol and solver_abs_tol; every limit of a year up
+                                              to scenario_start_year of the NDC and LTS FINAL files and of every case
+                                              file on BAU, NDC and LTS is met by the solved BAU (LAC_RUN_FIX2, F1);
+                                              exit 1 on a failure
 
 Release of OPT and LTSOPT (decisions D2, D3 and D4 of 6 December 2026; stage controller scenario_start_year s and
-release_years N): through s the file equals its base scenario, except the build limits of power plants, which hold
-the solved builds of the base scenario of those years (rule 8, no building in the past). After s a limit key of class
+release_years N): through s the file equals its base scenario, except the build limits, which hold the solved
+builds of the base scenario of those years (rule 8, no building in the past: hold_base). After s a limit key of class
 pin is released little by little with the factor f(y) = max(0, 1 - (y - s) / N): a lower limit or minimum capacity
 is released value + f(y) x (base value - released value), never above the base value; an upper limit or maximum
 capacity takes its released value. OPT rule 7 gives each plant of a plant group, after s, the larger of the group
@@ -43,6 +46,14 @@ Options: --countries ..., --root DIR, --log FILE (append one line per file writt
 class of every limit key).
 
 A model without Stage 3 (JAM_TRANSPORT) has no FINAL file; its compiled <scenario>_0 file is the base.
+
+Rule 8 (hold_base; decision F1 of 7 December 2026): every scenario and case keeps the solved new capacity of BAU
+through scenario_start_year. For every technology of the file and every year up to s, TotalAnnualMaxCapacityInvestment
+is the solved new capacity of the base raised by solved_ceiling and TotalAnnualMinCapacityInvestment is it lowered
+by solved_floor (half a printed unit or solver_abs_tol, then rounded down at the sixth significant digit, not below
+0). The base is the solved BAU for OPT, for the NDC
+and LTS FINAL files (stage3_apply.py --hold-base-builds) and for the cases on BAU, NDC and LTS; the solved LTS (equal
+to BAU through s) for LTSOPT.
 """
 from __future__ import annotations
 
@@ -255,6 +266,27 @@ def ceil_sig(v, digits=6):
     return round(math.ceil(round(v / q, 6)) * q, max(0, -e) + 1)
 
 
+def floor_sig(v, digits=6):
+    """v rounded down at its sixth significant digit (0 stays 0)."""
+    if v <= 0:
+        return 0.0 if v == 0 else -ceil_sig(-v, digits)
+    e = math.floor(math.log10(v)) - digits + 1
+    q = 10.0 ** e
+    return round(math.floor(round(v / q, 6)) * q, max(0, -e) + 1)
+
+
+def solved_floor(v, digits=6, root=None):
+    """A solved value as a lower limit the solved run meets (rule 8, F1 of 7 December 2026): the mirror of
+    solved_ceiling. The output prints 6 significant digits, so a printed value may lie above the true one by half a
+    unit of its last digit; the value is lowered by the larger of that half unit and solver_abs_tol
+    (config/gates/thresholds.csv), then rounded down at the sixth significant digit, not below 0."""
+    if v <= 0:
+        return 0.0
+    tol = float(thresholds(root or ROOT)["solver_abs_tol"])
+    x = v - max(0.5 * 10.0 ** (math.floor(math.log10(abs(v))) - digits + 1), tol)
+    return max(0.0, floor_sig(x, digits)) if x > 0 else 0.0
+
+
 def solved_ceiling(v, digits=6, root=None):
     """A solved value as a limit the solved run meets: the output prints 6 significant digits and the solver meets
     its constraints within its feasibility tolerance, so the value is raised by the larger of half a unit of the last
@@ -283,6 +315,41 @@ def solved(output, variables):
     from stage3_results import parse_glpk_output
     res = parse_glpk_output(Path(output), list(variables))
     return {v: {tuple(k): val for k, val in res[v]} for v in variables}
+
+
+HOLD_BUILD = ("TotalAnnualMaxCapacityInvestment", "TotalAnnualMinCapacityInvestment")
+
+
+def base_new_capacity(output):
+    """{(tech, year): GW} of NewCapacity of a solved output."""
+    sol = solved(output, ["NewCapacity"])
+    return {(k[1], int(k[2])): v for k, v in sol["NewCapacity"].items()}
+
+
+def hold_base(df, newcap, s=None, root=None, techs=None):
+    """Rule 8, no building in the past (decision F1 of 7 December 2026): for every technology of the data file (or of
+    techs) and every year up to s (scenario_start_year), TotalAnnualMaxCapacityInvestment = solved_ceiling of the
+    solved new capacity of the base and TotalAnnualMinCapacityInvestment = solved_floor of it (newcap:
+    {(tech, year): GW}; a technology the output does not list built 0). Writes the cells that change and returns one
+    row (parameter, key, value before, value after) per cell of the rule."""
+    s = start_year() if s is None else s
+    techs = sorted(techs if techs is not None else technologies(df))
+    out = []
+    for p in HOLD_BUILD:
+        if p not in df.blocks:
+            continue
+        cells = df.cells(p)
+        for t in techs:
+            for y in df.years:
+                if int(y) > s:
+                    continue
+                key = (df.region, t, y)
+                v = value_of(df, cells, p, key)
+                b = newcap.get((t, int(y)), 0.0)
+                new = solved_ceiling(b, root=root) if p == HOLD_BUILD[0] else solved_floor(b, root=root)
+                out.append((p, key, v, new))
+    write_values(df, [(p, k, n) for p, k, v, n in out if v is None or abs(n - v) > 1e-12])
+    return out
 
 
 def is_upper(param):
@@ -760,24 +827,18 @@ def opt_release(root, m, df, classes, digits, compiled=None, base_scen=None, new
                          cls=c, basis=basis, rule=cls.get("rule_id", "") if cls else "none", opt_value=new,
                          traced="yes" if cls else "no", selection=cls.get("selection", "pattern") if cls else "",
                          in_base_file="yes" if key in cells(p) else "no", guard=guard, release_factor=f))
-    # rule 8: no building in the past
-    mi_p, ma_p = "TotalAnnualMinCapacityInvestment", "TotalAnnualMaxCapacityInvestment"
-    if newcap is not None and ma_p in df.blocks:
-        for t in sorted(t for t in technologies(df) if is_power_plant(t)):
-            for y in df.years:
-                if int(y) > s:
-                    continue
-                key = (df.region, t, y)
-                v = value_of(df, cells(ma_p), ma_p, key)
-                mi = value_of(df, cells(mi_p), mi_p, key) or 0.0
-                new = max(solved_ceiling(newcap.get((t, int(y)), 0.0)), mi)
-                rows.append(dict(model=m["model"], parameter=ma_p, technology=t, year=y, key="|".join(key), value=v,
-                                 cls="past", basis="rule 8: solved new capacity of the base scenario up to the start "
-                                 "year (no building in the past)", rule="OPT8", opt_value=new, traced="yes",
-                                 selection="computed", in_base_file="yes" if key in cells(ma_p) else "no",
-                                 guard="", release_factor=""))
     write_values(df, [(r["parameter"], tuple(r["key"].split("|")), r["opt_value"]) for r in rows
                       if abs(r["opt_value"] - r["value"]) > 1e-12])
+    # rule 8: no building in the past (every technology, maximum and minimum investment; F1 of 7 December 2026)
+    if newcap is not None:
+        before = {p: dict(cells(p)) for p in HOLD_BUILD if p in df.blocks}
+        for p, key, v, new in hold_base(df, newcap, s, root):
+            rows.append(dict(model=m["model"], parameter=p, technology=key[1], year=key[2], key="|".join(key),
+                             value=v if v is not None else 0.0, cls="past",
+                             basis="rule 8: solved new capacity of the base scenario up to the start year (no "
+                                   "building in the past)", rule="OPT8", opt_value=new, traced="yes",
+                             selection="computed", in_base_file="yes" if key in before.get(p, {}) else "no",
+                             guard="", release_factor=""))
     return rows, dict(sets, _plant_limits=plant_lim)
 
 
@@ -1016,13 +1077,14 @@ def print_step(v, digits=6):
     return 0.5 * 10.0 ** (math.floor(math.log10(abs(v))) - digits + 1)
 
 
-def base_check(root, m, scen, data, base_data, base_output, thr):
+def base_check(root, m, scen, data, base_data, base_output, thr, last_year=None):
     """Rows of the feasibility gate for one OPT or LTSOPT file: every explicit limit of the parameters of CHECK_VARS
     (limit_parameters of the thresholds table and the emission limits) against the solved value of its base scenario.
     A limit is met when the solved value lies on the right side within rel_tol x |limit| + solver_abs_tol + half a unit
     of the last printed digit of the solved value (print_step); a limit
     at or above the declared no-limit value is met. Every failing key and every key whose value differs from the base
-    file is written; the others are counted."""
+    file is written; the others are counted. With last_year, only the keys of a year up to last_year (F1: a file
+    that holds the solved BAU through the start year)."""
     rel, ab = float(thr["rel_tol"]), float(thr["solver_abs_tol"])
     df, bf = DataFile(data), DataFile(base_data)
     want = {CHECK_VARS[p][0] for p in CHECK_VARS if p in df.blocks}
@@ -1035,6 +1097,8 @@ def base_check(root, m, scen, data, base_data, base_output, thr):
         bcells = bf.cells(p)
         for key, (_, _, lim) in df.cells(p).items():
             if side == "max" and lim >= min(nolim, float(thr["no_limit_at_or_above"])):
+                continue
+            if last_year is not None and not (key[-1].isdigit() and int(key[-1]) <= last_year):
                 continue
             n += 1
             v = sol[var].get(tuple(key), 0.0)
@@ -1147,6 +1211,31 @@ def main(argv=None):
                                 file=data.relative_to(root).as_posix(), changed=nfail,
                                 note=f"{n} limits checked against the solved {bsc}, {nfail} not met"))
                 print(out[-1], flush=True)
+        # F1 (LAC_RUN_FIX2): the NDC and LTS FINAL files and every case on BAU, NDC and LTS, through the start year,
+        # against the solved BAU
+        s = start_year()
+        held = [LT.scenario("ndc"), LT.scenario("lts")]
+        for m in ms:
+            bdata = data_path(root, m, base)
+            outp = bdata.with_name(bdata.stem + "_output.txt")
+            names = [x for x in held if m.get("stage3") == "yes"]
+            names += [f"{sc}_{c}" for sc in [base] + held for c in case_table(root)]
+            for name in names:
+                data = data_path(root, m, name) if name in held else out_path(root, m, name)
+                if not data.exists():
+                    continue
+                if not outp.exists():
+                    out.append(dict(command="base-check", model=m["model"], scenario=name, file="", changed=0,
+                                    note="no solved base output"))
+                    bad += 1
+                    continue
+                rows, n, nfail = base_check(root, m, name, data, bdata, outp, thr, last_year=s)
+                allrows += rows
+                bad += nfail
+                out.append(dict(command="base-check", model=m["model"], scenario=name,
+                                file=data.relative_to(root).as_posix(), changed=nfail,
+                                note=f"{n} limits up to {s} checked against the solved {base}, {nfail} not met"))
+                print(out[-1], flush=True)
         if a.out:
             with open(a.out, "w", newline="", encoding="utf-8") as fh:
                 w = csv.DictWriter(fh, fieldnames=["model", "scenario", "parameter", "key", "limit", "base_value",
@@ -1169,7 +1258,11 @@ def main(argv=None):
         if case not in case_table(root):
             raise SystemExit(f"unknown case {case}")
         cells_rows = []
+        held = {base, LT.scenario("ndc"), LT.scenario("lts")}
         for m in ms:
+            bdata = data_path(root, m, base)
+            bout = bdata.with_name(bdata.stem + "_output.txt")
+            newcap = None
             for sc in a.scenarios:
                 src = data_path(root, m, sc)
                 if not src.exists():
@@ -1187,6 +1280,13 @@ def main(argv=None):
                         f"; no CapacityFactor row: {'|'.join(no_row)}" if no_row else "")
                     cells_rows += [dict(model=m["model"], scenario=sc, technology=t, parameter=p, year=y, before=b,
                                         after=v) for t, p, y, b, v in ch]
+                if sc in held:  # rule 8 (F1 of 7 December 2026): the solved BAU builds through the start year
+                    if not bout.exists():
+                        raise SystemExit(f"{m['model']}: no solved {base} output {bout.name}; BAU is solved first")
+                    if newcap is None:
+                        newcap = base_new_capacity(bout)
+                    h = hold_base(df, newcap, root=root)
+                    note = (note + "; " if note else "") + f"rule 8: {len(h)} build limit cells from the solved {base}"
                 dst = out_path(root, m, f"{sc}_{case}")
                 df.write(dst)
                 out.append(dict(command=f"case {case}", model=m["model"], scenario=f"{sc}_{case}",

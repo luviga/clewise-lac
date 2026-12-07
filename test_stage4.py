@@ -729,6 +729,206 @@ def test_base_check_flags_a_limit_the_base_breaks():
                                                                        "AnnualEmissionLimit"}
 
 
+
+def test_rule8_hold_base_every_technology_min_and_max():
+    """LAC_RUN_FIX2 (F1): hold_base writes, for every technology and every year up to the start year, the maximum
+    investment at the solved ceiling of the base build and the minimum investment rounded down at the sixth
+    significant digit less solver_abs_tol (not below 0); a year after the start year is left alone."""
+    import stage4_apply as S4
+    with tempfile.TemporaryDirectory() as tmp:
+        f = Path(tmp) / "f.txt"
+        f.write_text(HOLD_FILE, encoding="utf-8")
+        df = S4.DataFile(f)
+        rows = S4.hold_base(df, {("PPX", 2025): 1.2345678, ("TRV", 2026): 0.0}, s=2026)
+        df.write(f)
+        df = S4.DataFile(f)
+        ma = {k: v[2] for k, v in df.cells("TotalAnnualMaxCapacityInvestment").items()}
+        mi = {k: v[2] for k, v in df.cells("TotalAnnualMinCapacityInvestment").items()}
+    assert {(r[0], r[1][1], r[1][2]) for r in rows} == {
+        (p, t, y) for p in S4.HOLD_BUILD for t in ("PPX", "TRV") for y in ("2025", "2026")}, rows
+    tol = float(S4.thresholds(S4.ROOT)["solver_abs_tol"])
+    assert ma[("R", "PPX", "2025")] == S4.solved_ceiling(1.2345678) >= 1.2345678
+    assert abs(mi[("R", "PPX", "2025")] - S4.floor_sig(1.2345678 - max(5e-7, tol))) < 1e-12, mi
+    assert mi[("R", "PPX", "2025")] <= 1.2345678 - tol
+    # a printed value rounded up (a no-limit build printed as 1e+11) gives a floor below the true value
+    assert S4.solved_floor(1e11) < 99999999999.0
+    assert ma[("R", "TRV", "2026")] == 0 and ma[("R", "PPX", "2026")] == 0, ma
+    assert mi.get(("R", "TRV", "2025"), 0) == 0
+    assert ma[("R", "PPX", "2027")] == 99999, ma
+
+
+HOLD_FILE = """set REGION := R ;
+set TECHNOLOGY := PPX TRV ;
+set YEAR := 2025 2026 2027 ;
+param TotalAnnualMaxCapacityInvestment default 99999 :=
+[R,*,*]:
+2025 2026 2027 :=
+PPX 99999 99999 99999
+;
+param TotalAnnualMinCapacityInvestment default 0 :=
+;
+"""
+
+
+def test_stage0_plant_need_never_counts_nonplant_above_its_limit():
+    """LAC_RUN_FIX2 step 1: the plant need is delivered less the smaller of the anchor-year non-plant share times
+    delivered and what the non-plant supply may give by its limits; a backstop is never non-plant supply."""
+    import stage0_collect_outputs as S0
+    with tempfile.TemporaryDirectory() as tmp:
+        d = Path(tmp) / "d.txt"
+        d.write_text(NEED_FILE, encoding="utf-8")
+        o = Path(tmp) / "o.txt"
+        o.write_text(NEED_OUT, encoding="utf-8")
+        dy, _ = S0.delivery(o, d, anchor_year=2024)
+    by = {r["Year"]: r for r in dy}
+    assert abs(by[2024]["NonPlant_Share_Anchor"] - 0.2) < 1e-12, by
+    assert abs(by[2030]["Plant_Need_Delivered_PJ"] - (100 - 5)) < 1e-9, by[2030]  # imports held at their limit 5
+    assert abs(by[2024]["Plant_Need_Delivered_PJ"] - 8) < 1e-9, by[2024]  # share 0.2 of 10 below the limit
+    assert abs(by[2030]["Backstop_Delivered_PJ"] - 1) < 1e-9 and by[2030]["NonPlant_Delivered_PJ"] == 0, by[2030]
+
+
+NEED_FILE = """set REGION := R ;
+set TECHNOLOGY := PPX IMP_ELE BACK ;
+set FUEL := ELE ;
+set YEAR := 2024 2030 ;
+set MODE_OF_OPERATION := 1 ;
+param OutputActivityRatio default 0 :=
+[R,*,ELE,1,*]:
+2024 2030 :=
+PPX 1 1
+IMP_ELE 1 1
+BACK 1 1
+;
+param TotalTechnologyAnnualActivityUpperLimit default 99999 :=
+[R,*,*]:
+2024 2030 :=
+IMP_ELE 5 5
+;
+param TotalAnnualMaxCapacity default 99999 :=
+;
+param CapacityToActivityUnit default 1 :=
+;
+param VariableCost default 0 :=
+[R,*,1,*]:
+2024 2030 :=
+BACK 9999999 9999999
+;
+param FixedCost default 0 :=
+;
+param CapitalCost default 0 :=
+;
+"""
+
+NEED_OUT = """Problem:    osemosys
+Status:     OPTIMAL
+Objective:  cost = 100 (MINimum)
+
+   No. Column name  St   Activity     Lower bound   Upper bound    Marginal
+------ ------------ -- ------------- ------------- ------------- -------------
+     1 ProductionByTechnologyAnnual[R,PPX,ELE,2024]
+                    B              8             0
+     2 ProductionByTechnologyAnnual[R,IMP_ELE,ELE,2024]
+                    B              2             0
+     3 ProductionByTechnologyAnnual[R,PPX,ELE,2030]
+                    B             99             0
+     4 ProductionByTechnologyAnnual[R,BACK,ELE,2030]
+                    B              1             0
+"""
+
+
+def test_normal_hydrology_capacity_factor_shares_and_lowest_year():
+    """LAC_RUN_FIX2 (F3): the normal hydro capacity factor is the mean of the yearly factors (mid-year capacity) over
+    the window, the normal share of a group its mean share of the non-hydro plant generation (imports left out), and
+    the lowest factor of the whole record is given with its year."""
+    import normal_hydrology as NHY
+    rec = {"X": {"hydro": {2014: 876.0, 2015: 438.0, 2016: 876.0},
+                 "hydro_capacity": {2014: 200.0, 2015: 200.0, 2016: 200.0},
+                 "coal and petcoke": {2015: 300.0, 2016: 100.0}, "solar": {2015: 100.0, 2016: 100.0},
+                 "imports": {2015: 1000.0, 2016: 1000.0}}}
+    rows = {(r["item"], r["group"]): r for r in NHY.build(rec, 2015, 2016)}
+    cf15, cf16 = 438.0 * 1000 / (200 * 8760), 876.0 * 1000 / (200 * 8784)
+    assert abs(rows[("normal_hydro_capacity_factor", "hydro")]["value"] - round((cf15 + cf16) / 2, 6)) < 1e-9
+    assert abs(rows[("normal_share", "coal and petcoke")]["value"] - (0.75 + 0.5) / 2) < 1e-9, rows
+    assert ("normal_share", "imports") not in rows
+    assert rows[("lowest_hydro_capacity_factor", "hydro")]["note"] == "lowest year 2015", rows
+
+
+def test_normal_hydrology_shares_of_a_year():
+    """LAC_RUN_FIX2 (F2): hydro plants take their freeze over the year's generation; the rest is shared among the
+    groups by their normal shares and inside a group by the anchor-year proportions; a group without a plant gives
+    its share to the others; a plant of no record group keeps its anchor share."""
+    import normal_hydrology as NHY
+    tab = {"Guatemala": {"cf": 0.5, "shares": {"coal and petcoke": 0.5, "solar": 0.3, "wind": 0.2}, "lowest": None}}
+    anchor = {"PPHDAM": 0.4, "PPCOA": 0.3, "PPPVT": 0.1, "PPPVD": 0.1, "PPNUC": 0.1}
+    log = []
+    sh = NHY.normal_shares("Guatemala", 100.0, {"PPHDAM": 40.0}, anchor, {}, tab, log)
+    assert abs(sh["PPHDAM"] - 0.4) < 1e-12 and abs(sh["PPNUC"] - 0.1) < 1e-12, sh
+    rest = 1.0 - 0.4 - 0.1
+    assert abs(sh["PPCOA"] - rest * 0.5 / 0.8) < 1e-12, sh  # wind has no plant: its 0.2 goes to the others
+    assert abs(sh["PPPVT"] - rest * 0.3 / 0.8 / 2) < 1e-12 and abs(sh["PPPVD"] - sh["PPPVT"]) < 1e-12, sh
+    assert abs(sum(sh.values()) - 1.0) < 1e-12 and log, (sh, log)
+
+
+def test_route_rule_b_sets_upper_limit_zero_and_clears_floors():
+    """LAC_RUN_FIX2 step 3, rule B: a technology of the route rules table gets activity upper limit 0 in every year and
+    its activity lower limits removed; other technologies are left alone."""
+    import scenario_rules as SR
+    text = ROUTE_FILE
+    old = SR.route_rules
+    SR.route_rules = lambda mp: [{"model": mp, "technology": "PRO_COA", "rule": "B"}]
+    try:
+        out, log = SR.apply_routes(text, "M")
+    finally:
+        SR.route_rules = old
+    up = [ln for ln in out.split("\n") if ln.startswith("PRO_COA")]
+    assert up[0].split()[1:] == ["0", "0"] and up[1].split()[1:] == ["0", "0"], out
+    assert "DIST_COA 5 5" in out and "DIST_COA 1 1" in out, out
+    assert {(r, p) for r, p, n in log} == {("routes", "TotalTechnologyAnnualActivityUpperLimit"),
+                                           ("routes", "TotalTechnologyAnnualActivityLowerLimit")}
+
+
+ROUTE_FILE = """set REGION := R ;
+set TECHNOLOGY := PRO_COA DIST_COA ;
+set YEAR := 2024 2025 ;
+param TotalTechnologyAnnualActivityUpperLimit default 99999 :=
+[R,*,*]:
+2024 2025 :=
+PRO_COA 3 3
+DIST_COA 5 5
+;
+param TotalTechnologyAnnualActivityLowerLimit default 0 :=
+[R,*,*]:
+2024 2025 :=
+PRO_COA 2 2
+DIST_COA 1 1
+;
+"""
+
+
+def test_free_output_plants_are_those_without_cost_or_input():
+    """LAC_RUN_FIX2 step 5: a plant whose output costs nothing in a year (no VariableCost above 0, no input fuel) is
+    free; a plant with a variable cost or an input fuel in that year is not."""
+    import stage3_apply as S3
+    costly = S3.free_output_plants(FREE_FILE)
+    assert ("PPPVT", 2030) not in costly and ("PPWND", 2030) in costly and ("PPCOA", 2030) in costly, costly
+    assert ("PPWND", 2025) not in costly, costly
+
+
+FREE_FILE = """set REGION := R ;
+set TECHNOLOGY := PPPVT PPWND PPCOA ;
+set YEAR := 2025 2030 ;
+param VariableCost default 0 :=
+[R,PPWND,*,*]:
+2025 2030 :=
+1 0 2.5
+;
+param InputActivityRatio default 0 :=
+[R,PPCOA,E1COA,*,*]:
+2025 2030 :=
+1 2.6 2.6
+;
+"""
+
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 
 if __name__ == "__main__":

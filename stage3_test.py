@@ -147,6 +147,8 @@ def main():
 
             ctrl_lower = controller_slice(lower_df, country, scenario)
             ctrl_upper = controller_slice(upper_df, country, scenario)
+            # plants whose output costs nothing take lower x free_output_upper_factor (LAC_RUN_FIX2 step 5)
+            costly = S3A.free_output_plants(dst_txt.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n"))
             # a scenario with an energy emission cap: from cap_start_year the lower limits are the Stage 2
             # floors (frozen output, committed builds) and the upper limits are open (locked plants keep the
             # controller upper)
@@ -212,7 +214,9 @@ def main():
                         ok = actual_uv >= 9999
                         record("T4", ok, f"{tag}/{tech}/{y}: expected uncapped, got {actual_uv:.4f}")
                     elif lower_v > 1e-10:
-                        expected = lower_v * LOWER_TO_UPPER_FACTOR
+                        fac = S3A.FREE_UPPER_FACTOR if (costly is not None and (tech, y) not in costly) \
+                            else LOWER_TO_UPPER_FACTOR
+                        expected = lower_v * fac
                         ok = abs(expected - actual_uv) < max(0.001, expected * 0.001)
                         record("T4", ok,
                                f"{tag}/{tech}/{y}: expected={expected:.4f} patched={actual_uv:.4f}")

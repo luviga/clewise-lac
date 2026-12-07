@@ -1,0 +1,5 @@
+country,record_group,plant_groups,description
+all,fossil thermal,coal and petcoke|natural gas|oil products,"a record that gives all fossil thermal generation as one total (by technology of the plant, not by fuel): the normal share of the total is shared among the fossil plants of the model by their anchor-year proportions"
+Jamaica,other,solar,"ASSUMPTION: the regulator's column of net billing (customer generation fed to the grid) and other generation is counted with solar, since customer generation under net billing is rooftop solar"
+DominicanRepublic,other,natural gas,"ASSUMPTION: the operator prints the dual-fuel units (natural gas and fuel oil No. 6) apart up to 2019 and with natural gas from 2020, so they count with natural gas"
+Guatemala,other,coal and petcoke,"the operator prints petroleum coke (with a small syngas part) in a row of its own; the plant group of the models is coal and petcoke"
