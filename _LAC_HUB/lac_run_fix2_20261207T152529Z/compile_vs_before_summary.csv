@@ -1,0 +1,4 @@
+model,scenario,category,keys
+RD_ENERGY,BAU,step 3 route rule B,66
+RD_ENERGY,LTS,step 3 route rule B,66
+RD_ENERGY,NDC,step 3 route rule B,66

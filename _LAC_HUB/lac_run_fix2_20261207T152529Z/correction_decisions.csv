@@ -1,0 +1,7 @@
+country,technology,first_year,last_year,decision,reason
+Guatemala,PPHDAM,2025,2025,kept,"published source: the operator's observed hydro generation of 2025 (AMM Generacion Mensual por Planta 2025, the reference of the row)"
+Guatemala,PPHROR,2025,2025,kept,"published source: the operator's observed hydro generation of 2025 (AMM Generacion Mensual por Planta 2025, the reference of the row)"
+Guatemala,*,2025,2050,replaced by the rule,"no published source for the value: a plateau of the 2024 anchor scaled to the year total, or the 2025 hydro value held into a later year"
+Honduras,*,2025,2050,replaced by the rule,no published source for the value: an interpolation between the 2024 anchor and the 2027 controller value
+Jamaica,*,2025,2050,replaced by the rule,"no published source for the value: the 2024 anchor held (freeze rule of an earlier Stage 1); the zero rows (no run-of-river capacity, no grid biomass) are what the rule gives too"
+Ecuador,*,2025,2050,replaced by the rule,"no published source for the value (a statement that the country has no distributed wind); the rule gives the plant its anchor-year proportion of the wind group, which is 0"

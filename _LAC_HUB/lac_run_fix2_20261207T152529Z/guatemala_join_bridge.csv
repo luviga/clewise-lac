@@ -1,0 +1,23 @@
+run,model,scenario,item,pj_2024,pj_2025,change_pj,change_share
+LAC_RUN_FIX,GUA_ENERGY,BAU,"demand rows of the electricity end uses (SpecifiedAnnualDemand, fuels with an electricity token)",48.068778,49.864393,1.795615,0.037355
+LAC_RUN_FIX,GUA_ENERGY,BAU,electricity used by other technologies,48.135272,50.034086,1.898815,0.039447
+LAC_RUN_FIX,GUA_ENERGY,BAU,demand of the electricity fuels,0.0,0.0,0.0,
+LAC_RUN_FIX,GUA_ENERGY,BAU,"storage, charge less discharge",0.0,0.0,0.0,
+LAC_RUN_FIX,GUA_ENERGY,BAU,network losses,1.5821,1.6385,0.0564,0.035649
+LAC_RUN_FIX,GUA_ENERGY,BAU,exports,0.0,0.0,0.0,
+LAC_RUN_FIX,GUA_ENERGY,BAU,unused production,-9e-06,9e-06,1.7e-05,-2.001151
+LAC_RUN_FIX,GUA_ENERGY,BAU,imports,6.175,5.03713,-1.13787,-0.18427
+LAC_RUN_FIX,GUA_ENERGY,BAU,backstop,0.0,0.0,0.0,
+LAC_RUN_FIX,GUA_ENERGY,BAU,plant generation,43.542363,46.635465,3.093102,0.071037
+LAC_RUN_FIX,GUA_ENERGY,BAU,closing difference (plant generation less the right side),0.0,-0.0,-0.0,-2.0
+LAC_RUN_FIX2,GUA_ENERGY,BAU,"demand rows of the electricity end uses (SpecifiedAnnualDemand, fuels with an electricity token)",48.068778,49.864393,1.795615,0.037355
+LAC_RUN_FIX2,GUA_ENERGY,BAU,electricity used by other technologies,48.135272,50.034086,1.898815,0.039447
+LAC_RUN_FIX2,GUA_ENERGY,BAU,demand of the electricity fuels,0.0,0.0,0.0,
+LAC_RUN_FIX2,GUA_ENERGY,BAU,"storage, charge less discharge",0.0,0.0,0.0,
+LAC_RUN_FIX2,GUA_ENERGY,BAU,network losses,1.5821,1.6455,0.0634,0.040073
+LAC_RUN_FIX2,GUA_ENERGY,BAU,exports,0.0,0.0,0.0,
+LAC_RUN_FIX2,GUA_ENERGY,BAU,unused production,-9e-06,4.4e-05,5.2e-05,-6.028769
+LAC_RUN_FIX2,GUA_ENERGY,BAU,imports,6.175,5.98472,-0.19028,-0.030815
+LAC_RUN_FIX2,GUA_ENERGY,BAU,backstop,0.0,0.0,0.0,
+LAC_RUN_FIX2,GUA_ENERGY,BAU,plant generation,43.542363,45.69491,2.152547,0.049436
+LAC_RUN_FIX2,GUA_ENERGY,BAU,closing difference (plant generation less the right side),0.0,-0.0,-0.0,-4.0

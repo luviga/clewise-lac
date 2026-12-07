@@ -1,0 +1,51 @@
+file,kind,keyed_equal,detail
+CostaRica/CR_ENERGY/t1_confection/B1_Output_Params/LTS/TotalAnnualMaxCapacity.csv,csv,yes,0
+CostaRica/CR_ENERGY/t1_confection/B1_Output_Params/LTS/TotalAnnualMinCapacity.csv,csv,yes,0
+CostaRica/CR_ENERGY/t1_confection/B1_Output_Params/NDC/TotalAnnualMaxCapacity.csv,csv,yes,0
+CostaRica/CR_ENERGY/t1_confection/B1_Output_Params/NDC/TotalAnnualMinCapacity.csv,csv,yes,0
+DominicanRepublic/RD_ENERGY/B1_Output_Params/LTS/TotalAnnualMaxCapacity.csv,csv,yes,0
+DominicanRepublic/RD_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+DominicanRepublic/RD_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+DominicanRepublic/RD_ENERGY/B1_Output_Params/NDC/TotalAnnualMaxCapacity.csv,csv,yes,0
+DominicanRepublic/RD_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+DominicanRepublic/RD_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Ecuador/ECU_Energy/B1_Output_Params/LTS/TotalAnnualMaxCapacity.csv,csv,yes,0
+Ecuador/ECU_Energy/B1_Output_Params/LTS/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Ecuador/ECU_Energy/B1_Output_Params/LTS/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Ecuador/ECU_Energy/B1_Output_Params/NDC/TotalAnnualMaxCapacity.csv,csv,yes,0
+Ecuador/ECU_Energy/B1_Output_Params/NDC/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Ecuador/ECU_Energy/B1_Output_Params/NDC/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Ecuador/ECU_Energy/SelectedResults.csv,csv,,"model post-solve table written by glpsol, read by no step"
+Guatemala/GUA_ENERGY/B1_Output_Params/BAU/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Guatemala/GUA_ENERGY/B1_Output_Params/BAU/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Guatemala/GUA_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Guatemala/GUA_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Guatemala/GUA_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Guatemala/GUA_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Honduras/HON_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Honduras/HON_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Honduras/HON_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Honduras/HON_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Jamaica/JAM_ENERGY/B1_Output_Params/LTS/TotalAnnualMaxCapacity.csv,csv,yes,0
+Jamaica/JAM_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Jamaica/JAM_ENERGY/B1_Output_Params/LTS/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Jamaica/JAM_ENERGY/B1_Output_Params/NDC/TotalAnnualMaxCapacity.csv,csv,yes,0
+Jamaica/JAM_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityLowerLimit.csv,csv,yes,0
+Jamaica/JAM_ENERGY/B1_Output_Params/NDC/TotalTechnologyAnnualActivityUpperLimit.csv,csv,yes,0
+Jamaica/JAM_TRANSPORT/SelectedResults.csv,csv,,"model post-solve table written by glpsol, read by no step"
+_STAGE2_INPUTS/STAGE2_OVERWRITES_Ecuador.csv,csv,,"not compared: Error tokenizing data. C error: Expected 6 fields in line 22, saw 7
+"
+_STAGE2_INPUTS/STAGE2_OVERWRITES_Guatemala.csv,csv,,"not compared: Error tokenizing data. C error: Expected 8 fields in line 304, saw 9
+"
+_STAGE2_INPUTS/STAGE2_OVERWRITES_HONDURAS.csv,csv,,"not compared: Error tokenizing data. C error: Expected 6 fields in line 254, saw 7
+"
+_STAGE2_INPUTS/STAGE2_OVERWRITES_Jamaica.csv,csv,,"not compared: Error tokenizing data. C error: Expected 6 fields in line 83, saw 7
+"
+inputs/scenarios/dry_hydro_factors.csv,csv,no,13
+lac_tables.py,other,,
+scenario_rules.py,other,,
+stage0_collect_outputs.py,other,,
+stage1_share_analyzer_v16.py,other,,
+stage2_apply_v2.py,other,,
+stage3_apply.py,other,,
+stage4_apply.py,other,,
