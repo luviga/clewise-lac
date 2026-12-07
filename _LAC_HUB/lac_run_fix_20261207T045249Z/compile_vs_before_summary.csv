@@ -1,0 +1,27 @@
+model,scenario,category,keys
+CR_ENERGY,LTS,line restart,123
+CR_ENERGY,LTS,start year,87
+CR_ENERGY,NDC,line restart,123
+CR_ENERGY,NDC,start year,87
+ECU_Energy,LTS,line restart,432
+ECU_Energy,LTS,start year,220
+ECU_Energy,NDC,start year,220
+GUA_ENERGY,LTS,line restart,409
+GUA_ENERGY,LTS,start year,199
+GUA_ENERGY,NDC,line restart,215
+GUA_ENERGY,NDC,start year,199
+HON_ENERGY,LTS,line restart,518
+HON_ENERGY,LTS,start year,288
+HON_ENERGY,NDC,line restart,375
+HON_ENERGY,NDC,start year,288
+JAM_ENERGY,LTS,line restart,59
+JAM_ENERGY,LTS,start year,133
+JAM_ENERGY,NDC,start year,133
+JAM_TRANSPORT,LTS,line restart,255
+JAM_TRANSPORT,LTS,start year,46
+JAM_TRANSPORT,NDC,line restart,308
+JAM_TRANSPORT,NDC,start year,46
+RD_ENERGY,LTS,line restart,97
+RD_ENERGY,LTS,start year,155
+RD_ENERGY,NDC,line restart,97
+RD_ENERGY,NDC,start year,155

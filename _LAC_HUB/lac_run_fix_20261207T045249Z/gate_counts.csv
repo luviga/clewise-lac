@@ -1,0 +1,24 @@
+point,check,cls,lac_run,now,change
+b1,R4,WARN,470,0,-470
+b1,R8,WARN,93,93,0
+b1,S3,WARN,419,413,-6
+b1,S6,WARN,514,514,0
+b1,all,FAIL,0,0,
+b1,all,WARN,1496,1020,
+final,R8,WARN,73,73,0
+final,S3,WARN,387,383,-4
+final,S6,WARN,510,510,0
+final,all,FAIL,0,0,
+final,all,WARN,970,966,
+final --stage4,R8,WARN,466,469,3
+final --stage4,S3,WARN,2361,2338,-23
+final --stage4,S6,WARN,2886,2894,8
+final --stage4,all,FAIL,0,0,
+final --stage4,all,WARN,5713,5701,
+results,X1,WARN,736,662,-74
+results,X3,WARN,182,119,-63
+results,X6,FAIL,0,53,53
+results,X8,FAIL,0,2,2
+results,X9,FAIL,0,10,10
+results,all,FAIL,0,65,
+results,all,WARN,918,781,

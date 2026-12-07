@@ -1,0 +1,847 @@
+check,class,model,scenario,point,parameter,technology,fuel,emission,year,timeslice,values,message
+X1,WARN,CR_ENERGY,BAU,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,BAU,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2024,,2023 9162.5 -> 2024 10886.3,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,BAU_dry_hydro,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6473,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2027,,2026 11214.9 -> 2027 14373.7,energy emissions change by 28.2 percent in one year
+X1,WARN,CR_ENERGY,BAU_dry_hydro,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 11.3654,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_fuel_high,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,BAU_fuel_high,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,BAU_fuel_low,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,BAU_fuel_low,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,LTS,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.6916,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.1251,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS,results,gen_pj_oil products,,,,2036,,2035 3.2291 -> 2036 0,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.5122,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTSOPT,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 8.7587,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2036,,2035 1.2916 -> 2036 0,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2024,,2023 9162.5 -> 2024 10886.3,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,LTS_dry_hydro,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6473,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_dry_hydro,results,gen_pj_wind,,,,2027,,2026 5.1972 -> 2027 9.5814,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.6916,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.1251,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2036,,2035 9742.3 -> 2036 8054.9,energy emissions change by -17.3 percent in one year
+X1,WARN,CR_ENERGY,LTS_fuel_high,results,gen_pj_oil products,,,,2036,,2035 3.2291 -> 2036 0,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.6916,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.1251,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2036,,2035 9742.4 -> 2036 8055.1,energy emissions change by -17.3 percent in one year
+X1,WARN,CR_ENERGY,LTS_fuel_low,results,gen_pj_oil products,,,,2036,,2035 3.2291 -> 2036 0,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,NDC,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.6916,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.1251,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2024,,2023 9162.5 -> 2024 10886.3,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,NDC_dry_hydro,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6473,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_dry_hydro,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.5814,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,NDC_fuel_high,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_high,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.6916,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_high,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.1251,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,NDC_fuel_low,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_low,results,gen_pj_oil products,,,,2027,,2026 5.5819 -> 2027 2.6916,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,NDC_fuel_low,results,gen_pj_wind,,,,2027,,2026 5.2081 -> 2027 9.1251,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,OPT,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_dry_hydro,results,gen_pj_wind,,,,2027,,2026 5.1972 -> 2027 10.0782,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,OPT_fuel_high,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.3302 -> 2023 2.4559,generation of the group changes by more than the threshold in one year
+X1,WARN,CR_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2024,,2023 9162.7 -> 2024 10886.5,energy emissions change by 18.8 percent in one year
+X1,WARN,CR_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2024,,2023 2.4559 -> 2024 5.6474,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,energy_emissions_kt,,,,2019,,2018 19732.7 -> 2019 23043.5,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,BAU,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13258,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,energy_emissions_kt,,,,2025,,2024 25224.1 -> 2025 29044.9,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,BAU,results,newcap_gw_oil products,,,,2043,,2042 0.11463 -> 2043 1.60021,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU,results,newcap_gw_oil products,,,,2044,,2043 1.60021 -> 2044 0.2988,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2019,,2018 19732.7 -> 2019 23043.5,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13258,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2025,,2024 25224.1 -> 2025 29044.9,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,newcap_gw_oil products,,,,2043,,2042 0.11463 -> 2043 1.60021,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_dry_hydro,results,newcap_gw_oil products,,,,2044,,2043 1.60021 -> 2044 0.2988,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,energy_emissions_kt,,,,2019,,2018 19732.7 -> 2019 23043.5,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13258,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,energy_emissions_kt,,,,2025,,2024 25224.1 -> 2025 29044.9,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,newcap_gw_oil products,,,,2043,,2042 0.11463 -> 2043 1.60021,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_high,results,newcap_gw_oil products,,,,2044,,2043 1.60021 -> 2044 0.2988,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,energy_emissions_kt,,,,2019,,2018 19732.7 -> 2019 23043.5,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13258,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,energy_emissions_kt,,,,2025,,2024 25224.1 -> 2025 29044.9,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,newcap_gw_oil products,,,,2043,,2042 0.11463 -> 2043 1.60021,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,BAU_fuel_low,results,newcap_gw_oil products,,,,2044,,2043 1.60021 -> 2044 0.2988,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2019,,2018 19733.5 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,LTS,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13334,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2025,,2024 25232.6 -> 2025 29021.2,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,LTS,results,newcap_gw_oil products,,,,2043,,2042 0.16332 -> 2043 1.81253,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS,results,newcap_gw_oil products,,,,2044,,2043 1.81253 -> 2044 0.36616,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2019,,2018 19732.6 -> 2019 23042.9,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13297,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2025,,2024 25232.7 -> 2025 29021.3,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,gen_pj_wind,,,,2039,,2038 5.0585 -> 2039 8.1379,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2041,,2040 2.4234 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2019,,2018 19733.5 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13333,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2025,,2024 25232.5 -> 2025 29021.2,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,newcap_gw_oil products,,,,2043,,2042 0.16332 -> 2043 1.81253,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_dry_hydro,results,newcap_gw_oil products,,,,2044,,2043 1.81253 -> 2044 0.36616,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2019,,2018 19733.5 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13334,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2025,,2024 25232.8 -> 2025 29021.2,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,newcap_gw_oil products,,,,2043,,2042 0.16332 -> 2043 1.81253,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_high,results,newcap_gw_oil products,,,,2044,,2043 1.81253 -> 2044 0.36616,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2019,,2018 19733.5 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13334,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2025,,2024 25232.7 -> 2025 29021.3,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,newcap_gw_oil products,,,,2043,,2042 0.16332 -> 2043 1.81253,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,LTS_fuel_low,results,newcap_gw_oil products,,,,2044,,2043 1.81253 -> 2044 0.36616,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2019,,2018 19733.6 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,NDC,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13334,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2025,,2024 25236.7 -> 2025 29030.3,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,NDC,results,newcap_gw_oil products,,,,2043,,2042 0.11242 -> 2043 1.66354,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC,results,newcap_gw_oil products,,,,2044,,2043 1.66354 -> 2044 0.29642,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2019,,2018 19733.6 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13333,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2025,,2024 25236.7 -> 2025 29030.3,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,newcap_gw_oil products,,,,2043,,2042 0.11242 -> 2043 1.66354,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_dry_hydro,results,newcap_gw_oil products,,,,2044,,2043 1.66354 -> 2044 0.29641,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2019,,2018 19733.6 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13334,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2025,,2024 25236.7 -> 2025 29030.3,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,newcap_gw_oil products,,,,2043,,2042 0.11242 -> 2043 1.66354,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_high,results,newcap_gw_oil products,,,,2044,,2043 1.66354 -> 2044 0.29642,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2019,,2018 19733.6 -> 2019 23043,energy emissions change by 16.8 percent in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13334,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2025,,2024 25236.7 -> 2025 29030.3,energy emissions change by 15.0 percent in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,newcap_gw_oil products,,,,2043,,2042 0.11242 -> 2043 1.66354,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,NDC_fuel_low,results,newcap_gw_oil products,,,,2044,,2043 1.66354 -> 2044 0.29642,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2019,,2018 19732.6 -> 2019 23030.7,energy emissions change by 16.7 percent in one year
+X1,WARN,RD_ENERGY,OPT,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13259,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2025,,2024 25233.2 -> 2025 29033.8,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,OPT,results,gen_pj_wind,,,,2039,,2038 4.5289 -> 2039 7.3836,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT,results,gen_pj_oil products,,,,2041,,2040 2.2879 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2019,,2018 19732.6 -> 2019 23030.7,energy emissions change by 16.7 percent in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13259,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2025,,2024 25233.2 -> 2025 29033.8,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,gen_pj_wind,,,,2039,,2038 4.5289 -> 2039 7.3836,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2041,,2040 2.2879 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2019,,2018 19732.6 -> 2019 23030.7,energy emissions change by 16.7 percent in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13259,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2025,,2024 25233.3 -> 2025 29033.8,energy emissions change by 15.1 percent in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,gen_pj_wind,,,,2034,,2033 4.5289 -> 2034 7.3836,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_high,results,gen_pj_oil products,,,,2041,,2040 2.2879 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2019,,2018 19732.6 -> 2019 23030.7,energy emissions change by 16.7 percent in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,gen_pj_solar,,,,2019,,2018 0.9245 -> 2019 1.4643,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,gen_pj_wind,,,,2019,,2018 1.7321 -> 2019 2.8412,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,newcap_gw_oil products,,,,2019,,2018 2.18804 -> 2019 0.13259,new capacity of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,gen_pj_coal and petcoke,,,,2020,,2019 13.0469 -> 2020 23.5823,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,gen_pj_solar,,,,2020,,2019 1.4643 -> 2020 2.2988,generation of the group changes by more than the threshold in one year
+X1,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2025,,2024 25233.7 -> 2025 29027.3,energy emissions change by 15.0 percent in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9677,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_natural gas,,,,2025,,2024 4.0006 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2113,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_solar,,,,2027,,2026 1.2113 -> 2027 2.0407,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_wind,,,,2027,,2026 0.682 -> 2027 1.1337,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_solar,,,,2028,,2027 2.0407 -> 2028 3.9794,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU,results,gen_pj_wind,,,,2028,,2027 1.1337 -> 2028 2.21,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9371,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_natural gas,,,,2025,,2024 3.4779 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2113,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_natural gas,,,,2027,,2026 6.7662 -> 2027 20.7033,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2113 -> 2027 1.9495,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_wind,,,,2027,,2026 0.682 -> 2027 1.1337,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_solar,,,,2028,,2027 1.9495 -> 2028 3.8016,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_dry_hydro,results,gen_pj_wind,,,,2028,,2027 1.1337 -> 2028 2.21,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9677,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_natural gas,,,,2025,,2024 4.0006 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2113,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2113 -> 2027 2.0407,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_wind,,,,2027,,2026 0.682 -> 2027 1.1337,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_solar,,,,2028,,2027 2.0407 -> 2028 3.9794,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_high,results,gen_pj_wind,,,,2028,,2027 1.1337 -> 2028 2.21,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9344,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_natural gas,,,,2025,,2024 4.0006 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2113,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2113 -> 2027 2.0407,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_wind,,,,2027,,2026 0.682 -> 2027 1.1337,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_solar,,,,2028,,2027 2.0407 -> 2028 3.9794,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,BAU_fuel_low,results,gen_pj_wind,,,,2028,,2027 1.1337 -> 2028 2.21,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_natural gas,,,,2025,,2024 3.7952 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.8955,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_solar,,,,2028,,2027 3.8955 -> 2028 7.3311,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_natural gas,,,,2025,,2024 3.9835 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.6376,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.1298,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_solar,,,,2028,,2027 3.6376 -> 2028 6.2567,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTSOPT,results,gen_pj_wind,,,,2028,,2027 2.1298 -> 2028 3.6471,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_natural gas,,,,2025,,2024 3.274 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_natural gas,,,,2027,,2026 6.7662 -> 2027 18.813,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.8955,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_solar,,,,2028,,2027 3.8955 -> 2028 7.2109,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_dry_hydro,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_natural gas,,,,2025,,2024 3.7952 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 4.0782,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_solar,,,,2028,,2027 4.0782 -> 2028 7.3311,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_high,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_natural gas,,,,2025,,2024 3.7952 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.8955,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_solar,,,,2028,,2027 3.8955 -> 2028 7.3311,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,LTS_fuel_low,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_natural gas,,,,2025,,2024 3.7952 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.8955,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_solar,,,,2028,,2027 3.8955 -> 2028 7.3311,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_natural gas,,,,2025,,2024 3.274 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_natural gas,,,,2027,,2026 6.7662 -> 2027 18.813,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.8955,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_solar,,,,2028,,2027 3.8955 -> 2028 7.2109,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_dry_hydro,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_natural gas,,,,2025,,2024 3.7952 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 4.0782,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_solar,,,,2028,,2027 4.0782 -> 2028 7.3311,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_high,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9399,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_natural gas,,,,2025,,2024 3.7952 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2143,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2143 -> 2027 3.8955,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_wind,,,,2027,,2026 0.7161 -> 2027 2.2715,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_solar,,,,2028,,2027 3.8955 -> 2028 7.3311,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,NDC_fuel_low,results,gen_pj_wind,,,,2028,,2027 2.2715 -> 2028 4.197,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9305,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_natural gas,,,,2025,,2024 4.0006 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2114,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_solar,,,,2027,,2026 1.2114 -> 2027 1.8205,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_wind,,,,2027,,2026 0.6821 -> 2027 1.0678,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_solar,,,,2028,,2027 1.8205 -> 2028 3.3002,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_wind,,,,2028,,2027 1.0678 -> 2028 1.925,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT,results,gen_pj_oil products,,,,2041,,2040 2.3522 -> 2041 0.6695,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9303,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_natural gas,,,,2025,,2024 3.5739 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2113,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_natural gas,,,,2027,,2026 6.7662 -> 2027 10.6831,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2113 -> 2027 3.2698,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_wind,,,,2027,,2026 0.682 -> 2027 1.0678,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_solar,,,,2028,,2027 3.2698 -> 2028 5.37,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_wind,,,,2028,,2027 1.0678 -> 2028 1.925,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_dry_hydro,results,gen_pj_oil products,,,,2043,,2042 2.0801 -> 2043 0.6637,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9305,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_natural gas,,,,2025,,2024 4.0006 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2114,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2114 -> 2027 1.8205,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_wind,,,,2027,,2026 0.6821 -> 2027 1.0678,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_solar,,,,2028,,2027 1.8205 -> 2028 3.3002,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_wind,,,,2028,,2027 1.0678 -> 2028 1.925,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_high,results,gen_pj_oil products,,,,2041,,2040 2.0143 -> 2041 0.3316,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_bioenergy,,,,2025,,2024 1.8146 -> 2025 5.9305,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_natural gas,,,,2025,,2024 4.0006 -> 2025 6.7005,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_solar,,,,2026,,2025 0.5144 -> 2026 1.2114,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2114 -> 2027 1.8205,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_wind,,,,2027,,2026 0.6821 -> 2027 1.0678,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_solar,,,,2028,,2027 1.8205 -> 2028 3.3002,generation of the group changes by more than the threshold in one year
+X1,WARN,ECU_Energy,OPT_fuel_low,results,gen_pj_wind,,,,2028,,2027 1.0678 -> 2028 1.925,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_solar,,,,2028,,2027 1.4558 -> 2028 3.2445,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_natural gas,,,,2030,,2029 0.8041 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_wind,,,,2032,,2031 1.4322 -> 2032 2.2267,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_wind,,,,2038,,2037 2.268 -> 2038 3.4864,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_wind,,,,2040,,2039 4.5279 -> 2040 2.2256,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU,results,gen_pj_wind,,,,2041,,2040 2.2256 -> 2041 3.4813,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_solar,,,,2028,,2027 1.4558 -> 2028 3.2445,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_natural gas,,,,2030,,2029 0.8041 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_wind,,,,2032,,2031 1.4322 -> 2032 2.2267,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_wind,,,,2038,,2037 2.268 -> 2038 3.4864,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_wind,,,,2040,,2039 4.5279 -> 2040 2.2256,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_dry_hydro,results,gen_pj_wind,,,,2041,,2040 2.2256 -> 2041 3.4813,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_solar,,,,2028,,2027 1.4558 -> 2028 3.2445,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_natural gas,,,,2030,,2029 0.8041 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_wind,,,,2032,,2031 1.4322 -> 2032 2.2267,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_wind,,,,2038,,2037 2.268 -> 2038 3.4864,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_wind,,,,2040,,2039 4.5279 -> 2040 2.2256,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_high,results,gen_pj_wind,,,,2041,,2040 2.2256 -> 2041 3.4813,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_solar,,,,2028,,2027 1.4558 -> 2028 3.2445,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_natural gas,,,,2030,,2029 0.8443 -> 2030 7.3701,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_wind,,,,2032,,2031 1.4322 -> 2032 2.2267,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_wind,,,,2038,,2037 2.268 -> 2038 3.4864,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_wind,,,,2040,,2039 4.5279 -> 2040 2.2256,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,BAU_fuel_low,results,gen_pj_wind,,,,2041,,2040 2.2256 -> 2041 3.4813,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_natural gas,,,,2030,,2029 0.8239 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 6.4088,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.0089,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_solar,,,,2028,,2027 6.4088 -> 2028 13.3931,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 2.9398,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_natural gas,,,,2030,,2029 0.6591 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_coal and petcoke,,,,2041,,2040 1.2409 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_coal and petcoke,,,,2043,,2042 0 -> 2043 1.3218,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTSOPT,results,gen_pj_coal and petcoke,,,,2045,,2044 1.1413 -> 2045 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_natural gas,,,,2030,,2029 0.8239 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_dry_hydro,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_natural gas,,,,2030,,2029 0.8239 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_high,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_natural gas,,,,2030,,2029 0.8651 -> 2030 5.1815,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,LTS_fuel_low,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_natural gas,,,,2030,,2029 0.8239 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_natural gas,,,,2030,,2029 0.8239 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_dry_hydro,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_natural gas,,,,2030,,2029 0.8239 -> 2030 4.9348,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_high,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 3.8156,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2953,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_solar,,,,2028,,2027 3.8156 -> 2028 6.5149,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_geothermal,,,,2030,,2029 1.1203 -> 2030 3.0868,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_natural gas,,,,2030,,2029 0.8651 -> 2030 5.1815,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,NDC_fuel_low,results,gen_pj_wind,,,,2032,,2031 5.9987 -> 2032 10.0416,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 6.0898,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2609,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_solar,,,,2028,,2027 6.0898 -> 2028 10.5803,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_wind,,,,2028,,2027 4.2609 -> 2028 6.7292,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_natural gas,,,,2030,,2029 0.6433 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2040,,2039 7.0984 -> 2040 1.4914,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2041,,2040 1.4914 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2042,,2041 0 -> 2042 1.3024,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2043,,2042 1.3024 -> 2043 4.5554,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2045,,2044 4.248 -> 2045 1.9425,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT,results,gen_pj_coal and petcoke,,,,2046,,2045 1.9425 -> 2046 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 6.0898,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 9.0454,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_solar,,,,2028,,2027 6.0898 -> 2028 10.5803,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_wind,,,,2028,,2027 9.0454 -> 2028 13.7724,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_natural gas,,,,2030,,2029 0.6433 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2040,,2039 7.0891 -> 2040 1.4914,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2041,,2040 1.4914 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2043,,2042 0.8646 -> 2043 4.1263,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2045,,2044 4.248 -> 2045 1.9425,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_dry_hydro,results,gen_pj_coal and petcoke,,,,2046,,2045 1.9425 -> 2046 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 6.0898,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 4.2609,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_solar,,,,2028,,2027 6.0898 -> 2028 10.5803,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_wind,,,,2028,,2027 4.2609 -> 2028 6.7292,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_natural gas,,,,2030,,2029 0.6433 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_high,results,gen_pj_coal and petcoke,,,,2041,,2040 1.4914 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2021,,2020 16056.8 -> 2021 18593.4,energy emissions change by 15.8 percent in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_coal and petcoke,,,,2023,,2022 7.9584 -> 2023 12.0728,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2023,,2022 0.5768 -> 2023 1.928,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_solar,,,,2027,,2026 1.2413 -> 2027 6.0898,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_wind,,,,2027,,2026 1.4439 -> 2027 3.7344,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_solar,,,,2028,,2027 6.0898 -> 2028 10.5803,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_wind,,,,2028,,2027 3.7344 -> 2028 5.6829,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_natural gas,,,,2029,,2028 0.677 -> 2029 1.2245,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_geothermal,,,,2030,,2029 1.118 -> 2030 3.0485,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_natural gas,,,,2030,,2029 1.2245 -> 2030 7.0191,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_geothermal,,,,2034,,2033 3.046 -> 2034 5.2528,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2039,,2038 0.6486 -> 2039 1.1312,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_geothermal,,,,2040,,2039 5.2523 -> 2040 9.7642,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2040,,2039 1.1312 -> 2040 0.2272,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2043,,2042 0 -> 2043 1.8824,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2045,,2044 2.6066 -> 2045 1.2914,generation of the group changes by more than the threshold in one year
+X1,WARN,GUA_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2046,,2045 1.2914 -> 2046 0.1141,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,BAU,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,BAU,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,BAU_dry_hydro,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,BAU_dry_hydro,results,gen_pj_coal and petcoke,,,,2029,,2028 3.2822 -> 2029 7.388,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,BAU_fuel_high,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,BAU_fuel_high,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,BAU_fuel_low,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,BAU_fuel_low,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,LTS,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTS,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,LTSOPT,results,gen_pj_solar,,,,2027,,2026 5.2399 -> 2027 7.8815,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTSOPT,results,gen_pj_oil products,,,,2041,,2040 1.2369 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTS_dry_hydro,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,LTS_dry_hydro,results,gen_pj_coal and petcoke,,,,2029,,2028 3.131 -> 2029 5.8037,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTS_fuel_high,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,LTS_fuel_low,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,NDC,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,NDC,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,NDC_dry_hydro,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,NDC_dry_hydro,results,gen_pj_coal and petcoke,,,,2029,,2028 3.131 -> 2029 5.8037,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,NDC_fuel_high,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,NDC_fuel_low,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_natural gas,,,,2040,,2039 0.6333 -> 2040 1.5223,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_oil products,,,,2040,,2039 3.3408 -> 2040 1.6452,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_natural gas,,,,2041,,2040 1.5223 -> 2041 2.6265,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_oil products,,,,2041,,2040 1.6452 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_natural gas,,,,2044,,2043 1.4718 -> 2044 0.5953,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT,results,gen_pj_natural gas,,,,2050,,2049 0.1189 -> 2050 1.2916,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_natural gas,,,,2040,,2039 0.6333 -> 2040 1.5223,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2040,,2039 3.3408 -> 2040 1.6452,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_natural gas,,,,2041,,2040 1.5223 -> 2041 2.6265,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_oil products,,,,2041,,2040 1.6452 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_natural gas,,,,2044,,2043 1.4718 -> 2044 0.5953,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_dry_hydro,results,gen_pj_natural gas,,,,2050,,2049 0.3323 -> 2050 1.505,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_fuel_high,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,OPT_fuel_high,results,gen_pj_natural gas,,,,2041,,2040 0.8715 -> 2041 1.976,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_fuel_high,results,gen_pj_oil products,,,,2041,,2040 1.6452 -> 2041 0,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2019,,2018 8.9543 -> 2019 13.5171,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2020,,2019 10747.6 -> 2020 8833.1,energy emissions change by -17.8 percent in one year
+X1,WARN,HON_ENERGY,OPT_fuel_low,results,gen_pj_natural gas,,,,2040,,2039 0.6333 -> 2040 1.9867,generation of the group changes by more than the threshold in one year
+X1,WARN,HON_ENERGY,OPT_fuel_low,results,gen_pj_natural gas,,,,2041,,2040 1.9867 -> 2041 3.3828,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,BAU,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.0053,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU,results,gen_pj_solar,,,,2028,,2027 1.0053 -> 2028 2.345,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,BAU_dry_hydro,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.0053,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU_dry_hydro,results,gen_pj_solar,,,,2028,,2027 1.0053 -> 2028 2.345,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU_fuel_high,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,BAU_fuel_high,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.0053,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU_fuel_high,results,gen_pj_solar,,,,2028,,2027 1.0053 -> 2028 2.345,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU_fuel_low,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,BAU_fuel_low,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.0053,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,BAU_fuel_low,results,gen_pj_solar,,,,2028,,2027 1.0053 -> 2028 2.345,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,LTS,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.4987,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1096,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS,results,gen_pj_solar,,,,2028,,2027 1.4987 -> 2028 2.7586,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,LTSOPT,results,gen_pj_solar,,,,2027,,2026 0.4726 -> 2027 1.8095,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTSOPT,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.5542,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTSOPT,results,gen_pj_solar,,,,2028,,2027 1.8095 -> 2028 3.4763,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,LTS_dry_hydro,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.5736,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_dry_hydro,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1651,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_dry_hydro,results,gen_pj_solar,,,,2028,,2027 1.5736 -> 2028 2.8965,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_high,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.4987,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_high,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1096,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_high,results,gen_pj_solar,,,,2028,,2027 1.4987 -> 2028 2.7586,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_low,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.4987,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_low,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1096,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,LTS_fuel_low,results,gen_pj_solar,,,,2028,,2027 1.4987 -> 2028 2.7586,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,NDC,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.4987,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1096,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC,results,gen_pj_solar,,,,2028,,2027 1.4987 -> 2028 2.7586,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,NDC_dry_hydro,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.5736,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_dry_hydro,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1651,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_dry_hydro,results,gen_pj_solar,,,,2028,,2027 1.5736 -> 2028 2.8965,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_high,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.4987,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_high,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1096,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_high,results,gen_pj_solar,,,,2028,,2027 1.4987 -> 2028 2.7586,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_low,results,gen_pj_solar,,,,2027,,2026 0.4962 -> 2027 1.4987,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_low,results,gen_pj_wind,,,,2027,,2026 0.7088 -> 2027 1.1096,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,NDC_fuel_low,results,gen_pj_solar,,,,2028,,2027 1.4987 -> 2028 2.7586,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,OPT,results,gen_pj_solar,,,,2027,,2026 0.4726 -> 2027 1.5042,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT,results,gen_pj_solar,,,,2028,,2027 1.5042 -> 2028 2.9112,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,OPT_dry_hydro,results,gen_pj_solar,,,,2027,,2026 0.4726 -> 2027 1.8322,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_dry_hydro,results,gen_pj_solar,,,,2028,,2027 1.8322 -> 2028 3.2392,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_high,results,gen_pj_solar,,,,2027,,2026 0.4726 -> 2027 1.5042,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_high,results,gen_pj_solar,,,,2028,,2027 1.5042 -> 2028 2.9112,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2022,,2021 4814.1 -> 2022 5905.8,energy emissions change by 22.7 percent in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_low,results,gen_pj_solar,,,,2027,,2026 0.4726 -> 2027 1.5042,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_low,results,gen_pj_solar,,,,2028,,2027 1.5042 -> 2028 2.7801,generation of the group changes by more than the threshold in one year
+X1,WARN,JAM_ENERGY,OPT_fuel_low,results,gen_pj_oil products,,,,2046,,2045 1.6667 -> 2046 0.5459,generation of the group changes by more than the threshold in one year
+X3,WARN,CR_ENERGY,BAU_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs BAU_dry_hydro 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs LTS_dry_hydro 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,NDC,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs NDC 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs NDC_dry_hydro 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs NDC_fuel_high 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs NDC_fuel_low 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,OPT,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs OPT 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs OPT_dry_hydro 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs OPT_fuel_high 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,CR_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 7664.3 vs OPT_fuel_low 7659.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs LTS 19733.5,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs LTS 22567,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs LTS 24388.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs LTS 24793.1,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs LTS 25232.6,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2019,,BAU 23043.5 vs LTSOPT 23042.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs LTSOPT 22744.5,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs LTSOPT 22567.1,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs LTSOPT 24055.4,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs LTSOPT 24496.8,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs LTSOPT 25232.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs LTS_dry_hydro 19733.5,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs LTS_dry_hydro 22567,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs LTS_dry_hydro 24388.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs LTS_dry_hydro 24793.1,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs LTS_dry_hydro 25232.5,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs LTS_fuel_high 19733.5,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs LTS_fuel_high 22567.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs LTS_fuel_high 24389.1,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs LTS_fuel_high 24793.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_high,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs LTS_fuel_high 25232.8,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs LTS_fuel_low 19733.5,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs LTS_fuel_low 22567.2,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs LTS_fuel_low 24389,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs LTS_fuel_low 24793.2,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,LTS_fuel_low,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs LTS_fuel_low 25232.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs NDC 19733.6,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs NDC 23041.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs NDC 22571.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs NDC 24393.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs NDC 24796,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs NDC 25236.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs NDC_dry_hydro 19733.6,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs NDC_dry_hydro 23041.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs NDC_dry_hydro 22571.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs NDC_dry_hydro 24393.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs NDC_dry_hydro 24796,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs NDC_dry_hydro 25236.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs NDC_fuel_high 19733.6,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs NDC_fuel_high 23041.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs NDC_fuel_high 22571.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs NDC_fuel_high 24393.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs NDC_fuel_high 24796,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_high,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs NDC_fuel_high 25236.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2018,,BAU 19732.7 vs NDC_fuel_low 19733.6,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs NDC_fuel_low 23041.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs NDC_fuel_low 22571.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs NDC_fuel_low 24393.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs NDC_fuel_low 24796,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,NDC_fuel_low,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs NDC_fuel_low 25236.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2019,,BAU 23043.5 vs OPT 23030.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs OPT 23048,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs OPT 22571.4,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs OPT 24393.2,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs OPT 24795.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs OPT 25233.2,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2019,,BAU 23043.5 vs OPT_dry_hydro 23030.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs OPT_dry_hydro 23048,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs OPT_dry_hydro 22571.4,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs OPT_dry_hydro 24393.2,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs OPT_dry_hydro 24795.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs OPT_dry_hydro 25233.2,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2019,,BAU 23043.5 vs OPT_fuel_high 23030.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs OPT_fuel_high 23047.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs OPT_fuel_high 22570.9,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs OPT_fuel_high 24392.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs OPT_fuel_high 24795.4,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_high,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs OPT_fuel_high 25233.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2019,,BAU 23043.5 vs OPT_fuel_low 23030.7,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs OPT_fuel_low 23045.3,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 22578.3 vs OPT_fuel_low 22572,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs OPT_fuel_low 24393.8,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs OPT_fuel_low 24795.4,solved history differs from BAU although history inputs are identical
+X3,WARN,RD_ENERGY,OPT_fuel_low,results,energy_emissions_kt,,,,2024,,BAU 25224.1 vs OPT_fuel_low 25233.7,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,BAU_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs BAU_dry_hydro 28528.8,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,BAU_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs BAU_dry_hydro 29630.8,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,BAU_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs BAU_dry_hydro 30903,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,BAU_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs BAU_fuel_low 28489.1,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,BAU_fuel_low,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs BAU_fuel_low 29502.7,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,BAU_fuel_low,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs BAU_fuel_low 30767.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs LTS 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs LTS 29460.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs LTS 30736,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTSOPT,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs LTSOPT 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTSOPT,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs LTSOPT 29426.6,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTSOPT,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs LTSOPT 30735.8,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs LTS_dry_hydro 28438.8,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs LTS_dry_hydro 29563.6,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs LTS_dry_hydro 30841.7,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs LTS_fuel_high 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_fuel_high,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs LTS_fuel_high 29460.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_fuel_high,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs LTS_fuel_high 30736,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs LTS_fuel_low 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_fuel_low,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs LTS_fuel_low 29460.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,LTS_fuel_low,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs LTS_fuel_low 30736,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs NDC 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs NDC 29460.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs NDC 30736,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_dry_hydro,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs NDC_dry_hydro 28438.8,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs NDC_dry_hydro 29563.6,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs NDC_dry_hydro 30841.7,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_fuel_high,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs NDC_fuel_high 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_fuel_high,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs NDC_fuel_high 29460.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_fuel_high,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs NDC_fuel_high 30736,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_fuel_low,results,energy_emissions_kt,,,,2021,,BAU 28470.4 vs NDC_fuel_low 28428.4,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_fuel_low,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs NDC_fuel_low 29460.5,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,NDC_fuel_low,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs NDC_fuel_low 30736,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,OPT_dry_hydro,results,energy_emissions_kt,,,,2023,,BAU 29483.8 vs OPT_dry_hydro 29557.1,solved history differs from BAU although history inputs are identical
+X3,WARN,ECU_Energy,OPT_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs OPT_dry_hydro 30826.5,solved history differs from BAU although history inputs are identical
+X6,FAIL,RD_ENERGY,BAU_fuel_low,results,renewable_share,,,,2026,,BAU 0.1761 vs BAU_fuel_low 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS,results,renewable_share,,,,2025,,BAU 0.1765 vs LTS 0.1792,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS,results,renewable_share,,,,2026,,BAU 0.1761 vs LTS 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2020,,BAU 23043.7 vs LTSOPT 22744.5,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2022,,BAU 24400.1 vs LTSOPT 24055.4,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2023,,BAU 24787.9 vs LTSOPT 24496.8,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTSOPT,results,renewable_share,,,,2025,,BAU 0.1765 vs LTSOPT 0.1775,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTSOPT,results,renewable_share,,,,2026,,BAU 0.1761 vs LTSOPT 0.1775,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS_dry_hydro,results,renewable_share,,,,2025,,BAU 0.1765 vs LTS_dry_hydro 0.1783,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS_dry_hydro,results,renewable_share,,,,2026,,BAU 0.1761 vs LTS_dry_hydro 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS_fuel_high,results,renewable_share,,,,2025,,BAU 0.1765 vs LTS_fuel_high 0.1783,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS_fuel_high,results,renewable_share,,,,2026,,BAU 0.1761 vs LTS_fuel_high 0.1779,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS_fuel_low,results,renewable_share,,,,2025,,BAU 0.1765 vs LTS_fuel_low 0.1787,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,LTS_fuel_low,results,renewable_share,,,,2026,,BAU 0.1761 vs LTS_fuel_low 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC,results,renewable_share,,,,2025,,BAU 0.1765 vs NDC 0.1782,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC,results,renewable_share,,,,2026,,BAU 0.1761 vs NDC 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC_dry_hydro,results,renewable_share,,,,2025,,BAU 0.1765 vs NDC_dry_hydro 0.1782,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC_dry_hydro,results,renewable_share,,,,2026,,BAU 0.1761 vs NDC_dry_hydro 0.1773,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC_fuel_high,results,renewable_share,,,,2025,,BAU 0.1765 vs NDC_fuel_high 0.1782,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC_fuel_high,results,renewable_share,,,,2026,,BAU 0.1761 vs NDC_fuel_high 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC_fuel_low,results,renewable_share,,,,2025,,BAU 0.1765 vs NDC_fuel_low 0.1782,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,NDC_fuel_low,results,renewable_share,,,,2026,,BAU 0.1761 vs NDC_fuel_low 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT,results,renewable_share,,,,2025,,BAU 0.1765 vs OPT 0.1775,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT,results,renewable_share,,,,2026,,BAU 0.1761 vs OPT 0.1781,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT_dry_hydro,results,renewable_share,,,,2025,,BAU 0.1765 vs OPT_dry_hydro 0.1775,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT_dry_hydro,results,renewable_share,,,,2026,,BAU 0.1761 vs OPT_dry_hydro 0.1773,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT_fuel_high,results,renewable_share,,,,2025,,BAU 0.1765 vs OPT_fuel_high 0.1787,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT_fuel_high,results,renewable_share,,,,2026,,BAU 0.1761 vs OPT_fuel_high 0.1773,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT_fuel_low,results,renewable_share,,,,2025,,BAU 0.1765 vs OPT_fuel_low 0.1787,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,RD_ENERGY,OPT_fuel_low,results,renewable_share,,,,2026,,BAU 0.1761 vs OPT_fuel_low 0.1774,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,BAU_dry_hydro,results,energy_emissions_kt,,,,2024,,BAU 30748.6 vs BAU_dry_hydro 30903,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,LTS,results,energy_emissions_kt,,,,2025,,BAU 33674.6 vs LTS 33959,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,LTS,results,energy_emissions_kt,,,,2026,,BAU 31088.4 vs LTS 31368.2,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,LTS_fuel_high,results,energy_emissions_kt,,,,2025,,BAU 33674.6 vs LTS_fuel_high 33959,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,LTS_fuel_high,results,energy_emissions_kt,,,,2026,,BAU 31088.4 vs LTS_fuel_high 31368.2,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,LTS_fuel_low,results,energy_emissions_kt,,,,2025,,BAU 33674.6 vs LTS_fuel_low 33959,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,LTS_fuel_low,results,energy_emissions_kt,,,,2026,,BAU 31088.4 vs LTS_fuel_low 31368.2,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,NDC,results,energy_emissions_kt,,,,2025,,BAU 33674.6 vs NDC 33959,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,NDC,results,energy_emissions_kt,,,,2026,,BAU 31088.4 vs NDC 31368.2,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,NDC_fuel_high,results,energy_emissions_kt,,,,2025,,BAU 33674.6 vs NDC_fuel_high 33959,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,NDC_fuel_high,results,energy_emissions_kt,,,,2026,,BAU 31088.4 vs NDC_fuel_high 31368.2,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,NDC_fuel_low,results,energy_emissions_kt,,,,2025,,BAU 33674.6 vs NDC_fuel_low 33959,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,ECU_Energy,NDC_fuel_low,results,energy_emissions_kt,,,,2026,,BAU 31088.4 vs NDC_fuel_low 31368.2,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,LTSOPT,results,renewable_share,,,,2025,,BAU 0.1013 vs LTSOPT 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,LTSOPT,results,renewable_share,,,,2026,,BAU 0.1013 vs LTSOPT 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT,results,renewable_share,,,,2025,,BAU 0.1013 vs OPT 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT,results,renewable_share,,,,2026,,BAU 0.1013 vs OPT 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT_dry_hydro,results,renewable_share,,,,2025,,BAU 0.1013 vs OPT_dry_hydro 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT_dry_hydro,results,renewable_share,,,,2026,,BAU 0.1013 vs OPT_dry_hydro 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT_fuel_high,results,renewable_share,,,,2025,,BAU 0.1013 vs OPT_fuel_high 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT_fuel_high,results,renewable_share,,,,2026,,BAU 0.1013 vs OPT_fuel_high 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT_fuel_low,results,renewable_share,,,,2025,,BAU 0.1013 vs OPT_fuel_low 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X6,FAIL,JAM_ENERGY,OPT_fuel_low,results,renewable_share,,,,2026,,BAU 0.1013 vs OPT_fuel_low 0.1,differs from BAU by more than 0.005 of its value up to the start year 2026
+X8,FAIL,CR_ENERGY,LTS,results,energy_emissions_kt,,,,2036,,2035 9742.3 -> 2036 8054.9,energy emissions change by -17.3 percent in one year after the start year 2026
+X8,FAIL,CR_ENERGY,LTSOPT,results,energy_emissions_kt,,,,2027,,2026 11214.4 -> 2027 9195,energy emissions change by -18.0 percent in one year after the start year 2026
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2034,,"production 18.6646, use 18.4373, demand 0: unused 0.22731 (1.22 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2039,,"production 21.1954, use 20.7267, demand 0: unused 0.46871 (2.21 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2040,,"production 21.7234, use 21.2351, demand 0: unused 0.48835 (2.25 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2041,,"production 22.0641, use 21.5792, demand 0: unused 0.48485 (2.20 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2042,,"production 22.406, use 21.9108, demand 0: unused 0.49525 (2.21 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2043,,"production 22.7519, use 22.2453, demand 0: unused 0.50655 (2.23 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2044,,"production 23.0974, use 22.5825, demand 0: unused 0.51495 (2.23 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2045,,"production 23.4461, use 22.923, demand 0: unused 0.52315 (2.23 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,NDC,results,,,E1ELE,,2046,,"production 23.8195, use 23.2875, demand 0: unused 0.53195 (2.23 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
+X9,FAIL,JAM_ENERGY,LTS,results,,,E1ELE,,2034,,"production 18.6646, use 18.4373, demand 0: unused 0.22731 (1.22 percent)",production of a fuel that power plants produce exceeds demand plus use by more than 0.01 of production
