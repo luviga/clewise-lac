@@ -72,7 +72,7 @@ EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2021,,,,,,0.0695568
 EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2022,,,,,,0.0695568
 EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2023,,,,,,0.0695568
 EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2024,,,,,,0.0695568
-EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2025,,,,,,0.0672
+EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2025,,,,,,0.0695568
 EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2026,,,,,,0.0648
 EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2027,,,,,,0.0648
 EmissionActivityRatio,NDC,GUA,DIST_GSL,,CO2e_sources,1,2028,,,,,,0.0648
@@ -435,7 +435,7 @@ EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2021,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2022,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2023,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2024,,,,,,0.0711456
-EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2025,,,,,,0.0688
+EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2025,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2026,,,,,,0.0663
 EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2027,,,,,,0.0663
 EmissionActivityRatio,NDC,GUA,T4GSL_LIG,,CO2e,1,2028,,,,,,0.0663
@@ -468,7 +468,7 @@ EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2021,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2022,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2023,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2024,,,,,,0.0711456
-EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2025,,,,,,0.0688
+EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2025,,,,,,0.0711456
 EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2026,,,,,,0.0663
 EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2027,,,,,,0.0663
 EmissionActivityRatio,NDC,GUA,T4GSL_PRI,,CO2e,1,2028,,,,,,0.0663

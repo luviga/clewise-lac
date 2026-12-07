@@ -1,4 +1,4 @@
-Generated: 2026-11-24T08:51:51.325674
+Generated: 2026-12-06T23:50:09.644422
 Mode: zero
 
 CostaRica/BAU: 260 patched
@@ -8,14 +8,14 @@ DominicanRepublic/BAU: 962 patched
 DominicanRepublic/NDC: 1404 patched
 DominicanRepublic/LTS: 1404 patched
 Ecuador/BAU: 1456 patched
-Ecuador/NDC: 1819 patched
-Ecuador/LTS: 1819 patched
+Ecuador/NDC: 1796 patched
+Ecuador/LTS: 1796 patched
 Guatemala/BAU: 566 patched
 Guatemala/NDC: 775 patched
 Guatemala/LTS: 775 patched
 Honduras/BAU: 468 patched
-Honduras/NDC: 884 patched
-Honduras/LTS: 884 patched
+Honduras/NDC: 862 patched
+Honduras/LTS: 862 patched
 Jamaica/BAU: 419 patched
-Jamaica/NDC: 529 patched
-Jamaica/LTS: 529 patched
+Jamaica/NDC: 527 patched
+Jamaica/LTS: 527 patched
