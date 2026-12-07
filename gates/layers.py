@@ -281,6 +281,13 @@ def propagate(v, y, act0):
     dem = {f: v.demand(f, y) for f in v.fuels}
     thr = v.thr
     fuels = set(prod) | set(use) | {f for f in dem if dem[f] > 0}
+    # technologies that charge or discharge storage: a year's charge and discharge need not balance (the storage
+    # level carries the rest), so their least activity is never raised by the propagation (LAC_RUN_FIX)
+    sto_t = set()
+    for name in ("TechnologyToStorage", "TechnologyFromStorage"):
+        p = v.d.params.get(name)
+        if p is not None:
+            sto_t |= {k[1] for k, x in p.values.items() if x and x > 0}
 
     def req(f):
         return dem.get(f, 0.0) + sum(lo[t] * r for t, r in use.get(f, []))
@@ -296,7 +303,11 @@ def propagate(v, y, act0):
             # a producer's least activity rises when the others at their largest cannot cover the requirement
             if R > 0:
                 for i, (q, rq) in enumerate(P):
+                    if q in sto_t:
+                        continue
                     others = sum(hi[t] * r for j, (t, r) in enumerate(P) if j != i)
+                    if R - others <= float(thr.get("p1_raise_rel_tol", 0.0)) * R:  # print rounding of written limits
+                        continue
                     need = (R - others) / rq
                     if need > lo[q] * (1 + thr["propagation_change"]) + thr["abs_tol"]:
                         moved = max(moved, (need - lo[q]) / max(abs(need), 1e-12))

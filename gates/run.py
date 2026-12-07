@@ -11,12 +11,14 @@ results  the extracted results of a solved run (results_summary.csv format).
 --data-dir reads the data files from a copy of the model folders (same relative paths) instead of the repository;
 --b1-data-dir names where the compiled _0 files are, for the provenance of FINAL values (default: the data dir).
 --stage4 (final point) adds the Stage 4 files of the energy-chain models found on disk: OPT and LTSOPT (scenario
-         catalogue group stage4) and <scenario>_<case> of config/scenarios/stage4_cases.csv. R5 compares each with
-         the file it starts from (OPT with BAU, LTSOPT with OPT, a case with its scenario); R4 compares its history with
+         catalogue group stage4) and <scenario>_<case> of config/scenarios/stage4_cases.csv. R5 and R14 compare each
+         with the file it starts from (OPT with BAU, LTSOPT with LTS, a case with its scenario); R4 compares its history with
          BAU; R7 reads the A2 tables of the Stage 0 to 3 scenario it starts from. A model without Stage 3
          (JAM_TRANSPORT) is read from its compiled files.
 R13 (final point with --stage4) reads OPT and LTSOPT against the base scenario: no technology with a released limit
          and a placeholder or absent capital cost stays usable.
+R14 (b1 and final) reads every scenario and case that is not the base against the file it starts from: equal in every
+         year up to scenario_start_year, except the start year exceptions table and the OPT and LTSOPT build limits.
 R1 prints two unchecked counts per model (r1_unchecked_register_rows, r1_unchecked_scenario_years) and the rows of
 retired scenarios (r1_retired_register_rows, config/gates/scenario_renames.csv); gate_summary.csv lists them.
 Writes gate_results.csv, gate_summary.csv and provenance.csv in --out and exits with 1 when any FAIL is found.
@@ -35,7 +37,7 @@ from .findings import row, write
 from .layers import layer_b, layer_p, layer_s
 from .results import layer_x
 from .standard import (bau_differences, history_identity, layer_r_scenario, load_difference_register,
-                       load_value_registers, lts_equals_ndc, opt_placeholder_cost_open, provenance,
+                       load_value_registers, lts_equals_ndc, opt_placeholder_cost_open, provenance, start_year_identity,
                        renewable_rule_outputs, value_register_check)
 from .targets import lts_not_below_ndc, published_targets_exact, published_values_compiled
 from .view import View
@@ -57,7 +59,7 @@ def data_file(base: Path, m, scen, point, finals):
 
 def stage4_scenarios(root, m, data_dir, finals):
     """{name: source} of the Stage 4 files of an energy-chain model found on disk (LAC_STAGE4_INPUTS): the scenarios
-    of group stage4 of the scenario catalogue (OPT from the base scenario, LTSOPT from OPT) and the cases of
+    of group stage4 of the scenario catalogue (OPT from the base scenario, LTSOPT from LTS) and the cases of
     config/scenarios/stage4_cases.csv on any scenario (<scenario>_<case>, from that scenario)."""
     if m["kind"] not in ("energy", "transport"):
         return {}
@@ -66,7 +68,7 @@ def stage4_scenarios(root, m, data_dir, finals):
     src = {}
     for r in cat:
         if "stage4" in r.get("groups", "").split("|"):
-            src[r["scenario"]] = roles.get("base", "BAU") if r["role"] == "opt" else roles.get("opt", "OPT")
+            src[r["scenario"]] = roles.get("base", "BAU") if r["role"] == "opt" else roles.get("lts", "LTS")
     f = root / "config" / "scenarios" / "stage4_cases.csv"
     cases = list(dict.fromkeys(r["case"] for r in C.read_csv(f))) if f.exists() else []  # a case may have several rows
     names = [s for s in m["scenarios"].split("|") if s] + list(src)
@@ -168,8 +170,12 @@ def check_model(args):
         diffreg, _ = load_difference_register(root, thr)
         cr = dict(ctx0)  # R4, R12 and R5 record here the parameters that no file or table gives a default
         main_views = {s: v for s, v in views.items() if s not in s4}
+        roles_ = {r["scenario"]: r["role"] for r in C.catalogue(root)}
+        cr["_rule8"] = {s for s in s4 if roles_.get(s) in ("opt", "lts_optimal")
+                        or roles_.get(s4.get(s)) in ("opt", "lts_optimal")}  # OPT rule 8 writes history build limits
         out.extend(history_identity(m, views, cr, m["stage3"] == "yes"))
         out.extend(lts_equals_ndc(m, main_views, cr, m["stage3"] == "yes"))
+        out.extend(start_year_identity(m, views, cr, dict({s: base for s in main_views}, **s4)))
         out.extend(bau_differences(m["path"], main_views, cr, diffreg))
         for s, src in s4.items():  # a Stage 4 file differs from the file it starts from only by its rule
             if s in views and src in views:
