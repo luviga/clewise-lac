@@ -291,7 +291,7 @@ py -I gates --point final --stage4                       # the suite on the base
 | `config/scenarios/rules/build_rate_limits.csv` | per country and plant group the largest single-year addition of installed capacity, 2000 to 2024, with its source and locator (OPT rule 7) |
 | `config/scenarios/stage4_cases.csv` | the cases `fuel_high`, `fuel_low`, `dry_hydro` (three rows, one per change): parameter, technologies and value table |
 | `inputs/scenarios/fuel_prices_cases.csv` | central, high (WEO 2025 Current Policies) and low (WEO 2025 Net Zero) fuel prices of every row of the central build |
-| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor of 2001 to 2024 over the mean, each year on mid-year capacity (Ember yearly data) |
+| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor over the mean, each year on mid-year capacity: Ember yearly data (2001 to 2024) and the grid operator's record; column `factor` is the operator's where its record has at least `dry_factor_min_operator_years` years, else Ember's |
 | `config/scenarios/emission_labels.csv` group `energy_cap` | the labels of the LTS-OPT limit for each country |
 
 OPT definition (decisions of 1 and 2 December 2026, rule 4 replaced and rule 8 added on 6 December 2026): OPT is the
@@ -511,7 +511,8 @@ backstop in any solved file.
   capacity factor of the record over the normal one). Stage 1 and Stage 2 use them in every year after
   `history_end_year`: the hydro freeze of existing plants is the normal capacity factor times the hydro capacity in
   service in `anchor_year` times `capacity_pj_per_gw_year`; the other plants take the normal shares of their groups,
-  split by their anchor-year proportions; the fossil decline starts from these shares. A BAU row of the Stage 2
+  split by their anchor-year proportions; the fossil decline starts from these shares (rule A replaces this in the
+  plateau years since LAC_RUN_FIX3, below). A BAU row of the Stage 2
   correction files after the history years stays only with a published source; the others are comment lines.
 - Plant need (`stage0_collect_outputs.py`): the non-plant supply (imports) is counted at its anchor-year share only up
   to what its activity and capacity limits let it give, and a backstop (a technology with a cost at or above
@@ -532,6 +533,38 @@ backstop in any solved file.
 - Results: `results_tables.py` writes `backstop_activity.csv` (every backstop, every run and year); X11 (FAIL) requires
   zero backstop activity in every solved file. X8 reads `config/gates/published_steps.csv`: a pair of years listed
   there (a step that a published value dates) is a WARN.
+
+## Rule A for the plateau years, check X12, dry factors (LAC_RUN_FIX3, December 2026)
+
+Decision of 7 December 2026 (option A): for BAU in 2025 and 2026, and so for every scenario through
+`scenario_start_year`, each power plant keeps its anchor-year share of plant generation; hydro goes to its normal
+output, split among the hydro plants by their anchor-year output; the fossil plants take the difference in proportion to
+their anchor-year output, and the other non-hydro plants take what the fossil plants cannot give. The ten-year mean is
+used for hydro only. This replaces the normal shares of the plant groups of LAC_RUN_FIX2 in the plateau years (the
+normal shares rows of `normal_hydrology.csv` and `normal_hydrology.normal_shares` stay, used by nothing).
+
+- Anchor activity (`normal_hydrology.anchor_activity`): the activity the inputs fix for `anchor_year`
+  (`TotalTechnologyAnnualActivityLowerLimit` of `B1_Output_Params/<BAU>` where the same folder gives an upper limit
+  within `lower_to_upper_factor` of it), else the output of the Stage 0 BAU solve of the same run in `anchor_year`
+  (`_STAGE0_OUTPUT/STAGE0_SHARES.csv`). The recommended shares of Stage 0 still give the history years.
+- Stage 1 (`stage1_share_analyzer_v16.py`): the plateau years take `normal_hydrology.rule_a_shares` on the Stage 0 BAU
+  generation of the year; the projection after `cutoff_year` starts from the rule A shares of `cutoff_year`; the hydro
+  freeze of every later year is the normal hydro output split by the anchor-year output (`hydro_split`).
+- Stage 2 (`stage2_apply_v2.py`): the same hydro freeze; a correction row of a plateau year before `cutoff_year` does
+  not move the start of the forward rule; a partial correction row of a plateau year (Guatemala hydro 2025, observed)
+  sets its plants and gives the difference to the fossil plants (`normal_hydrology.rule_a_fixed`).
+- Check X12 (`gates/results.py`): at the results point, every model, scenario and case, years `anchor_year` + 1 to
+  `scenario_start_year`: each non-hydro, non-fossil plant with at least `join_min_pj` in `anchor_year` follows the change
+  of total plant generation within `join_ratio_tolerance`; the fossil plants together pass the same test once the
+  departure of hydro from the change of total generation is added back; new capacity of each plant group of
+  `config/scenarios/rules/build_rate_limits.csv` is at most its record year of additions, or the committed builds of
+  `config/gates/join_committed_builds.csv` where they need more; the step from `scenario_start_year` to the next year
+  takes the X8 limit. At the final point the input form compares the Stage 2 BAU shares of the plateau years with rule A
+  within `join_share_tolerance`. `results_tables.py` writes the new capacity of every plant in `technology_activity.csv`.
+- `stage3_test.py` T3 and T4 compare the years up to `scenario_start_year` of every scenario other than the base with
+  the base controller rows (the start year rule).
+- Dry factors (`normal_hydrology.write_dry_factors`): the operator's factor where its record has at least
+  `dry_factor_min_operator_years` years (stage controller), else the Ember factor.
 
 ---
 
