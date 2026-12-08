@@ -12,8 +12,9 @@ Writes in <out folder>:
                          also as its difference from BAU of the same model and case; the rows of model
                          "country total" sum the models that config/results/country_totals.csv puts in the total
                          of their country
-  technology_activity.csv every power plant, every year: activity (PJ) and capital cost of the data file (default
-                         applied, with a column saying whether the file holds a value); read by check X5
+  technology_activity.csv every power plant, every year: activity (PJ), new capacity (GW) and capital cost of the
+                         data file (default applied, with a column saying whether the file holds a value); read by
+                         checks X5 and X12
   build_limit_binding.csv for the scenarios of roles opt and lts_optimal and the cases on opt: every power plant and
                          year after history_end_year where new capacity reaches TotalAnnualMaxCapacityInvestment
                          (above 0) within the suite's tolerance, with its plant group of the pace table (--pace)
@@ -308,13 +309,17 @@ def run_tables(root, m, scen, case, ex, ctx):
     pps = sorted({t for (t, y) in act if is_pp(t)} | {k[1] for k in cc_cells if is_pp(k[1])}
                  | {t for (r, t, y), v in res['NewCapacity'] if is_pp(t)})
     acts = []
+    newc_all = defaultdict(float)  # new capacity of every power plant (check X12, LAC_RUN_FIX3)
+    for (r, t, y), v in res['NewCapacity']:
+        newc_all[(t, int(y))] += v
     for t in pps:
         for y in years:
             k = (ex['region'], t, str(y))
             acts.append(dict(country=c, model=m['model'], scenario=scen, case=case, technology=t, year=y,
                              plant_group=plant(t), activity_pj=act.get((t, y), 0.0),
                              capital_cost=cc_cells.get(k, cc_def if cc_def is not None else 0.0),
-                             capital_cost_in_file='yes' if k in cc_cells else 'no'))
+                             capital_cost_in_file='yes' if k in cc_cells else 'no',
+                             new_capacity_gw=round(newc_all.get((t, y), 0.0), 6)))
     # build limits reached (OPT, LTSOPT and the cases on OPT)
     bind = []
     if ctx['roles'].get(scen) in ('opt', 'lts_optimal'):
@@ -502,7 +507,8 @@ def main(argv=None):
     write(out / 'results_summary.csv', summ, cols + first + [k for k in extra if k not in first])
     write(out / 'paper_indicators.csv', allind, cols[:4] + ['year', 'indicator', 'value', 'unit'])
     write(out / 'technology_activity.csv', acts, ['country', 'model', 'scenario', 'case', 'technology', 'year',
-                                                  'plant_group', 'activity_pj', 'capital_cost', 'capital_cost_in_file'])
+                                                  'plant_group', 'activity_pj', 'capital_cost', 'capital_cost_in_file',
+                                                  'new_capacity_gw'])
     write(out / 'build_limit_binding.csv', bind, ['country', 'model', 'scenario', 'case', 'group', 'technology',
                                                   'year', 'limit_gw', 'new_capacity_gw', 'group_limit_gw',
                                                   'limit_basis'])

@@ -35,7 +35,7 @@ from . import config as C
 from . import gmpl
 from .findings import row, write
 from .layers import layer_b, layer_p, layer_s
-from .results import layer_x
+from .results import join_rule_inputs, layer_x
 from .standard import (bau_differences, history_identity, layer_r_scenario, load_difference_register,
                        load_value_registers, lts_equals_ndc, opt_placeholder_cost_open, provenance, start_year_identity,
                        renewable_rule_outputs, value_register_check)
@@ -256,6 +256,7 @@ def main(argv=None):
                 print(f"{m['model']}: {info}", flush=True)
         if a.point == "final":
             rows.extend(renewable_rule_outputs(root, dict(point="final", thr=thr, root=root)))
+            rows.extend(join_rule_inputs(root, dict(point="final", thr=thr, root=root)))  # X12, input form
         # R11 reads the tracked input tables once for the whole repository (no model or scenario)
         rows.extend(process_word_findings(root, dict(point=a.point, thr=thr, root=root)))
     counts = []

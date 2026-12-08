@@ -869,6 +869,127 @@ def test_normal_hydrology_shares_of_a_year():
     assert abs(sum(sh.values()) - 1.0) < 1e-12 and log, (sh, log)
 
 
+RULE_A_ANCHOR = {"PPHDAM": 30.0, "PPHROR": 10.0, "PPCOA": 20.0, "PPFOI": 10.0, "PPPVT": 20.0, "PPWND": 10.0}
+RULE_A_HYDRO = ["PPHDAM", "PPHROR"]
+RULE_A_FOSSIL = {"PPCOA", "PPFOI"}
+
+
+def test_rule_a_hydro_down_fossil_fill():
+    """LAC_RUN_FIX3 rule A, hydro below its anchor share: hydro takes its normal output split by the anchor-year
+    output (3:1), the fossil plants take the difference in proportion (2:1), the other plants keep their anchor share,
+    and the shares sum to 1."""
+    import normal_hydrology as NHY
+    sh = NHY.rule_a_shares(110.0, RULE_A_ANCHOR, RULE_A_HYDRO, 33.0, RULE_A_FOSSIL)
+    assert abs(sh["PPHDAM"] - 24.75 / 110) < 1e-12 and abs(sh["PPHROR"] - 8.25 / 110) < 1e-12, sh
+    delta = 0.4 - 33.0 / 110
+    assert abs(sh["PPCOA"] - (0.2 + delta * 2 / 3)) < 1e-12 and abs(sh["PPFOI"] - (0.1 + delta / 3)) < 1e-12, sh
+    assert abs(sh["PPPVT"] - 0.2) < 1e-12 and abs(sh["PPWND"] - 0.1) < 1e-12, sh
+    assert abs(sum(sh.values()) - 1.0) < 1e-12, sh
+
+
+def test_rule_a_hydro_up_fossil_gives_way():
+    """Rule A, hydro above its anchor share: the fossil shares fall by the difference in proportion; the others keep
+    theirs; the sum is 1."""
+    import normal_hydrology as NHY
+    sh = NHY.rule_a_shares(100.0, RULE_A_ANCHOR, RULE_A_HYDRO, 50.0, RULE_A_FOSSIL)
+    assert abs(sh["PPHDAM"] + sh["PPHROR"] - 0.5) < 1e-12, sh
+    assert abs(sh["PPCOA"] - 0.2 * (1 - 0.1 / 0.3)) < 1e-12 and abs(sh["PPFOI"] - 0.1 * (1 - 0.1 / 0.3)) < 1e-12, sh
+    assert abs(sh["PPPVT"] - 0.2) < 1e-12 and abs(sum(sh.values()) - 1.0) < 1e-12, sh
+
+
+def test_rule_a_delta_larger_than_fossil():
+    """Rule A, hydro up by more than the fossil shares: the fossil shares go to 0 and the rest comes from the other
+    non-hydro plants in proportion to their anchor shares; the sum is 1; a hydro plant with no anchor output gets 0."""
+    import normal_hydrology as NHY
+    anchor = dict(RULE_A_ANCHOR, PPHNEW=0.0)
+    sh = NHY.rule_a_shares(100.0, anchor, RULE_A_HYDRO + ["PPHNEW"], 85.0, RULE_A_FOSSIL)
+    assert sh["PPHNEW"] == 0.0 and abs(sh["PPHDAM"] + sh["PPHROR"] - 0.85) < 1e-12, sh
+    assert sh["PPCOA"] == 0.0 and sh["PPFOI"] == 0.0, sh
+    rest = 0.45 - 0.3
+    assert abs(sh["PPPVT"] - (0.2 - rest * 2 / 3)) < 1e-12 and abs(sh["PPWND"] - (0.1 - rest / 3)) < 1e-12, sh
+    assert abs(sum(sh.values()) - 1.0) < 1e-12, sh
+
+
+def test_rule_a_within_output_potential():
+    """Rule A within the output the capacity in service can give: a hydro plant above its potential is cut to it and
+    the shortfall goes to the fossil plants; a fossil plant keeps at least its anchor share but takes fill only up to
+    its potential, the rest going to the fossil plants with room, then the hydro plants with room, then the other
+    plants in proportion; the shares sum to 1 and other plants keep their anchor share while the fill fits."""
+    import normal_hydrology as NHY
+    sh = NHY.rule_a_shares(110.0, RULE_A_ANCHOR, RULE_A_HYDRO, 33.0, RULE_A_FOSSIL)
+    pot = {"PPHDAM": 20.0, "PPHROR": 30.0, "PPCOA": 40.0, "PPFOI": 11.0, "PPPVT": 0.0, "PPWND": 0.0}
+    out = NHY.rule_a_capped(sh, 110.0, RULE_A_ANCHOR, RULE_A_HYDRO, RULE_A_FOSSIL, pot)
+    assert abs(out["PPHDAM"] - 20.0 / 110) < 1e-12 and abs(out["PPHROR"] - sh["PPHROR"]) < 1e-12, out
+    assert abs(out["PPFOI"] - 11.0 / 110) < 1e-12, out  # its anchor share 0.1 is above its potential share 0.1
+    assert abs(out["PPPVT"] - 0.2) < 1e-12 and abs(out["PPWND"] - 0.1) < 1e-12, out
+    assert abs(sum(out.values()) - 1.0) < 1e-12, out
+    tight = dict(pot, PPCOA=0.0, PPFOI=0.0, PPHROR=12.0)
+    out = NHY.rule_a_capped(sh, 110.0, RULE_A_ANCHOR, RULE_A_HYDRO, RULE_A_FOSSIL, tight)
+    assert abs(out["PPCOA"] - 0.2) < 1e-12 and abs(out["PPFOI"] - 0.1) < 1e-12, out  # anchor shares kept
+    assert abs(out["PPHROR"] - 12.0 / 110) < 1e-12, out  # hydro room filled
+    assert out["PPPVT"] > 0.2 and abs(out["PPPVT"] / out["PPWND"] - 2.0) < 1e-9, out  # the rest by anchor shares
+    assert abs(sum(out.values()) - 1.0) < 1e-12, out
+
+
+def test_rule_a_correction_row_difference_to_fossil():
+    """Rule A with a correction row of a plateau year (normal_hydrology.rule_a_fixed): the row sets its plants, the
+    difference goes to the fossil plants, the other plants keep their share, and the sum stays 1."""
+    import normal_hydrology as NHY
+    base = NHY.rule_a_shares(100.0, RULE_A_ANCHOR, RULE_A_HYDRO, 40.0, RULE_A_FOSSIL)
+    out = NHY.rule_a_fixed(base, {"PPHDAM": 0.33, "PPHROR": 0.11}, RULE_A_FOSSIL)
+    assert out["PPHDAM"] == 0.33 and out["PPPVT"] == base["PPPVT"] and out["PPWND"] == base["PPWND"], out
+    assert abs(out["PPCOA"] + out["PPFOI"] - (base["PPCOA"] + base["PPFOI"] - 0.04)) < 1e-12, out
+    assert abs(sum(out.values()) - 1.0) < 1e-12, out
+
+
+def test_rule_a_anchor_activity_reads_only_anchor_year_inputs_or_stage0():
+    """Rule A anchor activity: the anchor-year lower limit where the inputs fix the plant (an upper limit within
+    lower_to_upper_factor), else the Stage 0 BAU output of anchor_year; other years of the inputs are not read (the
+    history years keep their own source)."""
+    import normal_hydrology as NHY
+    a = int(LT.controller("anchor_year"))
+    with tempfile.TemporaryDirectory() as d:
+        d = Path(d)
+        hdr = "PARAMETER,Scenario,REGION,TECHNOLOGY,FUEL,EMISSION,MODE_OF_OPERATION,YEAR,TIMESLICE,SEASON,DAYTYPE," \
+              "DAILYTIMEBRACKET,STORAGE,Value\n"
+        (d / "TotalTechnologyAnnualActivityLowerLimit.csv").write_text(
+            hdr + f"L,BAU,R,PPA,,,,{a},,,,,,2.0\nL,BAU,R,PPB,,,,{a},,,,,,1.0\nL,BAU,R,PPA,,,,{a - 1},,,,,,9.0\n",
+            encoding="utf-8")
+        (d / "TotalTechnologyAnnualActivityUpperLimit.csv").write_text(hdr + f"U,BAU,R,PPA,,,,{a},,,,,,2.01\n",
+                                                                       encoding="utf-8")
+        (d / "STAGE0_SHARES.csv").write_text(
+            "Country,Scenario,Year,Technology,Gen_PJ,Total_Gen_PJ,Share_Pct\n"
+            f"X,BAU_S0,{a},PPA,2.5,5,50\nX,BAU_S0,{a},PPB,1.5,5,30\nX,BAU_S0,{a},PPC,1.0,5,20\n"
+            f"X,BAU_S0,{a - 1},PPC,7.0,5,20\n", encoding="utf-8")
+        src = {}
+        out = NHY.anchor_activity("X", d, ["PPA", "PPB", "PPC", "PPD"], d, source=src)
+    assert out == {"PPA": 2.0, "PPB": 1.5, "PPC": 1.0, "PPD": 0.0}, out
+    assert src == {"PPA": "input", "PPB": "stage0", "PPC": "stage0", "PPD": "stage0"}, src
+
+
+def test_dry_factor_operator_needs_ten_years():
+    """LAC_RUN_FIX3 step 4: the operator dry factor is used where the operator record has at least
+    dry_factor_min_operator_years years; otherwise the Ember factor (factor_used_record Ember)."""
+    import csv
+    import normal_hydrology as NHY
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "dry.csv"
+        p.write_text("country,ember_factor,factor,factor_used_record\nLong,0.70,0.70,Ember\nShort,0.60,0.60,Ember\n",
+                     encoding="utf-8")
+        rows = []
+        for c, yrs, lo in (("Long", list(range(2010, 2022)), 0.4), ("Short", list(range(2021, 2025)), 0.45)):
+            rows.append(dict(country=c, item="normal_hydro_capacity_factor", value="0.5",
+                             years_used="|".join(map(str, yrs)), note=""))
+            rows.append(dict(country=c, item="lowest_hydro_capacity_factor", value=str(lo),
+                             years_used="|".join(map(str, yrs)), note=f"lowest year {yrs[0]}"))
+        NHY.write_dry_factors({}, rows, p)
+        with open(p, encoding="utf-8") as fh:
+            out = {r["country"]: r for r in csv.DictReader(fh)}
+    assert out["Long"]["factor_used_record"] == "operator" and float(out["Long"]["factor"]) == 0.8, out
+    assert out["Short"]["factor_used_record"] == "Ember" and float(out["Short"]["factor"]) == 0.6, out
+    assert float(out["Short"]["operator_factor"]) == 0.9, out
+
+
 def test_route_rule_b_sets_upper_limit_zero_and_clears_floors():
     """LAC_RUN_FIX2 step 3, rule B: a technology of the route rules table gets activity upper limit 0 in every year and
     its activity lower limits removed; other technologies are left alone."""

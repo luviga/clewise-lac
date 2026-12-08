@@ -430,22 +430,32 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
     # capacity in service in anchor_year; the other plants take the normal shares of their groups, split by their
     # anchor-year proportions; the fossil decline starts from these shares. A country without normal hydrology keeps
     # the anchor-year shares.
+    # LAC_RUN_FIX3 (rule A, decision of 7 December 2026, hub 29): in the plateau years each plant keeps its share of
+    # plant generation of anchor_year as BAU holds it in history (normal_hydrology.anchor_activity: the activity the
+    # inputs fix, else the Stage 0 BAU solve of this run); hydro goes to its normal output, split among the hydro plants
+    # by their anchor_year output, and the fossil plants take the difference (normal_hydrology.rule_a_shares), each
+    # plant within the output its capacity in service can give (normal_hydrology.rule_a_capped). The read of the
+    # recommended shares at anchor_year stays for the history years and the other rules.
     nh_tab = NHY.table()
     normal_of = None
     proj_anchor = anchor_shares
     if country in nh_tab:
-        hydro_pj_floor = NHY.hydro_freeze_pj(country, b1_dir / BAU_SCENARIO, hydro_techs, nh_tab)
-        nh_log = []
+        src = {}
+        ra = NHY.rule_a_inputs(country, b1_dir / BAU_SCENARIO, all_techs, s0_dir, nh_tab, src)
+        anchor_pj, ra_hydro, hydro_pj_floor, hydro_total, ra_fossil, ra_pot = ra
+        for t in hydro_techs:
+            hydro_pj_floor.setdefault(t, 0.0)
 
         def normal_of(year):
-            return NHY.normal_shares(country, emp_gen[BAU_SCENARIO].get(year, 0.0), hydro_pj_floor, anchor_shares,
-                                     historical_shares, nh_tab, nh_log)
+            return NHY.rule_a_year(ra, emp_gen[BAU_SCENARIO].get(year, 0.0), year)
         proj_anchor = {t: normal_of(CUTOFF_YEAR).get(t, 0.0) for t in all_techs}
-        for msg in sorted(set(nh_log)):
-            audit_log.append({"Country": country, "Scenario": BAU_SCENARIO, "Year": "", "Event": "NORMAL_HYDROLOGY",
-                              "Note": msg})
-        print(f"  [Normal hydrology] hydro freeze {sum(hydro_pj_floor.values()):.3f} PJ; shares after "
-              f"{ANCHOR_YEAR} from the normal shares")
+        audit_log.append({"Country": country, "Scenario": BAU_SCENARIO, "Year": ANCHOR_YEAR, "Event": "RULE_A",
+                          "Note": f"anchor activity {sum(anchor_pj.values()):.4f} PJ ("
+                                  f"{sum(1 for v in src.values() if v == 'input')} plants from the inputs, "
+                                  f"{sum(1 for v in src.values() if v == 'stage0')} from the Stage 0 BAU solve); "
+                                  f"normal hydro {hydro_total:.4f} PJ"})
+        print(f"  [Rule A] anchor activity {sum(anchor_pj.values()):.3f} PJ; normal hydro {hydro_total:.3f} PJ "
+              f"split by {ANCHOR_YEAR} output; plateau shares and projection start from rule A")
 
     for year in years:
         # Historical: use actual per-year recommended shares
@@ -460,7 +470,7 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
                 bau_shares[(t, year)] = historical_shares.get((t, src_year), 0.0)
             continue
 
-        # Plateau (2025-2026): frozen at 2024 anchor (normal hydrology when the country has it, LAC_RUN_FIX2)
+        # Plateau (2025-2026): frozen at 2024 anchor (rule A when the country has normal hydrology, LAC_RUN_FIX3)
         if year in PLATEAU_YEARS:
             ys = normal_of(year) if normal_of is not None else anchor_shares
             for t in all_techs:

@@ -146,6 +146,7 @@ def layer_x(root, results_file, ctx, models=None, scenarios=None):
     yield from unused_production(root, results_file, ctx, models, scenarios)
     yield from no_limit_values(root, results_file, ctx)
     yield from backstop_idle(root, results_file, ctx, models, scenarios)
+    yield from join_steps(root, results_file, by, emi_cols, ctx, models, scenarios)
 
 
 ACTIVITY_FILE = "technology_activity.csv"  # written by results_tables.py beside the results summary
@@ -386,3 +387,213 @@ def backstop_idle(root, results_file, ctx, models=None, scenarios=None):
                   values=f"activity in {len(rs)} years ({rs[0]['year']} to {rs[-1]['year']}), at most "
                          f"{_f(top['activity_pj']):g} PJ in {top['year']}; cost {_f(top['largest_cost']):g}",
                   message="a backstop (a cost at or above backstop_cost_at_or_above) runs in a solved file")
+
+
+# ---------------------------------------------------------------------------------------------- X12 (LAC_RUN_FIX3)
+def _hydro_tokens(root):
+    return tuple(r["technology"].strip().upper() for r in C.read_csv(root / "config" / "scenarios" / "technology_types.csv")
+                 if r.get("group") == "hydro_token" and r.get("technology"))
+
+
+def _fossil_groups(root):
+    """The plant groups of the record group fossil thermal (country all) of inputs/history/normal_hydrology_groups.csv,
+    the fossil plant groups of rule A."""
+    f = root / "inputs" / "history" / "normal_hydrology_groups.csv"
+    for r in (C.read_csv(f) if f.exists() else []):
+        if r["country"] == "all" and r["record_group"] == "fossil thermal":
+            return set(r["plant_groups"].split("|"))
+    return {"coal and petcoke", "natural gas", "oil products"}
+
+
+def _build_groups(root):
+    """{(country, group): (technologies, record GW or None)} of config/scenarios/rules/build_rate_limits.csv (the
+    record year of additions of the pace rule, record_limit_gw)."""
+    f = root / "config" / "scenarios" / "rules" / "build_rate_limits.csv"
+    per_gw = float(C.controller(root, "capacity_mw_per_gw"))
+    out = {}
+    for r in (C.read_csv(f) if f.exists() else []):
+        mw = str(r["largest_addition_mw"]).strip()
+        out[(r["country"], r["technology_group"])] = ([t.strip() for t in r["technologies"].split("|") if t.strip()],
+                                                     float(mw) / per_gw if mw else None)
+    return out
+
+
+def join_steps(root, results_file, by, emi_cols, ctx, models=None, scenarios=None):
+    """X12 (FAIL), the join of history and projection (rule A, decision of 7 December 2026), on the technology
+    activity table beside the results summary (activity_pj and new_capacity_gw of every power plant), for every
+    model, scenario and case and every year y from anchor_year + 1 to scenario_start_year:
+      - each plant neither hydro (a hydro token in its name) nor fossil (plant group of the fossil plant groups) with
+        at least join_min_pj in anchor_year: output (y) / output (y - 1) differs from G (y) / G (y - 1) by at most
+        join_ratio_tolerance (G: total plant generation);
+      - the fossil plants together: (F (y) + H (y) - H (y - 1) x G (y) / G (y - 1)) / F (y - 1), the fossil output
+        with the departure of hydro output H from the change of G added back, the same test;
+      - new capacity of each plant group of config/scenarios/rules/build_rate_limits.csv in y: at most the larger of
+        its record year of additions and the committed builds of config/gates/join_committed_builds.csv for that
+        group and year (a group without a record: WARN above its committed builds).
+    From scenario_start_year to the next year the X8 limit on energy emissions applies (the scenarios X8 reads;
+    a pair of the published steps table is a WARN)."""
+    thr = ctx["thr"]
+    f = results_file.parent / ACTIVITY_FILE
+    if not f.exists():
+        yield row(dict(ctx, model="", scenario=""), "X12", FAIL, parameter=ACTIVITY_FILE,
+                  message="no technology activity table beside the results summary")
+        return
+    anchor = int(float(C.controller(root, "anchor_year")))
+    start = int(float(C.controller(root, "scenario_start_year")))
+    min_pj, tol = float(thr["join_min_pj"]), float(thr["join_ratio_tolerance"])
+    rel, abs_ = float(thr["rel_tol"]), float(thr["abs_tol"])
+    hyd_tok, fossil = _hydro_tokens(root), _fossil_groups(root)
+    pre = tuple(r["technology"].strip().upper() for r in C.read_csv(root / "config" / "scenarios" / "technology_types.csv")
+                if r.get("group") == "power_plant_prefix" and r.get("technology"))
+    groups = _build_groups(root)
+    cf = root / "config" / "gates" / "join_committed_builds.csv"
+    committed = defaultdict(float)
+    for r in (C.read_csv(cf) if cf.exists() else []):
+        committed[(r["model"], r["technology"], int(r["year"]))] += float(r["gw"])
+    runs = defaultdict(lambda: defaultdict(dict))
+    country_of = {}
+    for r in C.read_csv(f):
+        if models and r["country"] not in models and _model(r) not in models:
+            continue
+        if scenarios and r["scenario"] not in scenarios:
+            continue
+        y = int(r["year"])
+        if y < anchor or y > start or not r["technology"].upper().startswith(pre):
+            continue
+        key = (_model(r), _label(r))
+        country_of[key[0]] = r["country"]
+        runs[key][r["technology"]][y] = (_f(r["activity_pj"]) or 0.0, _f(r.get("new_capacity_gw")) or 0.0,
+                                          r.get("plant_group", ""))
+    for (mo, sc), techs in sorted(runs.items()):
+        c2 = dict(ctx, model=mo, scenario=sc)
+        is_h = {t: any(tok in t.upper() for tok in hyd_tok) for t in techs}
+        is_f = {t: (not is_h[t]) and any(v[2] in fossil for v in techs[t].values()) for t in techs}
+
+        def act(t, y):
+            return techs[t].get(y, (0.0, 0.0, ""))[0]
+        for y in range(anchor + 1, start + 1):
+            g0, g1 = sum(act(t, y - 1) for t in techs), sum(act(t, y) for t in techs)
+            if g0 <= 0:
+                continue
+            rg = g1 / g0
+            for t in sorted(techs):
+                if is_h[t] or is_f[t] or act(t, anchor) < min_pj:
+                    continue
+                a0, a1 = act(t, y - 1), act(t, y)
+                rp = a1 / a0 if a0 > 0 else (float("inf") if a1 > 0 else rg)
+                if abs(rp - rg) > tol:
+                    yield row(c2, "X12", FAIL, technology=t, year=str(y),
+                              values=f"{y - 1} {a0:g} -> {y} {a1:g} PJ (ratio {rp:.4f}); plant generation "
+                                     f"{g0:g} -> {g1:g} (ratio {rg:.4f})",
+                              message=f"output of the plant leaves the change of total plant generation by more than "
+                                      f"{tol:g} after {anchor}")
+            f0 = sum(act(t, y - 1) for t in techs if is_f[t])
+            f1 = sum(act(t, y) for t in techs if is_f[t])
+            h0 = sum(act(t, y - 1) for t in techs if is_h[t])
+            h1 = sum(act(t, y) for t in techs if is_h[t])
+            if f0 >= min_pj:
+                adj = f1 + h1 - h0 * rg
+                if abs(adj / f0 - rg) > tol:
+                    yield row(c2, "X12", FAIL, parameter="fossil plants", year=str(y),
+                              values=f"fossil {f0:g} -> {f1:g} PJ, hydro {h0:g} -> {h1:g} PJ; fossil with the hydro "
+                                     f"departure added back {adj:g} (ratio {adj / f0:.4f}); plant generation ratio "
+                                     f"{rg:.4f}",
+                              message=f"the fossil plants leave the change of total plant generation by more than {tol:g} "
+                                      f"once the hydro departure is added back")
+            for (cty, g), (members, rec) in sorted(groups.items()):
+                if cty != country_of.get(mo):
+                    continue
+                built = sum(techs[t].get(y, (0.0, 0.0, ""))[1] for t in members if t in techs)
+                com = sum(committed.get((mo, t, y), 0.0) for t in members)
+                lim = max(rec, com) if rec is not None else com
+                if built > lim + rel * max(lim, 1.0) + abs_ + 1e-6:
+                    yield row(c2, "X12", FAIL if rec is not None else WARN, parameter=f"new capacity {g}", year=str(y),
+                              values=f"{built:g} GW > " + (f"record year {rec:g} GW" if rec is not None else
+                                                          "no record") + (f", committed {com:g} GW" if com else ""),
+                              message="new capacity of the plant group above its record year of additions"
+                                      if rec is not None else "new capacity of a plant group without a record year of "
+                                                              "additions, above its committed builds")
+    # the step from scenario_start_year to the next year: the X8 limit
+    jump = float(thr["x1_emissions_jump"])
+    scen = _x8_scenarios(root)
+    pf = root / "config" / "gates" / "published_steps.csv"
+    steps = {(r["model"], r["scenario"], int(r["from_year"]), int(r["to_year"])): r["value_id"] or r["source_id"]
+             for r in (C.read_csv(pf) if pf.exists() else [])}
+    for ((c, mo), sc), yrs in sorted(by.items()):
+        if sc not in scen or start not in yrs or (start + 1) not in yrs:
+            continue
+        for col in emi_cols:
+            x, y = _f(yrs[start].get(col)), _f(yrs[start + 1].get(col))
+            if x is None or y is None or abs(y - x) <= jump * abs(x):
+                continue
+            pub = steps.get((mo, sc, start, start + 1))
+            yield row(dict(ctx, model=mo, scenario=sc), "X12", WARN if pub else FAIL, parameter=col,
+                      year=str(start + 1), values=f"{start} {x:g} -> {start + 1} {y:g}",
+                      message=f"energy emissions change by more than {jump:g} from the start year {start} to the next "
+                              f"year" + (f" (published step {pub})" if pub else ""))
+
+
+def join_rule_inputs(root, ctx):
+    """X12 at the final point (input form): the Stage 2 shares of BAU in the plateau years (sheet TARGET_SHARES of
+    _STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx) equal the rule A shares (normal_hydrology.rule_a_year on the
+    Stage 0 BAU generation of the year: within the output potential, with the kept correction rows of _STAGE2_INPUTS
+    set the rule A way) within join_share_tolerance per plant. A plant year a correction row sets is a
+    WARN naming the row. The other scenarios take the BAU values up to scenario_start_year (start year rule)."""
+    import pandas as pd
+    import lac_tables as LT
+    import normal_hydrology as NHY
+    p = root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
+    if not p.exists():
+        return
+    base = LT.scenario("base")
+    plateau = [int(y) for y in LT.controller_list("plateau_years", "1")]
+    tol = float(ctx["thr"]["join_share_tolerance"])
+    df = pd.read_excel(p, sheet_name="TARGET_SHARES")
+    df = df[df["Scenario"] == base]
+    got = defaultdict(dict)
+    for _, r in df.iterrows():
+        for y in plateau:
+            got[r["Country"]][(r["Tech"], y)] = float(r[y])
+    fixed = defaultdict(dict)  # (country, year) -> {tech: share} of the kept BAU correction rows
+    for f in sorted((root / "_STAGE2_INPUTS").glob("*.csv")):
+        for line in open(f, encoding="utf-8", errors="replace"):
+            q = line.rstrip("\n").split(",")
+            if line.startswith("#") or len(q) < 5 or q[1] != base:
+                continue
+            try:
+                y = int(float(q[3]))
+                v = float(q[4]) / 100.0
+            except ValueError:
+                continue
+            if y in plateau:
+                fixed[(q[0], y)][q[2]] = v
+    tab = NHY.table()
+    mdir = LT.country_table("model_dir")
+    for c in sorted(got):
+        if c not in tab or c not in mdir:
+            continue
+        techs = sorted({t for (t, y) in got[c]})
+        ra = NHY.rule_a_inputs(c, root / c / mdir[c]["model_dir"] / "B1_Output_Params" / base, techs,
+                               root / "_STAGE0_OUTPUT", tab)
+        eg = root / "_STAGE0_OUTPUT" / c / f"EMPIRICAL_GEN__{c}__{base}_S0.csv"
+        gen = {int(r["Year"]): float(r["Empirical_Gen_PJ"]) for r in C.read_csv(eg)} if eg.exists() else {}
+        expect, fx = {}, {}
+        for y in plateau:
+            sh = NHY.rule_a_year(ra, gen.get(y, 0.0), y, fixed.get((c, y)))
+            fx.update({(t, y): v for t, v in fixed.get((c, y), {}).items()})
+            for t in techs:
+                expect[(t, y)] = sh.get(t, 0.0)
+        yield from compare_join_shares(dict(ctx, model=c, scenario=base), expect, got[c], fx, tol)
+
+
+def compare_join_shares(c2, expect, got, fixed, tol):
+    """X12 rows of one country at the final point: FAIL where a Stage 2 share differs from the rule A share by more
+    than tol; WARN for each plant year a correction row sets (fixed: {(tech, year): share of the row})."""
+    for (t, y) in sorted(expect, key=lambda k: (k[1], k[0])):
+        e, g = expect[(t, y)], got.get((t, y), 0.0)
+        if (t, y) in fixed:
+            yield row(c2, "X12", WARN, technology=t, year=str(y), values=f"Stage 2 {g:g}, correction row {fixed[(t, y)]:g}",
+                      message="a kept correction row sets the share of a plateau year (rule A for the other plants)")
+        elif abs(e - g) > tol:
+            yield row(c2, "X12", FAIL, technology=t, year=str(y), values=f"Stage 2 {g:g} vs rule A {e:g}",
+                      message=f"the Stage 2 share of a plateau year differs from the rule A share by more than {tol:g}")

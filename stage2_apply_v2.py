@@ -56,7 +56,7 @@ COUNTRY_MODEL_DIR = LT.country_map("model_dir")
 # (_STAGE1_OUTPUT/RENEWABLE_TARGETS.csv, read in main through renewable_targets.load)
 import renewable_targets as RT
 import normal_hydrology as NHY  # LAC_RUN_FIX2 (F2, F3): normal hydrology after history_end_year
-NORMAL_FREEZE = {}  # (country, scenario) -> {hydro tech: PJ}, filled in main (normal_hydrology.hydro_freeze_pj)
+NORMAL_FREEZE = {}  # (country, scenario) -> {hydro tech: PJ}, filled in main (rule A hydro split, normal_hydrology.rule_a_inputs)
 TARGETS = {}
 
 # Frozen plants and committed builds, filled by apply_stage2 (written to the FROZEN and FLOOR_LOWER sheets)
@@ -517,6 +517,10 @@ def apply_stage2(s1_data, years, overrides, total_gen, audit_log,
             # LAC_RUN_FIX2 (F2, F3): with normal hydrology every country takes the forward rule from cutoff_year (the
             # Stage 1 shares, which rest on normal hydrology, up to it), also when it has no correction rows
             correction_boundary = CUTOFF_YEAR
+        if (c, s) in NORMAL_FREEZE and correction_boundary < CUTOFF_YEAR:
+            # LAC_RUN_FIX3 (rule A): a correction row of a plateau year before cutoff_year does not move the start of
+            # the forward rule; the plateau years after it keep the rule A shares of Stage 1
+            correction_boundary = CUTOFF_YEAR
 
         # Classify techs for this country
         fossil_techs = [t for t in techs if cat.get(t) == "FOSSIL"]
@@ -542,13 +546,20 @@ def apply_stage2(s1_data, years, overrides, total_gen, audit_log,
                     # Full replacement: use CSV values directly
                     for t in techs:
                         s2_shares[(c, s, t)][y] = ov.get((t, y), 0.0)
+                elif y in PLATEAU_YEARS and (c, s) in NORMAL_FREEZE:
+                    # LAC_RUN_FIX3 (rule A): a partial correction row of a plateau year sets its plants; the difference
+                    # goes to the fossil plants (normal_hydrology.rule_a_fixed), the other plants keep the Stage 1 share
+                    base = {t: s1_data[(c, s, t)]["shares"][y] for t in techs}
+                    fixed = {t: ov[(t, y)] for t in techs if (t, y) in ov}
+                    for t, v in NHY.rule_a_fixed(base, fixed, NHY.fossil_plants(c, techs)).items():
+                        s2_shares[(c, s, t)][y] = v
                 else:
                     # Partial: set overridden techs, renormalize rest within group
                     _apply_partial(s1_data, s2_shares, c, s, techs, y, ov, cat)
 
             elif y in PLATEAU_YEARS and (c, s) in NORMAL_FREEZE:
                 # LAC_RUN_FIX2 (F2, F3): after history_end_year the plateau years take the Stage 1 shares, which
-                # rest on normal hydrology, not the corrected anchor year
+                # rest on normal hydrology, not the corrected anchor year (rule A since LAC_RUN_FIX3)
                 for t in techs:
                     s2_shares[(c, s, t)][y] = s1_data[(c, s, t)]["shares"][y]
 
@@ -1271,9 +1282,12 @@ def main(argv=None):
     for (c, s, t) in s1_data:
         if c in nh_tab and (c, s) not in NORMAL_FREEZE and COUNTRY_MODEL_DIR.get(c):
             hyd = sorted({tt for (cc, ss, tt) in s1_data if cc == c and ss == s and classify_tech(tt) == "HYDRO"})
-            NORMAL_FREEZE[(c, s)] = NHY.hydro_freeze_pj(
-                c, args.root.resolve() / c / COUNTRY_MODEL_DIR[c] / "B1_Output_Params" / LT.scenario("base"), hyd,
-                nh_tab)
+            # LAC_RUN_FIX3 (rule A): the hydro freeze is the normal hydro output split among the hydro plants by their
+            # anchor_year output (normal_hydrology.rule_a_inputs), the same split as the Stage 1 plateau years
+            techs = sorted({tt for (cc, ss, tt) in s1_data if cc == c and ss == s})
+            ra = NHY.rule_a_inputs(c, args.root.resolve() / c / COUNTRY_MODEL_DIR[c] / "B1_Output_Params"
+                                   / LT.scenario("base"), techs, args.stage0_denom.parent, nh_tab)
+            NORMAL_FREEZE[(c, s)] = {t: ra[2].get(t, 0.0) for t in hyd}
 
     print("\n[5/6] Applying corrections + forward rebase...")
     audit_log = []

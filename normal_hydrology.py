@@ -28,7 +28,26 @@ Rules (years from the stage controller: normal_hydrology_first_year and normal_h
   lowest hydro capacity factor = the smallest yearly hydro capacity factor of the whole record (every year with
                                generation and capacity), with its year; dry factor = lowest / normal
 
-Used by stage1_share_analyzer_v16.py and stage2_apply_v2.py for every year after history_end_year:
+Rule A (decision of 7 December 2026, hub 29), used by stage1_share_analyzer_v16.py and stage2_apply_v2.py for the
+plateau years (2025 and 2026) and as the start of the projection after cutoff_year:
+  anchor_activity   each power plant's output in anchor_year as BAU holds it in history: the activity the inputs fix
+                    for anchor_year (TotalTechnologyAnnualActivityLowerLimit of B1_Output_Params/<BAU>, where the same
+                    folder gives an upper limit of at most the lower limit x lower_to_upper_factor), else the output
+                    of the Stage 0 BAU solve of the same run in anchor_year (_STAGE0_OUTPUT/STAGE0_SHARES.csv, Gen_PJ)
+  hydro_normal_pj   normal hydro capacity factor x the hydro capacity in service in anchor_year (capacity_in_service)
+                    x capacity_pj_per_gw_year
+  hydro_split       that total among the hydro plants by their anchor_year output (0 for a plant without output);
+                    the hydro freeze of every year after history_end_year
+  rule_a_shares     the shares of a year with plant generation G: hydro plants hydro_split / G; delta = anchor_year
+                    hydro shares summed less the new hydro shares summed; each fossil plant (plant groups of the record
+                    group fossil thermal, country all, of the groups table) its anchor_year share plus delta x its part
+                    of the fossil anchor_year shares; when delta is negative and larger in size than the fossil shares,
+                    the fossil shares go to 0 and the rest is taken from the other non-hydro plants in proportion to
+                    their anchor_year shares (also where a country has no fossil anchor_year output); every other
+                    plant keeps its anchor_year share. The shares sum to 1.
+  A country without normal hydrology keeps its anchor shares (Stage 1).
+Earlier rules (LAC_RUN_FIX2), kept in the code and in the normal shares rows of normal_hydrology.csv but used by
+nothing since rule A:
   hydro_freeze_pj   per existing hydro plant: normal hydro capacity factor x its capacity in service in anchor_year
                     (ResidualCapacity plus the TotalAnnualMinCapacityInvestment of the years up to anchor_year, of the
                     B1_Output_Params folder of the scenario) x capacity_pj_per_gw_year
@@ -39,6 +58,9 @@ Used by stage1_share_analyzer_v16.py and stage2_apply_v2.py for every year after
                     of the group with history generation when the group had none in anchor_year); a plant of no
                     plant group of the records keeps its anchor_year share.
 Plant groups come from config/scenarios/technology_types.csv group plant_group (first matching row).
+
+Dry factors (write_dry_factors): the operator's factor where the operator record has at least
+dry_factor_min_operator_years years (stage controller), else the Ember factor.
 """
 from __future__ import annotations
 
@@ -277,6 +299,286 @@ def normal_shares(country, total_gen, freeze, anchor_shares, history_shares, tab
     return out
 
 
+# ---------------------------------------------------------------------------------------------- rule A (hub 29)
+FOSSIL_RECORD_GROUP = "fossil thermal"  # the row of the groups table (country all) that lists the fossil plant groups
+
+
+def is_hydro(t):
+    """A hydro plant as Stage 1 and Stage 2 classify it (a hydro token of technology_types.csv in the name)."""
+    u = str(t).upper()
+    return any(tok in u for tok in LT.techs("hydro_token"))
+
+
+def fossil_plants(country, techs):
+    """The plants of techs whose plant group is one of the fossil plant groups (not hydro)."""
+    fg = set(plant_groups_of("all", FOSSIL_RECORD_GROUP))
+    pg = plant_group(country)
+    return {t for t in techs if not is_hydro(t) and pg(t) in fg}
+
+
+def anchor_activity(country, b1_dir, techs, s0_dir=None, year=None, source=None):
+    """{tech: PJ} of anchor_year (see the module text). source: a dict that gets 'input' or 'stage0' per tech."""
+    year = int(LT.controller("anchor_year")) if year is None else int(year)
+    fac = float(LT.controller("lower_to_upper_factor", "3"))
+    lo, up = {}, {}
+    for name, d in (("TotalTechnologyAnnualActivityLowerLimit.csv", lo), ("TotalTechnologyAnnualActivityUpperLimit.csv", up)):
+        for r in _b1(b1_dir, name):
+            if int(float(r["YEAR"])) == year:
+                d[r["TECHNOLOGY"]] = float(r["Value"])
+    s0 = {}
+    p = Path(s0_dir or ROOT / "_STAGE0_OUTPUT") / "STAGE0_SHARES.csv"
+    scen = f"{LT.scenario('base')}_S0"
+    if p.exists():
+        for r in _csv(p):
+            if r["Country"] == country and r["Scenario"] == scen and int(r["Year"]) == year:
+                s0[r["Technology"]] = float(r["Gen_PJ"])
+    out = {}
+    for t in techs:
+        a, b = lo.get(t, 0.0), up.get(t)
+        if a > 0 and b is not None and b <= a * fac * (1 + 1e-9):
+            out[t] = a
+            if source is not None:
+                source[t] = "input"
+        else:
+            out[t] = s0.get(t, 0.0)
+            if source is not None:
+                source[t] = "stage0"
+    return out
+
+
+def hydro_normal_pj(country, b1_dir, hydro_techs, tab=None):
+    """Normal hydro output (PJ): normal hydro capacity factor x hydro capacity in service in anchor_year x
+    capacity_pj_per_gw_year; None when the country has no normal hydrology."""
+    tab = table() if tab is None else tab
+    if country not in tab:
+        return None
+    anchor = int(LT.controller("anchor_year"))
+    pj = float(LT.controller("capacity_pj_per_gw_year", "1"))
+    cap = capacity_in_service(b1_dir, set(hydro_techs), anchor)
+    return tab[country]["cf"] * sum(cap.get(t, 0.0) for t in hydro_techs) * pj
+
+
+def hydro_split(total_pj, anchor_pj, hydro_techs):
+    """{hydro tech: PJ}: total_pj among the hydro plants by their anchor_year output (0 without output)."""
+    h = sum(anchor_pj.get(t, 0.0) for t in hydro_techs)
+    return {t: (total_pj * anchor_pj.get(t, 0.0) / h if h > 0 else 0.0) for t in hydro_techs}
+
+
+def rule_a_shares(total_gen, anchor_pj, hydro_techs, hydro_total_pj, fossil):
+    """{tech: share} of a year with plant generation total_gen (rule A, see the module text). anchor_pj: {tech: PJ}
+    of anchor_year for every plant; hydro_techs: the hydro plants; hydro_total_pj: the normal hydro output; fossil:
+    the fossil plants."""
+    a_tot = sum(anchor_pj.values())
+    s24 = {t: (v / a_tot if a_tot > 0 else 0.0) for t, v in anchor_pj.items()}
+    hyd = [t for t in anchor_pj if t in set(hydro_techs)]
+    split = hydro_split(hydro_total_pj, anchor_pj, hyd)
+    out = {t: (split[t] / total_gen if total_gen > 0 else s24[t]) for t in hyd}
+    if sum(out.values()) > 1.0:  # normal hydro above the whole generation of the year: hydro takes all
+        k = 1.0 / sum(out.values())
+        out = {t: v * k for t, v in out.items()}
+    delta = sum(s24[t] for t in hyd) - sum(out.values())
+    fos = [t for t in anchor_pj if t in fossil and t not in out]
+    oth = [t for t in anchor_pj if t not in out and t not in fos]
+    f24 = sum(s24[t] for t in fos)
+    o24 = sum(s24[t] for t in oth)
+    for t in oth:
+        out[t] = s24[t]
+    if delta >= 0 and f24 > 0:
+        for t in fos:
+            out[t] = s24[t] + delta * s24[t] / f24
+    elif delta >= 0:  # no fossil output in anchor_year: the other non-hydro plants take the difference
+        for t in fos:
+            out[t] = 0.0
+        for t in oth:
+            out[t] = s24[t] + (delta * s24[t] / o24 if o24 > 0 else 0.0)
+    elif -delta <= f24:
+        for t in fos:
+            out[t] = s24[t] * (1.0 + delta / f24)
+    else:
+        rest = -delta - f24
+        for t in fos:
+            out[t] = 0.0
+        for t in oth:
+            out[t] = max(0.0, s24[t] - (rest * s24[t] / o24 if o24 > 0 else 0.0))
+    return out
+
+
+def output_potential(b1_dir, techs, years, solved_cap=None, anchor=None):
+    """{(tech, year): PJ} the output the capacity in service of a plant can give in a year: capacity x
+    CapacityToActivityUnit x sum over time slices of CapacityFactor x YearSplit x AvailabilityFactor (B1_Output_Params
+    folder; CapacityFactor and AvailabilityFactor 1 where the folder gives none, held within 0 and 1). Capacity of a
+    year: with solved_cap ({tech: GW} solved in anchor_year, the Stage 0 BAU solve of the same run, which holds the
+    capacity built in the history years) that capacity less the fall of ResidualCapacity from anchor_year plus the
+    TotalAnnualMinCapacityInvestment after anchor_year up to the year; without it ResidualCapacity of the year plus the
+    TotalAnnualMinCapacityInvestment of the years up to it."""
+    techs, years = set(techs), set(int(y) for y in years)
+    anchor = int(LT.controller("anchor_year")) if anchor is None else int(anchor)
+    ys = defaultdict(dict)
+    for r in _b1(b1_dir, "YearSplit.csv"):
+        ys[int(float(r["YEAR"]))][r["TIMESLICE"]] = float(r["Value"])
+    cf = defaultdict(dict)
+    for r in _b1(b1_dir, "CapacityFactor.csv"):
+        if r["TECHNOLOGY"] in techs:
+            cf[(r["TECHNOLOGY"], int(float(r["YEAR"])))][r["TIMESLICE"]] = min(max(float(r["Value"]), 0.0), 1.0)
+    af = {(r["TECHNOLOGY"], int(float(r["YEAR"]))): min(max(float(r["Value"]), 0.0), 1.0)
+          for r in _b1(b1_dir, "AvailabilityFactor.csv") if r["TECHNOLOGY"] in techs}
+    cau = {r["TECHNOLOGY"]: float(r["Value"]) for r in _b1(b1_dir, "CapacityToActivityUnit.csv")
+           if r["TECHNOLOGY"] in techs}
+    res = defaultdict(float)
+    for r in _b1(b1_dir, "ResidualCapacity.csv"):
+        if r["TECHNOLOGY"] in techs:
+            res[(r["TECHNOLOGY"], int(float(r["YEAR"])))] += float(r["Value"])
+    mci = defaultdict(float)
+    for r in _b1(b1_dir, "TotalAnnualMinCapacityInvestment.csv"):
+        if r["TECHNOLOGY"] in techs and float(r["Value"]) > 0:
+            mci[(r["TECHNOLOGY"], int(float(r["YEAR"])))] += float(r["Value"])
+    out = {}
+    for t in techs:
+        for y in years:
+            if solved_cap is not None:
+                cap = solved_cap.get(t, 0.0) - max(0.0, res.get((t, anchor), 0.0) - res.get((t, y), 0.0)) +                     sum(v for (tt, yy), v in mci.items() if tt == t and anchor < yy <= y)
+            else:
+                cap = res.get((t, y), 0.0) + sum(v for (tt, yy), v in mci.items() if tt == t and yy <= y)
+            sl = ys.get(y, {"All": 1.0})
+            f = sum(cf.get((t, y), {}).get(sl_k, 1.0) * w for sl_k, w in sl.items())
+            out[(t, y)] = max(0.0, cap) * cau.get(t, 1.0) * f * af.get((t, y), 1.0)
+    return out
+
+
+def solved_capacity(output_file, techs, year):
+    """{tech: GW} TotalCapacityAnnual of year in a solved output file (stage3_results.parse_glpk_output); {} when
+    the file is absent."""
+    if not Path(output_file).exists():
+        return {}
+    key = str(Path(output_file).resolve())
+    if key not in _CAP_CACHE:
+        from stage3_results import parse_glpk_output
+        _CAP_CACHE[key] = parse_glpk_output(Path(key), ["TotalCapacityAnnual"])["TotalCapacityAnnual"]
+    techs = set(techs)
+    out = {}
+    for k, v in _CAP_CACHE[key]:
+        if k[1] in techs and int(k[2]) == int(year):
+            out[k[1]] = out.get(k[1], 0.0) + float(v)
+    return out
+
+
+_CAP_CACHE = {}  # solved output file -> TotalCapacityAnnual rows (read once per run of a stage)
+
+
+def rule_a_capped(shares, total_gen, anchor_pj, hydro_techs, fossil, potential):
+    """Rule A within the output the capacity in service can give (LAC_RUN_FIX3, check X12): a hydro plant gives at most
+    its potential (the hydro below normal is a larger difference for the fossil plants); a fossil plant at most the
+    larger of its potential and its anchor-year share of the year's generation; the part of the fossil difference the
+    fossil plants cannot give goes to the fossil plants with room in proportion to their room, then to the hydro plants
+    with room, then to the other non-hydro plants in proportion to their anchor-year shares. shares: rule_a_shares of
+    the year; potential: {tech: PJ} of the year. Returns the shares (sum 1)."""
+    if total_gen <= 0:
+        return dict(shares)
+    a_tot = sum(anchor_pj.values())
+    s24 = {t: (v / a_tot if a_tot > 0 else 0.0) for t, v in anchor_pj.items()}
+    out = dict(shares)
+    hyd = [t for t in out if t in set(hydro_techs)]
+    cap = {t: potential.get(t, 0.0) / total_gen for t in out}
+    over = 0.0
+    for t in hyd:
+        if out[t] > cap[t]:
+            over += out[t] - cap[t]
+            out[t] = cap[t]
+    fos = [t for t in out if t in fossil and t not in hyd]
+    fcap = {t: max(cap[t], s24.get(t, 0.0)) for t in fos}
+    if fos and over > 0:  # the hydro shortfall is more fossil difference, in proportion to the anchor shares
+        f24 = sum(s24.get(t, 0.0) for t in fos)
+        for t in fos:
+            out[t] += over * (s24.get(t, 0.0) / f24 if f24 > 0 else 1.0 / len(fos))
+        over = 0.0
+    for t in fos:
+        if out[t] > fcap[t]:
+            over += out[t] - fcap[t]
+            out[t] = fcap[t]
+    for group, room_of in ((fos, fcap), (hyd, cap)):
+        while over > 1e-12:
+            room = {t: room_of[t] - out[t] for t in group if room_of[t] - out[t] > 1e-12}
+            if not room:
+                break
+            tot = sum(room.values())
+            give = min(over, tot)
+            for t, r in room.items():
+                out[t] += give * r / tot
+            over -= give
+    if over > 1e-12:
+        oth = [t for t in out if t not in fos and t not in hyd]
+        o24 = sum(s24.get(t, 0.0) for t in oth)
+        for t in oth:
+            out[t] += over * (s24.get(t, 0.0) / o24 if o24 > 0 else 1.0 / len(oth))
+    return out
+
+
+def rule_a_fixed(base, fixed, fossil):
+    """{tech: share}: the shares base of a year with the shares of fixed ({tech: share}, a correction row) set, the
+    difference going the rule A way: to the fossil plants in proportion to their shares in base; when the fixed plants
+    take more than the fossil shares give, the fossil shares go to 0 and the rest comes from the other plants in
+    proportion (also where there is no fossil share). Used by stage2_apply_v2.py for a correction row of a plateau
+    year."""
+    out = dict(base)
+    out.update(fixed)
+    diff = sum(base.get(t, 0.0) for t in fixed) - sum(fixed.values())  # > 0: the others gain
+    fos = [t for t in base if t in fossil and t not in fixed]
+    oth = [t for t in base if t not in fixed and t not in fos]
+    f = sum(base[t] for t in fos)
+    o = sum(base[t] for t in oth)
+    if diff >= 0 and f > 0:
+        for t in fos:
+            out[t] = base[t] + diff * base[t] / f
+    elif diff >= 0:
+        for t in oth:
+            out[t] = base[t] + (diff * base[t] / o if o > 0 else 0.0)
+    elif -diff <= f:
+        for t in fos:
+            out[t] = base[t] * (1.0 + diff / f)
+    else:
+        rest = -diff - f
+        for t in fos:
+            out[t] = 0.0
+        for t in oth:
+            out[t] = max(0.0, base[t] - (rest * base[t] / o if o > 0 else 0.0))
+    return out
+
+
+def rule_a_inputs(country, b1_bau, techs, s0_dir=None, tab=None, source=None, s0_output=None):
+    """(anchor_pj, hydro plants, hydro freeze {tech: PJ}, normal hydro PJ, fossil plants, potential {(tech, year): PJ}
+    of the plateau years) of a country with normal hydrology, or None without it. b1_bau: B1_Output_Params/<BAU> of
+    the country's model; s0_output: the solved Stage 0 BAU output file of the same run (the 2024 capacity of the
+    potential; default Executables/<BAU>_S0_0 beside b1_bau). The hydro freeze of the years after cutoff_year is the
+    normal hydro output split by the anchor-year output, each plant at most its potential of cutoff_year."""
+    tab = table() if tab is None else tab
+    if country not in tab:
+        return None
+    techs = sorted(techs)
+    a = anchor_activity(country, b1_bau, techs, s0_dir, source=source)
+    hyd = [t for t in techs if is_hydro(t)]
+    tot = hydro_normal_pj(country, b1_bau, hyd, tab)
+    base = LT.scenario("base")
+    out_file = s0_output or Path(b1_bau).parent.parent / "Executables" / f"{base}_S0_0" / f"{base}_S0_0_output.txt"
+    anchor = int(LT.controller("anchor_year"))
+    cap = solved_capacity(out_file, techs, anchor)
+    years = [int(y) for y in LT.controller_list("plateau_years", "1")]
+    pot = output_potential(b1_bau, techs, years, cap if cap else None, anchor)
+    cut = int(LT.controller("cutoff_year", "1"))
+    freeze = {t: min(v, pot.get((t, cut), v)) for t, v in hydro_split(tot, a, hyd).items()}
+    return a, hyd, freeze, tot, fossil_plants(country, techs), pot
+
+
+def rule_a_year(ra, total_gen, year, fixed=None):
+    """{tech: share} of a plateau year: rule_a_shares within the output potential (rule_a_capped), then a correction
+    row of the year set the rule A way (rule_a_fixed, fixed: {tech: share}). ra: the tuple of rule_a_inputs."""
+    a, hyd, freeze, tot, fos, pot = ra
+    sh = rule_a_shares(total_gen, a, hyd, tot, fos)
+    sh = rule_a_capped(sh, total_gen, a, hyd, fos, {t: pot.get((t, int(year)), 0.0) for t in a})
+    if fixed:
+        sh = rule_a_fixed(sh, fixed, fos)
+    return sh
+
+
 def sha256(path):
     h = hashlib.sha256()
     with open(path, "rb") as fh:
@@ -286,9 +588,11 @@ def sha256(path):
 
 
 def write_dry_factors(tab, rows, path=None):
-    """Adds to inputs/scenarios/dry_hydro_factors.csv the operator record columns and the factor used (the
-    operator's where both records exist); the Ember columns stay as they are."""
+    """Adds to inputs/scenarios/dry_hydro_factors.csv the operator record columns and the factor used: the operator's
+    where its record has at least dry_factor_min_operator_years years (LAC_RUN_FIX3: the longer record decides), else
+    the Ember factor; the Ember columns stay as they are."""
     p = Path(path or ROOT / "inputs" / "scenarios" / "dry_hydro_factors.csv")
+    min_years = int(float(LT.controller("dry_factor_min_operator_years")))
     old = _csv(p)
     info = {}
     for r in rows:
@@ -310,8 +614,12 @@ def write_dry_factors(tab, rows, path=None):
             new["operator_lowest_capacity_factor"] = lo["value"]
             new["operator_lowest_year"] = lo["note"].split()[-1]
             new["operator_factor"] = round(float(lo["value"]) / float(n["value"]), 4)
-            new["factor"] = new["operator_factor"]
-            new["factor_used_record"] = "operator"
+            if len(yrs) >= min_years:
+                new["factor"] = new["operator_factor"]
+                new["factor_used_record"] = "operator"
+            else:
+                new["factor"] = e_factor
+                new["factor_used_record"] = "Ember"
         else:
             for k in ("operator_years_used", "operator_number_of_years", "operator_normal_capacity_factor",
                       "operator_lowest_capacity_factor", "operator_lowest_year", "operator_factor"):

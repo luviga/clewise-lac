@@ -1148,7 +1148,85 @@ def test_models_table_is_current():
         models_table.render(models_table.build(HERE)), "config/gates/models.csv is stale: run py -I gates/models_table.py"
 
 
-TESTS = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
+def x12_root(tmp: Path, activity_rows, committed=""):
+    """A results folder for X12: tables copied from the repository, a build rate limits table of country X and a
+    technology activity table (country X, model XM)."""
+    for rel in (("config", "scenarios", "rules", "stage_controller.csv"), ("config", "scenarios", "scenario_catalogue.csv"),
+                ("config", "scenarios", "technology_types.csv"), ("inputs", "history", "normal_hydrology_groups.csv")):
+        (tmp.joinpath(*rel[:-1])).mkdir(parents=True, exist_ok=True)
+        shutil.copy(HERE.joinpath(*rel), tmp.joinpath(*rel))
+    (tmp / "config" / "scenarios" / "rules" / "build_rate_limits.csv").write_text(
+        "country,technology_group,technologies,largest_addition_mw\nX,solar,PPPVT,100\nX,wind,PPWNDON,100\n"
+        "X,natural gas,PPNGS,\n", encoding="utf-8")
+    (tmp / "config" / "gates").mkdir(parents=True, exist_ok=True)
+    (tmp / "config" / "gates" / "join_committed_builds.csv").write_text(
+        "model,technology,year,gw,source_id\n" + committed, encoding="utf-8")
+    with open(tmp / "technology_activity.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["country", "model", "scenario", "case", "technology", "year", "plant_group", "activity_pj",
+                    "capital_cost", "capital_cost_in_file", "new_capacity_gw"])
+        groups = {"PPHDAM": "hydro", "PPCOA": "coal and petcoke", "PPPVT": "solar", "PPWNDON": "wind",
+                  "PPNGS": "natural gas"}
+        for t, y, a, nc in activity_rows:
+            w.writerow(["X", "XM", "BAU", "", t, y, groups[t], a, 1000, "yes", nc])
+    from gates.results import join_steps
+    return list(join_steps(tmp, tmp / "results_summary.csv", {}, [], ctx(point="results", root=tmp)))
+
+
+X12_GOOD = [("PPHDAM", 2024, 40, 0), ("PPHDAM", 2025, 38, 0), ("PPHDAM", 2026, 38, 0),
+            ("PPCOA", 2024, 40, 0), ("PPCOA", 2025, 46, 0), ("PPCOA", 2026, 50, 0),
+            ("PPPVT", 2024, 10, 0), ("PPPVT", 2025, 10.5, 0.05), ("PPPVT", 2026, 11, 0),
+            ("PPWNDON", 2024, 10, 0), ("PPWNDON", 2025, 10.5, 0), ("PPWNDON", 2026, 11, 0)]
+
+
+def test_X12_join_passes_rule_a_and_fails_a_plant_step():
+    """X12: a run that follows rule A passes (plants with the change of total generation, the fossil plants with the
+    hydro departure added back); a non-hydro, non-fossil plant whose output leaves the change of total generation by
+    more than join_ratio_tolerance fails, and so do the fossil plants when they do not take the hydro difference."""
+    with tempfile.TemporaryDirectory() as tmp:
+        good = x12_root(Path(tmp), X12_GOOD)
+    assert not found(good, "X12"), good
+    bad = [(t, y, (5 if (t, y) == ("PPPVT", 2025) else 51 if (t, y) == ("PPCOA", 2025) else a), nc)
+           for t, y, a, nc in X12_GOOD]
+    with tempfile.TemporaryDirectory() as tmp:
+        rows = x12_root(Path(tmp), bad)
+    assert [(r.get("technology"), r["year"]) for r in found(rows, "X12", "FAIL") if r.get("technology")] == \
+        [("PPPVT", "2025"), ("PPPVT", "2026")], rows
+    hyd = [(t, y, (40 if t == "PPHDAM" else 42 if (t, y) == ("PPCOA", 2025) else 48 if (t, y) == ("PPCOA", 2026)
+                   else a), nc) for t, y, a, nc in X12_GOOD]
+    with tempfile.TemporaryDirectory() as tmp:
+        rows = x12_root(Path(tmp), hyd)  # hydro flat, fossil grows with generation: passes
+    assert not found(rows, "X12"), rows
+    hyd_bad = [(t, y, (20 if t == "PPHDAM" and y > 2024 else 40 if t in ("PPHDAM", "PPCOA") else a), nc)
+               for t, y, a, nc in X12_GOOD]
+    with tempfile.TemporaryDirectory() as tmp:
+        rows = x12_root(Path(tmp), hyd_bad)  # hydro halves in 2025 and the fossil plants do not take the difference
+    assert "fossil plants" in [r["parameter"] for r in found(rows, "X12", "FAIL")], rows
+
+
+def test_X12_new_capacity_record_and_committed_builds():
+    """X12: new capacity of a plant group above its record year of additions fails; committed builds of the table
+    raise the limit; a group without a record is a WARN above its committed builds."""
+    rows_in = [(t, y, a, (0.5 if (t, y) == ("PPPVT", 2025) else 0.3 if (t, y) == ("PPWNDON", 2026) else nc))
+               for t, y, a, nc in X12_GOOD] + [("PPNGS", 2024, 0, 0), ("PPNGS", 2025, 0, 0.05), ("PPNGS", 2026, 0, 0)]
+    with tempfile.TemporaryDirectory() as tmp:
+        rows = x12_root(Path(tmp), rows_in, committed="XM,PPWNDON,2026,0.3,SRC-1\n")
+    got = sorted((r["class"], r["parameter"], r["year"]) for r in found(rows, "X12"))
+    assert got == [("FAIL", "new capacity solar", "2025"), ("WARN", "new capacity natural gas", "2025")], got
+
+
+def test_X12_input_form_compares_stage2_with_rule_a():
+    """X12 at the final point: a Stage 2 share of a plateau year more than join_share_tolerance from the rule A share
+    fails; a plant year a correction row sets is a WARN; equal shares pass."""
+    from gates.results import compare_join_shares
+    tol = thresholds()["join_share_tolerance"]
+    exp = {("PPA", 2025): 0.5, ("PPB", 2025): 0.3, ("PPC", 2025): 0.2}
+    got = {("PPA", 2025): 0.5 + tol / 2, ("PPB", 2025): 0.3 + 2 * tol, ("PPC", 2025): 0.1}
+    rows = list(compare_join_shares(ctx(point="final"), exp, got, {("PPC", 2025): 0.1}, tol))
+    assert [(r["class"], r["technology"]) for r in rows] == [("FAIL", "PPB"), ("WARN", "PPC")], rows
+
+
+TESTS =[v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 
 if __name__ == "__main__":
     failed = 0

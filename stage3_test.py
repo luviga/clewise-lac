@@ -4,8 +4,10 @@ Stage 3 Test — Verify all acceptance criteria for Stage 3A.
 Tests:
   T1  folders_created:     18 _FINAL_0 folders exist (6 countries x 3 scenarios)
   T2  originals_untouched: _0 folders unchanged (bit-identical to before)
-  T3  lower_match:         Lower limits match controller for PP techs at 2025+
-  T4  upper_match:         Upper limits match controller for PP techs at 2025+
+  T3  lower_match:         Lower limits match controller for PP techs at 2025+ (for every scenario other than
+                           the base, the base rows up to scenario_start_year: the start year rule)
+  T4  upper_match:         Upper limits match controller for PP techs at 2025+ (base rows up to
+                           scenario_start_year, as T3)
   T5  historical_intact:   Years <= 2024 unchanged in patched files
   T6  lower_le_upper:      Lower <= Upper for every patched PP tech/year cell
   T7  non_pp_intact:       Non-PP tech rows unchanged
@@ -86,6 +88,8 @@ def extract_param_block(filepath, param_name):
 # The controller values a FINAL file must hold: the same function as stage3_apply.py, so the LTS-equals-NDC rule
 # (lts_equals_ndc_until) applies here too (LAC_RUN_FIX step 6)
 controller_slice = S3A.controller_slice
+BASE = LT.scenario("base")
+START_YEAR = int(LT.controller("scenario_start_year"))  # LAC_RUN_FIX3: T3 and T4 read the base rows up to it
 
 
 def main():
@@ -149,6 +153,20 @@ def main():
             ctrl_upper = controller_slice(upper_df, country, scenario)
             # plants whose output costs nothing take lower x free_output_upper_factor (LAC_RUN_FIX2 step 5)
             costly = S3A.free_output_plants(dst_txt.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n"))
+            # LAC_RUN_FIX3: the start year rule (decision D1 of 6 December 2026, stage3_apply.start_year_rule) gives
+            # every scenario other than the base the values of the base FINAL file up to scenario_start_year; those
+            # years are compared with the base controller rows (and the base file's free output plants)
+            base_costly = costly
+            if scenario != BASE:
+                base_lower = controller_slice(lower_df, country, BASE)
+                for tech, yv in ctrl_lower.items():
+                    for y in list(yv):
+                        if y <= START_YEAR:
+                            yv[y] = base_lower.get(tech, {}).get(y, 0.0)
+                base_txt = model_dir / "Executables" / f"{BASE}_FINAL_0" / f"{BASE}_FINAL_0.txt"
+                if base_txt.exists():
+                    base_costly = S3A.free_output_plants(
+                        base_txt.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n"))
             # a scenario with an energy emission cap: from cap_start_year the lower limits are the Stage 2
             # floors (frozen output, committed builds) and the upper limits are open (locked plants keep the
             # controller upper)
@@ -214,7 +232,8 @@ def main():
                         ok = actual_uv >= 9999
                         record("T4", ok, f"{tag}/{tech}/{y}: expected uncapped, got {actual_uv:.4f}")
                     elif lower_v > 1e-10:
-                        fac = S3A.FREE_UPPER_FACTOR if (costly is not None and (tech, y) not in costly) \
+                        cy = base_costly if y <= START_YEAR else costly
+                        fac = S3A.FREE_UPPER_FACTOR if (cy is not None and (tech, y) not in cy) \
                             else LOWER_TO_UPPER_FACTOR
                         expected = lower_v * fac
                         ok = abs(expected - actual_uv) < max(0.001, expected * 0.001)
