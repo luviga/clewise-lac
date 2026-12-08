@@ -1,0 +1,31 @@
+model,scenario,category,keys
+CR_ENERGY,BAU,step 2 rule A,468
+CR_ENERGY,LTS,step 2 rule 8 follows,1486
+CR_ENERGY,LTS,step 2 rule A,408
+CR_ENERGY,NDC,step 2 rule 8 follows,1486
+CR_ENERGY,NDC,step 2 rule A,468
+ECU_Energy,BAU,step 2 rule A,1502
+ECU_Energy,LTS,step 2 rule 8 follows,1537
+ECU_Energy,LTS,step 2 rule A,1500
+ECU_Energy,NDC,step 2 rule 8 follows,1537
+ECU_Energy,NDC,step 2 rule A,1498
+GUA_ENERGY,BAU,step 2 rule A,594
+GUA_ENERGY,LTS,step 2 rule 8 follows,1863
+GUA_ENERGY,LTS,step 2 rule A,402
+GUA_ENERGY,NDC,step 2 rule 8 follows,1863
+GUA_ENERGY,NDC,step 2 rule A,416
+HON_ENERGY,BAU,step 2 rule A,624
+HON_ENERGY,LTS,step 2 rule 8 follows,2128
+HON_ENERGY,LTS,step 2 rule A,582
+HON_ENERGY,NDC,step 2 rule 8 follows,2128
+HON_ENERGY,NDC,step 2 rule A,580
+JAM_ENERGY,BAU,step 2 rule A,290
+JAM_ENERGY,LTS,step 2 rule 8 follows,1657
+JAM_ENERGY,LTS,step 2 rule A,24
+JAM_ENERGY,NDC,step 2 rule 8 follows,1657
+JAM_ENERGY,NDC,step 2 rule A,24
+RD_ENERGY,BAU,step 2 rule A,1040
+RD_ENERGY,LTS,step 2 rule 8 follows,2557
+RD_ENERGY,LTS,step 2 rule A,1040
+RD_ENERGY,NDC,step 2 rule 8 follows,2557
+RD_ENERGY,NDC,step 2 rule A,1040

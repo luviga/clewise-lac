@@ -1,0 +1,18 @@
+item,model,expected,solved,fix2,met,note
+PPPVT BAU 2025 (PJ),RD_ENERGY,about 5.6,5.5427,1.4511,yes,ratio to 2024 1.0331 against plant generation 1.0340
+PPPVD BAU 2025 (PJ),RD_ENERGY,about 3.0,2.9717,0.7821,yes,ratio to 2024 1.0340 against plant generation 1.0340
+PWRWNONS BAU 2025 (PJ),CR_ENERGY,about 5.6,5.6831,8.8541,yes,ratio to 2024 1.0552 against plant generation 1.0510
+PWRGEO BAU 2025 (PJ),CR_ENERGY,about 5.6,5.6197,8.8224,yes,ratio to 2024 1.0552 against plant generation 1.0510
+PPNGS BAU 2025 (PJ),JAM_ENERGY,about 9.4 to 9.5,9.477,5.6265,yes,
+PPFOI BAU 2025 (PJ),JAM_ENERGY,near 4,3.867,7.237,yes,
+PPDFOI BAU 2025 (PJ),RD_ENERGY,near 0.17 plus its part of the fossil fill,0.2463,6.2454,yes,2024 0.1668
+PPADSL BAU 2025 (PJ),RD_ENERGY,near 0.02 plus its part of the fossil fill,0.0351,1.6117,yes,2024 0.0151
+Dominican energy emissions change 2024 to 2025 (percent),RD_ENERGY,"a few percent, not 17",4.1172,17.1733,yes,"25,522 -> 26,573 kt; plant generation 3.4 percent"
+BAU new capacity hydro 2025 plus 2026 (GW),ECU_Energy,no 2.6 GW of hydro (each group at most its record year),0.1394,2.6909,yes,
+BAU new capacity oil products 2025 plus 2026 (GW),JAM_ENERGY,no 0.45 GW of oil (each group at most its record year),0.108,0.4498,yes,
+BAU renewable share 2025,CR_ENERGY,about 0.86,0.8994,0.972,no,
+BAU renewable share 2025,RD_ENERGY,about 0.19,0.1832,0.1265,yes,
+BAU renewable share 2025,ECU_Energy,about 0.76,0.7604,0.7553,yes,
+BAU renewable share 2025,GUA_ENERGY,about 0.66,0.665,0.6355,yes,
+BAU renewable share 2025,HON_ENERGY,about 0.52,0.5241,0.5663,yes,
+BAU renewable share 2025,JAM_ENERGY,about 0.13,0.1313,0.105,yes,

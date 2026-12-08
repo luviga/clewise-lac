@@ -1,0 +1,7 @@
+model,country,operator_years,operator_factor,ember_factor,factor_used,record_used,median_ratio_dry_case_bau_hydro_lower_fix2,median_ratio_this_run
+CR_ENERGY,CostaRica,16,0.8899,0.7834,0.8899,operator,0.8899,0.8899
+RD_ENERGY,DominicanRepublic,25,0.6629,0.5535,0.6629,operator,0.6629,0.6629
+ECU_Energy,Ecuador,25,0.8138,0.8415,0.8138,operator,0.8138,0.8138
+GUA_ENERGY,Guatemala,11,0.7842,0.707,0.7842,operator,0.7842,0.7842
+HON_ENERGY,Honduras,5,0.8455,0.6765,0.6765,Ember,0.8455,0.6765
+JAM_ENERGY,Jamaica,4,0.902,0.5276,0.5276,Ember,0.902,0.5276

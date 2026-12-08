@@ -1,0 +1,13 @@
+stage,country,cells,cells_different,largest_difference
+stage1,CostaRica,210,0,0.0
+stage1,DominicanRepublic,483,0,0.0
+stage1,Ecuador,651,0,0.0
+stage1,Guatemala,294,0,0.0
+stage1,Honduras,336,0,0.0
+stage1,Jamaica,147,0,0.0
+stage2,CostaRica,210,0,0.0
+stage2,DominicanRepublic,483,0,0.0
+stage2,Ecuador,651,0,0.0
+stage2,Guatemala,294,0,0.0
+stage2,Honduras,336,0,0.0
+stage2,Jamaica,147,0,0.0

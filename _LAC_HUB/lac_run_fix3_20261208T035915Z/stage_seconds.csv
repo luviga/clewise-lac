@@ -1,0 +1,21 @@
+stage,seconds,note
+"compile A2 and B1, six energy models",1515.7,"full_run.py compile, one country after another"
+"compile A2 and B1, JAM_TRANSPORT",84,"sector_run.py, longest of its runs"
+stage 0,2261.1,"clean to test, solves included"
+"stage 1 and 2, first pass",22.8,
+"stage 3 BAU FINAL, first pass",616.0,replaced after the rule fix
+"stage 3 NDC and LTS FINAL, first pass",1324.7,replaced after the rule fix
+stage 3 BAU FINAL,688.8,after the rule fix
+stage 3 hold (rule 8),95.0,
+stage 3 NDC and LTS FINAL,1805.0,after the rule fix
+stage 3 results,281.5,
+stage 4 base,176.5,
+stage 4 opt,93.4,apply and prepare
+stage 4 ltsopt,147.6,apply and prepare
+stage 4 fuel_high,96.5,apply and prepare
+stage 4 fuel_low,99.6,apply and prepare
+stage 4 dry_hydro,104.6,apply and prepare
+stage 4 base_check,877.9,
+stage 4 ltsopt_check,58.5,
+stage 4 suite,107.1,
+stage 4 solves,4964.2,"stage4_run.py, three solves at a time, wall"
