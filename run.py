@@ -293,6 +293,7 @@ class Run:
             self.b1(m["model"], folder, m["b1_runner"], env)
 
     def step_check_b1(self):
+        self.register()
         self.check("b1", "--models", *self.energy_chain(), "--jobs", self.set["check_jobs"])
 
     # -------------------------------------------------------------------------------------------- Stages 0 to 2
