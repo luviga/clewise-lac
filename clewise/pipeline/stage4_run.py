@@ -38,12 +38,14 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))  # run with -I: the repository root holds lac_tables.py
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # noqa: E402
 import solve as SV  # noqa: E402
 import stage4_apply as S4  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = LT.ROOT
 STEPS = ['base', 'opt', 'ltsopt-limits', 'ltsopt', 'cases']
 LOG_FIELDS = ['time_utc', 'step', 'model', 'scenario', 'case', 'data', 'status', 'objective', 'seconds', 'note']
 
@@ -60,7 +62,7 @@ def placeholders_left(data):
 
 
 def model_file(root, m):
-    return root / m['path'] / LT.country(m['country'])['osemosys_file']
+    return root / LT.folder_rel('areas') / m['path'] / LT.country(m['country'])['osemosys_file']
 
 
 def case_names(root):

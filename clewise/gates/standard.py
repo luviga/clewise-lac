@@ -402,9 +402,10 @@ def start_year_identity(model, views, ctx, sources):
 
 
 def load_difference_register(root, thr):
-    """The scenario difference registers of every dated folder, read together (a row of an older folder still
-    covers its cell). Returns the spans by key and the list of files read (None when there is none)."""
-    files = C.job_files(root, thr["register_scenario_difference"])
+    """The scenario difference register of the run (results folder): the tracked rows of
+    config/scenarios/scenario_differences.csv and the rows the rules of the run write. Returns the spans by key and
+    the list of files read (None when there is none)."""
+    files = [f for f in [C.results_path(root, thr["register_scenario_difference"])] if f.exists()]
     reg = defaultdict(list)
     if not files:
         return reg, None
@@ -475,7 +476,7 @@ def published_as_maximum(model_row, views, ctx, root):
     if not want:
         return
     import pandas as pd
-    wb = root / path / "B1_Scenario_Config.xlsx"
+    wb = C.area(root) / path / "B1_Scenario_Config.xlsx"
     ta = pd.read_excel(wb, sheet_name="Tech_Adoption")
     for (sc, tech), ids in sorted(want.items()):
         sel = ta[(ta["Scenario"].astype(str) == sc) & (ta["Tech_Set"].astype(str) == tech)]
@@ -500,16 +501,16 @@ def published_as_maximum(model_row, views, ctx, root):
 
 def renewable_rule_outputs(root, ctx):
     """R3: rule outputs read by the pipeline lie in [0, 1]."""
-    f = root / "_STAGE1_OUTPUT" / "RENEWABLE_TARGETS.csv"
+    f = root / C.folder_rel("stage1_output") / "RENEWABLE_TARGETS.csv"
     if f.exists():
         for r in C.read_csv(f):
             v = float(r["value"])
             if v < 0 or v > 1:
                 c2 = dict(ctx, model=r["country"], scenario=r["scenario"])
                 yield row(c2, "R3", FAIL, parameter="REMinProductionTarget", year=r["year"], values=f"{v:g}",
-                          message=f"_STAGE1_OUTPUT/RENEWABLE_TARGETS.csv value outside [0, 1] ({r.get('derivation', '')})")
+                          message=f"{C.folder_rel('stage1_output')}/RENEWABLE_TARGETS.csv value outside [0, 1] ({r.get('derivation', '')})")
     import pandas as pd
-    for ctl in ("_STAGE1_OUTPUT", "_STAGE2_OUTPUT"):
+    for ctl in (C.folder_rel("stage1_output"), C.folder_rel("stage2_output")):
         p = root / ctl / "CONTROLLER_NEW_SCENARIOS.xlsx"
         if not p.exists():
             continue
@@ -706,7 +707,7 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
                                                 float(r["after"]), r["_where"]))
             except ValueError:
                 pass
-    wb = root / path / "B1_Scenario_Config.xlsx"
+    wb = C.area(root) / path / "B1_Scenario_Config.xlsx"
     # rows of B1_Scenario_Config.xlsx that name a technology, with the numbers they hold (cells and ';' lists)
     sheet_rows = defaultdict(list)
     try:
@@ -733,7 +734,7 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
     except Exception:
         get_column_letter = None
     prov = ctx.setdefault("_prov", [])
-    caps = root / "_STAGE3_RESULTS" / "EMISSION_CAPS.csv"
+    caps = root / C.folder_rel("stage3_output") / "EMISSION_CAPS.csv"
     # runner rules (config/gates/runner_rules.csv): a value no register, A2 table or workbook cell explains is
     # credited to the named rule of the B1 runner when the model, parameter and technology match (and, when the rule
     # names a sheet, the technology has a row in that sheet)
@@ -747,7 +748,7 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
     a2_of = ctx.get("a2_scenario", {})  # Stage 4 scenarios and cases read the A2 tables of the scenario they start from
     for sc, v in views.items():
         a2sc = a2_of.get(sc, sc)
-        if not (root / path / "A2_Output_Params" / a2sc).is_dir():
+        if not (C.area(root) / path / "A2_Output_Params" / a2sc).is_dir():
             # without the A2 tables every value they hold would read as UNTRACED; say so once instead
             c2 = dict(ctx, scenario=sc)
             yield row(c2, "R7", FAIL, values=f"A2_Output_Params/{a2sc}",
@@ -756,7 +757,7 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
             continue
         a2 = {}
         for name in params:
-            f = root / path / "A2_Output_Params" / a2sc / f"{name}.csv"
+            f = C.area(root) / path / "A2_Output_Params" / a2sc / f"{name}.csv"
             if f.exists():
                 for r in C.read_csv(f):
                     a2[(name, r.get("TECHNOLOGY", ""), r.get("EMISSION", ""), r.get("YEAR", ""))] = r.get("Value")
@@ -788,9 +789,9 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
                                 bb.d.params.get(name) and abs((bb.d.params[name].get(k) or 0) - val) <= thr["abs_tol"]:
                             kind, origin = "rule", "scenario_rules.py history rule"
                         elif name == "AnnualEmissionLimit":
-                            kind, origin = "rule", "stage3_emission_cap.py cap (_STAGE3_RESULTS/EMISSION_CAPS.csv)"
+                            kind, origin = "rule", f"stage3_emission_cap.py cap ({C.folder_rel('stage3_output')}/EMISSION_CAPS.csv)"
                         elif name in patched:
-                            kind, origin = "rule", "stage3_apply.py controller rule (_STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx)"
+                            kind, origin = "rule", f"stage3_apply.py controller rule ({C.folder_rel('stage2_output')}/CONTROLLER_NEW_SCENARIOS.xlsx)"
                 if kind == "UNTRACED":
                     for toks, ry, after, where in reg_idx.get(name, []):
                         if t and t not in toks:

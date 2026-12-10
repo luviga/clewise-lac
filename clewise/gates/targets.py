@@ -30,7 +30,7 @@ from . import config as C
 from .findings import row
 
 FAIL = "FAIL"
-PKG_ROOT = __import__("pathlib").Path(__file__).resolve().parents[1]  # tables of the pipeline (lac_tables, execution yaml)
+PKG_ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]  # tables of the pipeline (lac_tables, execution yaml)
 
 
 def _lt(root=None):
@@ -89,7 +89,7 @@ def published_targets_exact(model_row, views, ctx, root):
     if not rows:
         return
     import pandas as pd
-    ta = pd.read_excel(root / path / "B1_Scenario_Config.xlsx", sheet_name="Tech_Adoption")
+    ta = pd.read_excel(C.area(root) / path / "B1_Scenario_Config.xlsx", sheet_name="Tech_Adoption")
     roles = {r["scenario"]: r["role"] for r in C.catalogue(root)}
     seen_rt = set()
     own_year = defaultdict(set)

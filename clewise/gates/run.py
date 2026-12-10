@@ -8,7 +8,8 @@ b1       every Executables/<scenario>_0/<scenario>_0.txt the A2 and B1 compile w
 final    every Executables/<stage3 folder>/<stage3 folder>.txt that stage3_apply.py and the emission cap wrote
          (models that Stage 3 patches, scenarios with a Stage 3 folder in the scenario catalogue).
 results  the extracted results of a solved run (results_summary.csv format).
---data-dir reads the data files from a copy of the model folders (same relative paths) instead of the repository;
+--data-dir reads the data files from a folder that holds a copy of the country folders (the model paths of
+         config/gates/models.csv below it, such as the area folder of another clone) instead of this repository;
 --b1-data-dir names where the compiled _0 files are, for the provenance of FINAL values (default: the data dir).
 --stage4 (final point) adds the Stage 4 files of the energy-chain models found on disk: OPT and LTSOPT (scenario
          catalogue group stage4) and <scenario>_<case> of config/scenarios/stage4_cases.csv. R5 and R14 compare each
@@ -43,7 +44,7 @@ from .targets import lts_not_below_ndc, published_targets_exact, published_value
 from .view import View
 from .wording import process_word_findings
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def data_file(base: Path, m, scen, point, finals):
@@ -80,7 +81,7 @@ def stage4_scenarios(root, m, data_dir, finals):
 
 def b1_consistency(m, scen, data, ctx, root, thr):
     """S0: the parsed data file holds the values of B1_Output_Params/<scenario> (the runner's own tables)."""
-    folder = root / m["path"] / "B1_Output_Params" / scen
+    folder = C.area(root) / m["path"] / "B1_Output_Params" / scen
     if not folder.exists():
         return
     tol = thr["b1_compare_tol"]
@@ -138,13 +139,13 @@ def check_model(args):
         while s in s4:
             s = s4[s]
         return s
-    dims = gmpl.model_dims(str(root / m["path"] / "OSeMOSYS_Model.txt"))
+    dims = gmpl.model_dims(str(C.area(root) / m["path"] / "OSeMOSYS_Model.txt"))
     datas, views = {}, {}
     t0 = time.time()
     for s in scen:
         ctx = dict(ctx0, scenario=s)
         f = data_file(data_dir, m, s, point, finals)
-        if point == "b1" and not (root / m["path"] / "B1_Output_Params" / s).exists():
+        if point == "b1" and not (C.area(root) / m["path"] / "B1_Output_Params" / s).exists():
             out.append(row(ctx, "S7", "FAIL", message=f"scenario listed by the model configuration has no compiled "
                                                       f"folder B1_Output_Params/{s}"))
         if not f.exists():
@@ -235,12 +236,12 @@ def main(argv=None):
     t0 = time.time()
     rows, prov = [], []
     if a.point == "results":
-        f = Path(a.results_file) if a.results_file else C.latest_job_file(root, thr["results_file"])
+        f = Path(a.results_file) if a.results_file else C.results_path(root, thr["results_file"])
         ctx = dict(point="results", thr=thr, root=root)
         rows = list(layer_x(root, f, ctx, a.models, a.scenarios))
         print(f"results point: {f}")
     else:
-        data_dir = Path(a.data_dir) if a.data_dir else root
+        data_dir = Path(a.data_dir) if a.data_dir else C.area(root)
         b1_dir = Path(a.b1_data_dir) if a.b1_data_dir else data_dir
         ms = [m for m in C.models(root) if not a.models or m["model"] in a.models]
         jobs = [(m, a.point, a.scenarios, data_dir, b1_dir, root, a.stage4) for m in ms]

@@ -13,19 +13,22 @@ import sys
 import tempfile
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]  # the repository root
 sys.path.insert(0, str(HERE))
+import clewise  # noqa: E402,F401
 
-from gates import gmpl  # noqa: E402
-from gates import run as RUN  # noqa: E402
-from gates.findings import FIELDS  # noqa: E402
-from gates.layers import layer_b, layer_p, layer_s  # noqa: E402
-from gates.results import layer_x  # noqa: E402
-from gates.standard import (bau_differences, history_identity, layer_r_scenario,  # noqa: E402
+from clewise.gates import gmpl  # noqa: E402
+from clewise.gates import run as RUN  # noqa: E402
+from clewise.gates.findings import FIELDS  # noqa: E402
+from clewise.gates.layers import layer_b, layer_p, layer_s  # noqa: E402
+from clewise.gates.results import layer_x  # noqa: E402
+from clewise.gates.standard import (bau_differences, history_identity, layer_r_scenario,  # noqa: E402
                             lts_equals_ndc, opt_placeholder_cost_open, provenance, renewable_rule_outputs,
                             start_year_identity, value_register_check)
-from gates.targets import lts_not_below_ndc, published_targets_exact, published_values_compiled  # noqa: E402
-from gates.view import View  # noqa: E402
+from clewise.gates.targets import lts_not_below_ndc, published_targets_exact, published_values_compiled  # noqa: E402
+from clewise.gates.view import View  # noqa: E402
+from clewise.gates.config import folder_rel as _folder_rel  # noqa: E402
+AREA = _folder_rel("areas")  # synthetic roots hold their model folder M under the area folder
 
 # Parameter declarations of the OSeMOSYS model files (structure only).
 MODEL = """
@@ -95,7 +98,7 @@ THR = None
 def thresholds():
     global THR
     if THR is None:
-        from gates import config as C
+        from clewise.gates import config as C
         THR = C.thresholds(HERE)
     return THR
 
@@ -182,7 +185,7 @@ def test_S0_b1_consistency():
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         v = view_of(t, BASE)
-        folder = t / "M" / "B1_Output_Params" / "BAU"
+        folder = t / AREA / "M" / "B1_Output_Params" / "BAU"
         folder.mkdir(parents=True)
 
         def table(value):
@@ -246,14 +249,14 @@ def test_S7_missing_scenario_file():
                     "config/scenarios/rules/stage_controller.csv", "config/scenarios/technology_types.csv"):
             (t / rel).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(HERE / rel, t / rel)
-        md = t / "M"
+        md = t / AREA / "M"
         (md / "Executables" / "BAU_0").mkdir(parents=True)
         (md / "B1_Output_Params" / "BAU").mkdir(parents=True)
         (md / "OSeMOSYS_Model.txt").write_text(MODEL, encoding="utf-8")
         write_data(md / "Executables" / "BAU_0" / "BAU_0.txt", BASE, md / "OSeMOSYS_Model.txt")
         m = {"model": "M", "path": "M", "kind": "sector", "a2_compiler": "a2.py", "b1_runner": "b1.py",
              "scenarios": "BAU|NDC", "base_scenario": "BAU", "stage3": "no"}
-        rows, _, _ = RUN.check_model((m, "b1", [], t, t, t))
+        rows, _, _ = RUN.check_model((m, "b1", [], t / AREA, t / AREA, t))
         assert [r for r in found(rows, "S7", "FAIL") if r["scenario"] == "NDC"]
         assert not [r for r in found(rows, "S7") if r["scenario"] == "BAU"]
 
@@ -404,8 +407,9 @@ def test_R3_rule_outputs_in_range():
     flagged_and_pass("R3", bad, good, layer_r_scenario)
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
-        (t / "_STAGE1_OUTPUT").mkdir()
-        (t / "_STAGE1_OUTPUT" / "RENEWABLE_TARGETS.csv").write_text(
+        from clewise.gates import config as GCF
+        (t / GCF.folder_rel("stage1_output")).mkdir(parents=True)
+        (t / GCF.folder_rel("stage1_output") / "RENEWABLE_TARGETS.csv").write_text(
             "country,scenario,year,value,basis,value_ids,derivation\nX,NDC,2030,1.35,capacity rule,,test\n"
             "X,NDC,2035,0.9,capacity rule,,test\n")
         rows = list(renewable_rule_outputs(t, ctx(point="final")))
@@ -514,7 +518,7 @@ def test_R13_rule8_build_limit_up_to_start_year_is_not_a_release():
         held = view_of(t, s8, "OPT.txt")
         c = ctx(point="final")
         good = list(opt_placeholder_cost_open({"BAU": bau, "OPT": held}, c, {"OPT": "opt"}))
-        import gates.standard as GS
+        import clewise.gates.standard as GS
         old = GS.C.controller
         GS.C.controller = lambda root, key: "2024" if key == "scenario_start_year" else old(root, key)
         try:
@@ -549,7 +553,7 @@ def test_D1_large_values_that_differ_are_flagged():
 def test_D1_absent_key_reads_declared_default():
     """A key absent from a file reads as the default the file declares, else the default of no_limit_values.csv;
     with neither it reads 0 and the parameter is recorded."""
-    from gates.standard import ValueReader
+    from clewise.gates.standard import ValueReader
     with tempfile.TemporaryDirectory() as tmp:
         t = _no_limit_root(Path(tmp), [("TEST", "TotalAnnualMaxCapacity", 9999999999, "yes")])
         rd = ValueReader(ctx(root=t))
@@ -611,7 +615,7 @@ def test_R7_folder_missing_is_one_fail():
                                                                   ("R", "CONV", "2024"): 8}))}
         m = {"model": "M", "path": "M", "a2_compiler": "a2.py", "b1_runner": "b1.py"}
         missing = list(provenance(m, vs, ctx(root=t), [], None, t))
-        (t / "M" / "A2_Output_Params" / "BAU").mkdir(parents=True)
+        (t / AREA / "M" / "A2_Output_Params" / "BAU").mkdir(parents=True)
         present = list(provenance(m, vs, ctx(root=t), [], None, t))
     assert len(found(missing, "R7", "FAIL")) == 1 and not found(missing, "R7", "WARN"), missing
     assert len(found(present, "R7", "WARN")) == 2 and not found(present, "R7", "FAIL"), present
@@ -635,14 +639,14 @@ def _targets_root(t: Path, rows):
     (t / "inputs" / "scenarios").mkdir(parents=True, exist_ok=True)
     (t / "inputs" / "scenarios" / "scenario_values.csv").write_text(
         "country,scenario,lever,lever_kind,year,value,unit,source_id,value_id,note\n", encoding="utf-8")
-    job = t / "_LAC_HUB" / "job_20260101T000000Z"
+    job = t / _folder_rel("registers")
     job.mkdir(parents=True, exist_ok=True)
     head = ("value_id,country,scenario,year,value_standard,unit_standard,check_status,result,model_input,value_written,"
             "unit_written,reason\n")
     body = "".join(f"{vid},X,{sc},{year},{val},fraction,3 of 3,loaded,M/B1_Scenario_Config.xlsx Tech_Adoption {sc} SRC "
                    f"{col},{val},share,\n" for vid, sc, year, col, val in rows)
-    (job / "published_values_loaded.csv").write_text(head + body, encoding="utf-8")
-    (t / "M").mkdir(exist_ok=True)
+    (job / "published_values_loaded_1_job.csv").write_text(head + body, encoding="utf-8")
+    (t / AREA / "M").mkdir(parents=True, exist_ok=True)
 
 
 def test_R6_published_target_exact():
@@ -655,7 +659,7 @@ def test_R6_published_target_exact():
             vs = two_scenarios(t, {})
             pd.DataFrame({"Scenario": ["NDC"], "Tech_Set": ["SRC"], "v_2025": [0.1 if col == "v_2025" else "interp"],
                           "v_2040": [0.1], "Restriction_Type": ["Min/Max"]}).to_excel(
-                t / "M" / "B1_Scenario_Config.xlsx", sheet_name="Tech_Adoption", index=False)
+                t / AREA / "M" / "B1_Scenario_Config.xlsx", sheet_name="Tech_Adoption", index=False)
             res[case] = list(published_targets_exact({"path": "M"}, vs, ctx(root=t), t))
     assert found(res["later column"], "R6", "FAIL") and not found(res["own year"], "R6")
 
@@ -723,7 +727,7 @@ def test_R7_untraced_limit():
             shutil.copy(HERE / rel, t / rel)
         vs = {"BAU": view_of(t, spec_with(TotalAnnualMaxCapacity={("R", "SRC", "2024"): 7}))}
         m = {"model": "M", "path": "M", "a2_compiler": "a2.py", "b1_runner": "b1.py"}
-        (t / "M" / "A2_Output_Params" / "BAU").mkdir(parents=True)  # present but without the value
+        (t / AREA / "M" / "A2_Output_Params" / "BAU").mkdir(parents=True)  # present but without the value
         bad = list(provenance(m, vs, ctx(root=t), [], None, t))
         reg = [{"model": "M", "parameter": "TotalAnnualMaxCapacity", "tech": "SRC", "year": "2024", "after": "7",
                 "_where": "job/value_register.csv line 2"}]
@@ -768,7 +772,7 @@ def test_R13_ltsopt_read_against_lts():
 def test_P1_print_rounding_does_not_raise_a_floor():
     """A shortfall of a fuel below p1_raise_rel_tol of its requirement (print rounding of written limits) raises no
     least activity of another producer; a real shortfall does."""
-    from gates.layers import propagate
+    from clewise.gates.layers import propagate
     base = dict(sets={"TECHNOLOGY": ["SRC", "CONV", "ALT"]},
                 OutputActivityRatio={("R", "ALT", "DEM", "1", y): 1 for y in YEARS},
                 InputActivityRatio={("R", "ALT", "F1", "1", y): 1.5 for y in YEARS})
@@ -858,7 +862,7 @@ def test_R14_rule8_build_limits_of_ndc_left_out_only_where_rule8_writes():
 def test_X8_published_step_is_a_warning():
     """LAC_RUN_FIX2: X8 reads config/gates/published_steps.csv; a jump of a listed model, scenario and pair of years is
     a WARN, the same jump in another pair a FAIL."""
-    from gates.results import no_emission_cliff
+    from clewise.gates.results import no_emission_cliff
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         (t / "config" / "scenarios" / "rules").mkdir(parents=True)
@@ -888,7 +892,7 @@ def test_X11_backstop_idle():
             "X,XM,LTS,,BACK,2049,0.3,9999999\n"
             "X,XM,LTS,,BACK,2050,3,9999999\n"
             "X,XM,LTS,fuel_high,BACK,2050,1e-9,9999999\n", encoding="utf-8")
-        from gates.results import backstop_idle
+        from clewise.gates.results import backstop_idle
         x = list(backstop_idle(t, t / "results_summary.csv", ctx(point="results", root=t)))
     assert [(r["scenario"], r["year"]) for r in x] == [("LTS", "2049")], x
     assert "2 years" in x[0]["values"], x
@@ -971,7 +975,7 @@ def test_X9_unused_production():
             "X,XM,BAU,,ELE,2030,100,98,0\n"
             "X,XM,BAU,,ELE,2031,100,95,4.5\n"
             "X,XM,BAU,fuel_high,ELE,2030,100,90,0\n", encoding="utf-8")
-        from gates.results import unused_production
+        from clewise.gates.results import unused_production
         x = list(unused_production(t, t / "results_summary.csv", ctx(point="results", root=t)))
     assert [r["year"] for r in x] == ["2030"], x
 
@@ -985,7 +989,7 @@ def test_X10_no_limit_value_in_results():
             "country,model,scenario,case,year,indicator,value,unit\n"
             "X,XM,BAU,,2030,discounted_cost_cumulative,150000,M US$\n"
             "X,XM,BAU,,2030,generation:solar,5,PJ\n", encoding="utf-8")
-        from gates.results import no_limit_values
+        from clewise.gates.results import no_limit_values
         x = list(no_limit_values(t, t / "results_summary.csv", ctx(point="results", root=t)))
     assert [r["parameter"] for r in x] == ["newcap_gw_solar"], x
 
@@ -1105,7 +1109,7 @@ def _wording_root(t: Path, note):
 
 
 def test_R11_process_words_flagged():
-    from gates.wording import process_word_findings
+    from clewise.gates.wording import process_word_findings
     with tempfile.TemporaryDirectory() as tmp:
         t = _wording_root(Path(tmp), "ASSUMPTION: 0.1 of the fleet, kept as used by the earlier job (sheet Tech_Adoption)")
         rows = list(process_word_findings(t, ctx(point="b1")))
@@ -1114,7 +1118,7 @@ def test_R11_process_words_flagged():
 
 
 def test_R11_plain_wording_passes():
-    from gates.wording import process_word_findings
+    from clewise.gates.wording import process_word_findings
     with tempfile.TemporaryDirectory() as tmp:
         t = _wording_root(Path(tmp), "ASSUMPTION: 0.1 of the light vehicle fleet electric in 2030, the share the "
                                      "national plan names for that year (p.12)")
@@ -1122,30 +1126,29 @@ def test_R11_plain_wording_passes():
     assert not found(rows, "R11"), rows
 
 
-def test_R5_register_of_an_older_folder_covers_its_cell():
-    from gates.standard import load_difference_register
+def test_R5_register_of_the_run_covers_its_cell():
+    """R5 reads the register the run writes into the results folder: a tracked row covers its cell."""
+    from clewise.gates.standard import load_difference_register
     head = ("model,parameter,scenario,technology,fuel,emission,year_group,cells,first_year,last_year,example_year,"
             "bau_value,policy_value,policy_measure,source\n")
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
-        old, new = t / "_LAC_HUB" / "a_20260101T000000Z", t / "_LAC_HUB" / "b_20260201T000000Z"
-        old.mkdir(parents=True)
-        new.mkdir(parents=True)
-        (old / "scenario_difference_register.csv").write_text(
-            head + "M,CapitalCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,measure,\n", encoding="utf-8")
-        (new / "scenario_difference_register.csv").write_text(
-            head + "M,VariableCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,other measure,\n", encoding="utf-8")
+        res = t / _folder_rel("results")
+        res.mkdir(parents=True)
+        (res / "scenario_difference_register.csv").write_text(
+            head + "M,CapitalCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,measure,\n"
+            "M,VariableCost,NDC,SRC,,,policy,1,2025,2025,2025,1,5,other measure,\n", encoding="utf-8")
         reg, files = load_difference_register(t, thresholds())
         vs = two_scenarios(t, {"CapitalCost": {("R", "SRC", "2025"): 5}})
         rows = list(bau_differences("M", vs, ctx(), reg))
-    assert len(files) == 2 and not found(rows, "R5"), rows
+    assert len(files) == 1 and not found(rows, "R5"), rows
 
 
 def test_models_table_is_current():
     """The tracked config/gates/models.csv equals the output of its builder (a stale table fails)."""
-    from gates import models_table
+    from clewise.gates import models_table
     assert (HERE / "config" / "gates" / "models.csv").read_bytes().decode("utf-8") == \
-        models_table.render(models_table.build(HERE)), "config/gates/models.csv is stale: run py -I gates/models_table.py"
+        models_table.render(models_table.build(HERE)), "config/gates/models.csv is stale: run py -I clewise/gates/models_table.py"
 
 
 def x12_root(tmp: Path, activity_rows, committed=""):
@@ -1169,7 +1172,7 @@ def x12_root(tmp: Path, activity_rows, committed=""):
                   "PPNGS": "natural gas"}
         for t, y, a, nc in activity_rows:
             w.writerow(["X", "XM", "BAU", "", t, y, groups[t], a, 1000, "yes", nc])
-    from gates.results import join_steps
+    from clewise.gates.results import join_steps
     return list(join_steps(tmp, tmp / "results_summary.csv", {}, [], ctx(point="results", root=tmp)))
 
 
@@ -1218,7 +1221,7 @@ def test_X12_new_capacity_record_and_committed_builds():
 def test_X12_input_form_compares_stage2_with_rule_a():
     """X12 at the final point: a Stage 2 share of a plateau year more than join_share_tolerance from the rule A share
     fails; a plant year a correction row sets is a WARN; equal shares pass."""
-    from gates.results import compare_join_shares
+    from clewise.gates.results import compare_join_shares
     tol = thresholds()["join_share_tolerance"]
     exp = {("PPA", 2025): 0.5, ("PPB", 2025): 0.3, ("PPC", 2025): 0.2}
     got = {("PPA", 2025): 0.5 + tol / 2, ("PPB", 2025): 0.3 + 2 * tol, ("PPC", 2025): 0.1}
@@ -1242,17 +1245,17 @@ def x13_rows(tmp: Path, use_rows, committed=""):
                     "new_capacity", "activity_pj", "capital_cost", "min_capacity_investment"])
         for t, y, cap, new, act, cc, mi in use_rows:
             w.writerow(["X", "XM", "BAU", "", t, "other", y, cap, new, act, cc, mi])
-    from gates.results import capacity_bought_without_use
+    from clewise.gates.results import capacity_bought_without_use
     return list(capacity_bought_without_use(tmp, tmp / "results_summary.csv", ctx(point="results", root=tmp)))
 
 
 def test_X13_capacity_bought_without_use():
-    """X13: a technology bought beside idle capacity (capacity grows, output flat) gives a row, and so does one
+    """X13: a technology bought beside idle capacity (capacity grows, output flat) gives a FAIL row, and so does one
     with no capacity the year before; a replacement of capacity that leaves (total capacity flat while output keeps
     pace) gives none; a build the inputs commit (required investment, or a row of the join committed builds table)
     gives none; a build below join_capital_min_musd gives none. Only years after history_end_year up to
     scenario_start_year are read."""
-    from gates import config as GC
+    from clewise.gates import config as GC
     a = int(float(GC.controller(HERE, "history_end_year")))
     s = int(float(GC.controller(HERE, "scenario_start_year")))
     use = [("TIDLE", a, 1.0, 0.0, 0.5, 100, 0), ("TIDLE", a + 1, 3.0, 2.0, 0.5, 100, 0),
@@ -1265,7 +1268,7 @@ def test_X13_capacity_bought_without_use():
     with tempfile.TemporaryDirectory() as tmp:
         rows = x13_rows(Path(tmp), use, committed=f"XM,TCOM,{a + 1},1.0,SRC\n")
     assert [(r["class"], r["technology"], r["year"]) for r in rows] == \
-        [("WARN", "TIDLE", str(a + 1)), ("WARN", "TNEW", str(a + 1))], rows
+        [("FAIL", "TIDLE", str(a + 1)), ("FAIL", "TNEW", str(a + 1))], rows  # X13 is a FAIL (decision L)
     assert "capital 200.0 M US$" in rows[0]["values"] and "ratio n/a" in rows[1]["values"], rows
 
 

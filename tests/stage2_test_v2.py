@@ -37,6 +37,9 @@ from pathlib import Path
 
 import openpyxl
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # scenario names from config/scenarios/scenario_catalogue.csv
 
 # ── Config ──
@@ -137,12 +140,12 @@ def record(test_id, passed, details=""):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--stage2", type=Path,
-                   default=Path("_STAGE2_OUTPUT") / "CONTROLLER_NEW_SCENARIOS.xlsx")
+                   default=Path(LT.folder_rel("stage2_output")) / "CONTROLLER_NEW_SCENARIOS.xlsx")
     p.add_argument("--stage1", type=Path,
-                   default=Path("_STAGE1_OUTPUT") / "CONTROLLER_NEW_SCENARIOS.xlsx")
-    p.add_argument("--overrides-dir", type=Path, default=Path("_STAGE2_INPUTS"))
+                   default=Path(LT.folder_rel("stage1_output")) / "CONTROLLER_NEW_SCENARIOS.xlsx")
+    p.add_argument("--overrides-dir", type=Path, default=Path(LT.folder_rel("stage2_corrections")))
     p.add_argument("--stage0-denom", type=Path,
-                   default=Path("_STAGE0_OUTPUT") / "STAGE0_DENOMINATORS.xlsx")
+                   default=Path(LT.folder_rel("stage0_output")) / "STAGE0_DENOMINATORS.xlsx")
     args = p.parse_args()
 
     print("=" * 70)

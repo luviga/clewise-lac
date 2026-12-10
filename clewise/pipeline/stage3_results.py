@@ -24,6 +24,9 @@ from pathlib import Path
 
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 # =====================================================================
@@ -187,10 +190,10 @@ def main():
     parser.add_argument("--scenarios", nargs="*", default=SCENARIOS)
     parser.add_argument("--variables", nargs="*", default=list(VARIABLES.keys()),
                         help="Variables to extract")
-    parser.add_argument("--output", default="_STAGE3_RESULTS/stage3_results.xlsx",
+    parser.add_argument("--output", default=LT.folder_rel("stage3_output") + "/stage3_results.xlsx",
                         help="Output Excel path (relative to root)")
     parser.add_argument("--controller", default=None,
-                        help="Path to controller xlsx (default: {root}/_STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx)")
+                        help="Path to controller xlsx (default: the Stage 2 controller of config/execution/paths.csv)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -216,7 +219,7 @@ def main():
             continue
 
         for scenario in scenarios:
-            exe_dir = root / country / cfg["model_dir"] / "Executables" / f"{scenario}_FINAL_0"
+            exe_dir = root / LT.folder_rel("areas") / country / cfg["model_dir"] / "Executables" / f"{scenario}_FINAL_0"
             output_file = exe_dir / f"{scenario}_FINAL_0_output.txt"
 
             if not output_file.exists():
@@ -237,7 +240,7 @@ def main():
 
     # Build share comparison data before writing Excel (so we can include it)
     share_comparison_df = None
-    ctrl_path = Path(args.controller) if args.controller else root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
+    ctrl_path = Path(args.controller) if args.controller else root / LT.folder_rel("stage2_output") / "CONTROLLER_NEW_SCENARIOS.xlsx"
     if ctrl_path.exists() and all_dfs.get("TotalTechnologyAnnualActivity"):
         ctrl_shares = pd.read_excel(ctrl_path, sheet_name="CURRENT_SHARES")
         yr_cols = [c for c in ctrl_shares.columns if isinstance(c, (int, float))]

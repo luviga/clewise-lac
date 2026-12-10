@@ -11,14 +11,16 @@ Usage:
 
 import os, sys, argparse, re
 from pathlib import Path
-from datetime import datetime
 import pandas as pd
 import numpy as np
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 MODELS_LAC_ROOT = "./"
-OUTPUT_DIR = "./_STAGE0_OUTPUT"
+OUTPUT_DIR = LT.folder_rel("stage0_output")
 SUFFIX = "_S0"
 SOURCE_SCENARIOS = LT.scenarios()
 PP_PREFIXES = tuple(LT.techs("power_plant_prefix"))  # Must match Stage 1's PWR_PREFIXES
@@ -218,7 +220,7 @@ def _supply_limits(data_file):
     and the maximum capacity times CapacityToActivityUnit, the declared defaults applied; a value at or above
     no_limit_at_or_above is no limit, inf)} (LAC_RUN_FIX2 step 1)."""
     import stage4_apply as S4
-    thr = S4.thresholds(Path(__file__).resolve().parent)
+    thr = S4.thresholds(LT.ROOT)
     big = float(thr["no_limit_at_or_above"])
     cost_hi = float(thr["backstop_cost_at_or_above"])
     df = S4.DataFile(data_file)
@@ -343,7 +345,7 @@ def main():
 
     for cname, cfg in COUNTRY_CONFIG.items():
         if args.countries and cname not in args.countries: continue
-        cdir = root / cname
+        cdir = root / LT.folder_rel("areas") / cname
         if not cdir.exists(): continue
         mdir = cdir / cfg["model_dir"]
         exec_dir = mdir / "Executables"

@@ -32,12 +32,15 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import normal_hydrology as NHY  # LAC_RUN_FIX2
 import lac_tables as LT  # scenario names from config/scenarios/scenario_catalogue.csv
 
 # ── Config ──────────────────────────────────────────────────────────
-OUTPUT_DIR     = "./_STAGE1_OUTPUT"
-STAGE0_DIR     = "./_STAGE0_OUTPUT"
+OUTPUT_DIR     = LT.folder_rel("stage1_output")
+STAGE0_DIR     = LT.folder_rel("stage0_output")
 CTRL_FILENAME  = "CONTROLLER_NEW_SCENARIOS.xlsx"
 CEILING_FILE   = "STAGE0_CAPACITY_CEILING.csv"
 
@@ -58,7 +61,7 @@ TARGET_TOL = LT.controller("target_match_tolerance", "2")
 
 COSTA_RICA_NAMES = ["CostaRica"]
 
-V10_SCRIPT = Path(__file__).parent / "stage1_share_analyzer_v16.py"
+V10_SCRIPT = LT.ROOT / "clewise" / "pipeline" / "stage1_share_analyzer_v16.py"
 
 RESULTS = []
 
@@ -212,7 +215,7 @@ def main():
 
     # ── Test 5: Policy milestones ──
     policy_fails = 0
-    targets = RT.load(Path(OUTPUT_DIR).resolve().parent)
+    targets = RT.load(LT.ROOT)
     checks = [(country, sc, y, v - TARGET_TOL) for country, d in targets.items() for sc, cur in d.items()
               for y, v in cur.items()]
     for country, sc, milestone_year, min_renew in checks:

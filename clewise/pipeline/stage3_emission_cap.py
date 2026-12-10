@@ -23,6 +23,9 @@ import os
 import subprocess
 from pathlib import Path
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 import scenario_rules as SR
 from stage3_results import parse_glpk_output
@@ -101,7 +104,7 @@ def main():
             subprocess.run([a.glpsol, "-m", m, "-d", d, "-o", o], cwd=root, check=False,
                            stdout=subprocess.DEVNULL)
             print(f"  solved again: {status_of(root / o)}")
-    out = root / "_STAGE3_RESULTS" / "EMISSION_CAPS.csv"
+    out = root / LT.folder_rel("stage3_output") / "EMISSION_CAPS.csv"
     out.parent.mkdir(exist_ok=True)
     with open(out, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")

@@ -33,6 +33,13 @@ Commands (from the repository root; nothing is solved, but OPT and LTSOPT read t
                                               to scenario_start_year of the NDC and LTS FINAL files and of every case
                                               file on BAU, NDC and LTS is met by the solved BAU (LAC_RUN_FIX2, F1);
                                               exit 1 on a failure
+  py stage4_apply.py register --out FILE [--classes <opt classes> <ltsopt classes>]
+                                              the scenario difference register of the run: the tracked rows of
+                                              config/scenarios/scenario_differences.csv and the rows the rules of the
+                                              run write (rule 8, OPT, LTSOPT and the cases), from the files on disk
+  py stage4_apply.py tables --out DIR [--limits <opt limits> <ltsopt limits>]
+                                              pace_limits_by_group.csv, release_factors.csv, opt_build_limits.csv and
+                                              ltsopt_limits_check.csv
 
 Release of OPT and LTSOPT (decisions D2, D3 and D4 of 6 December 2026; stage controller scenario_start_year s and
 release_years N): through s the file equals its base scenario, except the build limits, which hold the solved
@@ -65,13 +72,17 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))  # run with -I: the repository root holds lac_tables.py
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = LT.ROOT
 UPPER_WORDS = ("Max", "Upper", "EmissionLimit")
 FILE_DIGITS = 6  # decimals of the values this script writes (fmt)
 PACE_TIE = 1e-9  # builds of two scenarios within this many GW reach the same pathway pace
+SHARE_DIGITS = 4  # decimals of a share written in the build limits table
+CHECK_DIGITS = 9  # decimals of the difference column of the LTS-OPT limits check
 
 
 # ------------------------------------------------------------------------------------------------ tables
@@ -114,7 +125,7 @@ def folder_of(root, scenario):
 def data_path(root, m, scenario):
     """The FINAL data file of a scenario of a model; a model without Stage 3 (JAM_TRANSPORT) has none for the
     scenarios of Stages 0 to 3, so its compiled <scenario>_0 file is the base."""
-    ex = root / m["path"] / "Executables"
+    ex = root / LT.folder_rel("areas") / m["path"] / "Executables"
     f = folder_of(root, scenario)
     p = ex / f / f"{f}.txt"
     if m.get("stage3") == "yes" or p.exists():
@@ -124,7 +135,7 @@ def data_path(root, m, scenario):
 
 def out_path(root, m, name):
     f = folder_of(root, name)
-    return root / m["path"] / "Executables" / f / f"{f}.txt"
+    return root / LT.folder_rel("areas") / m["path"] / "Executables" / f / f"{f}.txt"
 
 
 # ------------------------------------------------------------------------------------------------ data file
@@ -421,7 +432,7 @@ def compiled_base_path(root, m, scenario=None):
     """The compiled data file of the base scenario of a model (Executables/<base>_0, the file before Stage 3), or of
     the given scenario (LTS for LTSOPT)."""
     b = scenario or LT.scenario("base")
-    return root / m["path"] / "Executables" / f"{b}_0" / f"{b}_0.txt"
+    return root / LT.folder_rel("areas") / m["path"] / "Executables" / f"{b}_0" / f"{b}_0.txt"
 
 
 def candidates(spec, ctx):
@@ -524,9 +535,9 @@ def build_rate_groups(root, country):
 
 def pace_view(path, dims, root=ROOT):
     """A gates.view.View of one data file (gates.gmpl reader; dims: {parameter: [set, ...]} of the model file)."""
-    from gates import config as GC
-    from gates import gmpl
-    from gates.view import View
+    from clewise.gates import config as GC
+    from clewise.gates import gmpl
+    from clewise.gates.view import View
     d = gmpl.read_data(str(path), dims)
     return View(d, d.sets["REGION"][0], GC.thresholds(root))
 
@@ -621,8 +632,8 @@ def build_rate_detail(root, m, techs):
         return {}
     key = (str(root), m["model"])
     if key not in _PACE:
-        from gates import gmpl
-        dims = gmpl.model_dims(str(root / m["path"] / "OSeMOSYS_Model.txt"))
+        from clewise.gates import gmpl
+        dims = gmpl.model_dims(str(root / LT.folder_rel("areas") / m["path"] / "OSeMOSYS_Model.txt"))
         views = {sc: pace_view(data_path(root, m, sc), dims, root) for sc in LT.scenarios("in_use")}
         _PACE[key] = pathway_pace(views, groups, history_end())
     pace = _PACE[key][0]
@@ -688,7 +699,7 @@ def computed_sets(root, m, df, classes, compiled=None, base_scen=None):
 def floor_lower(root, country, scenario):
     """{tech: {year: PJ}} of the Stage 2 sheet FLOOR_LOWER (frozen output and committed builds of power plants)."""
     import pandas as pd
-    p = root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
+    p = root / LT.folder_rel("stage2_output") / "CONTROLLER_NEW_SCENARIOS.xlsx"
     df = pd.read_excel(p, sheet_name="FLOOR_LOWER")
     df = df[(df["Country"] == country) & (df["Scenario"] == scenario)]
     out = {}
@@ -1129,9 +1140,257 @@ def log(path, rows):
         w.writerows(rows)
 
 
+# ------------------------------------------------------------------------------------- tables of the run (results/)
+REGISTER_FIELDS = ["model", "parameter", "scenario", "technology", "fuel", "emission", "year_group", "cells",
+                   "first_year", "last_year", "example_year", "bau_value", "policy_value", "policy_measure", "source"]
+
+
+def equal_margin():
+    """equal_rel_margin of the stage controller: two values computed from the same inputs are equal within this share."""
+    return float(LT.controller("equal_rel_margin"))
+
+
+def write_rows(path, rows, fields=None):
+    """A CSV table with Unix line ends (the tables of results/ are tracked)."""
+    fields = fields or (list(rows[0]) if rows else ["none"])
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+    print(Path(path).name, len(rows), flush=True)
+
+
+def _model_data(root, m, path):
+    from clewise.gates import gmpl
+    dims = gmpl.model_dims(str(root / LT.folder_rel("areas") / m["path"] / "OSeMOSYS_Model.txt"))
+    return gmpl.read_data(str(path), dims), dims
+
+
+def _differing_keys(a, b, dims):
+    """[(parameter, key, value a, value b)] of every key whose values differ by more than equal_rel_margin (a key a
+    file does not hold reads as 0, as the register rows of the earlier runs read it)."""
+    out, eps = [], equal_margin()
+    for name in dims:
+        pa, pb = a.params.get(name), b.params.get(name)
+        if pa is None and pb is None:
+            continue
+        for k in set(pa.values if pa else {}) | set(pb.values if pb else {}):
+            va = pa.get(k, 0.0) if pa else 0.0
+            vb = pb.get(k, 0.0) if pb else 0.0
+            if abs(va - vb) > eps * max(1.0, abs(va), abs(vb)):
+                out.append((name, k, va, vb))
+    return out
+
+
+def register_measures(root):
+    """{origin: policy measure sentence} of config/scenarios/register_measures.csv."""
+    return {r["origin"]: r["policy_measure"] for r in _csv(root / "config" / "scenarios" / "register_measures.csv")}
+
+
+def difference_register_rows(root, classes_files=()):
+    """The rows of the scenario difference register that the rules of the run write, from the files on disk: every
+    key in which a Stage 4 file differs from the file it starts from (OPT from the base scenario, LTSOPT from LTS,
+    <scenario>_<case> from the scenario), and the build limits of rule 8 that the NDC and LTS FINAL files take from
+    the base scenario up to scenario_start_year (stage3_apply.py --hold-base-builds); grouped by parameter,
+    technology, fuel, emission and rule. The OPT and LTSOPT rule of a key comes from the classification tables
+    written by the opt and ltsopt commands (--classes-out), given in that order."""
+    cat = catalogue(root)
+    opt, ltsopt = cat["opt"]["scenario"], cat["lts_optimal"]["scenario"]
+    base, ndc, lts = LT.scenario("base"), LT.scenario("ndc"), LT.scenario("lts")
+    classes = {}
+    for name, f in zip((opt, ltsopt), classes_files):
+        if f and Path(f).exists():
+            for r in _csv(f):
+                classes[(name, r["model"], r["parameter"], r["key"])] = r["rule"]
+    meas = register_measures(root)
+    s = start_year()
+    cases = list(dict.fromkeys(r["case"] for r in _csv(root / "config" / "scenarios" / "stage4_cases.csv")))
+    rows = []
+    for m in models(root):
+        pairs = [(opt, base), (ltsopt, lts)] + [(f"{sc}_{c}", sc) for sc in LT.scenarios() + [opt] for c in cases]
+        if m.get("stage3") == "yes":
+            pairs += [(ndc, base), (lts, base)]
+        for name, src in pairs:
+            held_only = name in (ndc, lts)
+            f = data_path(root, m, name) if held_only else out_path(root, m, name)
+            fs = out_path(root, m, src) if src == opt else data_path(root, m, src)
+            if not f.exists() or not fs.exists():
+                continue
+            a, dims = _model_data(root, m, fs)
+            b, _ = _model_data(root, m, f)
+            grp = defaultdict(list)
+            for p, k, va, vb in _differing_keys(a, b, dims):
+                parts = dict(zip(dims[p], k))
+                r8 = p in HOLD_BUILD and "YEAR" in parts and int(parts["YEAR"]) <= s
+                if held_only and not r8:
+                    continue
+                rule = classes.get((name, m["model"], p, "|".join(k)), "") if name in (opt, ltsopt) else ""
+                if r8:
+                    rule = "R8"
+                grp[(p, parts.get("TECHNOLOGY", ""), parts.get("FUEL", ""), parts.get("EMISSION", ""), rule)].append(
+                    (int(parts["YEAR"]) if "YEAR" in parts else 0, va, vb))
+            case = next((c for c in cases if name.endswith("_" + c)), None)
+            origin = case or ("opt" if name == opt else "lts_optimal")
+            for (p, t, fu, e, rule), items in sorted(grp.items()):
+                items.sort()
+                ys = [i[0] for i in items]
+                measure = meas["rule_8"] if rule == "R8" else \
+                    meas.get(origin, origin).format(rule=rule or meas["lts_optimal_no_rule"])
+                rows.append(dict(model=m["path"], parameter=p, scenario=name, technology=t, fuel=fu, emission=e,
+                                 year_group="projection", cells=len(items), first_year=min(ys), last_year=max(ys),
+                                 example_year=items[0][0], bau_value=items[0][1], policy_value=items[0][2],
+                                 policy_measure=measure,
+                                 source=(f"stage3_apply.py --hold-base-builds on {src}" if held_only
+                                         else f"stage4_apply.py on {src}")))
+    return rows
+
+
+def write_difference_register(root, out, classes_files=()):
+    """The scenario difference register of the run (R5 reads it): the tracked rows of
+    config/scenarios/scenario_differences.csv (policy measures of the compiled inputs, each with its source), then
+    the rows the rules of this run write (difference_register_rows)."""
+    tracked = _csv(root / "config" / "scenarios" / "scenario_differences.csv")
+    rows = difference_register_rows(root, classes_files)
+    write_rows(out, tracked + rows, REGISTER_FIELDS)
+    print(len(tracked), "tracked rows,", len(rows), "rows of the rules of the run", flush=True)
+
+
+def pace_rows(root):
+    """pace_limits_by_group.csv: OPT rule 7 per country and build rate group, from the FINAL files of the run
+    (build_rate_groups, pace_view, pathway_pace and group_limit, as the opt command computes it)."""
+    from clewise.gates import gmpl
+    last = int(LT.controller("history_end_year"))
+    eps = equal_margin()
+
+    def r6(x):
+        return "" if x in ("", None) else round(float(x), FILE_DIGITS)
+    out = []
+    for m in models(root):
+        if m["kind"] != "energy":
+            continue
+        mod, c = m["model"], m["country"]
+        groups = build_rate_groups(root, c)
+        dims = gmpl.model_dims(str(root / LT.folder_rel("areas") / m["path"] / "OSeMOSYS_Model.txt"))
+        views = {sc: pace_view(data_path(root, m, sc), dims) for sc in LT.scenarios("in_use")}
+        pace, _ = pathway_pace(views, groups, last)
+        for g, (techs, rec) in groups.items():
+            pc = pace.get(g)
+            lim, basis = group_limit(rec, pc[0] if pc else None)
+            present = [t for t in techs if any(t in v.techs for v in views.values())]
+            out.append(dict(country=c, model=mod, group=g, technologies="|".join(techs),
+                            technologies_in_model="|".join(present), record_limit_gw=r6(rec),
+                            pathway_pace_gw=r6(pc[0]) if pc else "", pathway_scenario=pc[1] if pc else "",
+                            pathway_year=pc[2] if pc else "", limit_written_gw=r6(lim),
+                            limit_basis=basis or "no limit",
+                            limit_rose="yes" if lim is not None and (rec is None or lim > rec * (1 + eps)) else ""))
+    return out
+
+
+def release_factor_rows():
+    """release_factors.csv: the release factor of every year from two years before the start year to two years
+    after the release (release_factor)."""
+    s, n = start_year(), release_years()
+    return [dict(year=y, release_factor=round(release_factor(y), FILE_DIGITS)) for y in range(s - 2, s + n + 3)]
+
+
+def build_limit_rows(root, limits_files):
+    """opt_build_limits.csv: per model, scenario (opt and lts_optimal), plant and year after the start year, the two
+    terms of rule 7 (group limit shared by the plants on the menu; largest solved base build after the start year)
+    and the value written in the file; and per group and year a row with the sum over its plants against the group
+    limit. limits_files: the tables the opt and ltsopt commands write with --limits-out, in that order."""
+    cat = catalogue(root)
+    s = start_year()
+    rows = []
+    for name, f in zip((cat["opt"]["scenario"], cat["lts_optimal"]["scenario"]), limits_files):
+        by_model = defaultdict(list)
+        for r in _csv(f):
+            by_model[r["model"]].append(r)
+        for m in models(root):
+            if m["model"] not in by_model:
+                continue
+            df = DataFile(out_path(root, m, name))
+            cells = df.cells("TotalAnnualMaxCapacityInvestment")
+            groups = defaultdict(list)
+            for r in by_model[m["model"]]:
+                groups[(r["group"], float(r["group_limit_gw"]))].append(r)
+            for (g, gl), members in sorted(groups.items()):
+                for y in df.years:
+                    if int(y) <= s:
+                        continue
+                    tot = 0.0
+                    for r in members:
+                        v = cells.get((df.region, r["technology"], y),
+                                      (None, None, df.default("TotalAnnualMaxCapacityInvestment")))[2]
+                        tot += v
+                        rows.append(dict(model=m["model"], scenario=name, group=g, technology=r["technology"], year=y,
+                                         group_limit_gw=gl, plants_on_menu=r["plants_on_menu"],
+                                         share_term_gw=round(float(r["share_term_gw"]), FILE_DIGITS),
+                                         base_term_gw=r["base_term_gw"], value_written_gw=v, group_sum_gw="",
+                                         group_sum_over_limit=""))
+                    rows.append(dict(model=m["model"], scenario=name, group=g, technology="(group sum)", year=y,
+                                     group_limit_gw=gl, plants_on_menu=members[0]["plants_on_menu"], share_term_gw="",
+                                     base_term_gw="", value_written_gw="", group_sum_gw=round(tot, FILE_DIGITS),
+                                     group_sum_over_limit=round(tot / gl, SHARE_DIGITS) if gl else ""))
+    return rows
+
+
+def ltsopt_check_rows(root):
+    """ltsopt_limits_check.csv: each LTSOPT file holds the solved LTS emissions of its label and year in every year
+    after scenario_start_year (AnnualEmissionLimit of the energy_cap labels, rounded up, solved_ceiling), read from
+    the solved LTS output of the run with lts_emissions. A model of kind transport has no energy_cap label: its
+    LTSOPT file keeps the no-limit value, recorded as such."""
+    last = start_year()
+    eps = equal_margin()
+    cat = catalogue(root)
+    rows = []
+    for m in models(root):
+        df = DataFile(out_path(root, m, cat["lts_optimal"]["scenario"]))
+        cells = df.cells("AnnualEmissionLimit")
+        if m["kind"] != "energy":
+            for (r, lab, y), (_, _, v) in sorted(cells.items()):
+                if int(y) > last:
+                    rows.append(dict(model=m["model"], country=m["country"], label=lab, year=y, solved_lts="",
+                                     ltsopt_limit=v, difference="", result="no energy_cap label: no-limit value kept"))
+            if not any(int(k[2]) > last for k in cells):
+                rows.append(dict(model=m["model"], country=m["country"], label="", year="", solved_lts="",
+                                 ltsopt_limit=f'default {df.default("AnnualEmissionLimit")}', difference="",
+                                 result="no energy_cap label: no limit row, the no-limit default applies"))
+            continue
+        lts = data_path(root, m, cat["lts"]["scenario"])
+        out = lts.with_name(lts.stem + "_output.txt")
+        labels = ltsopt_labels(m["country"])
+        em = lts_emissions(out, df.region, labels)
+        for lab in labels:
+            for y in df.years:
+                if int(y) <= last:
+                    continue
+                solved = em.get((lab, int(y)), 0.0)
+                want = solved_ceiling(solved)
+                got = cells.get((df.region, lab, y), (None, None, None))[2]
+                d = None if got is None else got - want
+                ok = d is not None and abs(d) <= eps * max(1.0, abs(want)) and got >= solved
+                rows.append(dict(model=m["model"], country=m["country"], label=lab, year=y, solved_lts=solved,
+                                 ltsopt_limit="" if got is None else got,
+                                 difference="" if d is None else round(d, CHECK_DIGITS),
+                                 result="equal, rounded up" if ok else "differs"))
+    return rows
+
+
+def write_tables(root, out_dir, limits_files=()):
+    """The Stage 4 tables of results/: pace_limits_by_group.csv, release_factors.csv, opt_build_limits.csv (when the
+    limits tables of the opt and ltsopt commands are given) and ltsopt_limits_check.csv."""
+    out_dir = Path(out_dir)
+    write_rows(out_dir / "pace_limits_by_group.csv", pace_rows(root))
+    write_rows(out_dir / "release_factors.csv", release_factor_rows())
+    if limits_files:
+        write_rows(out_dir / "opt_build_limits.csv", build_limit_rows(root, limits_files))
+    write_rows(out_dir / "ltsopt_limits_check.csv", ltsopt_check_rows(root))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["opt", "ltsopt", "ltsopt-limits", "case", "base-check"])
+    ap.add_argument("command", choices=["opt", "ltsopt", "ltsopt-limits", "case", "base-check", "register", "tables"])
     ap.add_argument("case", nargs="?")
     ap.add_argument("--scenarios", nargs="*", default=[])
     ap.add_argument("--countries", nargs="*", default=[])
@@ -1144,8 +1403,18 @@ def main(argv=None):
     ap.add_argument("--log", default="", help="CSV file to append one line per file written")
     ap.add_argument("--out", default="", help="base-check: CSV of the checked keys that fail or differ from the base")
     ap.add_argument("--limits-out", default="", help="opt and ltsopt: CSV of the build limit of every plant (rule 7)")
+    ap.add_argument("--classes", nargs="*", default=[],
+                    help="register: the tables the opt and ltsopt commands wrote with --classes-out, in that order")
+    ap.add_argument("--limits", nargs="*", default=[],
+                    help="tables: the tables the opt and ltsopt commands wrote with --limits-out, in that order")
     a = ap.parse_args(argv)
     root = Path(a.root).resolve()
+    if a.command == "register":
+        write_difference_register(root, a.out, a.classes)
+        return 0
+    if a.command == "tables":
+        write_tables(root, a.out, a.limits)
+        return 0
     cat = catalogue(root)
     opt, ltsopt, base = cat["opt"]["scenario"], cat["lts_optimal"]["scenario"], LT.scenario("base")
     ms = [m for m in models(root) if not a.countries or m["country"] in a.countries]

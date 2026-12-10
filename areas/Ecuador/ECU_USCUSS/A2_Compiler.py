@@ -1044,7 +1044,7 @@ import os as _os
 
 
 def _history_end_year():
-    _p = _os.path.join('..', '..', 'config', 'scenarios', 'rules', 'stage_controller.csv')
+    _p = _os.path.join('..', '..', '..', 'config', 'scenarios', 'rules', 'stage_controller.csv')
     with open(_p, encoding='utf-8', newline='') as _fh:
         for _r in _csv.DictReader(_fh):
             if _r.get('name') == 'history_end_year':

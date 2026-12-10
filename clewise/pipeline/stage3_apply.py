@@ -31,6 +31,9 @@ from pathlib import Path
 
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 import scenario_rules as SR
 
@@ -70,7 +73,7 @@ def hold_base_builds(root, countries, scenarios):
         cfg = COUNTRY_CONFIG.get(country)
         if cfg is None:
             continue
-        exe = root / country / cfg["model_dir"] / "Executables"
+        exe = root / LT.folder_rel("areas") / country / cfg["model_dir"] / "Executables"
         out = exe / f"{base}_FINAL_0" / f"{base}_FINAL_0_output.txt"
         if not out.exists():
             print(f"[ERROR] {country}: no solved {base} FINAL output; solve {base} FINAL first")
@@ -233,8 +236,8 @@ def capacity_factor_floor(root, country, cfg, lower_df):
     import normal_hydrology as NHY
     base = LT.scenario("base")
     techs = sorted(controller_slice(lower_df, country, base))
-    b1 = root / country / cfg["model_dir"] / "B1_Output_Params" / base
-    return NHY.fossil_capacity_factor_floor(country, b1, techs, root / "_STAGE0_OUTPUT")
+    b1 = root / LT.folder_rel("areas") / country / cfg["model_dir"] / "B1_Output_Params" / base
+    return NHY.fossil_capacity_factor_floor(country, b1, techs, root / LT.folder_rel("stage0_output"))
 
 
 def write_capacity_factor_floor(path, floor):
@@ -668,7 +671,7 @@ def main():
     parser = argparse.ArgumentParser(description="Stage 3: Patch .txt files with Stage 2 values")
     parser.add_argument("--root", required=True, help="MODELS_LAC_4 root directory")
     parser.add_argument("--controller", default=None,
-                        help="Path to controller xlsx (default: {root}/_STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx)")
+                        help="Path to controller xlsx (default: the Stage 2 controller of config/execution/paths.csv)")
     parser.add_argument("--dry-run", action="store_true", help="Show what would be done without writing")
     parser.add_argument("--countries", nargs="*", default=[], help="Subset of countries to process")
     parser.add_argument("--scenarios", nargs="*", default=SCENARIOS, help="Subset of scenarios")
@@ -692,7 +695,7 @@ def main():
     if args.hold_base_builds:
         sys.exit(hold_base_builds(root, args.countries or list(COUNTRY_CONFIG.keys()), args.scenarios))
 
-    ctrl_path = Path(args.controller) if args.controller else root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
+    ctrl_path = Path(args.controller) if args.controller else root / LT.folder_rel("stage2_output") / "CONTROLLER_NEW_SCENARIOS.xlsx"
     if not ctrl_path.exists():
         print(f"ERROR: controller not found: {ctrl_path}")
         sys.exit(1)
@@ -707,7 +710,7 @@ def main():
             cfg = COUNTRY_CONFIG.get(country)
             if not cfg:
                 continue
-            exe_dir = root / country / cfg["model_dir"] / "Executables"
+            exe_dir = root / LT.folder_rel("areas") / country / cfg["model_dir"] / "Executables"
             if not exe_dir.exists():
                 continue
             for scenario in scenarios:
@@ -741,7 +744,7 @@ def main():
             tag = f"{country}/{scenario}"
             log.append(f"--- {tag} ---")
 
-            model_dir = root / country / cfg["model_dir"]
+            model_dir = root / LT.folder_rel("areas") / country / cfg["model_dir"]
             src_dir = model_dir / "Executables" / f"{scenario}_0"
             dst_dir = model_dir / "Executables" / f"{scenario}_FINAL_0"
 

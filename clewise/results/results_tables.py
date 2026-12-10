@@ -53,13 +53,15 @@ from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))  # run with -I: the repository root holds lac_tables.py
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # noqa: E402
 import solve as SV  # noqa: E402
 import stage4_apply as S4  # noqa: E402
 import stage4_run as R4  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = LT.ROOT
 VARS = ['AnnualEmissions', 'TotalTechnologyAnnualActivity', 'NewCapacity', 'ProductionByTechnologyAnnual',
         'UseByTechnologyAnnual', 'TotalDiscountedCost', 'DiscountedCapitalInvestment', 'DiscountedSalvageValue',
         'DiscountedOperatingCost', 'AnnualFixedOperatingCost', 'AnnualVariableOperatingCost',
@@ -493,7 +495,7 @@ def main(argv=None):
     for m, s, case, data in runs(root):
         o = R4.output_of(data)
         st = SV.header_of(o)[0] if o.exists() else 'no output'
-        info.append(dict(model=m['model'], scenario=s, case=case, output=o.relative_to(root).as_posix(), status=st,
+        info.append(dict(model=m['model'], scenario=s, case=case, output=o.relative_to(root / LT.folder_rel('areas')).as_posix(), status=st,
                          objective=SV.header_of(o)[1] if o.exists() else ''))
         if st == 'OPTIMAL':
             todo.append((m, s, case, data, o))

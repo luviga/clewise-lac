@@ -33,10 +33,13 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 MODELS_LAC_ROOT = "./"
-STAGE0_OUTPUT_DIR = "./_STAGE0_OUTPUT"
+STAGE0_OUTPUT_DIR = LT.folder_rel("stage0_output")
 CAU = 31.536  # CapacityToActivityUnit (PJ/GW/yr)
 
 SOURCE_SCENARIOS = LT.scenarios()
@@ -114,7 +117,7 @@ def main():
         if args.countries and country not in args.countries:
             continue
 
-        b1_dir = root / country / model_dir / "B1_Output_Params"
+        b1_dir = root / LT.folder_rel("areas") / country / model_dir / "B1_Output_Params"
         if not b1_dir.exists():
             print(f"  [SKIP] {country}: B1_Output_Params not found")
             continue

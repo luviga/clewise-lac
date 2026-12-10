@@ -26,6 +26,9 @@ from pathlib import Path
 
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # scenario names from config/scenarios/scenario_catalogue.csv
 import stage3_apply as S3A  # emission cap scenarios and the Stage 2 floors
 
@@ -103,7 +106,7 @@ def main():
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
-    ctrl_path = Path(args.controller) if args.controller else root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
+    ctrl_path = Path(args.controller) if args.controller else root / LT.folder_rel("stage2_output") / "CONTROLLER_NEW_SCENARIOS.xlsx"
 
     lower_df = pd.read_excel(ctrl_path, sheet_name="CURRENT_LOWER")
     upper_df = pd.read_excel(ctrl_path, sheet_name="CURRENT_UPPER")
@@ -123,7 +126,7 @@ def main():
         cfg = COUNTRY_CONFIG.get(country)
         if not cfg:
             continue
-        model_dir = root / country / cfg["model_dir"]
+        model_dir = root / LT.folder_rel("areas") / country / cfg["model_dir"]
 
         for scenario in scenarios:
             tag = f"{country}/{scenario}"

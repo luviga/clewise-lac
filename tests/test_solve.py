@@ -16,8 +16,9 @@ import sys
 import tempfile
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]  # the repository root
 sys.path.insert(0, str(HERE))
+import clewise  # noqa: E402,F401
 
 import solve as SV  # noqa: E402
 from stage3_results import parse_glpk_output  # noqa: E402
@@ -58,7 +59,7 @@ def _solve(solver, data, folder):
     out = Path(folder) / f'{solver}_{data.stem}_output.txt'
     env = dict(os.environ)
     env['LAC_SOLVE_LOG'] = str(Path(folder) / 'solve_log.csv')
-    r = subprocess.run([sys.executable, '-I', str(HERE / 'solve.py'), '-m', str(MODEL), '-d', str(data), '-o', str(out),
+    r = subprocess.run([sys.executable, '-I', str(HERE / 'clewise' / 'pipeline' / 'solve.py'), '-m', str(MODEL), '-d', str(data), '-o', str(out),
                         '--table', str(_table(folder, solver))], capture_output=True, text=True, env=env)
     return out, r
 

@@ -2239,7 +2239,7 @@ if __name__ == '__main__':
     # History identical in every scenario: an activity ratio row that only a policy scenario holds takes 0, the
     # parameter default the base scenario uses, in the years up to history_end_year
     # (config/scenarios/rules/stage_controller.csv; base scenario from config/scenarios/scenario_catalogue.csv)
-    _cfg = os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..', 'config', 'scenarios' )
+    _cfg = os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..', '..', 'config', 'scenarios' )
     with open( os.path.join( _cfg, 'rules', 'stage_controller.csv' ), encoding='utf-8' ) as _fh:
         _hist_end = int( [ r['value'] for r in csv.DictReader( _fh ) if r['name'] == 'history_end_year' ][0] )
     with open( os.path.join( _cfg, 'scenario_catalogue.csv' ), encoding='utf-8' ) as _fh:

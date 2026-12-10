@@ -541,9 +541,10 @@ def join_rule_inputs(root, ctx):
     set the rule A way) within join_share_tolerance per plant. A plant year a correction row sets is a
     WARN naming the row. The other scenarios take the BAU values up to scenario_start_year (start year rule)."""
     import pandas as pd
+    import clewise  # noqa: F401  (puts clewise/pipeline on the import path)
     import lac_tables as LT
     import normal_hydrology as NHY
-    p = root / "_STAGE2_OUTPUT" / "CONTROLLER_NEW_SCENARIOS.xlsx"
+    p = root / LT.folder_rel("stage2_output") / "CONTROLLER_NEW_SCENARIOS.xlsx"
     if not p.exists():
         return
     base = LT.scenario("base")
@@ -556,7 +557,7 @@ def join_rule_inputs(root, ctx):
         for y in plateau:
             got[r["Country"]][(r["Tech"], y)] = float(r[y])
     fixed = defaultdict(dict)  # (country, year) -> {tech: share} of the kept BAU correction rows
-    for f in sorted((root / "_STAGE2_INPUTS").glob("*.csv")):
+    for f in sorted((root / LT.folder_rel("stage2_corrections")).glob("*.csv")):
         for line in open(f, encoding="utf-8", errors="replace"):
             q = line.rstrip("\n").split(",")
             if line.startswith("#") or len(q) < 5 or q[1] != base:
@@ -574,9 +575,9 @@ def join_rule_inputs(root, ctx):
         if c not in tab or c not in mdir:
             continue
         techs = sorted({t for (t, y) in got[c]})
-        ra = NHY.rule_a_inputs(c, root / c / mdir[c]["model_dir"] / "B1_Output_Params" / base, techs,
-                               root / "_STAGE0_OUTPUT", tab)
-        eg = root / "_STAGE0_OUTPUT" / c / f"EMPIRICAL_GEN__{c}__{base}_S0.csv"
+        ra = NHY.rule_a_inputs(c, root / LT.folder_rel("areas") / c / mdir[c]["model_dir"] / "B1_Output_Params" / base, techs,
+                               root / LT.folder_rel("stage0_output"), tab)
+        eg = root / LT.folder_rel("stage0_output") / c / f"EMPIRICAL_GEN__{c}__{base}_S0.csv"
         gen = {int(r["Year"]): float(r["Empirical_Gen_PJ"]) for r in C.read_csv(eg)} if eg.exists() else {}
         expect, fx = {}, {}
         for y in plateau:
@@ -605,7 +606,7 @@ CAPACITY_USE_FILE = "capacity_use.csv"  # written by results_tables.py beside th
 
 
 def capacity_bought_without_use(root, results_file, ctx, models=None):
-    """X13 (WARN), capacity bought without use in the years through the start year, on the capacity use table beside
+    """X13 (FAIL), capacity bought without use in the years through the start year, on the capacity use table beside
     the results summary (the base scenario without a case; a results folder without the table gives no row): for
     every model, technology and year y after history_end_year up to scenario_start_year, extra = NewCapacity (y) less
     TotalAnnualMinCapacityInvestment (y) of the data file less the committed builds of
@@ -651,7 +652,7 @@ def capacity_bought_without_use(root, results_file, ctx, models=None):
             if rc is not None and ra is not None and rc <= ra + tol:
                 continue
             fmt = (lambda v: "n/a" if v is None else f"{v:.4f}")
-            yield row(c2, "X13", WARN, parameter=meta[(mo, sc, t)], technology=t, year=str(y),
+            yield row(c2, "X13", FAIL, parameter=meta[(mo, sc, t)], technology=t, year=str(y),
                       values=f"capacity {c0:g} -> {c1:g} (ratio {fmt(rc)}); activity {a0:g} -> {a1:g} PJ (ratio "
                              f"{fmt(ra)}); new capacity {extra:g} beyond required investment and committed builds; "
                              f"capital {capital:.1f} M US$",

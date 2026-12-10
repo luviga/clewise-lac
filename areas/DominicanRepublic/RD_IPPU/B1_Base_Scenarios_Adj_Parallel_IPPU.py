@@ -4160,7 +4160,7 @@ if __name__ == '__main__':
     # holds takes its value; a key it lacks takes the parameter default of B1_Default_Param.xlsx, as the base scenario
     # then reads the default.
     _hist_end = None
-    with open('../../config/scenarios/rules/stage_controller.csv', encoding='utf-8') as _fh:
+    with open('../../../config/scenarios/rules/stage_controller.csv', encoding='utf-8') as _fh:
         for _row in csv.DictReader(_fh):
             if _row.get('name') == 'history_end_year':
                 _hist_end = int(float(_row['value']))

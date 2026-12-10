@@ -45,14 +45,17 @@ from datetime import datetime
 import numpy as np
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 # =============================================================================
 # CONFIG (values and names from the tables read by lac_tables.py)
 # =============================================================================
 MODELS_LAC_ROOT = "./"
-STAGE0_DIR      = "./_STAGE0_OUTPUT"
-OUTPUT_DIR      = "./_STAGE1_OUTPUT"
+STAGE0_DIR      = LT.folder_rel("stage0_output")
+OUTPUT_DIR      = LT.folder_rel("stage1_output")
 
 # Stage 0 filenames
 RECOMMENDED_SHARES_FILES = [
@@ -268,7 +271,7 @@ def process_country(country, rec_shares, s0_dir, ceiling, root, audit_log,
         print(f"  [SKIP] No model directory configured")
         return []
 
-    b1_dir = root / country / model_dir / "B1_Output_Params"
+    b1_dir = root / LT.folder_rel("areas") / country / model_dir / "B1_Output_Params"
     is_cr = is_costa_rica(country)
     col = SHARE_COLUMN.get(country, "Share_E_Proportional_Pct")
 
@@ -832,7 +835,6 @@ def write_controller(all_rows, audit_log, output_dir):
     # README
     readme = pd.DataFrame([
         {"Item": "Purpose", "Value": "Controller workbook (v10): empirical denominators + integrated policy rule"},
-        {"Item": "Generated", "Value": datetime.now().isoformat()},
         {"Item": "Version", "Value": "v15 (replaces v9 + Stage 1B; deprecates Stages 2/3)"},
         {"Item": "", "Value": ""},
         {"Item": "STAGE 0 INPUTS", "Value": ""},
@@ -924,7 +926,7 @@ def main():
         model_dir = COUNTRY_MODEL_DIR.get(country)
         if model_dir is None:
             continue
-        b1_dir = root / country / model_dir / "B1_Output_Params"
+        b1_dir = root / LT.folder_rel("areas") / country / model_dir / "B1_Output_Params"
         # Empirical gen years
         eg = load_empirical_gen(s0_dir, country, BAU_SCENARIO)
         if not eg.empty:

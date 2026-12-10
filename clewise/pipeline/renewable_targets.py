@@ -26,6 +26,9 @@ results and the tests read that file through load().
 import csv
 from pathlib import Path
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 SHARE_LEVER = 'renewable_share'
@@ -141,7 +144,7 @@ def write(all_targets, out_dir):
 
 def load(root):
     """{country: {scenario: {year: value}}} from the Stage 1 output file."""
-    p = Path(root) / '_STAGE1_OUTPUT' / FILE_NAME
+    p = Path(root) / LT.folder_rel('stage1_output') / FILE_NAME
     out = {}
     if not p.exists():
         return out

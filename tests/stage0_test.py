@@ -2,7 +2,9 @@
 """stage0_test.py — 8 tests for .txt patching logic. Run: python stage0_test.py"""
 import sys, tempfile, shutil, re
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).parent))
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 from stage0_run import patch_txt_data_file, is_pp_tech, ANCHOR_YEAR, PLATEAU_END
 
 MOCK = """###############

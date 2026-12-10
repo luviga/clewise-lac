@@ -1,0 +1,11 @@
+key,path,description
+areas,areas,"the country folders with their model folders; every model path of the country table and the models table is relative to this folder"
+stage0_output,results/stages/stage0,"tables and logs of Stage 0 (shares, denominators, capacity check, scenario rules log)"
+stage1_output,results/stages/stage1,"the Stage 1 controller and the renewable target curves"
+stage2_output,results/stages/stage2,"the Stage 2 controller that Stage 3 applies"
+stage2_corrections,inputs/stage2_corrections,"the per-country correction tables Stage 2 reads"
+stage3_output,results/stages/stage3,"the Stage 3 emission caps and result tables"
+results,results,"the paper tables of the last full run"
+checks,results/checks,"the check summaries of each point of the last full run, one folder per point"
+registers,config/gates/registers,"the value tables and the published values tables the check suite reads, one file per origin, copied unchanged from the records of their origin"
+workspace,workspace,"generated files of a run outside the model folders (logs, timings, caches); ignored by Git"

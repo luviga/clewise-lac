@@ -21,10 +21,12 @@ import re
 import shutil
 import argparse
 from pathlib import Path
-from datetime import datetime
 
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 # =============================================================================
@@ -54,7 +56,7 @@ PARAMS_TO_PATCH = ["TotalTechnologyAnnualActivityLowerLimit"]
 PATCH_UPPER_LIMITS = True  # Set PP-prefix upper limits to 9999 for 2025+
 UPPER_LIMIT_SENTINEL = LT.controller("upper_limit_sentinel", "0")
 
-OUTPUT_DIR = "./_STAGE0_OUTPUT"
+OUTPUT_DIR = LT.folder_rel("stage0_output")
 
 # Model dir relative to country root, and path to OSeMOSYS_Model.txt relative to country root
 # (config/preparation/Config_country_codes.yaml).
@@ -373,8 +375,8 @@ def patch_txt_data_file(txt_path: Path, param_name: str,
 # MAIN
 # =============================================================================
 
-STAGE0_BAT = '@echo off\nREM Stage 0 solver runs: every _S0_0 data file of the countries and scenarios in the tables.\nREM stage0_run.py writes this file again on each run, with this same text: one solve.py call per run, so the solver\nREM is the one of config/execution/solver.csv. The list of runs (label, model file, data file, output file) comes from\nREM lac_tables.py, which reads config/preparation/Config_country_codes.yaml and config/scenarios/scenario_catalogue.csv.\ncd /d "%~dp0"\n\nfor /f "usebackq tokens=1-4 delims=|" %%a in (`py lac_tables.py solver-runs S0`) do (\n    echo Running %%a...\n    py -I solve.py -m "%%b" -d "%%c" -o "%%d"\n    echo.\n)\n\necho.\necho All Stage 0 runs complete!\n'
-STAGE0_SH = '#!/bin/bash\n# Stage 0 solver runs: every _S0_0 data file of the countries and scenarios in the tables.\n# stage0_run.py writes this file again on each run, with this same text: one solve.py call per run, so the solver\n# is the one of config/execution/solver.csv. The list of runs (label, model file, data file, output file) comes from\n# lac_tables.py, which reads config/preparation/Config_country_codes.yaml and config/scenarios/scenario_catalogue.csv.\ncd "$(dirname "$0")"\n\npy lac_tables.py solver-runs S0 | while IFS=\'|\' read -r label model data out; do\n    echo "Running $label..."\n    py -I solve.py -m "$model" -d "$data" -o "$out"\n    echo ""\ndone\n\necho ""\necho "All Stage 0 runs complete!"\n'
+STAGE0_BAT = '@echo off\nREM Stage 0 solver runs: every _S0_0 data file of the countries and scenarios in the tables.\nREM stage0_run.py writes this file again on each run, with this same text: one solve.py call per run, so the solver\nREM is the one of config/execution/solver.csv. The list of runs (label, model file, data file, output file) comes from\nREM lac_tables.py, which reads config/preparation/Config_country_codes.yaml and config/scenarios/scenario_catalogue.csv.\ncd /d "%~dp0..\\.."\n\nfor /f "usebackq tokens=1-4 delims=|" %%a in (`py lac_tables.py solver-runs S0`) do (\n    echo Running %%a...\n    py -I clewise\\pipeline\\solve.py -m "%%b" -d "%%c" -o "%%d"\n    echo.\n)\n\necho.\necho All Stage 0 runs complete!\n'
+STAGE0_SH = '#!/bin/bash\n# Stage 0 solver runs: every _S0_0 data file of the countries and scenarios in the tables.\n# stage0_run.py writes this file again on each run, with this same text: one solve.py call per run, so the solver\n# is the one of config/execution/solver.csv. The list of runs (label, model file, data file, output file) comes from\n# lac_tables.py, which reads config/preparation/Config_country_codes.yaml and config/scenarios/scenario_catalogue.csv.\ncd "$(dirname "$0")/../.."\n\npy lac_tables.py solver-runs S0 | while IFS=\'|\' read -r label model data out; do\n    echo "Running $label..."\n    py -I clewise/pipeline/solve.py -m "$model" -d "$data" -o "$out"\n    echo ""\ndone\n\necho ""\necho "All Stage 0 runs complete!"\n'
 
 
 def main():
@@ -409,7 +411,7 @@ def main():
     for country_name, cfg in COUNTRY_CONFIG.items():
         if args.countries and country_name not in args.countries:
             continue
-        country_dir = root / country_name
+        country_dir = root / LT.folder_rel("areas") / country_name
         if not country_dir.exists():
             print(f"  [SKIP] {country_name}: directory not found")
             continue
@@ -434,10 +436,10 @@ def main():
 
     # Batch script header
     bat = ["@echo off",
-           f"REM Stage 0 solver runs - {datetime.now().strftime('%Y-%m-%d %H:%M')}",
+           "REM Stage 0 solver runs",
            f"cd /d \"{root}\"", ""]
     sh = ["#!/bin/bash",
-          f"# Stage 0 solver runs - {datetime.now().strftime('%Y-%m-%d %H:%M')}",
+          "# Stage 0 solver runs",
           f"cd \"{root}\"", ""]
 
     global_log = []
@@ -603,8 +605,8 @@ def main():
     print(f"  {len(bat)} solver runs prepared (listed by lac_tables.py solver-runs S0)")
     if not args.dry_run:
         for name, text in (("stage0_run_all.bat", STAGE0_BAT), ("stage0_run_all.sh", STAGE0_SH)):
-            (root / name).write_bytes(text.encode("ascii"))
-            print(f"[Wrote] {root / name}")
+            (Path(__file__).resolve().parent / name).write_bytes(text.encode("ascii"))  # beside this script
+            print(f"[Wrote] {name}")
 
     # Change audit
     if all_changes:
@@ -623,7 +625,6 @@ def main():
         pd.DataFrame(summary).to_csv(out_dir / "STAGE0_CHANGES_SUMMARY.csv", index=False)
 
     with open(out_dir / "STAGE0_LOG.txt", "w") as f:
-        f.write(f"Generated: {datetime.now().isoformat()}\n")
         f.write(f"Mode: {args.mode}\n\n")
         f.write("\n".join(global_log))
 

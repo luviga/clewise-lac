@@ -25,6 +25,9 @@ import csv
 import re
 from pathlib import Path
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 YEAR_RE = re.compile(r'^\d{4}$')
@@ -294,7 +297,7 @@ def main():
     for c in LT.countries():
         if a.countries and c not in a.countries:
             continue
-        ex = root / Path(*LT.model_path(c).split('/')) / 'Executables'
+        ex = root / LT.folder_rel('areas') / Path(*LT.model_path(c).split('/')) / 'Executables'
         bpath = ex / f'{base}_0' / f'{base}_0.txt'
         if not bpath.exists():
             print(f'[SKIP] {c}: no {bpath.name}')
@@ -320,7 +323,7 @@ def main():
             _write(p, content, crlf)
             rows += [(c, sc) + r for r in lg1 + lg2]
         print(c, 'done:', sum(r[4] for r in rows if r[0] == c), 'values changed')
-    out = root / '_STAGE0_OUTPUT' / 'SCENARIO_RULES_LOG.csv'
+    out = root / LT.folder_rel('stage0_output') / 'SCENARIO_RULES_LOG.csv'
     out.parent.mkdir(exist_ok=True)
     with open(out, 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, lineterminator='\n')

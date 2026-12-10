@@ -16,11 +16,11 @@ Executables/
 /_LAC_HUB/**/downloaded/
 
 # Third-party documents outside _LAC_HUB (licence status unknown)
-/Ecuador/ECU_AGR/Anexo 4. Monitoreo de emisiones, RC y productividad-1.pdf
-/Guatemala/GUA_AFOLU/RES.pdf
-/Jamaica/JAM_ENERGY/RSS_Buildings.pptx
-/Jamaica/JAM_ENERGY/RSS_Electricity.pptx
-/Jamaica/JAM_ENERGY/RSS_Industry.pptx
+/areas/Ecuador/ECU_AGR/Anexo 4. Monitoreo de emisiones, RC y productividad-1.pdf
+/areas/Guatemala/GUA_AFOLU/RES.pdf
+/areas/Jamaica/JAM_ENERGY/RSS_Buildings.pptx
+/areas/Jamaica/JAM_ENERGY/RSS_Electricity.pptx
+/areas/Jamaica/JAM_ENERGY/RSS_Industry.pptx
 
 # Email files (third-party correspondence)
 *.msg
@@ -42,3 +42,7 @@ desktop.ini
 *.7z
 *.safesave_tmp.xlsx
 /_LAC_HUB/**/backups/
+
+# Generated files of a run outside the model folders, and the paths of this machine (run.py)
+workspace/
+config/execution/machine.local.json

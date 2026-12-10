@@ -9,11 +9,14 @@ import sys
 import tempfile
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]  # the repository root
 sys.path.insert(0, str(HERE))
+import clewise  # noqa: E402,F401
 
 import lac_tables as LT  # noqa: E402
 import stage4_apply as S4  # noqa: E402
+from clewise.gates.config import folder_rel as _folder_rel  # noqa: E402
+AREA = _folder_rel("areas")  # synthetic roots hold their model folder M under the area folder
 
 DATA = """set REGION := HON ;
 set YEAR := 2023 2024 2025 2026 ;
@@ -429,12 +432,12 @@ def _pace_run():
             "Testland,c,PPC,,,2000-2024,T,test\n"
             "Testland,d,PPD,,,2000-2024,T,test\n"
             "Testland,e,PPE,,,2000-2024,T,test\n", encoding="utf-8")
-        (t / "M").mkdir()
-        (t / "M" / "OSeMOSYS_Model.txt").write_text(PACE_MODEL, encoding="utf-8")
+        (t / AREA / "M").mkdir(parents=True)
+        (t / AREA / "M" / "OSeMOSYS_Model.txt").write_text(PACE_MODEL, encoding="utf-8")
         for role in PACE_LOWER:
             f = S4.folder_of(t, LT.scenario(role))
-            (t / "M" / "Executables" / f).mkdir(parents=True)
-            (t / "M" / "Executables" / f / f"{f}.txt").write_text(_pace_data(role), encoding="utf-8")
+            (t / AREA / "M" / "Executables" / f).mkdir(parents=True)
+            (t / AREA / "M" / "Executables" / f / f"{f}.txt").write_text(_pace_data(role), encoding="utf-8")
         m = {"model": "M", "country": "Testland", "path": "M", "stage3": "no"}
         S4._PACE.pop((str(t), "M"), None)
         base = S4.data_path(t, m, LT.scenario("base"))
@@ -568,12 +571,12 @@ def _rel_run(newcap, groups="Testland,solar_wind,PPPVT|PPWND,300,2010,2000-2024,
         (t / "config" / "scenarios" / "rules" / "build_rate_limits.csv").write_text(
             "country,technology_group,technologies,largest_addition_mw,year_of_addition,years_examined,source_id,note\n"
             + groups, encoding="utf-8")
-        (t / "M").mkdir()
-        (t / "M" / "OSeMOSYS_Model.txt").write_text(PACE_MODEL.replace("end;", REL_PARAMS + "end;"), encoding="utf-8")
+        (t / AREA / "M").mkdir(parents=True)
+        (t / AREA / "M" / "OSeMOSYS_Model.txt").write_text(PACE_MODEL.replace("end;", REL_PARAMS + "end;"), encoding="utf-8")
         for role in ("base", "ndc", "lts"):
             f = S4.folder_of(t, LT.scenario(role))
-            (t / "M" / "Executables" / f).mkdir(parents=True)
-            (t / "M" / "Executables" / f / f"{f}.txt").write_text(REL_DATA, encoding="utf-8")
+            (t / AREA / "M" / "Executables" / f).mkdir(parents=True)
+            (t / AREA / "M" / "Executables" / f / f"{f}.txt").write_text(REL_DATA, encoding="utf-8")
         m = {"model": "M", "country": "Testland", "path": "M", "stage3": "no"}
         S4._PACE.pop((str(t), "M"), None)
         base = S4.data_path(t, m, LT.scenario("base"))
@@ -836,10 +839,9 @@ Objective:  cost = 100 (MINimum)
 """
 
 
-def test_normal_hydrology_capacity_factor_shares_and_lowest_year():
+def test_normal_hydrology_capacity_factor_and_lowest_year():
     """LAC_RUN_FIX2 (F3): the normal hydro capacity factor is the mean of the yearly factors (mid-year capacity) over
-    the window, the normal share of a group its mean share of the non-hydro plant generation (imports left out), and
-    the lowest factor of the whole record is given with its year."""
+    the window, and the lowest factor of the whole record is given with its year."""
     import normal_hydrology as NHY
     rec = {"X": {"hydro": {2014: 876.0, 2015: 438.0, 2016: 876.0},
                  "hydro_capacity": {2014: 200.0, 2015: 200.0, 2016: 200.0},
@@ -848,25 +850,7 @@ def test_normal_hydrology_capacity_factor_shares_and_lowest_year():
     rows = {(r["item"], r["group"]): r for r in NHY.build(rec, 2015, 2016)}
     cf15, cf16 = 438.0 * 1000 / (200 * 8760), 876.0 * 1000 / (200 * 8784)
     assert abs(rows[("normal_hydro_capacity_factor", "hydro")]["value"] - round((cf15 + cf16) / 2, 6)) < 1e-9
-    assert abs(rows[("normal_share", "coal and petcoke")]["value"] - (0.75 + 0.5) / 2) < 1e-9, rows
-    assert ("normal_share", "imports") not in rows
     assert rows[("lowest_hydro_capacity_factor", "hydro")]["note"] == "lowest year 2015", rows
-
-
-def test_normal_hydrology_shares_of_a_year():
-    """LAC_RUN_FIX2 (F2): hydro plants take their freeze over the year's generation; the rest is shared among the
-    groups by their normal shares and inside a group by the anchor-year proportions; a group without a plant gives
-    its share to the others; a plant of no record group keeps its anchor share."""
-    import normal_hydrology as NHY
-    tab = {"Guatemala": {"cf": 0.5, "shares": {"coal and petcoke": 0.5, "solar": 0.3, "wind": 0.2}, "lowest": None}}
-    anchor = {"PPHDAM": 0.4, "PPCOA": 0.3, "PPPVT": 0.1, "PPPVD": 0.1, "PPNUC": 0.1}
-    log = []
-    sh = NHY.normal_shares("Guatemala", 100.0, {"PPHDAM": 40.0}, anchor, {}, tab, log)
-    assert abs(sh["PPHDAM"] - 0.4) < 1e-12 and abs(sh["PPNUC"] - 0.1) < 1e-12, sh
-    rest = 1.0 - 0.4 - 0.1
-    assert abs(sh["PPCOA"] - rest * 0.5 / 0.8) < 1e-12, sh  # wind has no plant: its 0.2 goes to the others
-    assert abs(sh["PPPVT"] - rest * 0.3 / 0.8 / 2) < 1e-12 and abs(sh["PPPVD"] - sh["PPPVT"]) < 1e-12, sh
-    assert abs(sum(sh.values()) - 1.0) < 1e-12 and log, (sh, log)
 
 
 RULE_A_ANCHOR = {"PPHDAM": 30.0, "PPHROR": 10.0, "PPCOA": 20.0, "PPFOI": 10.0, "PPPVT": 20.0, "PPWND": 10.0}

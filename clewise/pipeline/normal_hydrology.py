@@ -52,17 +52,10 @@ the capacity factors before the rule) gets, in every year after anchor_year and 
 at least its anchor_year value (fossil_capacity_factor_floor). A plant that can still give its own anchor-year output
 is left as it is, even where its anchor share of a grown generation asks for more (the fill of rule A). output_potential uses the capacity factors after the rule, so rule A, the hydro freeze
 and the fill see the potential the solver gets; Stage 3 writes them into every FINAL data file.
-Earlier rules (LAC_RUN_FIX2), kept in the code and in the normal shares rows of normal_hydrology.csv but used by
-nothing since rule A:
+An earlier rule (LAC_RUN_FIX2), kept in the code:
   hydro_freeze_pj   per existing hydro plant: normal hydro capacity factor x its capacity in service in anchor_year
                     (ResidualCapacity plus the TotalAnnualMinCapacityInvestment of the years up to anchor_year, of the
                     B1_Output_Params folder of the scenario) x capacity_pj_per_gw_year
-  normal_shares     the shares of every power plant in a year with total plant generation G: hydro plants
-                    hydro_freeze_pj / G; the rest of the generation shared among the other plant groups by their
-                    normal shares (a group the model has no plant for gives its share to the others in proportion),
-                    and inside a group among its plants by their anchor_year proportions (equally among the plants
-                    of the group with history generation when the group had none in anchor_year); a plant of no
-                    plant group of the records keeps its anchor_year share.
 Plant groups come from config/scenarios/technology_types.csv group plant_group (first matching row).
 
 Dry factors (write_dry_factors): the operator's factor where the operator record has at least
@@ -76,14 +69,14 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = LT.ROOT
 HIST = ROOT / "inputs" / "history"
-NOT_PLANT = {"imports", "exports", "total_generation", "hydro_capacity", "other"}
 HYDRO = "hydro"
-COMPLETE_TOL = 0.01  # a year enters the shares when its groups make up the printed total within this share of it
 
 
 def _csv(p):
@@ -111,13 +104,15 @@ def group_map(path=None):
     return out
 
 
+def equal_margin():
+    """equal_rel_margin of the stage controller: two values computed from the same inputs are equal within this
+    share of the value."""
+    return float(LT.controller("equal_rel_margin"))
+
+
 def plant_groups_of(country, record_group, gm=None):
     gm = group_map() if gm is None else gm
     return gm.get(country, {}).get(record_group) or gm.get("all", {}).get(record_group) or [record_group]
-
-
-def _is_plant_record(country, g, gm):
-    return g != HYDRO and (g not in NOT_PLANT or g in gm.get(country, {}) or g in gm.get("all", {}))
 
 
 def records(path=None):
@@ -146,7 +141,6 @@ def capacity_factors(rec):
 def build(rec_all, first, last):
     """Rows of normal_hydrology.csv."""
     rows = []
-    gm = group_map()
     for c in sorted(rec_all):
         rec = rec_all[c]
         cf = capacity_factors(rec)
@@ -160,58 +154,22 @@ def build(rec_all, first, last):
             rows.append(dict(country=c, item="lowest_hydro_capacity_factor", group=HYDRO, value=round(cf[ylo], 6),
                              unit="share", years_used="|".join(str(y) for y in sorted(cf)),
                              note=f"lowest year {ylo}"))
-        groups = [g for g in rec if _is_plant_record(c, g, gm)]
-        # a record group mapped to one plant group is counted with that plant group
-        target = {}
-        for g in groups:
-            pgs = plant_groups_of(c, g, gm)
-            target[g] = pgs[0] if len(pgs) == 1 else g
-        keys = sorted(set(target.values()))
-        shares = defaultdict(list)
-        used, left = [], []
-        tot_rec = rec.get("total_generation", {})
-        for y in range(first, last + 1):
-            vals = defaultdict(float)
-            for g in groups:
-                vals[target[g]] += rec[g].get(y, 0.0)
-            tot = sum(vals.values())
-            if tot <= 0:
-                continue
-            if y in tot_rec:  # a year whose groups do not make up the printed total (with or without imports) is left out
-                whole = tot + rec.get(HYDRO, {}).get(y, 0.0)
-                imp = rec.get("imports", {}).get(y, 0.0)
-                if min(abs(whole - tot_rec[y]), abs(whole + imp - tot_rec[y])) > COMPLETE_TOL * tot_rec[y]:
-                    left.append(y)
-                    continue
-            used.append(y)
-            for k in keys:
-                shares[k].append(vals[k] / tot)
-        for k in keys:
-            if used:
-                rows.append(dict(country=c, item="normal_share", group=k,
-                                 value=round(sum(shares[k]) / len(used), 6), unit="share of non-hydro generation",
-                                 years_used="|".join(str(y) for y in used),
-                                 note="mean of the yearly shares of the generation of the plant groups other than hydro"
-                                      + (f"; left out (groups short of the printed total): "
-                                         f"{' '.join(str(y) for y in left)}" if left else "")))
     return rows
 
 
 def table(path=None):
-    """{country: {'cf': normal hydro capacity factor, 'shares': {group: share}, 'lowest': (cf, year)}}."""
+    """{country: {'cf': normal hydro capacity factor, 'lowest': (cf, year)}}."""
     p = path or HIST / "normal_hydrology.csv"
     out = {}
     if not Path(p).exists():
         return out
     for r in _csv(p):
-        d = out.setdefault(r["country"], {"cf": None, "shares": {}, "lowest": None})
+        d = out.setdefault(r["country"], {"cf": None, "lowest": None})
         if r["item"] == "normal_hydro_capacity_factor":
             d["cf"] = float(r["value"])
-        elif r["item"] == "normal_share":
-            d["shares"][r["group"]] = float(r["value"])
         elif r["item"] == "lowest_hydro_capacity_factor":
             d["lowest"] = (float(r["value"]), int(r["note"].split()[-1]))
-    return {c: d for c, d in out.items() if d["cf"] is not None and d["shares"]}
+    return {c: d for c, d in out.items() if d["cf"] is not None}
 
 
 def plant_group(country):
@@ -260,51 +218,6 @@ def hydro_freeze_pj(country, b1_dir, hydro_techs, tab=None):
     return {t: tab[country]["cf"] * cap.get(t, 0.0) * pj for t in hydro_techs}
 
 
-def normal_shares(country, total_gen, freeze, anchor_shares, history_shares, tab=None, log=None):
-    """{tech: share} of one year (see the module text). total_gen: plant generation of the year (PJ); freeze:
-    {hydro tech: PJ}; anchor_shares: {tech: share of anchor_year}; history_shares: {(tech, year): share} of the
-    history years. log: a list that gets one text per group without a plant."""
-    tab = table() if tab is None else tab
-    gm = group_map()
-    pg0 = plant_group(country)
-    rg_of = {}
-    for rg in tab[country]["shares"]:
-        for g in plant_groups_of(country, rg, gm):
-            rg_of[g] = rg
-
-    def pg(t):  # the record group of a plant
-        return rg_of.get(pg0(t))
-    techs = sorted(anchor_shares)
-    out = {}
-    h = {t: (freeze.get(t, 0.0) / total_gen if total_gen > 0 else 0.0) for t in freeze}
-    out.update(h)
-    others = [t for t in techs if t not in freeze]
-    loose = [t for t in others if pg(t) not in tab[country]["shares"]]
-    for t in loose:
-        out[t] = anchor_shares.get(t, 0.0)
-    rest = max(0.0, 1.0 - sum(h.values()) - sum(out[t] for t in loose))
-    by_g = defaultdict(list)
-    for t in others:
-        if t not in loose:
-            by_g[pg(t)].append(t)
-    gsh = {g: s for g, s in tab[country]["shares"].items() if by_g.get(g)}
-    for g, s in tab[country]["shares"].items():
-        if s > 0 and not by_g.get(g) and log is not None:
-            log.append(f"{country}: plant group {g} (normal share {s:g}) has no plant in the model; its share goes to "
-                       f"the other groups in proportion")
-    gs = sum(gsh.values())
-    for g, members in by_g.items():
-        share_g = rest * gsh.get(g, 0.0) / gs if gs > 0 else 0.0
-        a = {t: anchor_shares.get(t, 0.0) for t in members}
-        if sum(a.values()) <= 0:
-            had = [t for t in members if any(v > 0 for (tt, y), v in history_shares.items() if tt == t)]
-            a = {t: (1.0 if t in had else 0.0) for t in members} if had else {t: 1.0 for t in members}
-        tot = sum(a.values())
-        for t in members:
-            out[t] = share_g * a[t] / tot if tot > 0 else 0.0
-    return out
-
-
 # ---------------------------------------------------------------------------------------------- rule A (hub 29)
 FOSSIL_RECORD_GROUP = "fossil thermal"  # the row of the groups table (country all) that lists the fossil plant groups
 
@@ -332,7 +245,7 @@ def anchor_activity(country, b1_dir, techs, s0_dir=None, year=None, source=None)
             if int(float(r["YEAR"])) == year:
                 d[r["TECHNOLOGY"]] = float(r["Value"])
     s0 = {}
-    p = Path(s0_dir or ROOT / "_STAGE0_OUTPUT") / "STAGE0_SHARES.csv"
+    p = Path(s0_dir or LT.folder("stage0_output")) / "STAGE0_SHARES.csv"
     scen = f"{LT.scenario('base')}_S0"
     if p.exists():
         for r in _csv(p):
@@ -341,7 +254,7 @@ def anchor_activity(country, b1_dir, techs, s0_dir=None, year=None, source=None)
     out = {}
     for t in techs:
         a, b = lo.get(t, 0.0), up.get(t)
-        if a > 0 and b is not None and b <= a * fac * (1 + 1e-9):
+        if a > 0 and b is not None and b <= a * fac * (1 + equal_margin()):
             out[t] = a
             if source is not None:
                 source[t] = "input"
@@ -484,7 +397,7 @@ def rule_k(anchor_pj, fossil, potential, cf_cells, anchor, years):
     out = {}
     for t in sorted(fossil):
         a = anchor_pj.get(t, 0.0)
-        if a <= 0 or not any(a > potential.get((t, y), 0.0) * (1 + 1e-9) for y in years):
+        if a <= 0 or not any(a > potential.get((t, y), 0.0) * (1 + equal_margin()) for y in years):
             continue
         base = {sl: v for (tt, sl, y), v in cf_cells.items() if tt == t and y == anchor}
         for (tt, sl, y), v in cf_cells.items():
@@ -709,7 +622,141 @@ def write_dry_factors(tab, rows, path=None):
         w.writerows(out)
 
 
+# ------------------------------------------------------------------------------------- tables of the run (results/)
+def _write_rows(path, rows, fields=None):
+    fields = fields or (list(rows[0]) if rows else ["none"])
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(Path(path).name, len(rows), flush=True)
+
+
+def _stage2_sheet(root, name):
+    import pandas as pd
+    return pd.read_excel(Path(root) / LT.folder_rel("stage2_output") / "CONTROLLER_NEW_SCENARIOS.xlsx", sheet_name=name)
+
+
+def _b1_of(root, country, scenario):
+    return Path(root) / LT.folder_rel("areas") / country / LT.country_value(country, "model_dir") / \
+        "B1_Output_Params" / scenario
+
+
+def rule_k_rows(root=ROOT):
+    """capacity_factor_floor.csv (every cell rule K changes: country, model, plant, year, time slice, value before,
+    value after) and cf_floor_plants.csv (every fossil plant with the values of the condition, per plateau year), from
+    the B1_Output_Params folder of the base scenario, the Stage 0 output of the run and the plants of the base
+    scenario in the Stage 2 controller (the set Stage 3 passes)."""
+    base = LT.scenario("base")
+    anchor = int(LT.controller("anchor_year"))
+    years = [int(y) for y in LT.controller_list("plateau_years", "1")]
+    lo = _stage2_sheet(root, "CURRENT_LOWER")
+    s0 = Path(root) / LT.folder_rel("stage0_output")
+    rows, prow = [], []
+    for c in sorted(LT.countries()):
+        techs = sorted(set(lo[(lo.Country == c) & (lo.Scenario == base)].Tech))
+        if not techs:
+            continue
+        mdir = LT.country_value(c, "model_dir")
+        b1 = _b1_of(root, c, base)
+        kf = fossil_capacity_factor_floor(c, b1, techs, s0)
+        fos = fossil_plants(c, techs)
+        cells = capacity_factor_cells(b1, fos)
+        a = anchor_activity(c, b1, techs, s0)
+        a_tot = sum(a.values())
+        eg = s0 / c / f"EMPIRICAL_GEN__{c}__{base}_S0.csv"
+        gen = {int(float(r["Year"])): float(r["Empirical_Gen_PJ"]) for r in _csv(eg)} if eg.exists() else {}
+        out_file = b1.parent.parent / "Executables" / f"{base}_S0_0" / f"{base}_S0_0_output.txt"
+        cap = solved_capacity(out_file, techs, anchor)
+        pot = output_potential(b1, fos, years, cap if cap else None, anchor)
+        eps = equal_margin()
+        for t in sorted(fos):
+            s24 = a.get(t, 0.0) / a_tot if a_tot else 0.0
+            under = any(k[0] == t for k in kf)
+            n = sum(1 for k, v in kf.items() if k[0] == t and abs(v - cells[k]) > eps * max(1.0, abs(cells[k])))
+            for y in years:
+                prow.append(dict(country=c, model=mdir, plant=t, year=y, anchor_output_pj=round(a.get(t, 0.0), 4),
+                                 anchor_share=round(s24, 6), generation_pj=round(gen.get(y, 0.0), 4),
+                                 share_x_generation_pj=round(s24 * gen.get(y, 0.0), 4),
+                                 potential_before_pj=round(pot.get((t, y), 0.0), 4),
+                                 under_rule="yes" if under else "no", cells_changed=n))
+        for (t, sl, y), v in sorted(kf.items()):
+            b = cells[(t, sl, y)]
+            if abs(v - b) > eps * max(1.0, abs(b)):
+                rows.append(dict(country=c, model=mdir, plant=t, year=y, time_slice=sl, value_before=b,
+                                 value_after=v))
+    return rows, prow
+
+
+def rule_a_rows(root=ROOT):
+    """rule_a_shares.csv: the base scenario, every power plant of the energy models, the plateau years: anchor
+    activity (PJ) and its source (input or stage0), anchor share, rule A share, and the Stage 2 share and lower limit
+    of the run."""
+    base = LT.scenario("base")
+    plateau = [int(y) for y in LT.controller_list("plateau_years", "1")]
+    ts, cl = _stage2_sheet(root, "TARGET_SHARES"), _stage2_sheet(root, "CURRENT_LOWER")
+    models = {r["path"]: r["model"] for r in _csv(Path(root) / "config" / "gates" / "models.csv")}
+
+    def lookup(df, c, t, y):
+        r = df[(df["Country"] == c) & (df["Scenario"] == base) & (df["Tech"] == t)]
+        return float(r.iloc[0][y]) if not r.empty else None
+    corr = {}  # (country, tech, year) -> share of a kept correction row of the base scenario
+    for f in sorted((Path(root) / LT.folder_rel("stage2_corrections")).glob("*.csv")):
+        with open(f, encoding="utf-8", errors="replace", newline="") as fh:
+            for rr in csv.reader(fh):
+                if not rr or rr[0].startswith("#") or rr[0] == "Country" or len(rr) < 5 or rr[1] != base:
+                    continue
+                try:
+                    y = int(float(rr[3]))
+                except ValueError:
+                    continue
+                if y in plateau:
+                    corr[(rr[0], rr[2], y)] = float(rr[4]) / 100.0
+    rows = []
+    tab = table()
+    for c in LT.countries():
+        mo = models[LT.model_path(c)]
+        techs = sorted(set(ts[(ts["Country"] == c) & (ts["Scenario"] == base)]["Tech"]))
+        src = {}
+        ra = rule_a_inputs(c, _b1_of(root, c, base), techs, Path(root) / LT.folder_rel("stage0_output"), tab, src)
+        a_pj, hyd, freeze, htot, fos, pot = ra
+        a_tot = sum(a_pj.values())
+        gen = {int(r["Year"]): float(r["Empirical_Gen_PJ"]) for r in
+               _csv(Path(root) / LT.folder_rel("stage0_output") / c / f"EMPIRICAL_GEN__{c}__{base}_S0.csv")}
+        pgf = plant_group(c)
+        for y in plateau:
+            fixed = {t: v for (cc, t, yy), v in corr.items() if cc == c and yy == y}
+            sh = rule_a_year(ra, gen.get(y, 0.0), y, fixed)
+            for t in techs:
+                rows.append(dict(country=c, model=mo, plant=t, plant_group=pgf(t) or "other",
+                                 kind="hydro" if t in hyd else "fossil" if t in fos else "other", year=y,
+                                 anchor_pj=round(a_pj.get(t, 0.0), 6), anchor_source=src.get(t, ""),
+                                 anchor_share=round(a_pj.get(t, 0.0) / a_tot, 6) if a_tot else "",
+                                 stage0_generation_pj=round(gen.get(y, 0.0), 4), normal_hydro_pj=round(htot, 4),
+                                 rule_a_share_uncapped=round(rule_a_shares(gen.get(y, 0.0), a_pj, hyd, htot,
+                                                                           fos).get(t, 0.0), 6),
+                                 output_potential_pj=round(pot.get((t, y), 0.0), 4),
+                                 rule_a_share=round(sh.get(t, 0.0), 6),
+                                 stage2_share=lookup(ts, c, t, y), stage2_lower_pj=lookup(cl, c, t, y)))
+    return rows
+
+
+def write_tables(out_dir, root=ROOT):
+    """capacity_factor_floor.csv, cf_floor_plants.csv and rule_a_shares.csv of the run into out_dir."""
+    out_dir = Path(out_dir)
+    cells, plants = rule_k_rows(root)
+    _write_rows(out_dir / "capacity_factor_floor.csv", cells,
+                ["country", "model", "plant", "year", "time_slice", "value_before", "value_after"])
+    _write_rows(out_dir / "cf_floor_plants.csv", plants)
+    _write_rows(out_dir / "rule_a_shares.csv", rule_a_rows(root))
+
+
 def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["tables"]:  # python normal_hydrology.py tables <out folder>
+        write_tables(argv[1])
+        return
     first, last = window()
     rec = records()
     rows = build(rec, first, last)

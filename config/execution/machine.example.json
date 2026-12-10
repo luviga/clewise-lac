@@ -1,0 +1,5 @@
+{
+  "python": "path of the Python interpreter of the pipeline (with pandas and openpyxl), such as an Anaconda python.exe",
+  "glpsol": "path of glpsol.exe (GLPK); its folder is put first on PATH for every step",
+  "cplex": "path of cplex.exe; its folder is put first on PATH for every step"
+}

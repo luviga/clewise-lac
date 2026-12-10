@@ -37,7 +37,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]  # the repository root
 TABLE = ROOT / 'config' / 'execution' / 'solver.csv'
 SOL_KEEP_MAX_BYTES = 500e6
 LOG_FIELDS = ['time_utc', 'data', 'output', 'solver', 'status', 'objective', 'seconds', 'cplex_log', 'detail']

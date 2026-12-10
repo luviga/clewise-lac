@@ -4144,7 +4144,7 @@ if __name__ == '__main__':
     B1_Default_Param.xlsx (the value the base scenario holds without the row). The last history year is
     history_end_year of config/scenarios/rules/stage_controller.csv, read through lac_tables.py at the repository root
     (the value the check suite uses). Every value set is logged to Executables/history_identity_log.csv. '''
-    sys.path.insert( 0, os.path.abspath( os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..' ) ) )
+    sys.path.insert( 0, os.path.abspath( os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..', '..' ) ) )
     import lac_tables as LT
     history_end_year = int( LT.controller( 'history_end_year' ) )
     _history_log = [ [ 'scenario', 'parameter', 'key', 'year', 'before', 'after', 'source' ] ]

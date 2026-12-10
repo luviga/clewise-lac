@@ -4,7 +4,10 @@ Every cell of a tracked CSV table under inputs/ and config/ that contains the wo
 column named note, notes, assumption, assumption_sentence or description, is scanned for the terms of
 config/gates/process_words.csv (terms that name the work process, its history, its files or a failed search
 instead of the reason for a value). A match is a FAIL naming the file, the row, the column and the term.
-The term table itself and config/gates/checks.csv are exempt (they define the checks and their words)."""
+The term table itself and config/gates/checks.csv are exempt (they define the checks and their words), and so are the
+records copied unchanged from earlier runs and read by the pipeline or the suite as data, not as input tables with
+sentences of their own: the registers folder and the Stage 2 correction folder of config/execution/paths.csv and
+config/scenarios/scenario_differences.csv (none of them was under inputs/ or config/ before the layout of OSTRAM)."""
 from __future__ import annotations
 
 import csv
@@ -12,12 +15,15 @@ import re
 import subprocess
 from pathlib import Path
 
+from . import config as C
 from .findings import row
 
 FAIL = "FAIL"
 SCANNED_COLUMNS = ("note", "notes", "assumption", "assumption_sentence", "description")
 EXEMPT = ("config/gates/process_words.csv", "config/gates/checks.csv")
 FOLDERS = ("inputs", "config")
+EXEMPT_RECORDS = ("config/scenarios/scenario_differences.csv",)
+EXEMPT_FOLDER_KEYS = ("registers", "stage2_corrections")
 
 
 def load_terms(root: Path):
@@ -76,7 +82,7 @@ def process_word_findings(root: Path, ctx):
     if not terms:
         return
     for rel in tracked_tables(root):
-        if rel in EXEMPT:
+        if rel in EXEMPT or rel in EXEMPT_RECORDS or any(rel.startswith(C.folder_rel(k) + "/") for k in EXEMPT_FOLDER_KEYS):
             continue
         p = root / rel
         if not p.exists():

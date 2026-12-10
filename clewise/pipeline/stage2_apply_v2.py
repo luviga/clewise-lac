@@ -29,12 +29,14 @@ import csv
 import sys
 from collections import defaultdict
 from copy import deepcopy
-from datetime import datetime
 from pathlib import Path
 
 import openpyxl
 import pandas as pd
 
+import sys as _sys, os as _os  # noqa: E401
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
+import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT
 
 # =============================================================================
@@ -216,7 +218,7 @@ def load_all_b1(root, years):
     all_scenarios = LT.scenarios()
 
     for country, model_dir in COUNTRY_MODEL_DIR.items():
-        b1_dir = root / country / model_dir / "B1_Output_Params"
+        b1_dir = root / LT.folder_rel("areas") / country / model_dir / "B1_Output_Params"
         if not b1_dir.exists():
             print(f"  [WARN] No B1_Output_Params for {country} at {b1_dir}")
             for sc in all_scenarios:
@@ -1145,7 +1147,6 @@ def write_controller(s2_shares, s2_lower, s2_upper, s1_meta, years, out_path,
     countries_touched = sorted(set(k[0] for k in overrides))
     readme_rows = [
         ("Purpose", "Stage 2 CONTROLLER — research-corrected shares + rebased forward projection"),
-        ("Generated", datetime.now().isoformat()),
         ("Version", "s2v2 (Stage 2 Apply v2; based on Stage 1 v15)"),
         ("", ""),
         ("STAGE 2 METHOD", ""),
@@ -1230,14 +1231,14 @@ def write_controller(s2_shares, s2_lower, s2_upper, s1_meta, years, out_path,
 def main(argv=None):
     p = argparse.ArgumentParser(description="Stage 2 Apply v2")
     p.add_argument("--stage1", type=Path,
-                   default=Path("_STAGE1_OUTPUT") / "CONTROLLER_NEW_SCENARIOS.xlsx")
-    p.add_argument("--overrides-dir", type=Path, default=Path("_STAGE2_INPUTS"))
+                   default=Path(LT.folder_rel("stage1_output")) / "CONTROLLER_NEW_SCENARIOS.xlsx")
+    p.add_argument("--overrides-dir", type=Path, default=Path(LT.folder_rel("stage2_corrections")))
     p.add_argument("--out", type=Path,
-                   default=Path("_STAGE2_OUTPUT") / "CONTROLLER_NEW_SCENARIOS.xlsx")
+                   default=Path(LT.folder_rel("stage2_output")) / "CONTROLLER_NEW_SCENARIOS.xlsx")
     p.add_argument("--root", type=Path, default=Path("."),
                    help="MODELS_LAC_4 root (for B1_Output_Params)")
     p.add_argument("--stage0-denom", type=Path,
-                   default=Path("_STAGE0_OUTPUT") / "STAGE0_DENOMINATORS.xlsx",
+                   default=Path(LT.folder_rel("stage0_output")) / "STAGE0_DENOMINATORS.xlsx",
                    help="Stage 0 empirical generation (real demand)")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args(argv)
@@ -1287,7 +1288,7 @@ def main(argv=None):
             # LAC_RUN_FIX3 (rule A): the hydro freeze is the normal hydro output split among the hydro plants by their
             # anchor_year output (normal_hydrology.rule_a_inputs), the same split as the Stage 1 plateau years
             techs = sorted({tt for (cc, ss, tt) in s1_data if cc == c and ss == s})
-            ra = NHY.rule_a_inputs(c, args.root.resolve() / c / COUNTRY_MODEL_DIR[c] / "B1_Output_Params"
+            ra = NHY.rule_a_inputs(c, args.root.resolve() / LT.folder_rel("areas") / c / COUNTRY_MODEL_DIR[c] / "B1_Output_Params"
                                    / LT.scenario("base"), techs, args.stage0_denom.parent, nh_tab)
             NORMAL_FREEZE[(c, s)] = {t: ra[2].get(t, 0.0) for t in hyd}
 

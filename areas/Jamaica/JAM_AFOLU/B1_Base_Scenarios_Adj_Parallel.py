@@ -3980,7 +3980,7 @@ if __name__ == '__main__':
     above round every value they write to 4 decimals, so a policy row cannot reproduce an unrounded base value; this
     rule removes that residue. The last history year is history_end_year of config/scenarios/rules/stage_controller.csv,
     read through lac_tables.py at the repository root (the same value the check suite uses). '''
-    sys.path.insert( 0, os.path.abspath( os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..' ) ) )
+    sys.path.insert( 0, os.path.abspath( os.path.join( os.path.dirname( os.path.abspath( __file__ ) ), '..', '..', '..' ) ) )
     import lac_tables as LT
     history_end_year = int( LT.controller( 'history_end_year' ) )
     for this_scen in stable_scenarios.keys():

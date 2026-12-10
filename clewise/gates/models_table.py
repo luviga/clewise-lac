@@ -28,12 +28,12 @@ import sys
 from pathlib import Path
 
 if __package__ in (None, ""):  # run as a file (py -I gates/models_table.py): isolated mode leaves the root off the path
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    from gates import config as C
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from clewise.gates import config as C
 else:
     from . import config as C
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 FIELDS = ["model", "path", "kind", "a2_compiler", "b1_runner", "scenarios", "base_scenario", "stage3",
           "model_file_version", "description"]
 
@@ -80,8 +80,8 @@ def build(root: Path = ROOT):
     a2_skip = _markers(thr, "models_table_a2_skip_markers")
     b1_skip = _markers(thr, "models_table_b1_skip_markers")
     rows, versions = [], {}
-    for mf in sorted(root.rglob("OSeMOSYS_Model.txt")):
-        rel = mf.parent.relative_to(root).as_posix()
+    for mf in sorted(C.area(root).rglob("OSeMOSYS_Model.txt")):
+        rel = mf.parent.relative_to(C.area(root)).as_posix()
         if rel.startswith("_") or "/_" in rel:
             continue
         d = mf.parent
