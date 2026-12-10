@@ -29,7 +29,7 @@ def _model(r):
 def layer_x(root, results_file, ctx, models=None, scenarios=None):
     """X1 to X4 and X6 to X8 and X10 on the results summary, keyed by country, model and scenario label (scenario and
     case), X5 on the technology activity table, X9 on the fuel balance table, X10 also on the paper indicators
-    table and X11 on the backstop activity table beside it."""
+    table, X11 on the backstop activity table and X13 on the capacity use table beside it."""
     thr = ctx["thr"]
     rows = C.read_csv(results_file)
     by = defaultdict(dict)
@@ -147,6 +147,7 @@ def layer_x(root, results_file, ctx, models=None, scenarios=None):
     yield from no_limit_values(root, results_file, ctx)
     yield from backstop_idle(root, results_file, ctx, models, scenarios)
     yield from join_steps(root, results_file, by, emi_cols, ctx, models, scenarios)
+    yield from capacity_bought_without_use(root, results_file, ctx, models)
 
 
 ACTIVITY_FILE = "technology_activity.csv"  # written by results_tables.py beside the results summary
@@ -597,3 +598,62 @@ def compare_join_shares(c2, expect, got, fixed, tol):
         elif abs(e - g) > tol:
             yield row(c2, "X12", FAIL, technology=t, year=str(y), values=f"Stage 2 {g:g} vs rule A {e:g}",
                       message=f"the Stage 2 share of a plateau year differs from the rule A share by more than {tol:g}")
+
+
+# ---------------------------------------------------------------------------------------------- X13 (LAC_RUN_FIX4)
+CAPACITY_USE_FILE = "capacity_use.csv"  # written by results_tables.py beside the results summary
+
+
+def capacity_bought_without_use(root, results_file, ctx, models=None):
+    """X13 (WARN), capacity bought without use in the years through the start year, on the capacity use table beside
+    the results summary (the base scenario without a case; a results folder without the table gives no row): for
+    every model, technology and year y after history_end_year up to scenario_start_year, extra = NewCapacity (y) less
+    TotalAnnualMinCapacityInvestment (y) of the data file less the committed builds of
+    config/gates/join_committed_builds.csv; a row where extra x CapitalCost (y) is at least join_capital_min_musd and
+    either the capacity or the activity of y - 1 is zero, or capacity (y) / capacity (y - 1) is above
+    activity (y) / activity (y - 1) by more than join_capacity_use_tolerance. The row gives the technology, its cost
+    group, both ratios and the capital (M US$)."""
+    thr = ctx["thr"]
+    f = results_file.parent / CAPACITY_USE_FILE
+    if not f.exists():
+        return
+    last = int(float(C.controller(root, thr["history_end_year_key"])))
+    start = int(float(C.controller(root, "scenario_start_year")))
+    tol, min_musd = float(thr["join_capacity_use_tolerance"]), float(thr["join_capital_min_musd"])
+    cf = root / "config" / "gates" / "join_committed_builds.csv"
+    committed = defaultdict(float)
+    for r in (C.read_csv(cf) if cf.exists() else []):
+        committed[(r["model"], r["technology"], int(r["year"]))] += float(r["gw"])
+    tab = defaultdict(dict)
+    meta = {}
+    for r in C.read_csv(f):
+        if r.get("case"):
+            continue
+        mo = _model(r)
+        if models and r["country"] not in models and mo not in models:
+            continue
+        tab[(mo, r["scenario"], r["technology"])][int(r["year"])] = r
+        meta[(mo, r["scenario"], r["technology"])] = r.get("cost_group", "")
+    for (mo, sc, t), yrs in sorted(tab.items()):
+        c2 = dict(ctx, model=mo, scenario=sc)
+        for y in range(last + 1, start + 1):
+            if y not in yrs or (y - 1) not in yrs:
+                continue
+            r0, r1 = yrs[y - 1], yrs[y]
+            extra = (_f(r1["new_capacity"]) or 0.0) - (_f(r1["min_capacity_investment"]) or 0.0) -                 committed.get((mo, t, y), 0.0)
+            capital = extra * (_f(r1["capital_cost"]) or 0.0)
+            if capital < min_musd:
+                continue
+            c0, c1 = _f(r0["total_capacity"]) or 0.0, _f(r1["total_capacity"]) or 0.0
+            a0, a1 = _f(r0["activity_pj"]) or 0.0, _f(r1["activity_pj"]) or 0.0
+            rc = c1 / c0 if c0 > 0 else None
+            ra = a1 / a0 if a0 > 0 else None
+            if rc is not None and ra is not None and rc <= ra + tol:
+                continue
+            fmt = (lambda v: "n/a" if v is None else f"{v:.4f}")
+            yield row(c2, "X13", WARN, parameter=meta[(mo, sc, t)], technology=t, year=str(y),
+                      values=f"capacity {c0:g} -> {c1:g} (ratio {fmt(rc)}); activity {a0:g} -> {a1:g} PJ (ratio "
+                             f"{fmt(ra)}); new capacity {extra:g} beyond required investment and committed builds; "
+                             f"capital {capital:.1f} M US$",
+                      message="capacity bought without use: the capacity grows faster than the output it serves "
+                              "(or one of them is zero the year before)")

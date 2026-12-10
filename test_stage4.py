@@ -967,6 +967,96 @@ def test_rule_a_anchor_activity_reads_only_anchor_year_inputs_or_stage0():
     assert src == {"PPA": "input", "PPB": "stage0", "PPC": "stage0", "PPD": "stage0"}, src
 
 
+def _rule_k_toy(d):
+    """A toy country X for rule K in folder d: B1 tables of the base scenario (and a Stage 0 generation table). Anchor
+    output of every plant fixed by the inputs (lower limit = upper limit). PPFOI: capacity 1 GW in every year, capacity
+    factor 0.5 in anchor_year and 0.3 after (its anchor share asks more than 0.3 gives). PPCOA: capacity 1 GW to
+    anchor_year and 0.4 GW after, capacity factor 0.5 in every year. PPNGS: capacity 1 GW, capacity factor 0.6 in
+    anchor_year and 0.5 after, anchor output 0.3 x 31.536 PJ (within its potential). PPHDAM: hydro."""
+    a = int(LT.controller("anchor_year"))
+    ys = [a - 1, a, a + 1, a + 2, a + 3]
+    hdr = "PARAMETER,Scenario,REGION,TECHNOLOGY,FUEL,EMISSION,MODE_OF_OPERATION,YEAR,TIMESLICE,SEASON,DAYTYPE," \
+          "DAILYTIMEBRACKET,STORAGE,Value\n"
+    cf = {"PPFOI": lambda y: 0.5 if y <= a else 0.3, "PPCOA": lambda y: 0.5, "PPNGS": lambda y: 0.6 if y <= a else 0.5,
+          "PPHDAM": lambda y: 0.5}
+    res = {"PPFOI": lambda y: 1.0, "PPCOA": lambda y: 1.0 if y <= a else 0.4, "PPNGS": lambda y: 1.0,
+           "PPHDAM": lambda y: 3.0}
+    out = {"PPFOI": 0.5 * 31.536, "PPCOA": 0.5 * 31.536, "PPNGS": 0.3 * 31.536, "PPHDAM": 40.0}
+    rows = {"CapacityFactor": [f"CF,BAU,X,{t},,,,{y},All,,,,,{f(y)}" for t, f in cf.items() for y in ys],
+            "ResidualCapacity": [f"R,BAU,X,{t},,,,{y},,,,,,{f(y)}" for t, f in res.items() for y in ys],
+            "YearSplit": [f"Y,BAU,,,,,,{y},All,,,,,1.0" for y in ys],
+            "CapacityToActivityUnit": [f"C,BAU,X,{t},,,,,,,,,,31.536" for t in cf],
+            "TotalTechnologyAnnualActivityLowerLimit": [f"L,BAU,X,{t},,,,{a},,,,,,{v}" for t, v in out.items()],
+            "TotalTechnologyAnnualActivityUpperLimit": [f"U,BAU,X,{t},,,,{a},,,,,,{v}" for t, v in out.items()]}
+    for name, rr in rows.items():
+        (d / f"{name}.csv").write_text(hdr + "\n".join(rr) + "\n", encoding="utf-8")
+    gen = sum(out.values())
+    (d / "X").mkdir()
+    (d / "X" / f"EMPIRICAL_GEN__X__{LT.scenario('base')}_S0.csv").write_text(
+        "Year,Empirical_Gen_PJ\n" + "".join(f"{y},{gen}\n" for y in ys), encoding="utf-8")
+    return a
+
+
+def test_rule_k_floor_on_a_toy_country():
+    """Rule K (normal_hydrology.fossil_capacity_factor_floor): a fossil plant whose capacity factor falls with its
+    capacity unchanged, so that its anchor share asks more than its potential, gets the anchor-year factor in every
+    later year; a plant whose capacity falls keeps its factors (it is under the rule, but its factor does not fall);
+    a plant within its potential keeps its factors (not under the rule); the hydro plant is not touched; a plant whose
+    own anchor-year output fits its potential is not under the rule. Rule A then sees the potential after the rule
+    (output_potential with cf_after)."""
+    import normal_hydrology as NHY
+    tab = {"X": {"cf": 0.5, "shares": {"oil products": 1.0}, "lowest": None}}
+    with tempfile.TemporaryDirectory() as d:
+        d = Path(d)
+        a = _rule_k_toy(d)
+        techs = ["PPFOI", "PPCOA", "PPNGS", "PPHDAM"]
+        kf = NHY.fossil_capacity_factor_floor("X", d, techs, d, d / "none_output.txt", tab)
+        before = NHY.capacity_factor_cells(d, techs)
+        pot0 = NHY.output_potential(d, techs, [a + 1], None, a)
+        pot1 = NHY.output_potential(d, techs, [a + 1], None, a, cf_after=kf)
+    assert {k for k in kf if k[0] == "PPFOI"} == {("PPFOI", "All", y) for y in (a + 1, a + 2, a + 3)}, kf
+    assert all(v == 0.5 for k, v in kf.items() if k[0] == "PPFOI"), kf
+    assert all(v == before[k] for k, v in kf.items() if k[0] == "PPCOA") and any(k[0] == "PPCOA" for k in kf), kf
+    assert not any(k[0] in ("PPNGS", "PPHDAM") for k in kf), kf
+    assert abs(pot1[("PPFOI", a + 1)] - 0.5 * 31.536) < 1e-9 and abs(pot0[("PPFOI", a + 1)] - 0.3 * 31.536) < 1e-9
+    assert pot1[("PPCOA", a + 1)] == pot0[("PPCOA", a + 1)] and pot1[("PPNGS", a + 1)] == pot0[("PPNGS", a + 1)]
+    # a plant whose own anchor-year output fits its potential is not under the rule, whatever its share of generation
+    cells = {("PPX", "All", a): 0.8, ("PPX", "All", a + 1): 0.7}
+    assert NHY.rule_k({"PPX": 10.0}, {"PPX"}, {("PPX", a + 1): 12.0}, cells, a, [a + 1]) == {}
+    assert NHY.rule_k({"PPX": 13.0}, {"PPX"}, {("PPX", a + 1): 12.0}, cells, a, [a + 1]) == {("PPX", "All", a + 1): 0.8}
+
+
+def test_stage3_final_file_holds_rule_k_values():
+    """Stage 3 writes the capacity factors of rule K into a FINAL data file (stage3_apply.write_capacity_factor_floor):
+    every cell of the function's result holds its value afterwards; cells already equal are not counted."""
+    import stage3_apply as S3
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "f.txt"
+        p.write_text(DATA, encoding="utf-8")
+        floor = {("PPPVT", "S1", 2025): 0.25, ("PPPVT", "S2", 2025): 0.3, ("PPPVT", "S1", 2026): 0.4}
+        n = S3.write_capacity_factor_floor(p, floor)
+        cells = S4.DataFile(p).cells("CapacityFactor")
+    assert n == 2, n
+    for (t, sl, y), v in floor.items():
+        assert cells[("HON", t, sl, str(y))][2] == v, (t, sl, y, cells[("HON", t, sl, str(y))])
+    assert cells[("HON", "PPPVT", "S1", "2024")][2] == 0.2
+
+
+def test_plant_need_counts_no_output_of_a_plant_without_delivery_factor():
+    """LAC_RUN_FIX4 (Ecuador capital of 2025): in a year whose Stage 0 solve gives delivery factors, a plant without
+    one (no output fuel the plant need counts) delivers nothing, so the plants that deliver meet the need; every plant
+    keeps share x generation x k. A year without factors counts every plant with factor 1 as before."""
+    import stage2_apply_v2 as S2
+    sh = {"PA": 0.5, "PB": 0.3, "PI": 0.2}
+    need = {("X", "BAU", 2025): 60.0, ("X", "BAU", 2026): 60.0}
+    fac = {("X", "BAU", 2025): {"PA": 0.8, "PB": 1.0}}
+    lo = S2.needed_lower("X", "BAU", 2025, sh, 100.0, need, fac)
+    assert abs(0.8 * lo["PA"] + 1.0 * lo["PB"] - 60.0) < 1e-9, lo
+    assert abs(lo["PI"] - 20.0 * 60.0 / 70.0) < 1e-9 and abs(lo["PA"] / lo["PB"] - 5.0 / 3.0) < 1e-12, lo
+    lo = S2.needed_lower("X", "BAU", 2026, sh, 100.0, need, fac)
+    assert abs(sum(lo.values()) - 60.0) < 1e-9, lo
+
+
 def test_dry_factor_operator_needs_ten_years():
     """LAC_RUN_FIX3 step 4: the operator dry factor is used where the operator record has at least
     dry_factor_min_operator_years years; otherwise the Ember factor (factor_used_record Ember)."""

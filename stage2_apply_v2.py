@@ -1036,12 +1036,14 @@ def needed_lower(c, s, y, shares, tg, need, fac):
     generation the demand of that year needs). Every plant gets share x total generation x k, one factor k for the
     year, so that the sum over the plants of delivery factor x lower limit equals the plant need: the controller
     shares, and with them the renewable share targets, are kept exactly. None when the year has no plant need or no
-    positive factor meets it (then lower = share x total generation)."""
+    positive factor meets it (then lower = share x total generation).
+    LAC_RUN_FIX4: a plant without a delivery factor in a year that has factors produces none of the fuels the plant
+    need counts (Stage 0 lists every plant with an output fuel), so it delivers nothing to the need (factor 0)."""
     nd = need.get((c, s, y))
     e = fac.get((c, s, y), {})
     if nd is None or tg <= 0:
         return None
-    base = sum(e.get(t, 1.0) * sh * tg for t, sh in shares.items())
+    base = sum(e.get(t, 0.0 if e else 1.0) * sh * tg for t, sh in shares.items())
     if base <= 0 or nd <= 0:
         return None
     k = nd / base

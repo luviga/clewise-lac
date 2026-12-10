@@ -8,6 +8,8 @@ For each (country, scenario):
   4. Patch TotalTechnologyAnnualActivityUpperLimit  (PP-prefix techs, years ≥ 2025)
   5. Insert ReserveMargin = 1.15 block  (if not already present)
   6. Never touch originals, non-PP techs, or years ≤ 2024.
+  7. Rule K (LAC_RUN_FIX4, normal_hydrology.fossil_capacity_factor_floor): the CapacityFactor of the fossil plants under
+     the rule, every year after anchor_year, takes the value after the rule (the same values in every scenario).
 
 Usage (Windows Anaconda cmd):
     py stage3_apply.py --root C:/path/to/MODELS_LAC_4
@@ -222,6 +224,36 @@ def controller_slice(df, country, scenario):
                 if y <= until and y in ndc.get(tech, {}):
                     vals[y] = ndc[tech][y]
     return out
+
+
+def capacity_factor_floor(root, country, cfg, lower_df):
+    """Rule K (LAC_RUN_FIX4): {(tech, time slice, year): CapacityFactor after the rule} of
+    normal_hydrology.fossil_capacity_factor_floor for the plants of the base scenario in the controller, from the
+    B1_Output_Params folder of the base scenario and the Stage 0 output of the run; {} when the rule is off."""
+    import normal_hydrology as NHY
+    base = LT.scenario("base")
+    techs = sorted(controller_slice(lower_df, country, base))
+    b1 = root / country / cfg["model_dir"] / "B1_Output_Params" / base
+    return NHY.fossil_capacity_factor_floor(country, b1, techs, root / "_STAGE0_OUTPUT")
+
+
+def write_capacity_factor_floor(path, floor):
+    """Sets the CapacityFactor cells of a written data file to the values of floor ({(tech, time slice, year): value})
+    where they differ. Returns the number of cells changed."""
+    import stage4_apply as S4
+    if not floor:
+        return 0
+    df = S4.DataFile(path)
+    cells = df.cells("CapacityFactor")
+    n = 0
+    for (t, sl, y), v in sorted(floor.items()):
+        key = (df.region, t, sl, str(y))
+        if key in cells and abs(cells[key][2] - v) > 1e-12:
+            df.set("CapacityFactor", key, v, cells)
+            n += 1
+    if n:
+        df.write(path)
+    return n
 
 
 def start_year_rule(content, base_txt, model_dir, scenario):
@@ -702,6 +734,7 @@ def main():
         if cfg is None:
             print(f"[SKIP] Unknown country: {country}")
             continue
+        kfloor = capacity_factor_floor(root, country, cfg, lower_df)  # rule K (LAC_RUN_FIX4)
 
         for scenario in scenarios:
             log = []
@@ -946,6 +979,11 @@ def main():
                 content = content.replace("\n", "\r\n")
             with open(dst_txt, "w", encoding="utf-8", newline="") as f:
                 f.write(content)
+            # Rule K (LAC_RUN_FIX4): the capacity factors after the rule, the same values in every scenario
+            n_cf = write_capacity_factor_floor(dst_txt, kfloor)
+            if kfloor:
+                log.append(f"  Rule K: {n_cf} CapacityFactor values set on "
+                           f"{', '.join(sorted({k[0] for k in kfloor}))}")
             log.append(f"  Written: {dst_txt}")
 
             summary.append((tag, "OK", n_lower, n_upper, log))

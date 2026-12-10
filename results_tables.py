@@ -30,6 +30,10 @@ Writes in <out folder>:
   backstop_activity.csv  every technology whose VariableCost, FixedCost or CapitalCost in the data file is at or above
                          backstop_cost_at_or_above in some year (a backstop), every run and year: its activity (PJ)
                          and its largest such cost; read by check X11
+  capacity_use.csv       every model, the base scenario without a case, every technology and every year from
+                         history_end_year to scenario_start_year: TotalCapacityAnnual, NewCapacity,
+                         TotalTechnologyAnnualActivity, CapitalCost and TotalAnnualMinCapacityInvestment of the data
+                         file (defaults applied) and the cost group; read by check X13 (LAC_RUN_FIX4)
 
 Groups come from config/scenarios/technology_types.csv: plant_group (generation and new capacity by plant group, by
 token, first matching row), cost_group (discounted cost by technology group, by prefix, first matching row),
@@ -59,7 +63,7 @@ ROOT = Path(__file__).resolve().parent
 VARS = ['AnnualEmissions', 'TotalTechnologyAnnualActivity', 'NewCapacity', 'ProductionByTechnologyAnnual',
         'UseByTechnologyAnnual', 'TotalDiscountedCost', 'DiscountedCapitalInvestment', 'DiscountedSalvageValue',
         'DiscountedOperatingCost', 'AnnualFixedOperatingCost', 'AnnualVariableOperatingCost',
-        'DiscountedTechnologyEmissionsPenalty', 'TotalDiscountedStorageCost']
+        'DiscountedTechnologyEmissionsPenalty', 'TotalDiscountedStorageCost', 'TotalCapacityAnnual']
 COUNTRY_TOTAL = 'country total'
 FUEL_GROUP = 'fuel supply and imports'
 
@@ -102,7 +106,7 @@ def runs(root):
 
 # ------------------------------------------------------------------------------------------------ reading
 DATA_PICKS = ('CapitalCost', 'TotalAnnualMaxCapacityInvestment', 'SpecifiedAnnualDemand', 'AccumulatedAnnualDemand',
-              'VariableCost', 'FixedCost')
+              'VariableCost', 'FixedCost', 'TotalAnnualMinCapacityInvestment')
 
 
 def data_picks(data):
@@ -123,7 +127,7 @@ def extract(args):
         try:
             with open(cache, 'rb') as fh:
                 c = pickle.load(fh)
-            if c.get('stamp') == stamp:
+            if c.get('stamp') == stamp and all(v in c['res'] for v in VARS):  # a cache without a variable: read again
                 if not all(p in c['data'] for p in DATA_PICKS):  # a cache of an older version: add the data values
                     c.update(data_picks(data))
                     with open(cache, 'wb') as fh:
@@ -153,6 +157,34 @@ def backstop_rows(m, scen, case, ex, act, cost_hi):
                 top[k[1]] = max(top[k[1]], v)
     return [dict(country=m['country'], model=m['model'], scenario=scen, case=case, technology=t, year=y,
                  activity_pj=act.get((t, y), 0.0), largest_cost=top[t]) for t in sorted(top) for y in ex['years']]
+
+
+def capacity_use_rows(root, m, scen, case, ex, ctx):
+    """Rows of capacity_use.csv of one solved run (check X13, LAC_RUN_FIX4): every technology and every year from
+    history_end_year to scenario_start_year, with TotalCapacityAnnual, NewCapacity, TotalTechnologyAnnualActivity
+    (PJ), CapitalCost and TotalAnnualMinCapacityInvestment of the data file (defaults applied) and the cost group."""
+    costg = classifier(group_rows(root, 'cost_group'), m['country'])
+    res = ex['res']
+    years = [y for y in ex['years'] if ctx['last'] <= y <= ctx['start']]
+    val = {n: defaultdict(float) for n in ('TotalCapacityAnnual', 'NewCapacity', 'TotalTechnologyAnnualActivity')}
+    for n, d in val.items():
+        for (r, t, y), v in res.get(n, []):
+            d[(t, int(y))] += v
+    cc_cells, cc_def = ex['data']['CapitalCost']
+    mi_cells, mi_def = ex['data']['TotalAnnualMinCapacityInvestment']
+    techs = sorted({t for d in val.values() for (t, y) in d} | {k[1] for k in cc_cells} | {k[1] for k in mi_cells})
+    out = []
+    for t in techs:
+        for y in years:
+            k = (ex['region'], t, str(y))
+            out.append(dict(country=m['country'], model=m['model'], scenario=scen, case=case, technology=t,
+                            cost_group=costg(t), year=y,
+                            total_capacity=round(val['TotalCapacityAnnual'].get((t, y), 0.0), 6),
+                            new_capacity=round(val['NewCapacity'].get((t, y), 0.0), 6),
+                            activity_pj=round(val['TotalTechnologyAnnualActivity'].get((t, y), 0.0), 6),
+                            capital_cost=cc_cells.get(k, cc_def if cc_def is not None else 0.0),
+                            min_capacity_investment=mi_cells.get(k, mi_def if mi_def is not None else 0.0)))
+    return out
 
 
 def run_tables(root, m, scen, case, ex, ctx):
@@ -452,6 +484,7 @@ def main(argv=None):
             for t in r['technologies'].split('|'):
                 pace[(r['model'], t)] = r
     ctx = dict(last=int(LT.controller('history_end_year')), rel_tol=float(thr['rel_tol']),
+               start=int(LT.controller('scenario_start_year')),
                placeholder_cost=float(thr['placeholder_cost_at_or_below']),
                backstop_cost=float(thr['backstop_cost_at_or_above']),
                abs_tol=float(thr['abs_tol']), print_rel=5e-6, no_limit=no_limit, pace=pace,
@@ -467,8 +500,10 @@ def main(argv=None):
     write(out / 'results_runs.csv', info)
     with ProcessPoolExecutor(max(1, a.jobs)) as ex:
         exs = list(ex.map(extract, [(str(o), str(d)) for _, _, _, d, o in todo]))
-    summ, ind, acts, bind, fbal, lout, back = [], [], [], [], [], [], []
+    summ, ind, acts, bind, fbal, lout, back, cuse = [], [], [], [], [], [], [], []
     for (m, s, case, d, o), e in zip(todo, exs):
+        if s == LT.scenario('base') and not case:
+            cuse += capacity_use_rows(root, m, s, case, e, ctx)
         a_, b_, c_, d_, e_, f_, g_ = run_tables(root, m, s, case, e, ctx)
         back += g_
         summ += a_
@@ -519,6 +554,9 @@ def main(argv=None):
                                                 'activity_pj_after_history', 'largest_activity_pj'])
     write(out / 'backstop_activity.csv', back, ['country', 'model', 'scenario', 'case', 'technology', 'year',
                                                 'activity_pj', 'largest_cost'])
+    write(out / 'capacity_use.csv', cuse, ['country', 'model', 'scenario', 'case', 'technology', 'cost_group', 'year',
+                                           'total_capacity', 'new_capacity', 'activity_pj', 'capital_cost',
+                                           'min_capacity_investment'])
     cat = _csv(root / 'config' / 'scenarios' / 'scenario_catalogue.csv')
     base_sc = LT.scenarios() + [r['scenario'] for r in cat if r['role'] in ('opt', 'lts_optimal')]
     write(out / 'smoothness.csv', smoothness(summ, ctx['last'], float(thr['x1_generation_floor']), base_sc),

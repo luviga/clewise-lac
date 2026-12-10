@@ -1226,6 +1226,49 @@ def test_X12_input_form_compares_stage2_with_rule_a():
     assert [(r["class"], r["technology"]) for r in rows] == [("FAIL", "PPB"), ("WARN", "PPC")], rows
 
 
+def x13_rows(tmp: Path, use_rows, committed=""):
+    """X13 on a results folder: the stage controller copied from the repository, a join committed builds table and a
+    capacity use table (country X, model XM, BAU). use_rows: (technology, year, total capacity, new capacity,
+    activity, capital cost, required investment)."""
+    rel = ("config", "scenarios", "rules", "stage_controller.csv")
+    (tmp.joinpath(*rel[:-1])).mkdir(parents=True, exist_ok=True)
+    shutil.copy(HERE.joinpath(*rel), tmp.joinpath(*rel))
+    (tmp / "config" / "gates").mkdir(parents=True, exist_ok=True)
+    (tmp / "config" / "gates" / "join_committed_builds.csv").write_text(
+        "model,technology,year,gw,source_id\n" + committed, encoding="utf-8")
+    with open(tmp / "capacity_use.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["country", "model", "scenario", "case", "technology", "cost_group", "year", "total_capacity",
+                    "new_capacity", "activity_pj", "capital_cost", "min_capacity_investment"])
+        for t, y, cap, new, act, cc, mi in use_rows:
+            w.writerow(["X", "XM", "BAU", "", t, "other", y, cap, new, act, cc, mi])
+    from gates.results import capacity_bought_without_use
+    return list(capacity_bought_without_use(tmp, tmp / "results_summary.csv", ctx(point="results", root=tmp)))
+
+
+def test_X13_capacity_bought_without_use():
+    """X13: a technology bought beside idle capacity (capacity grows, output flat) gives a row, and so does one
+    with no capacity the year before; a replacement of capacity that leaves (total capacity flat while output keeps
+    pace) gives none; a build the inputs commit (required investment, or a row of the join committed builds table)
+    gives none; a build below join_capital_min_musd gives none. Only years after history_end_year up to
+    scenario_start_year are read."""
+    from gates import config as GC
+    a = int(float(GC.controller(HERE, "history_end_year")))
+    s = int(float(GC.controller(HERE, "scenario_start_year")))
+    use = [("TIDLE", a, 1.0, 0.0, 0.5, 100, 0), ("TIDLE", a + 1, 3.0, 2.0, 0.5, 100, 0),
+           ("TNEW", a, 0.0, 0.0, 0.0, 60, 0), ("TNEW", a + 1, 300.0, 300.0, 39.0, 60, 0),
+           ("TREPL", a, 1.0, 0.0, 2.0, 1000, 0), ("TREPL", a + 1, 1.0, 0.5, 2.0, 1000, 0),
+           ("TREQ", a, 1.0, 0.0, 1.0, 1000, 0), ("TREQ", a + 1, 3.0, 2.0, 1.0, 1000, 2.0),
+           ("TCOM", a, 1.0, 0.0, 1.0, 1000, 0), ("TCOM", a + 1, 2.0, 1.0, 1.0, 1000, 0),
+           ("TSMALL", a, 1.0, 0.0, 1.0, 10, 0), ("TSMALL", a + 1, 3.0, 2.0, 1.0, 10, 0),
+           ("TLATE", s, 1.0, 0.0, 1.0, 1000, 0), ("TLATE", s + 1, 3.0, 2.0, 1.0, 1000, 0)]
+    with tempfile.TemporaryDirectory() as tmp:
+        rows = x13_rows(Path(tmp), use, committed=f"XM,TCOM,{a + 1},1.0,SRC\n")
+    assert [(r["class"], r["technology"], r["year"]) for r in rows] == \
+        [("WARN", "TIDLE", str(a + 1)), ("WARN", "TNEW", str(a + 1))], rows
+    assert "capital 200.0 M US$" in rows[0]["values"] and "ratio n/a" in rows[1]["values"], rows
+
+
 TESTS =[v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 
 if __name__ == "__main__":

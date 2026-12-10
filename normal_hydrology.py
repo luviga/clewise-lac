@@ -46,6 +46,12 @@ plateau years (2025 and 2026) and as the start of the projection after cutoff_ye
                     their anchor_year shares (also where a country has no fossil anchor_year output); every other
                     plant keeps its anchor_year share. The shares sum to 1.
   A country without normal hydrology keeps its anchor shares (Stage 1).
+Rule K (LAC_RUN_FIX4; stage controller row fossil_capacity_factor_floor = anchor_year): a fossil plant whose
+anchor-year output is above the output its capacity in service gives at a plateau year's capacity factor (tested with
+the capacity factors before the rule) gets, in every year after anchor_year and every time slice, a capacity factor of
+at least its anchor_year value (fossil_capacity_factor_floor). A plant that can still give its own anchor-year output
+is left as it is, even where its anchor share of a grown generation asks for more (the fill of rule A). output_potential uses the capacity factors after the rule, so rule A, the hydro freeze
+and the fill see the potential the solver gets; Stage 3 writes them into every FINAL data file.
 Earlier rules (LAC_RUN_FIX2), kept in the code and in the normal shares rows of normal_hydrology.csv but used by
 nothing since rule A:
   hydro_freeze_pj   per existing hydro plant: normal hydro capacity factor x its capacity in service in anchor_year
@@ -403,14 +409,15 @@ def rule_a_shares(total_gen, anchor_pj, hydro_techs, hydro_total_pj, fossil):
     return out
 
 
-def output_potential(b1_dir, techs, years, solved_cap=None, anchor=None):
+def output_potential(b1_dir, techs, years, solved_cap=None, anchor=None, cf_after=None):
     """{(tech, year): PJ} the output the capacity in service of a plant can give in a year: capacity x
     CapacityToActivityUnit x sum over time slices of CapacityFactor x YearSplit x AvailabilityFactor (B1_Output_Params
     folder; CapacityFactor and AvailabilityFactor 1 where the folder gives none, held within 0 and 1). Capacity of a
     year: with solved_cap ({tech: GW} solved in anchor_year, the Stage 0 BAU solve of the same run, which holds the
     capacity built in the history years) that capacity less the fall of ResidualCapacity from anchor_year plus the
     TotalAnnualMinCapacityInvestment after anchor_year up to the year; without it ResidualCapacity of the year plus the
-    TotalAnnualMinCapacityInvestment of the years up to it."""
+    TotalAnnualMinCapacityInvestment of the years up to it. cf_after: {(tech, time slice, year): CapacityFactor} that
+    replace the folder's values (rule K, fossil_capacity_factor_floor), so the potential is the one the solver gets."""
     techs, years = set(techs), set(int(y) for y in years)
     anchor = int(LT.controller("anchor_year")) if anchor is None else int(anchor)
     ys = defaultdict(dict)
@@ -420,6 +427,9 @@ def output_potential(b1_dir, techs, years, solved_cap=None, anchor=None):
     for r in _b1(b1_dir, "CapacityFactor.csv"):
         if r["TECHNOLOGY"] in techs:
             cf[(r["TECHNOLOGY"], int(float(r["YEAR"])))][r["TIMESLICE"]] = min(max(float(r["Value"]), 0.0), 1.0)
+    for (t, sl, y), v in (cf_after or {}).items():
+        if t in techs:
+            cf[(t, int(y))][sl] = min(max(float(v), 0.0), 1.0)
     af = {(r["TECHNOLOGY"], int(float(r["YEAR"]))): min(max(float(r["Value"]), 0.0), 1.0)
           for r in _b1(b1_dir, "AvailabilityFactor.csv") if r["TECHNOLOGY"] in techs}
     cau = {r["TECHNOLOGY"]: float(r["Value"]) for r in _b1(b1_dir, "CapacityToActivityUnit.csv")
@@ -443,6 +453,69 @@ def output_potential(b1_dir, techs, years, solved_cap=None, anchor=None):
             f = sum(cf.get((t, y), {}).get(sl_k, 1.0) * w for sl_k, w in sl.items())
             out[(t, y)] = max(0.0, cap) * cau.get(t, 1.0) * f * af.get((t, y), 1.0)
     return out
+
+
+# ---------------------------------------------------------------------------------------------- rule K (LAC_RUN_FIX4)
+RULE_K_KEY = "fossil_capacity_factor_floor"  # stage controller row; value anchor_year switches the rule on
+
+
+def rule_k_on():
+    """True when the stage controller row fossil_capacity_factor_floor (country all) holds anchor_year."""
+    try:
+        return str(LT.controller(RULE_K_KEY)).strip() == "anchor_year"
+    except KeyError:
+        return False
+
+
+def capacity_factor_cells(b1_dir, techs):
+    """{(tech, time slice, year): CapacityFactor} of a B1_Output_Params folder, as the folder gives them."""
+    techs = set(techs)
+    return {(r["TECHNOLOGY"], r["TIMESLICE"], int(float(r["YEAR"]))): float(r["Value"])
+            for r in _b1(b1_dir, "CapacityFactor.csv") if r["TECHNOLOGY"] in techs}
+
+
+def rule_k(anchor_pj, fossil, potential, cf_cells, anchor, years):
+    """Rule K on given values: {(tech, time slice, year): CapacityFactor after the rule} for every fossil plant whose
+    anchor-year output anchor_pj[t] is above its potential {(tech, y): PJ} in some year y of years, every time slice
+    of cf_cells and every year after anchor: the larger of the cell and the anchor-year cell of the same time slice.
+    (LAC_RUN_FIX4 step 6: the first form tested the anchor share of the year's generation; it also caught a plant
+    whose own output fits its capacity but whose share of a grown generation does not, and the higher factor then
+    made new capacity of that plant cheaper per PJ in every later year.)"""
+    out = {}
+    for t in sorted(fossil):
+        a = anchor_pj.get(t, 0.0)
+        if a <= 0 or not any(a > potential.get((t, y), 0.0) * (1 + 1e-9) for y in years):
+            continue
+        base = {sl: v for (tt, sl, y), v in cf_cells.items() if tt == t and y == anchor}
+        for (tt, sl, y), v in cf_cells.items():
+            if tt == t and y > anchor and sl in base:
+                out[(t, sl, y)] = max(v, base[sl])
+    return out
+
+
+def fossil_capacity_factor_floor(country, b1_dir, techs, s0_dir=None, s0_output=None, tab=None):
+    """Rule K (LAC_RUN_FIX4; switched on by the stage controller row fossil_capacity_factor_floor = anchor_year): a
+    fossil plant whose anchor-year output is above the output its capacity in service gives at a plateau year's
+    capacity factor gets, in every year after anchor_year and every time slice, a capacity factor of at least its
+    anchor_year value. The condition is tested with the capacity factors before the rule; every value comes from the
+    B1_Output_Params folder b1_dir of the base scenario and the Stage 0 BAU solve of the same run (anchor activity,
+    the 2024 capacity of the potential). techs: the plants of the country's shares. Returns
+    {(tech, time slice, year): CapacityFactor after the rule} of the plants under the rule, every year after
+    anchor_year (cells equal to the folder's value included); {} when the rule is off or the country has no normal
+    hydrology (no rule A). Stage 3 writes these values into every FINAL data file."""
+    tab = table() if tab is None else tab
+    if not rule_k_on() or country not in tab:
+        return {}
+    techs = sorted(techs)
+    anchor = int(LT.controller("anchor_year"))
+    years = [int(y) for y in LT.controller_list("plateau_years", "1")]
+    a = anchor_activity(country, b1_dir, techs, s0_dir)
+    fos = fossil_plants(country, techs)
+    base = LT.scenario("base")
+    out_file = s0_output or Path(b1_dir).parent.parent / "Executables" / f"{base}_S0_0" / f"{base}_S0_0_output.txt"
+    cap = solved_capacity(out_file, techs, anchor)
+    pot = output_potential(b1_dir, fos, years, cap if cap else None, anchor)
+    return rule_k(a, fos, pot, capacity_factor_cells(b1_dir, fos), anchor, years)
 
 
 def solved_capacity(output_file, techs, year):
@@ -562,7 +635,9 @@ def rule_a_inputs(country, b1_bau, techs, s0_dir=None, tab=None, source=None, s0
     anchor = int(LT.controller("anchor_year"))
     cap = solved_capacity(out_file, techs, anchor)
     years = [int(y) for y in LT.controller_list("plateau_years", "1")]
-    pot = output_potential(b1_bau, techs, years, cap if cap else None, anchor)
+    # rule K (LAC_RUN_FIX4): the potential uses the capacity factors after the rule, the ones the solver gets
+    kf = fossil_capacity_factor_floor(country, b1_bau, techs, s0_dir, out_file, tab)
+    pot = output_potential(b1_bau, techs, years, cap if cap else None, anchor, cf_after=kf)
     cut = int(LT.controller("cutoff_year", "1"))
     freeze = {t: min(v, pot.get((t, cut), v)) for t, v in hydro_split(tot, a, hyd).items()}
     return a, hyd, freeze, tot, fossil_plants(country, techs), pot
