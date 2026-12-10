@@ -1,0 +1,28 @@
+stage,seconds,note
+"compile A2 and B1, six energy models",2174.3,"full_run.py compile, one country after another"
+"compile A2 and B1, JAM_TRANSPORT",187.0,sector_run.py
+stage0,2914.1,"stage 0 steps (18 S0 solves, collect, tests)"
+stage1,10.3,"stage 1, second pass (after the Ecuador boundary fix)"
+stage2,12.6,"stage 2, second pass"
+stage3a,4.1,"stage3_apply and the test, second pass"
+s3_bau,830.0,BAU FINAL solves (stage3_run_all.bat BAU)
+s3_hold,82.3,rule 8 on the NDC and LTS FINAL files (stage3_apply.py --hold-base-builds)
+suite,18.3,"check suite, point final (base scenarios), the passing run"
+s3_policy,1650.1,"NDC and LTS FINAL solves (first pass, RD infeasible)"
+s3_cap,0.7,stage3_emission_cap
+s3_results,294.8,stage3_results (after the RD NDC and LTS solves again)
+s3_policy RD again,316.9,RD NDC and LTS FINAL solved again after the floor fix (solve seconds)
+s4_base,199.7,
+s4_opt,94.8,
+s4_ltsopt,147.4,
+s4_fuel_high,99.3,
+s4_fuel_low,99.3,
+s4_dry_hydro,95.7,
+s4_pace,1.5,
+s4_tables,1.0,
+s4_base_check,758.4,
+s4_ltsopt_check,54.7,
+s4_register,30.2,
+s4_solves,5795.1,"OPT, LTSOPT and the 84 cases, three solves at a time"
+s4_suite,61.5,"check suite, point final --stage4 (first run; the passing run after the R13 fix took about as long)"
+total,15934.1,sum of the rows above; the stopped first Stage 1 to 3 pass and the result tables not counted

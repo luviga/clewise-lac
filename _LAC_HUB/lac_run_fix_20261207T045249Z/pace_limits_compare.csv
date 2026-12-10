@@ -1,0 +1,51 @@
+country,model,group,limit_lac_stage4_pace_gw,basis_lac_stage4_pace,pace_lac_stage4_pace_gw,scenario_lac_stage4_pace,limit_this_run_gw,basis_this_run,pace_this_run_gw,scenario_this_run,moved
+CostaRica,CR_ENERGY,solar,0.017299,pathway,0.017298,LTS,0.016762,pathway,0.016762,LTS,yes
+CostaRica,CR_ENERGY,wind,0.362087,pathway,0.362086,LTS,0.350479,pathway,0.350479,LTS,yes
+CostaRica,CR_ENERGY,hydro,0.3927,record,0.042788,BAU,0.3927,record,0.004248,NDC,no
+CostaRica,CR_ENERGY,geothermal,0.055,record,0.014204,BAU,0.055,record,0.00126,NDC|LTS,no
+CostaRica,CR_ENERGY,biomass,0.02,record,0.001066,BAU,0.02,record,6.3e-05,NDC,no
+CostaRica,CR_ENERGY,oil engines and turbines,0.2408,record,0.05219,BAU,0.2408,record,0.042268,BAU,no
+DominicanRepublic,RD_ENERGY,solar,0.533958,pathway,0.533958,LTS,0.518271,pathway,0.518271,LTS,yes
+DominicanRepublic,RD_ENERGY,wind,0.187,record,0.167036,LTS,0.187,record,0.162336,LTS,no
+DominicanRepublic,RD_ENERGY,hydro,0.08962,record,0.020965,BAU,0.08962,record,0.000749,NDC|LTS,no
+DominicanRepublic,RD_ENERGY,biomass,0.03,record,0.001328,BAU,0.03,record,5e-05,NDC|LTS,no
+DominicanRepublic,RD_ENERGY,coal,0.782,record,0.102337,LTS,0.782,record,0.05697,LTS,no
+DominicanRepublic,RD_ENERGY,oil engines and turbines,0.502194,pathway,0.502193,LTS,0.279704,pathway,0.279703,LTS,yes
+DominicanRepublic,RD_ENERGY,natural gas,0.35925,record,0.124742,LTS,0.35925,record,0.069503,LTS,no
+DominicanRepublic,RD_ENERGY,biogas,8.6e-05,pathway,8.5e-05,BAU,,no limit,,,yes
+Ecuador,ECU_Energy,solar,0.67174,pathway,0.671739,NDC|LTS,0.641042,pathway,0.641041,NDC|LTS,yes
+Ecuador,ECU_Energy,wind,0.51266,pathway,0.51266,NDC|LTS,0.489039,pathway,0.489039,NDC|LTS,yes
+Ecuador,ECU_Energy,hydro,2.01666,record,0.070899,BAU|NDC|LTS,2.01666,record,0.063463,BAU,no
+Ecuador,ECU_Energy,biomass,0.043,record,,,0.043,record,,,no
+Ecuador,ECU_Energy,biogas,0.00474,record,,,0.00474,record,,,no
+Ecuador,ECU_Energy,geothermal,,no limit,,,,no limit,,,no
+Ecuador,ECU_Energy,natural gas,0.14575,record,0.009102,BAU,0.14575,record,0.007605,BAU,no
+Ecuador,ECU_Energy,oil engines and turbines,0.24305,record,0.047314,BAU,0.24305,record,0.039565,BAU,no
+Guatemala,GUA_ENERGY,solar,0.926081,pathway,0.92608,LTS,0.439024,pathway,0.439023,NDC|LTS,yes
+Guatemala,GUA_ENERGY,wind,0.792719,pathway,0.792718,LTS,0.502872,pathway,0.502871,LTS,yes
+Guatemala,GUA_ENERGY,hydro,0.2633,record,0.150004,BAU,0.2633,record,0.123427,NDC|LTS,no
+Guatemala,GUA_ENERGY,geothermal,0.235002,pathway,0.235001,BAU,0.205734,pathway,0.205733,BAU,yes
+Guatemala,GUA_ENERGY,biomass,0.1785,record,0.04878,NDC|LTS,0.1785,record,0.013693,BAU,no
+Guatemala,GUA_ENERGY,biogas,0.0036,record,0.001522,NDC|LTS,0.0036,record,0.000427,BAU,no
+Guatemala,GUA_ENERGY,coal,0.3,record,0.179014,LTS,0.3,record,0.096349,BAU,no
+Guatemala,GUA_ENERGY,oil engines and turbines,0.201448,pathway,0.201447,LTS,0.1135,record,0.106581,BAU,yes
+Guatemala,GUA_ENERGY,natural gas,0.570193,pathway,0.570193,BAU,0.49679,pathway,0.496789,BAU,yes
+Honduras,HON_ENERGY,solar,0.388,record,0.2709,NDC|LTS,0.388,record,0.298829,NDC|LTS,no
+Honduras,HON_ENERGY,wind,0.102,record,0.097898,NDC|LTS,0.108393,pathway,0.108393,NDC|LTS,yes
+Honduras,HON_ENERGY,hydro,0.135102,pathway,0.135101,BAU,0.1108,record,,,yes
+Honduras,HON_ENERGY,biomass,0.044,record,,,0.044,record,,,no
+Honduras,HON_ENERGY,geothermal,0.035,record,0.00808,NDC|LTS,0.035,record,,,no
+Honduras,HON_ENERGY,oil engines and turbines,0.808284,pathway,0.808283,BAU,0.807321,pathway,0.80732,BAU,yes
+Honduras,HON_ENERGY,coal,0.06,record,0.007828,BAU,0.06,record,0.004887,NDC,no
+Honduras,HON_ENERGY,natural gas,,no limit,,,,no limit,,,no
+Honduras,HON_ENERGY,biogas,,no limit,,,,no limit,,,no
+Honduras,HON_ENERGY,nuclear,,no limit,,,,no limit,,,no
+Jamaica,JAM_ENERGY,solar,0.184047,pathway,0.184046,LTS,0.190947,pathway,0.190947,LTS,yes
+Jamaica,JAM_ENERGY,wind,0.067882,pathway,0.067881,LTS,0.070206,pathway,0.070206,LTS,yes
+Jamaica,JAM_ENERGY,hydro,0.0129,pathway,0.0129,BAU|NDC|LTS,0.0129,pathway,0.0129,BAU|NDC|LTS,no
+Jamaica,JAM_ENERGY,biomass,0.005,record,,,0.005,record,,,no
+Jamaica,JAM_ENERGY,geothermal,,no limit,,,,no limit,,,no
+Jamaica,JAM_ENERGY,biogas,,no limit,,,,no limit,,,no
+Jamaica,JAM_ENERGY,natural gas,0.194,record,0.011827,BAU,0.194,record,0.011827,BAU,no
+Jamaica,JAM_ENERGY,oil diesel turbines and combined cycle,0.114,record,0.001317,BAU,0.114,record,0.001317,BAU,no
+Jamaica,JAM_ENERGY,oil heavy fuel oil engines and steam,0.0655,record,0.002967,BAU,0.0655,record,0.002967,BAU,no

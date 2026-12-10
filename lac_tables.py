@@ -17,7 +17,8 @@ Scripts in a model folder find this file by walking up from their own folder. Lo
 number are cached (the tables are read once per process); lookups that return a list or a dict return a new
 object on every call.
 Command line (used by the batch and shell files):
-  python lac_tables.py solver-runs <S0|FINAL>   one line per solver run: label|model|data|output
+  python lac_tables.py solver-runs <S0|FINAL> [scenario ...]   one line per solver run: label|model|data|output
+                                                (only the named scenarios when some are given)
 """
 import copy
 import csv
@@ -208,38 +209,77 @@ def blend_energy_share(fuel, v):
     return v * hb / (v * hb + (1.0 - v) * hf)
 
 
+def blend_volume_share(fuel, e):
+    """Volume share of a biofuel whose energy share in the blended fuel is e (inverse of blend_energy_share)."""
+    if e <= 0:
+        return 0.0
+    into = next(r['blended_into'] for r in _csv('inputs', 'scenarios', 'fuel_heating_values.csv') if r['fuel'] == fuel)
+    hb, hf = fuel_lhv_mj_per_l(fuel), fuel_lhv_mj_per_l(into)
+    return e * hf / (e * hf + (1.0 - e) * hb)
+
+
+def _line(pts, y):
+    """Value of year y on the straight lines between the points {year: value}: the first value before the first
+    year, the last value after the last year."""
+    ks = sorted(pts)
+    if y <= ks[0]:
+        return pts[ks[0]]
+    if y >= ks[-1]:
+        return pts[ks[-1]]
+    lo = max(k for k in ks if k <= y)
+    hi = min(k for k in ks if k >= y)
+    return pts[lo] if hi == lo else pts[lo] + (pts[hi] - pts[lo]) * (y - lo) / (hi - lo)
+
+
+def _blend_rows(country, scenario_name, fuel):
+    """(rows of the scenario or, without any, of the base scenario; their basis) of blend_shares.csv."""
+    rows = [r for r in _csv('inputs', 'scenarios', 'blend_shares.csv') if r['country'] == country and r['fuel'] == fuel]
+    own = [r for r in rows if r['scenario'] == scenario_name]
+    sel = own or [r for r in rows if r['scenario'] == scenario('base')]
+    bases = {r.get('basis', 'energy') or 'energy' for r in sel}
+    if len(bases) > 1:
+        raise ValueError(f'blend_shares.csv: {country} {fuel} {scenario_name} mixes bases {sorted(bases)}')
+    return sel, (bases.pop() if bases else 'energy'), bool(own)
+
+
 def blend_shares(country, scenario_name, fuel, years, as_published=False):
     """Yearly biofuel blend share (fraction of the energy) of one fuel ('ethanol' in gasoline, 'biodiesel' in diesel)
     from inputs/scenarios/blend_shares.csv: the published shares are linear between the years of the table, the
     first value before its first year and the last value after its last year; a series whose basis is volume is then
     converted each year to the energy share (blend_energy_share); basis energy passes unchanged. as_published=True
     returns the table's own shares (no conversion). A scenario without rows takes the rows of the base scenario; a
-    country and fuel without rows give 0 in every year."""
-    rows = [r for r in _csv('inputs', 'scenarios', 'blend_shares.csv') if r['country'] == country and r['fuel'] == fuel]
-    pts = {int(r['year']): float(r['share']) for r in rows if r['scenario'] == scenario_name}
-    sel = scenario_name
-    if not pts:
-        sel = scenario('base')
-        pts = {int(r['year']): float(r['share']) for r in rows if r['scenario'] == sel}
-    if not pts:
+    country and fuel without rows give 0 in every year.
+    Start year (decision D1 of 6 December 2026, scenario_start_year of the stage controller): a scenario other than
+    the base takes the base share in every year up to scenario_start_year, except a year its own table holds with a
+    source id (a published value dated there); after that year its line starts from its value of scenario_start_year
+    and runs through its own rows of the later years."""
+    sel, basis, own = _blend_rows(country, scenario_name, fuel)
+    if not sel:
         return [0.0 for _ in years]
-    bases = {r.get('basis', 'energy') or 'energy' for r in rows if r['scenario'] == sel}
-    if len(bases) != 1:
-        raise ValueError(f'blend_shares.csv: {country} {fuel} {sel} mixes bases {sorted(bases)}')
-    conv = (not as_published) and bases == {'volume'}
-    ks = sorted(pts)
-    out = []
-    for y in years:
-        y = int(y)
-        if y <= ks[0]:
-            out.append(pts[ks[0]])
-        elif y >= ks[-1]:
-            out.append(pts[ks[-1]])
-        else:
-            lo = max(k for k in ks if k <= y)
-            hi = min(k for k in ks if k >= y)
-            out.append(pts[lo] if hi == lo else pts[lo] + (pts[hi] - pts[lo]) * (y - lo) / (hi - lo))
-    return [blend_energy_share(fuel, v) for v in out] if conv else out
+    conv = basis == 'volume'
+    pts = {int(r['year']): float(r['share']) for r in sel}
+    if own and scenario_name != scenario('base'):
+        s = int(controller('scenario_start_year'))
+        dated = {int(r['year']): float(r['share']) for r in sel if int(r['year']) <= s and (r.get('source_id') or '').strip()}
+        bsel, bbasis, _ = _blend_rows(country, scenario('base'), fuel)
+
+        def base_in_basis(y):
+            if not bsel:
+                return 0.0
+            v = _line({int(r['year']): float(r['share']) for r in bsel}, y)
+            if bbasis == basis:
+                return v
+            e = blend_energy_share(fuel, v) if bbasis == 'volume' else v
+            return blend_volume_share(fuel, e) if basis == 'volume' else e
+        later = {y: v for y, v in pts.items() if y > s}
+        anchor = dated.get(s, base_in_basis(s))
+        line = dict(later)
+        line[s] = anchor
+        raw = [dated[int(y)] if int(y) in dated else (base_in_basis(int(y)) if int(y) <= s else _line(line, int(y)))
+               for y in years]
+    else:
+        raw = [_line(pts, int(y)) for y in years]
+    return [blend_energy_share(fuel, v) for v in raw] if (conv and not as_published) else raw
 
 
 def biofuel_prices_gj(fuel, years):
@@ -315,6 +355,138 @@ def apply_blend_rules(country, scenario_name, stable, digits):
                         par['value'][i] = round((1.0 - b) * float(par['value'][i]) + b * price[y], digits)
             used[fuel] = sh
     return used
+
+
+# ----------------------------------------------------------------------------- start year (decision D1)
+def start_year_exceptions(model=None):
+    """Rows of config/scenarios/rules/start_year_exceptions.csv (of one model when given): keys that a scenario other
+    than the base keeps different from the base up to scenario_start_year, because a published document dates the
+    value there."""
+    rows = _csv('config', 'scenarios', 'rules', 'start_year_exceptions.csv')
+    return [dict(r) for r in rows if model is None or r['model'] == model]
+
+
+def is_start_year_exception(rows, scenario_name, parameter, year, technology='', fuel='', emission=''):
+    """True when a row of start_year_exceptions (rows) holds the key: same scenario and parameter, the year within
+    its first and last year, and each of its technology, fuel and emission empty or equal."""
+    y = int(float(year))
+    for r in rows:
+        if r['scenario'] != scenario_name or r['parameter'] != parameter:
+            continue
+        if not int(r['first_year']) <= y <= int(r['last_year']):
+            continue
+        if all(not r[c] or r[c] == v for c, v in (('technology', technology), ('fuel', fuel), ('emission', emission))):
+            return True
+    return False
+
+
+def model_of_folder(folder):
+    """Model name of config/gates/models.csv whose path is the given folder (absolute or relative to the root)."""
+    p = Path(folder).resolve()
+    for r in _csv('config', 'gates', 'models.csv'):
+        if _path(*r['path'].split('/')).resolve() == p:
+            return r['model']
+    for r in _csv('config', 'gates', 'models.csv'):  # a copy of the model folders under another root
+        if p.as_posix().endswith('/' + r['path'].strip('/')):
+            return r['model']
+    raise KeyError(f'models.csv: no model at {p}')
+
+
+def policy_start_year(year, scenario_name):
+    """Year from which a measure of a scenario other than the base may move away from the base: the later of the
+    configured year and scenario_start_year (decision D1); the base scenario keeps the configured year, and a cell
+    that holds no number is returned as it is."""
+    try:
+        y = int(float(year))
+    except (TypeError, ValueError):
+        return year
+    if scenario_name == scenario('base'):
+        return y
+    return max(y, int(controller('scenario_start_year')))
+
+
+def _copy_years(stable, src, dst, y_lo, y_hi, defaults, keep):
+    """In stable[dst], every value of a year y_lo < y <= y_hi takes the value of stable[src] for the same parameter and
+    indices (keep(par, row dict, i) True: the value stays). A row src lacks takes the default the data file declares;
+    a src row dst lacks is appended for every year of the src row (src value inside the years, the default outside),
+    as the printer writes rows by position. Returns the values changed."""
+    n = 0
+    for par, d in stable[dst].items():
+        b = stable[src].get(par)
+        if b is None or 'y' not in d or 'value' not in d:
+            continue
+        keys = [k for k in d if k not in ('y', 'value')]
+        if keys != [k for k in b if k not in ('y', 'value')]:
+            continue
+        dflt = float(defaults.get(par, 0.0))
+        dflt = int(dflt) if dflt >= 0 else dflt  # the default the data file declares (the runners write its integer part)
+
+        def ident(dd, i):
+            return tuple(dd[k][i] for k in keys)
+        bmap, brows = {}, {}
+        for i in range(len(b['value'])):
+            bmap[(ident(b, i), int(float(b['y'][i])))] = b['value'][i]
+            brows.setdefault(ident(b, i), []).append(i)
+        seen = set()
+        for i in range(len(d['value'])):
+            k = ident(d, i)
+            seen.add(k)
+            y = int(float(d['y'][i]))
+            if not y_lo < y <= y_hi or keep(par, d, i):
+                continue
+            want = bmap.get((k, y), dflt)
+            try:
+                same = abs(float(d['value'][i]) - float(want)) <= 1e-12
+            except (TypeError, ValueError):
+                same = d['value'][i] == want
+            if not same:
+                d['value'][i] = want
+                n += 1
+        for k, idx in brows.items():
+            if k in seen:
+                continue
+            if not any(y_lo < int(float(b['y'][i])) <= y_hi and abs(float(b['value'][i]) - float(dflt)) > 1e-12
+                       for i in idx):
+                continue
+            for i in idx:
+                for c in keys:
+                    d[c].append(b[c][i])
+                y = int(float(b['y'][i]))
+                d['y'].append(b['y'][i])
+                d['value'].append(b['value'][i] if y_lo < y <= y_hi else dflt)
+                n += int(y_lo < y <= y_hi)
+    return n
+
+
+def apply_start_year_rule(stable, model, defaults):
+    """Start-year rule of the B1 runners (decision D1 of 6 December 2026): in every scenario other than the base, every
+    value of a year up to scenario_start_year takes the value of the base scenario for the same parameter and indices,
+    except the keys of start_year_exceptions; and the LTS scenario takes the NDC value in every year after
+    scenario_start_year up to lts_equals_ndc_until (rule of 30 November 2026, kept by the lines that now start at the
+    start year). stable: {scenario: {parameter: {index letter: [..], 'y': [..], 'value': [..]}}} as the runners hold
+    it; defaults: {parameter: default of the runner's default table}. A row the source lacks takes, in those years,
+    the default the data file declares (the runners write the integer part of a default that is not negative); a
+    source row the scenario lacks is appended for every year of the row (source value in those years, the default
+    outside), as the printer writes rows by position. Parameters without a year are left as they are.
+    Returns {scenario: values changed}."""
+    s = int(controller('scenario_start_year'))
+    base, ndc, lts = scenario('base'), scenario('ndc'), scenario('lts')
+    until = int(float(controller('lts_equals_ndc_until', '1')))
+    exc = start_year_exceptions(model)
+    out = {}
+    if base not in stable:
+        return out
+    for sc in stable:
+        if sc == base:
+            continue
+
+        def keep(par, d, i, sc=sc):
+            return is_start_year_exception(exc, sc, par, d['y'][i], d['t'][i] if 't' in d else '',
+                                           d['f'][i] if 'f' in d else '', d['e'][i] if 'e' in d else '')
+        out[sc] = _copy_years(stable, base, sc, -10 ** 9, s, defaults, keep)
+    if lts in stable and ndc in stable:
+        out[lts + ' from ' + ndc] = _copy_years(stable, ndc, lts, s, until, defaults, lambda par, d, i: False)
+    return out
 
 
 def scenario_value_overrides(lever):
@@ -410,15 +582,18 @@ def stage_values(stage, country):
 
 
 # ----------------------------------------------------------------------------- solver runs
-def solver_runs(tag):
+def solver_runs(tag, only=None):
     """(label, model file, data file, output file) of every solver run of a stage (S0 or FINAL), relative to the
     repository root with the operating system's separator, for the countries and scenarios of the tables whose
-    data file exists."""
+    data file exists (only the scenarios of only, when given: BAU FINAL is solved before the NDC and LTS FINAL files
+    take its builds, LAC_RUN_FIX2)."""
     runs = []
     for c in countries():
         mdir = Path(*model_path(c).split('/'))
         model = mdir / country(c)['osemosys_file']
         for s in scenarios():
+            if only and s not in only:
+                continue
             name = f'{s}_{tag}_0'
             data = mdir / 'Executables' / name / f'{name}.txt'
             if not _path(data).exists() or not _path(model).exists():
@@ -429,8 +604,8 @@ def solver_runs(tag):
 
 
 def _main(argv):
-    if len(argv) == 3 and argv[1] == 'solver-runs':
-        for r in solver_runs(argv[2]):
+    if len(argv) >= 3 and argv[1] == 'solver-runs':
+        for r in solver_runs(argv[2], argv[3:]):
             print('|'.join(r))
         return 0
     print(__doc__)

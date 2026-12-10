@@ -260,6 +260,11 @@ def published_values_compiled(model_row, views, ctx, root):
                 continue
             got = renewable_share(lt, views[sc], y)
             want = float(r["value"])
+            # a published share is a floor: where the base scenario already implies more (normal hydrology,
+            # LAC_RUN_FIX2), the scenario keeps the base share (Stage 2: the larger of the target and the base)
+            got_b = renewable_share(lt, views[base], y) if base in views and base != sc else None
+            if got is not None and got > want and got_b is not None and got <= got_b + tol:
+                continue
             if got is not None and abs(got - want) > tol:
                 yield row(dict(ctx, scenario=sc), "R9", FAIL, parameter="renewable share", year=y,
                           values=f"implied {got:.4f} vs published {want:g}",

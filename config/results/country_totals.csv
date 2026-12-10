@@ -1,0 +1,8 @@
+model,country,in_country_total,basis
+CR_ENERGY,CostaRica,yes,the energy model of Costa Rica
+RD_ENERGY,DominicanRepublic,yes,the energy model of the Dominican Republic
+ECU_Energy,Ecuador,yes,the energy model of Ecuador
+GUA_ENERGY,Guatemala,yes,the energy model of Guatemala
+HON_ENERGY,Honduras,yes,the energy model of Honduras
+JAM_ENERGY,Jamaica,yes,"Jamaica's energy, emissions and costs come from JAM_ENERGY alone (Luis, 5 December 2026)"
+JAM_TRANSPORT,Jamaica,no,"reported in its own rows and never added to a Jamaica total (Luis, 5 December 2026): both models hold Jamaica's road transport, with road gasoline use in history that does not agree between them, and JAM_TRANSPORT holds no greenhouse gas factor"

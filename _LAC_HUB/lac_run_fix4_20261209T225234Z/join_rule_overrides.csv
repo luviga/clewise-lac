@@ -1,0 +1,3 @@
+country,model,plant,year,rule,value,rule_a_value,unit,source
+Guatemala,GUA_ENERGY,PPHDAM,2025,kept correction row (Stage 2),0.40034,0.417282,share,"STAGE2_OVERWRITES_Guatemala.csv: AMM Generacion Mensual por Planta 2025 (GM20250101.xlsx), sheet Energia, row 8 PLANTAS HIDROELECTRICAS"
+Guatemala,GUA_ENERGY,PPHROR,2025,kept correction row (Stage 2),0.028206,0.026725,share,"STAGE2_OVERWRITES_Guatemala.csv: AMM Generacion Mensual por Planta 2025 (GM20250101.xlsx), sheet Energia, row 8 PLANTAS HIDROELECTRICAS"

@@ -1,0 +1,449 @@
+model,item,year,this_run,fix3,difference
+CR_ENERGY,gen_pj_bioenergy,2024,0.4778,0.4778,0.0
+CR_ENERGY,gen_pj_bioenergy,2025,0.4778,0.4778,0.0
+CR_ENERGY,gen_pj_bioenergy,2026,0.4975,0.4975,0.0
+CR_ENERGY,gen_pj_bioenergy,2027,0.4974,0.4974,0.0
+CR_ENERGY,gen_pj_coal and petcoke,2024,,,
+CR_ENERGY,gen_pj_coal and petcoke,2025,,,
+CR_ENERGY,gen_pj_coal and petcoke,2026,,,
+CR_ENERGY,gen_pj_coal and petcoke,2027,,,
+CR_ENERGY,gen_pj_geothermal,2024,5.3259,5.3259,0.0
+CR_ENERGY,gen_pj_geothermal,2025,5.6197,5.6197,0.0
+CR_ENERGY,gen_pj_geothermal,2026,5.8518,5.8518,0.0
+CR_ENERGY,gen_pj_geothermal,2027,5.8507,5.8507,0.0
+CR_ENERGY,gen_pj_hydro,2024,32.2846,32.2846,0.0
+CR_ENERGY,gen_pj_hydro,2025,33.8907,33.8907,0.0
+CR_ENERGY,gen_pj_hydro,2026,34.6329,34.6329,0.0
+CR_ENERGY,gen_pj_hydro,2027,31.688,31.688,0.0
+CR_ENERGY,gen_pj_natural gas,2024,,,
+CR_ENERGY,gen_pj_natural gas,2025,,,
+CR_ENERGY,gen_pj_natural gas,2026,,,
+CR_ENERGY,gen_pj_natural gas,2027,,,
+CR_ENERGY,gen_pj_oil products,2024,4.8909,4.8909,0.0
+CR_ENERGY,gen_pj_oil products,2025,5.1606,5.1606,0.0
+CR_ENERGY,gen_pj_oil products,2026,5.3031,5.3031,0.0
+CR_ENERGY,gen_pj_oil products,2027,5.436,5.436,0.0
+CR_ENERGY,gen_pj_solar,2024,0.4501,0.4501,0.0
+CR_ENERGY,gen_pj_solar,2025,0.4749,0.4749,0.0
+CR_ENERGY,gen_pj_solar,2026,0.4945,0.4945,0.0
+CR_ENERGY,gen_pj_solar,2027,0.8139,0.8139,0.0
+CR_ENERGY,gen_pj_wind,2024,5.386,5.386,0.0
+CR_ENERGY,gen_pj_wind,2025,5.6831,5.6831,0.0
+CR_ENERGY,gen_pj_wind,2026,5.9249,5.9249,0.0
+CR_ENERGY,gen_pj_wind,2027,9.7395,9.7395,0.0
+CR_ENERGY,newcap_gw_bioenergy,2024,0.00392,0.00392,0.0
+CR_ENERGY,newcap_gw_bioenergy,2025,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_bioenergy,2026,0.00309,0.00309,0.0
+CR_ENERGY,newcap_gw_bioenergy,2027,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_coal and petcoke,2024,,,
+CR_ENERGY,newcap_gw_coal and petcoke,2025,,,
+CR_ENERGY,newcap_gw_coal and petcoke,2026,,,
+CR_ENERGY,newcap_gw_coal and petcoke,2027,,,
+CR_ENERGY,newcap_gw_geothermal,2024,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_geothermal,2025,0.00617,0.00617,0.0
+CR_ENERGY,newcap_gw_geothermal,2026,0.01681,0.01681,0.0
+CR_ENERGY,newcap_gw_geothermal,2027,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_hydro,2024,0.02848,0.02848,0.0
+CR_ENERGY,newcap_gw_hydro,2025,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_hydro,2026,0.00156,0.00156,0.0
+CR_ENERGY,newcap_gw_hydro,2027,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_natural gas,2024,,,
+CR_ENERGY,newcap_gw_natural gas,2025,,,
+CR_ENERGY,newcap_gw_natural gas,2026,,,
+CR_ENERGY,newcap_gw_natural gas,2027,,,
+CR_ENERGY,newcap_gw_oil products,2024,0.09487,0.09487,0.0
+CR_ENERGY,newcap_gw_oil products,2025,0.02666,0.62386,-0.5972
+CR_ENERGY,newcap_gw_oil products,2026,0.01409,0.04943,-0.03534
+CR_ENERGY,newcap_gw_oil products,2027,0.01315,0.01882,-0.00567
+CR_ENERGY,newcap_gw_solar,2024,0.0301,0.0301,0.0
+CR_ENERGY,newcap_gw_solar,2025,0.00581,0.00581,0.0
+CR_ENERGY,newcap_gw_solar,2026,0.0046,0.0046,0.0
+CR_ENERGY,newcap_gw_solar,2027,0.07486,0.07486,0.0
+CR_ENERGY,newcap_gw_wind,2024,0.0,0.0,0.0
+CR_ENERGY,newcap_gw_wind,2025,0.02219,0.02219,0.0
+CR_ENERGY,newcap_gw_wind,2026,0.01806,0.01806,0.0
+CR_ENERGY,newcap_gw_wind,2027,0.28492,0.28492,0.0
+ECU_Energy,gen_pj_bioenergy,2024,1.8146,1.8146,0.0
+ECU_Energy,gen_pj_bioenergy,2025,1.849,1.7972,0.0518
+ECU_Energy,gen_pj_bioenergy,2026,1.8677,1.8156,0.0521
+ECU_Energy,gen_pj_bioenergy,2027,1.8648,1.8137,0.0511
+ECU_Energy,gen_pj_coal and petcoke,2024,,,
+ECU_Energy,gen_pj_coal and petcoke,2025,,,
+ECU_Energy,gen_pj_coal and petcoke,2026,,,
+ECU_Energy,gen_pj_coal and petcoke,2027,,,
+ECU_Energy,gen_pj_geothermal,2024,,,
+ECU_Energy,gen_pj_geothermal,2025,,,
+ECU_Energy,gen_pj_geothermal,2026,,,
+ECU_Energy,gen_pj_geothermal,2027,,,
+ECU_Energy,gen_pj_hydro,2024,98.5585,98.0743,0.4842
+ECU_Energy,gen_pj_hydro,2025,96.6673,94.3693,2.298
+ECU_Energy,gen_pj_hydro,2026,97.4182,95.1368,2.2814
+ECU_Energy,gen_pj_hydro,2027,97.9469,95.6599,2.287
+ECU_Energy,gen_pj_natural gas,2024,3.0174,3.0174,0.0
+ECU_Energy,gen_pj_natural gas,2025,6.054,6.1786,-0.1246
+ECU_Energy,gen_pj_natural gas,2026,6.3934,6.5259,-0.1325
+ECU_Energy,gen_pj_natural gas,2027,6.4541,6.5911,-0.137
+ECU_Energy,gen_pj_oil products,2024,23.3237,23.7324,-0.4087
+ECU_Energy,gen_pj_oil products,2025,23.9907,24.4195,-0.4288
+ECU_Energy,gen_pj_oil products,2026,24.1573,24.5933,-0.436
+ECU_Energy,gen_pj_oil products,2027,24.3868,24.8389,-0.4521
+ECU_Energy,gen_pj_solar,2024,0.4816,0.4816,0.0
+ECU_Energy,gen_pj_solar,2025,0.4907,0.4794,0.0113
+ECU_Energy,gen_pj_solar,2026,0.4957,0.4843,0.0114
+ECU_Energy,gen_pj_solar,2027,1.4403,1.4079,0.0324
+ECU_Energy,gen_pj_wind,2024,0.4488,0.4488,0.0
+ECU_Energy,gen_pj_wind,2025,0.4573,0.4468,0.0105
+ECU_Energy,gen_pj_wind,2026,0.4619,0.4513,0.0106
+ECU_Energy,gen_pj_wind,2027,1.317,1.2874,0.0296
+ECU_Energy,newcap_gw_bioenergy,2024,0.0,0.0,0.0
+ECU_Energy,newcap_gw_bioenergy,2025,0.00403,0.0,0.00403
+ECU_Energy,newcap_gw_bioenergy,2026,0.00219,0.00012,0.00207
+ECU_Energy,newcap_gw_bioenergy,2027,0.0,0.0,0.0
+ECU_Energy,newcap_gw_coal and petcoke,2024,,,
+ECU_Energy,newcap_gw_coal and petcoke,2025,,,
+ECU_Energy,newcap_gw_coal and petcoke,2026,,,
+ECU_Energy,newcap_gw_coal and petcoke,2027,,,
+ECU_Energy,newcap_gw_geothermal,2024,,,
+ECU_Energy,newcap_gw_geothermal,2025,,,
+ECU_Energy,newcap_gw_geothermal,2026,,,
+ECU_Energy,newcap_gw_geothermal,2027,,,
+ECU_Energy,newcap_gw_hydro,2024,0.2269,0.2269,0.0
+ECU_Energy,newcap_gw_hydro,2025,0.0685,0.0685,0.0
+ECU_Energy,newcap_gw_hydro,2026,0.0709,0.0709,0.0
+ECU_Energy,newcap_gw_hydro,2027,0.0709,0.0709,0.0
+ECU_Energy,newcap_gw_natural gas,2024,0.0,0.0,0.0
+ECU_Energy,newcap_gw_natural gas,2025,0.0,0.0,0.0
+ECU_Energy,newcap_gw_natural gas,2026,0.00035,0.00538,-0.00503
+ECU_Energy,newcap_gw_natural gas,2027,0.0023,0.00247,-0.00017
+ECU_Energy,newcap_gw_oil products,2024,0.0,0.0,0.0
+ECU_Energy,newcap_gw_oil products,2025,0.00289,0.02513,-0.02224
+ECU_Energy,newcap_gw_oil products,2026,0.01709,0.0177,-0.00061
+ECU_Energy,newcap_gw_oil products,2027,0.02282,0.02396,-0.00114
+ECU_Energy,newcap_gw_solar,2024,0.0164,0.0164,0.0
+ECU_Energy,newcap_gw_solar,2025,0.00158,0.0,0.00158
+ECU_Energy,newcap_gw_solar,2026,0.00087,0.00047,0.0004
+ECU_Energy,newcap_gw_solar,2027,0.16439,0.16085,0.00354
+ECU_Energy,newcap_gw_wind,2024,0.0,0.0,0.0
+ECU_Energy,newcap_gw_wind,2025,0.00191,0.0,0.00191
+ECU_Energy,newcap_gw_wind,2026,0.00103,0.00056,0.00047
+ECU_Energy,newcap_gw_wind,2027,0.19204,0.18777,0.00427
+GUA_ENERGY,gen_pj_bioenergy,2024,6.7283,6.7283,0.0
+GUA_ENERGY,gen_pj_bioenergy,2025,7.3434,7.3434,0.0
+GUA_ENERGY,gen_pj_bioenergy,2026,7.6344,7.6344,0.0
+GUA_ENERGY,gen_pj_bioenergy,2027,7.879,7.879,0.0
+GUA_ENERGY,gen_pj_coal and petcoke,2024,12.0974,12.0974,0.0
+GUA_ENERGY,gen_pj_coal and petcoke,2025,13.1764,13.1764,0.0
+GUA_ENERGY,gen_pj_coal and petcoke,2026,13.073,13.073,0.0
+GUA_ENERGY,gen_pj_coal and petcoke,2027,13.4553,13.4553,0.0
+GUA_ENERGY,gen_pj_geothermal,2024,0.9696,0.9696,0.0
+GUA_ENERGY,gen_pj_geothermal,2025,1.0276,1.0276,0.0
+GUA_ENERGY,gen_pj_geothermal,2026,1.0478,1.0478,0.0
+GUA_ENERGY,gen_pj_geothermal,2027,1.0814,1.0814,0.0
+GUA_ENERGY,gen_pj_hydro,2024,19.344,19.344,0.0
+GUA_ENERGY,gen_pj_hydro,2025,19.493,19.493,0.0
+GUA_ENERGY,gen_pj_hydro,2026,20.513,20.513,0.0
+GUA_ENERGY,gen_pj_hydro,2027,19.1316,19.1316,0.0
+GUA_ENERGY,gen_pj_natural gas,2024,0.0296,0.0296,0.0
+GUA_ENERGY,gen_pj_natural gas,2025,0.0441,0.0441,0.0
+GUA_ENERGY,gen_pj_natural gas,2026,0.525,0.525,0.0
+GUA_ENERGY,gen_pj_natural gas,2027,0.5404,0.5404,0.0
+GUA_ENERGY,gen_pj_oil products,2024,1.9288,1.9288,0.0
+GUA_ENERGY,gen_pj_oil products,2025,2.1008,2.1008,0.0
+GUA_ENERGY,gen_pj_oil products,2026,2.0843,2.0843,0.0
+GUA_ENERGY,gen_pj_oil products,2027,2.1453,2.1453,0.0
+GUA_ENERGY,gen_pj_solar,2024,0.9205,0.9205,0.0
+GUA_ENERGY,gen_pj_solar,2025,0.958,0.958,0.0
+GUA_ENERGY,gen_pj_solar,2026,0.9998,0.9998,0.0
+GUA_ENERGY,gen_pj_solar,2027,1.9418,1.9418,0.0
+GUA_ENERGY,gen_pj_wind,2024,1.5241,1.5241,0.0
+GUA_ENERGY,gen_pj_wind,2025,1.5921,1.5921,0.0
+GUA_ENERGY,gen_pj_wind,2026,1.6552,1.6552,0.0
+GUA_ENERGY,gen_pj_wind,2027,3.2148,3.2148,0.0
+GUA_ENERGY,newcap_gw_bioenergy,2024,,,
+GUA_ENERGY,newcap_gw_bioenergy,2025,,,
+GUA_ENERGY,newcap_gw_bioenergy,2026,,,
+GUA_ENERGY,newcap_gw_bioenergy,2027,,,
+GUA_ENERGY,newcap_gw_coal and petcoke,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_coal and petcoke,2025,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_coal and petcoke,2026,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_coal and petcoke,2027,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_geothermal,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_geothermal,2025,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_geothermal,2026,0.00097,0.00097,0.0
+GUA_ENERGY,newcap_gw_geothermal,2027,0.00161,0.00161,0.0
+GUA_ENERGY,newcap_gw_hydro,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_hydro,2025,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_hydro,2026,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_hydro,2027,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_natural gas,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_natural gas,2025,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_natural gas,2026,0.0437,0.0437,0.0
+GUA_ENERGY,newcap_gw_natural gas,2027,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_oil products,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_oil products,2025,0.01766,0.01766,0.0
+GUA_ENERGY,newcap_gw_oil products,2026,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_oil products,2027,0.01381,0.01381,0.0
+GUA_ENERGY,newcap_gw_solar,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_solar,2025,0.00412,0.00412,0.0
+GUA_ENERGY,newcap_gw_solar,2026,0.05088,0.05088,0.0
+GUA_ENERGY,newcap_gw_solar,2027,0.05739,0.05739,0.0
+GUA_ENERGY,newcap_gw_wind,2024,0.0,0.0,0.0
+GUA_ENERGY,newcap_gw_wind,2025,0.00235,0.00235,0.0
+GUA_ENERGY,newcap_gw_wind,2026,0.00435,0.00435,0.0
+GUA_ENERGY,newcap_gw_wind,2027,0.10279,0.10279,0.0
+HON_ENERGY,gen_pj_bioenergy,2024,2.4895,2.4895,0.0
+HON_ENERGY,gen_pj_bioenergy,2025,2.7362,2.7362,0.0
+HON_ENERGY,gen_pj_bioenergy,2026,2.814,2.814,0.0
+HON_ENERGY,gen_pj_bioenergy,2027,2.8125,2.8125,0.0
+HON_ENERGY,gen_pj_coal and petcoke,2024,3.1388,3.1388,0.0
+HON_ENERGY,gen_pj_coal and petcoke,2025,3.2856,3.2856,0.0
+HON_ENERGY,gen_pj_coal and petcoke,2026,3.379,3.379,0.0
+HON_ENERGY,gen_pj_coal and petcoke,2027,3.4535,3.4535,0.0
+HON_ENERGY,gen_pj_geothermal,2024,1.0975,1.0975,0.0
+HON_ENERGY,gen_pj_geothermal,2025,1.2062,1.2062,0.0
+HON_ENERGY,gen_pj_geothermal,2026,1.1815,1.1815,0.0
+HON_ENERGY,gen_pj_geothermal,2027,1.1815,1.1815,0.0
+HON_ENERGY,gen_pj_hydro,2024,13.8032,13.8032,0.0
+HON_ENERGY,gen_pj_hydro,2025,13.8219,13.8219,0.0
+HON_ENERGY,gen_pj_hydro,2026,13.1978,13.1978,0.0
+HON_ENERGY,gen_pj_hydro,2027,13.1906,13.1906,0.0
+HON_ENERGY,gen_pj_natural gas,2024,,,
+HON_ENERGY,gen_pj_natural gas,2025,,,
+HON_ENERGY,gen_pj_natural gas,2026,,,
+HON_ENERGY,gen_pj_natural gas,2027,,,
+HON_ENERGY,gen_pj_oil products,2024,17.2792,17.2792,0.0
+HON_ENERGY,gen_pj_oil products,2025,19.089,19.089,0.0
+HON_ENERGY,gen_pj_oil products,2026,20.7116,20.7116,0.0
+HON_ENERGY,gen_pj_oil products,2027,21.1976,21.1976,0.0
+HON_ENERGY,gen_pj_solar,2024,4.133,4.133,0.0
+HON_ENERGY,gen_pj_solar,2025,4.3479,4.3479,0.0
+HON_ENERGY,gen_pj_solar,2026,4.4693,4.4693,0.0
+HON_ENERGY,gen_pj_solar,2027,5.1021,5.1021,0.0
+HON_ENERGY,gen_pj_wind,2024,2.3996,2.3996,0.0
+HON_ENERGY,gen_pj_wind,2025,2.5244,2.5244,0.0
+HON_ENERGY,gen_pj_wind,2026,2.5961,2.5961,0.0
+HON_ENERGY,gen_pj_wind,2027,2.9771,2.9771,0.0
+HON_ENERGY,newcap_gw_bioenergy,2024,,,
+HON_ENERGY,newcap_gw_bioenergy,2025,,,
+HON_ENERGY,newcap_gw_bioenergy,2026,,,
+HON_ENERGY,newcap_gw_bioenergy,2027,,,
+HON_ENERGY,newcap_gw_coal and petcoke,2024,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_coal and petcoke,2025,0.00491,0.02523,-0.02032
+HON_ENERGY,newcap_gw_coal and petcoke,2026,0.00312,0.0037,-0.00058
+HON_ENERGY,newcap_gw_coal and petcoke,2027,0.00249,0.00295,-0.00046
+HON_ENERGY,newcap_gw_geothermal,2024,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_geothermal,2025,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_geothermal,2026,0.00408,0.00408,0.0
+HON_ENERGY,newcap_gw_geothermal,2027,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_hydro,2024,,,
+HON_ENERGY,newcap_gw_hydro,2025,,,
+HON_ENERGY,newcap_gw_hydro,2026,,,
+HON_ENERGY,newcap_gw_hydro,2027,,,
+HON_ENERGY,newcap_gw_natural gas,2024,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_natural gas,2025,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_natural gas,2026,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_natural gas,2027,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_oil products,2024,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_oil products,2025,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_oil products,2026,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_oil products,2027,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_solar,2024,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_solar,2025,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_solar,2026,0.008,0.008,0.0
+HON_ENERGY,newcap_gw_solar,2027,0.03909,0.03909,0.0
+HON_ENERGY,newcap_gw_wind,2024,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_wind,2025,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_wind,2026,0.0,0.0,0.0
+HON_ENERGY,newcap_gw_wind,2027,0.01864,0.01864,0.0
+JAM_ENERGY,gen_pj_bioenergy,2024,,,
+JAM_ENERGY,gen_pj_bioenergy,2025,,,
+JAM_ENERGY,gen_pj_bioenergy,2026,,,
+JAM_ENERGY,gen_pj_bioenergy,2027,,,
+JAM_ENERGY,gen_pj_coal and petcoke,2024,,,
+JAM_ENERGY,gen_pj_coal and petcoke,2025,,,
+JAM_ENERGY,gen_pj_coal and petcoke,2026,,,
+JAM_ENERGY,gen_pj_coal and petcoke,2027,,,
+JAM_ENERGY,gen_pj_geothermal,2024,,,
+JAM_ENERGY,gen_pj_geothermal,2025,,,
+JAM_ENERGY,gen_pj_geothermal,2026,,,
+JAM_ENERGY,gen_pj_geothermal,2027,,,
+JAM_ENERGY,gen_pj_hydro,2024,0.4979,0.4979,0.0
+JAM_ENERGY,gen_pj_hydro,2025,0.4979,0.4979,0.0
+JAM_ENERGY,gen_pj_hydro,2026,0.4979,0.4979,0.0
+JAM_ENERGY,gen_pj_hydro,2027,0.67,0.67,0.0
+JAM_ENERGY,gen_pj_natural gas,2024,9.38,9.38,0.0
+JAM_ENERGY,gen_pj_natural gas,2025,9.477,9.477,0.0
+JAM_ENERGY,gen_pj_natural gas,2026,9.5791,9.5791,0.0
+JAM_ENERGY,gen_pj_natural gas,2027,9.3007,9.3007,0.0
+JAM_ENERGY,gen_pj_oil products,2024,3.9924,3.9924,0.0
+JAM_ENERGY,gen_pj_oil products,2025,4.0629,4.0629,0.0
+JAM_ENERGY,gen_pj_oil products,2026,4.1066,4.1066,0.0
+JAM_ENERGY,gen_pj_oil products,2027,3.9873,3.9873,0.0
+JAM_ENERGY,gen_pj_solar,2024,0.5622,0.5622,0.0
+JAM_ENERGY,gen_pj_solar,2025,0.5571,0.5571,0.0
+JAM_ENERGY,gen_pj_solar,2026,0.5622,0.5622,0.0
+JAM_ENERGY,gen_pj_solar,2027,0.9622,0.9622,0.0
+JAM_ENERGY,gen_pj_wind,2024,0.9921,0.9921,0.0
+JAM_ENERGY,gen_pj_wind,2025,0.9921,0.9921,0.0
+JAM_ENERGY,gen_pj_wind,2026,1.0063,1.0063,0.0
+JAM_ENERGY,gen_pj_wind,2027,1.0063,1.0063,0.0
+JAM_ENERGY,newcap_gw_bioenergy,2024,,,
+JAM_ENERGY,newcap_gw_bioenergy,2025,,,
+JAM_ENERGY,newcap_gw_bioenergy,2026,,,
+JAM_ENERGY,newcap_gw_bioenergy,2027,,,
+JAM_ENERGY,newcap_gw_coal and petcoke,2024,,,
+JAM_ENERGY,newcap_gw_coal and petcoke,2025,,,
+JAM_ENERGY,newcap_gw_coal and petcoke,2026,,,
+JAM_ENERGY,newcap_gw_coal and petcoke,2027,,,
+JAM_ENERGY,newcap_gw_geothermal,2024,,,
+JAM_ENERGY,newcap_gw_geothermal,2025,,,
+JAM_ENERGY,newcap_gw_geothermal,2026,,,
+JAM_ENERGY,newcap_gw_geothermal,2027,,,
+JAM_ENERGY,newcap_gw_hydro,2024,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_hydro,2025,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_hydro,2026,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_hydro,2027,0.0129,0.0129,0.0
+JAM_ENERGY,newcap_gw_natural gas,2024,0.01679,0.01679,0.0
+JAM_ENERGY,newcap_gw_natural gas,2025,0.00729,0.00729,0.0
+JAM_ENERGY,newcap_gw_natural gas,2026,0.00767,0.00767,0.0
+JAM_ENERGY,newcap_gw_natural gas,2027,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_oil products,2024,0.00464,0.00464,0.0
+JAM_ENERGY,newcap_gw_oil products,2025,0.10748,0.10748,0.0
+JAM_ENERGY,newcap_gw_oil products,2026,0.00051,0.00051,0.0
+JAM_ENERGY,newcap_gw_oil products,2027,0.07388,0.07388,0.0
+JAM_ENERGY,newcap_gw_solar,2024,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_solar,2025,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_solar,2026,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_solar,2027,0.0998,0.0998,0.0
+JAM_ENERGY,newcap_gw_wind,2024,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_wind,2025,0.0,0.0,0.0
+JAM_ENERGY,newcap_gw_wind,2026,0.00148,0.00148,0.0
+JAM_ENERGY,newcap_gw_wind,2027,0.0,0.0,0.0
+JAM_TRANSPORT,gen_pj_bioenergy,2024,,,
+JAM_TRANSPORT,gen_pj_bioenergy,2025,,,
+JAM_TRANSPORT,gen_pj_bioenergy,2026,,,
+JAM_TRANSPORT,gen_pj_bioenergy,2027,,,
+JAM_TRANSPORT,gen_pj_coal and petcoke,2024,,,
+JAM_TRANSPORT,gen_pj_coal and petcoke,2025,,,
+JAM_TRANSPORT,gen_pj_coal and petcoke,2026,,,
+JAM_TRANSPORT,gen_pj_coal and petcoke,2027,,,
+JAM_TRANSPORT,gen_pj_geothermal,2024,,,
+JAM_TRANSPORT,gen_pj_geothermal,2025,,,
+JAM_TRANSPORT,gen_pj_geothermal,2026,,,
+JAM_TRANSPORT,gen_pj_geothermal,2027,,,
+JAM_TRANSPORT,gen_pj_hydro,2024,,,
+JAM_TRANSPORT,gen_pj_hydro,2025,,,
+JAM_TRANSPORT,gen_pj_hydro,2026,,,
+JAM_TRANSPORT,gen_pj_hydro,2027,,,
+JAM_TRANSPORT,gen_pj_natural gas,2024,,,
+JAM_TRANSPORT,gen_pj_natural gas,2025,,,
+JAM_TRANSPORT,gen_pj_natural gas,2026,,,
+JAM_TRANSPORT,gen_pj_natural gas,2027,,,
+JAM_TRANSPORT,gen_pj_oil products,2024,,,
+JAM_TRANSPORT,gen_pj_oil products,2025,,,
+JAM_TRANSPORT,gen_pj_oil products,2026,,,
+JAM_TRANSPORT,gen_pj_oil products,2027,,,
+JAM_TRANSPORT,gen_pj_solar,2024,,,
+JAM_TRANSPORT,gen_pj_solar,2025,,,
+JAM_TRANSPORT,gen_pj_solar,2026,,,
+JAM_TRANSPORT,gen_pj_solar,2027,,,
+JAM_TRANSPORT,gen_pj_wind,2024,,,
+JAM_TRANSPORT,gen_pj_wind,2025,,,
+JAM_TRANSPORT,gen_pj_wind,2026,,,
+JAM_TRANSPORT,gen_pj_wind,2027,,,
+JAM_TRANSPORT,newcap_gw_bioenergy,2024,,,
+JAM_TRANSPORT,newcap_gw_bioenergy,2025,,,
+JAM_TRANSPORT,newcap_gw_bioenergy,2026,,,
+JAM_TRANSPORT,newcap_gw_bioenergy,2027,,,
+JAM_TRANSPORT,newcap_gw_coal and petcoke,2024,,,
+JAM_TRANSPORT,newcap_gw_coal and petcoke,2025,,,
+JAM_TRANSPORT,newcap_gw_coal and petcoke,2026,,,
+JAM_TRANSPORT,newcap_gw_coal and petcoke,2027,,,
+JAM_TRANSPORT,newcap_gw_geothermal,2024,,,
+JAM_TRANSPORT,newcap_gw_geothermal,2025,,,
+JAM_TRANSPORT,newcap_gw_geothermal,2026,,,
+JAM_TRANSPORT,newcap_gw_geothermal,2027,,,
+JAM_TRANSPORT,newcap_gw_hydro,2024,,,
+JAM_TRANSPORT,newcap_gw_hydro,2025,,,
+JAM_TRANSPORT,newcap_gw_hydro,2026,,,
+JAM_TRANSPORT,newcap_gw_hydro,2027,,,
+JAM_TRANSPORT,newcap_gw_natural gas,2024,,,
+JAM_TRANSPORT,newcap_gw_natural gas,2025,,,
+JAM_TRANSPORT,newcap_gw_natural gas,2026,,,
+JAM_TRANSPORT,newcap_gw_natural gas,2027,,,
+JAM_TRANSPORT,newcap_gw_oil products,2024,,,
+JAM_TRANSPORT,newcap_gw_oil products,2025,,,
+JAM_TRANSPORT,newcap_gw_oil products,2026,,,
+JAM_TRANSPORT,newcap_gw_oil products,2027,,,
+JAM_TRANSPORT,newcap_gw_solar,2024,,,
+JAM_TRANSPORT,newcap_gw_solar,2025,,,
+JAM_TRANSPORT,newcap_gw_solar,2026,,,
+JAM_TRANSPORT,newcap_gw_solar,2027,,,
+JAM_TRANSPORT,newcap_gw_wind,2024,,,
+JAM_TRANSPORT,newcap_gw_wind,2025,,,
+JAM_TRANSPORT,newcap_gw_wind,2026,,,
+JAM_TRANSPORT,newcap_gw_wind,2027,,,
+RD_ENERGY,gen_pj_bioenergy,2024,1.0564,1.0564,0.0
+RD_ENERGY,gen_pj_bioenergy,2025,1.0921,1.0921,0.0
+RD_ENERGY,gen_pj_bioenergy,2026,1.1291,1.1291,0.0
+RD_ENERGY,gen_pj_bioenergy,2027,1.1287,1.1287,0.0
+RD_ENERGY,gen_pj_coal and petcoke,2024,26.7112,26.7112,0.0
+RD_ENERGY,gen_pj_coal and petcoke,2025,27.6185,27.6185,0.0
+RD_ENERGY,gen_pj_coal and petcoke,2026,28.5555,28.5555,0.0
+RD_ENERGY,gen_pj_coal and petcoke,2027,29.22,29.22,0.0
+RD_ENERGY,gen_pj_geothermal,2024,,,
+RD_ENERGY,gen_pj_geothermal,2025,,,
+RD_ENERGY,gen_pj_geothermal,2026,,,
+RD_ENERGY,gen_pj_geothermal,2027,,,
+RD_ENERGY,gen_pj_hydro,2024,4.1872,4.1872,0.0
+RD_ENERGY,gen_pj_hydro,2025,4.1867,4.1867,0.0
+RD_ENERGY,gen_pj_hydro,2026,4.1863,4.1863,0.0
+RD_ENERGY,gen_pj_hydro,2027,4.1843,4.1843,0.0
+RD_ENERGY,gen_pj_natural gas,2024,31.0859,31.0859,0.0
+RD_ENERGY,gen_pj_natural gas,2025,32.1308,32.1308,0.0
+RD_ENERGY,gen_pj_natural gas,2026,33.2208,33.2208,0.0
+RD_ENERGY,gen_pj_natural gas,2027,33.994,33.994,0.0
+RD_ENERGY,gen_pj_oil products,2024,19.616,19.616,0.0
+RD_ENERGY,gen_pj_oil products,2025,20.4439,20.4439,0.0
+RD_ENERGY,gen_pj_oil products,2026,21.2799,21.2799,0.0
+RD_ENERGY,gen_pj_oil products,2027,21.7752,21.7752,0.0
+RD_ENERGY,gen_pj_solar,2024,8.239,8.239,0.0
+RD_ENERGY,gen_pj_solar,2025,8.5144,8.5144,0.0
+RD_ENERGY,gen_pj_solar,2026,8.8034,8.8034,0.0
+RD_ENERGY,gen_pj_solar,2027,9.7953,9.7953,0.0
+RD_ENERGY,gen_pj_wind,2024,4.0635,4.0635,0.0
+RD_ENERGY,gen_pj_wind,2025,4.1982,4.1982,0.0
+RD_ENERGY,gen_pj_wind,2026,4.3406,4.3406,0.0
+RD_ENERGY,gen_pj_wind,2027,4.8297,4.8297,0.0
+RD_ENERGY,newcap_gw_bioenergy,2024,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_bioenergy,2025,0.0004,0.0004,0.0
+RD_ENERGY,newcap_gw_bioenergy,2026,0.00103,0.00103,0.0
+RD_ENERGY,newcap_gw_bioenergy,2027,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_coal and petcoke,2024,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_coal and petcoke,2025,0.03716,0.03716,0.0
+RD_ENERGY,newcap_gw_coal and petcoke,2026,0.03837,0.03837,0.0
+RD_ENERGY,newcap_gw_coal and petcoke,2027,0.02721,0.02721,0.0
+RD_ENERGY,newcap_gw_geothermal,2024,,,
+RD_ENERGY,newcap_gw_geothermal,2025,,,
+RD_ENERGY,newcap_gw_geothermal,2026,,,
+RD_ENERGY,newcap_gw_geothermal,2027,,,
+RD_ENERGY,newcap_gw_hydro,2024,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_hydro,2025,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_hydro,2026,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_hydro,2027,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_natural gas,2024,0.01293,0.01293,0.0
+RD_ENERGY,newcap_gw_natural gas,2025,0.06748,0.06748,0.0
+RD_ENERGY,newcap_gw_natural gas,2026,0.07038,0.07038,0.0
+RD_ENERGY,newcap_gw_natural gas,2027,0.04993,0.04993,0.0
+RD_ENERGY,newcap_gw_oil products,2024,0.0,0.0,0.0
+RD_ENERGY,newcap_gw_oil products,2025,0.03274,0.03274,0.0
+RD_ENERGY,newcap_gw_oil products,2026,0.0388,0.0388,0.0
+RD_ENERGY,newcap_gw_oil products,2027,0.02756,0.02756,0.0
+RD_ENERGY,newcap_gw_solar,2024,0.37981,0.37981,0.0
+RD_ENERGY,newcap_gw_solar,2025,0.01439,0.01439,0.0
+RD_ENERGY,newcap_gw_solar,2026,0.01909,0.01909,0.0
+RD_ENERGY,newcap_gw_solar,2027,0.16032,0.16032,0.0
+RD_ENERGY,newcap_gw_wind,2024,0.00825,0.00825,0.0
+RD_ENERGY,newcap_gw_wind,2025,0.01382,0.01382,0.0
+RD_ENERGY,newcap_gw_wind,2026,0.01461,0.01461,0.0
+RD_ENERGY,newcap_gw_wind,2027,0.05019,0.05019,0.0

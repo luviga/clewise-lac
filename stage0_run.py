@@ -373,6 +373,10 @@ def patch_txt_data_file(txt_path: Path, param_name: str,
 # MAIN
 # =============================================================================
 
+STAGE0_BAT = '@echo off\nREM Stage 0 solver runs: every _S0_0 data file of the countries and scenarios in the tables.\nREM stage0_run.py writes this file again on each run, with this same text: one solve.py call per run, so the solver\nREM is the one of config/execution/solver.csv. The list of runs (label, model file, data file, output file) comes from\nREM lac_tables.py, which reads config/preparation/Config_country_codes.yaml and config/scenarios/scenario_catalogue.csv.\ncd /d "%~dp0"\n\nfor /f "usebackq tokens=1-4 delims=|" %%a in (`py lac_tables.py solver-runs S0`) do (\n    echo Running %%a...\n    py -I solve.py -m "%%b" -d "%%c" -o "%%d"\n    echo.\n)\n\necho.\necho All Stage 0 runs complete!\n'
+STAGE0_SH = '#!/bin/bash\n# Stage 0 solver runs: every _S0_0 data file of the countries and scenarios in the tables.\n# stage0_run.py writes this file again on each run, with this same text: one solve.py call per run, so the solver\n# is the one of config/execution/solver.csv. The list of runs (label, model file, data file, output file) comes from\n# lac_tables.py, which reads config/preparation/Config_country_codes.yaml and config/scenarios/scenario_catalogue.csv.\ncd "$(dirname "$0")"\n\npy lac_tables.py solver-runs S0 | while IFS=\'|\' read -r label model data out; do\n    echo "Running $label..."\n    py -I solve.py -m "$model" -d "$data" -o "$out"\n    echo ""\ndone\n\necho ""\necho "All Stage 0 runs complete!"\n'
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Stage 0: Patch .txt data files and prepare solver runs")
@@ -590,28 +594,17 @@ def main():
                 txt_rel = os.path.relpath(new_txt_path, root)
                 output_rel = txt_rel.replace(".txt", "_output.txt")
 
-                bat.append(f'echo Running {country_name} {scenario}{SUFFIX}...')
-                bat.append(f'glpsol -m "{model_rel}" -d "{txt_rel}" -o "{output_rel}"')
-                bat.append("")
+                # the batch and shell files list the run through lac_tables.py solver-runs S0 (below)
+                bat.append(f"{country_name} {scenario}{SUFFIX}: {model_rel} {txt_rel} {output_rel}")
 
-                sh.append(f'echo "Running {country_name} {scenario}{SUFFIX}..."')
-                sh.append(f'glpsol -m "{model_rel}" -d "{txt_rel}" -o "{output_rel}"')
-                sh.append("")
-
-    # Write batch scripts
-    bat.extend(["echo.", "echo All Stage 0 runs complete!", "pause"])
-    sh.extend(['echo ""', 'echo "All Stage 0 runs complete!"'])
-
+    # Write batch scripts (LAC_RUN_FIX step 6): the tracked text, one solve.py call per run of
+    # lac_tables.py solver-runs S0, so a run without a harness solves with the solver of config/execution/solver.csv;
+    # no pause at the end, so the file also runs without a console
+    print(f"  {len(bat)} solver runs prepared (listed by lac_tables.py solver-runs S0)")
     if not args.dry_run:
-        bat_path = root / "stage0_run_all.bat"
-        with open(bat_path, "w") as f:
-            f.write("\n".join(bat))
-        print(f"\n[Wrote] {bat_path}")
-
-        sh_path = root / "stage0_run_all.sh"
-        with open(sh_path, "w") as f:
-            f.write("\n".join(sh))
-        print(f"[Wrote] {sh_path}")
+        for name, text in (("stage0_run_all.bat", STAGE0_BAT), ("stage0_run_all.sh", STAGE0_SH)):
+            (root / name).write_bytes(text.encode("ascii"))
+            print(f"[Wrote] {root / name}")
 
     # Change audit
     if all_changes:

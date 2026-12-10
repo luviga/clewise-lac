@@ -157,10 +157,18 @@ py stage2_test_v2.py --stage0-denom _STAGE0_OUTPUT\STAGE0_DENOMINATORS.xlsx
 REM From MODELS_LAC_4/ in Anaconda prompt:
 py stage3_apply.py --root . --clean --uncap-pp-maxcap
 py stage3_test.py --root .
-stage3_run_all.bat
+stage3_run_all.bat BAU
+py stage3_apply.py --root . --hold-base-builds
+py -I gates --point final
+stage3_run_all.bat NDC LTS
 py stage3_emission_cap.py --root .
 py stage3_results.py --root .
 ```
+
+Run order (LAC_RUN_FIX2, decision F1 of 7 December 2026): BAU FINAL is solved first; `--hold-base-builds` then gives
+the NDC and LTS FINAL files the solved BAU new capacity of every technology through `scenario_start_year` (rule 8 of
+`stage4_apply.py`, `hold_base`); the check suite at the final point runs before the NDC and LTS solves.
+`stage3_run_all.bat` solves only the scenarios it is given (all without arguments).
 
 ### What stage3_apply.py does
 
@@ -266,12 +274,12 @@ older plan and is not used. `stage4_apply.py` writes data files from the FINAL f
 file for JAM_TRANSPORT, which Stage 3 does not patch) and never solves:
 
 ```
-py stage4_apply.py opt                                   # OPT_FINAL_0 from BAU_FINAL_0
-py stage4_apply.py ltsopt                                # LTSOPT_FINAL_0 from OPT_FINAL_0, placeholder limits
-py stage4_apply.py case fuel_high --scenarios BAU NDC LTS   # <scenario>_fuel_high_FINAL_0
-py stage4_apply.py case fuel_low --scenarios BAU NDC LTS
-py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS
-py stage4_apply.py ltsopt-limits --lts-output <solved LTS -o file> --country <Country>   # by the run, after LTS
+py stage4_apply.py opt                                   # OPT_FINAL_0 from BAU_FINAL_0 and the solved BAU
+py stage4_apply.py ltsopt                                # LTSOPT_FINAL_0 from LTS_FINAL_0 and the solved LTS
+py stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT   # <scenario>_fuel_high_FINAL_0
+py stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
+py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
+py stage4_apply.py base-check --out <folder>/base_feasibility_check.csv   # the solved base meets every limit
 py -I gates --point final --stage4                       # the suite on the base FINAL files and every Stage 4 file
 ```
 
@@ -283,49 +291,306 @@ py -I gates --point final --stage4                       # the suite on the base
 | `config/scenarios/rules/build_rate_limits.csv` | per country and plant group the largest single-year addition of installed capacity, 2000 to 2024, with its source and locator (OPT rule 7) |
 | `config/scenarios/stage4_cases.csv` | the cases `fuel_high`, `fuel_low`, `dry_hydro` (three rows, one per change): parameter, technologies and value table |
 | `inputs/scenarios/fuel_prices_cases.csv` | central, high (WEO 2025 Current Policies) and low (WEO 2025 Net Zero) fuel prices of every row of the central build |
-| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor of 2001 to 2024 over the mean, each year on mid-year capacity (Ember yearly data) |
+| `inputs/scenarios/dry_hydro_factors.csv` | per country the lowest annual hydro capacity factor over the mean, each year on mid-year capacity: Ember yearly data (2001 to 2024) and the grid operator's record; column `factor` is the operator's where its record has at least `dry_factor_min_operator_years` years, else Ember's |
 | `config/scenarios/emission_labels.csv` group `energy_cap` | the labels of the LTS-OPT limit for each country |
 
-OPT definition (decisions of 1 and 2 December 2026): OPT is the least-cost way to meet the BAU demand with the
-technologies the country's BAU model offers. LTS-OPT is OPT plus the run-written emission limit, so every rule holds
-for both.
+OPT definition (decisions of 1 and 2 December 2026, rule 4 replaced and rule 8 added on 6 December 2026): OPT is the
+least-cost way to meet the BAU demand with the technologies the country's BAU model offers, released from BAU little
+by little. LTS-OPT is the LTS with its measures (demands, end-use inputs and measures of LTS), released from LTS by
+the same rules until it is almost free and never fully free, plus an emission limit: it is written from the LTS FINAL
+file and the solved LTS as OPT is written from the BAU FINAL file and the solved BAU (rule 2 reads the compiled LTS,
+rule 5 the Stage 2 frozen outputs of LTS, rules 7 and 8 the solved LTS builds). Every rule below holds for both; "the
+base" is BAU for OPT and LTS for LTS-OPT.
 
-1. Same as BAU: demands, history through `history_end_year`, costs, existing plants and their retirement (OPT starts
-   from the BAU FINAL file and changes only keys after `history_end_year`).
+1. Same as the base: demands, history, costs, existing plants and their retirement; through `scenario_start_year`
+   (stage controller) every key equals the base, except the build limits of rule 8.
 2. Menu of power plants: a power plant whose maximum capacity is 0 in every year after `history_end_year` in the
-   compiled BAU (the file before Stage 3) keeps 0; hydrogen stays out. Rows `OPT2` (computed) and `R02`, `R02b`.
+   compiled base (the file before Stage 3) keeps 0 after `scenario_start_year`, but never less than its capacity in
+   the solved base (raised by the solver tolerance (solver_abs_tol) and rounded up at the sixth significant digit), so the solved base stays a solution; hydrogen stays
+   out. Rows `OPT2` (computed) and `R02`, `R02b`.
 3. Cost: a power plant or vehicle type with no capital cost above `placeholder_cost_at_or_below` in any year after
    `history_end_year` keeps every limit it has in BAU. Row `OPT3` (computed); suite check R13 fails when an OPT or
    LTSOPT file leaves such a technology open.
-4. Released: the Stage 3 share limits of power plants and the limits of vehicle types inside a vehicle class. Rows
-   `R06`, `R07`, `R09`.
+4. Released little by little (decisions D2 to D4 of 6 December 2026): the Stage 3 share limits of power plants and
+   the limits of vehicle types inside a vehicle class (rows `R06`, `R07`, `R09`). With s = `scenario_start_year` and N
+   = `release_years` of the stage controller, f(y) = 1 up to s and max(0, 1 - (y - s) / N) after: a lower limit or
+   minimum capacity is the released value plus f(y) times (base value minus released value), never above the base
+   value, so the floors that hold the scenario on its base fall in N equal yearly steps and are gone from the Nth year
+   after s; an upper limit or maximum capacity keeps the base value up to s and takes its released value after s.
 5. Kept: the frozen output of existing hydro as a floor (row `R06`, released to the Stage 2 sheet FLOOR_LOWER); the
    BAU upper limit of biomass, bagasse, biogas and geothermal plants (`R05`); residual capacity (`R01`); committed
    builds (`R03`, `R03b`).
 6. Transport structure: the limits of vehicle class and mode technologies stay as in BAU (row `OPT6a`, computed: a
    technology with `R09` keys whose output fuel carries a demand), so OPT chooses the vehicle type inside each class
    and never moves travel between classes or modes. JAM_TRANSPORT keeps every BAU limit (row `OPT6b`).
-7. Pace (decision of 2 December 2026): no plant group is built faster than the country's largest single-year
-   addition on record, 2000 to 2024, or than its own BAU, NDC and LTS pathways build it, whichever is larger (row
-   `OPT7`, computed set `record_or_pathway_pace`). The pathway pace of a group is the largest yearly build it needs in
-   the FINAL files of the `in_use` scenarios of the catalogue, over every year after the first projection year: the
-   increase of the capacity that produces the sum of its activity lower limits, where that increase exceeds the fall
-   of its residual capacity (`stage4_apply.pathway_pace`, computed every run, stored in no table). A group with no
-   record takes the pathway pace; a group with neither gets no limit. The limit is written as
-   TotalAnnualMaxCapacityInvestment on every power plant of the group in every year after `history_end_year`; a larger
-   committed build of the BAU FINAL file or a smaller maximum it already holds stays.
+7. Pace (decisions of 2 and 6 December 2026): the group limit is the larger of the country's largest single-year
+   addition on record, 2000 to 2024, and the group's pathway pace (row `OPT7`, computed set `record_or_pathway_pace`).
+   The pathway pace of a group is the largest yearly build it needs in the FINAL files of the `in_use` scenarios of
+   the catalogue, over every year after `scenario_start_year`: the increase of the capacity that produces the sum of
+   its activity lower limits, where that increase exceeds the fall of its residual capacity
+   (`stage4_apply.pathway_pace`, computed every run, stored in no table). A group with no record takes the pathway
+   pace; a group with neither gets no limit. Each plant of the group gets, as TotalAnnualMaxCapacityInvestment in every
+   year after `scenario_start_year`, the larger of the group limit divided by the number of plants of the group on the
+   menu of the scenario (ASSUMPTION: a group's yearly additions are shared equally among its plant types) and the
+   largest new capacity of the plant in any year after `scenario_start_year` in the solved base; a larger committed
+   build of the base FINAL file or a smaller maximum it already holds stays.
+8. No building in the past (6 December 2026): in every year up to `scenario_start_year` every power plant gets, as
+   TotalAnnualMaxCapacityInvestment, its solved new capacity of that year in the base, raised by the solver tolerance (solver_abs_tol) and rounded up at the sixth
+   significant digit and never below the committed build.
 
-Dry hydro case (`stage4_cases.csv`, three rows), in every year after `history_end_year`, on any base file: the
+Feasibility gate (`stage4_apply.py base-check`, before any Stage 4 solve): every limit of each OPT and LTSOPT file
+(the limit parameters of the thresholds table and the emission limits) is met by the solved values of its base within
+`rel_tol` and `solver_abs_tol`, so the solved base is a solution of the new file; a failure exits 1 and the rule that
+wrote the limit is fixed, not the limit.
+
+A case differs from its base scenario only after `scenario_start_year`: the fuel price rows and the dry hydro
+factors of the years up to it keep the base values.
+
+Dry hydro case (`stage4_cases.csv`, three rows), in every year after `scenario_start_year`, on any base file: the
 CapacityFactor of every hydro plant times the country factor; the activity lower and upper limits of every hydro plant
 times the same factor (a limit at or above the declared no-limit value stays); the activity upper limit of every
 fossil power plant released to the declared no-limit value, while its lower limit stays. A fossil plant held at
 capacity 0 by OPT rule 2 keeps its limits; every other technology keeps its limits. On BAU, NDC and LTS it scales the
 Stage 3 pins; on OPT it scales the hydro floor and finds the fossil upper limits already released.
 
-LTS-OPT limit: AnnualEmissionLimit of each `energy_cap` label in every year after `history_end_year` equals the
-solved LTS energy emissions of the label and year of the same run (read with `stage3_results.parse_glpk_output`).
-The LTSOPT file holds the no-limit default there, marked by a comment line, until the run writes the values.
-Which scenarios each case runs on, the solver and the run order belong to LAC_RUN.
+LTS-OPT limit: AnnualEmissionLimit of each `energy_cap` label in every year (through `scenario_start_year` too, so the
+least-cost solve cannot move emissions into the years before the limit; LAC_RUN_FIX) equals the
+solved LTS energy emissions of the label and year of the same run (read with `stage3_results.parse_glpk_output`),
+raised by the solver tolerance (solver_abs_tol) and rounded up at the sixth significant digit; `stage4_apply.py ltsopt` writes them with the file, from the solved LTS
+output beside the LTS FINAL file.
+
+### Stage 4 run order (LAC_RUN, December 2026)
+
+The cases run on BAU, NDC, LTS and OPT, never on LTS-OPT (decision of 2 to 5 December 2026). OPT and LTS-OPT are
+written from the solved base, so Stage 3 (and the JAM_TRANSPORT base solves) come first (LAC_RUN_FIX, 6 December
+2026):
+
+```
+py -I stage4_run.py --steps base --log <folder>/stage4_solves.csv          # JAM_TRANSPORT BAU, NDC, LTS
+py stage4_apply.py opt
+py stage4_apply.py ltsopt
+py stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT
+py stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
+py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
+py stage4_apply.py base-check --out <folder>/base_feasibility_check.csv
+py -I gates --point final --stage4
+py -I stage4_run.py --steps opt ltsopt cases --jobs 3 --log <folder>/stage4_solves.csv
+```
+
+`stage4_run.py` solves through `solve.py`, one step after the other, writing each output beside its data file as
+Stage 3 does (`<folder>_output.txt`). The models are the energy-chain models of `config/gates/models.csv`; the folders
+and the order come from `scenario_catalogue.csv` and `stage4_cases.csv`:
+
+1. `base`: the `in_use` scenarios of the models without Stage 3 (JAM_TRANSPORT), from their compiled `_0` files;
+2. `opt`: OPT of every model;
+3. `ltsopt-limits`: `stage4_apply.py ltsopt-limits` for each country with an energy model, from the solved LTS output
+   of the run (writes again the limits `stage4_apply.py ltsopt` already wrote; not needed in the order above);
+4. `ltsopt`: LTSOPT of every model; JAM_TRANSPORT has no `energy_cap` label and keeps the no-limit value;
+5. `cases`: every case of `stage4_cases.csv` on the `in_use` scenarios and OPT, every model.
+
+`--steps` runs named steps only, `--files` named data files only. A solve that is not OPTIMAL is recorded and the run
+goes on with every solve that does not depend on it.
+
+---
+
+## Solver (LAC_RUN, December 2026)
+
+Every solve of Stages 0, 3 and 4 goes through one entry point, `solve.py`, and the solver is one cell of a table:
+
+```
+py -I solve.py -m <model> -d <data> -o <output>
+```
+
+| Key of `config/execution/solver.csv` | What it holds |
+|---|---|
+| `solver` | `cplex` or `glpk`: the solver of every solve of a run |
+| `cplex_threads`, `cplex_random_seed` | the CPLEX settings of the OSTRAM recipe (Climate-Lead-Group/OSTRAM, LAC execution settings) |
+| `two_solver_objective_rel_tol` | the share by which two solvers of the same linear problem may differ on the objective |
+
+- `glpk`: `glpsol -m <model> -d <data> -o <output>` and nothing else.
+- `cplex` (the OSTRAM recipe): `glpsol --wlp <output>.lp --check` writes the problem, `cplex -c` solves it (logfile,
+  read, threads, randomseed, parallel 1 for a deterministic solve, optimize, write `<output>.sol`), and `solve.py`
+  writes `<output>` in the layout of a GLPK `-o` file: the header lines (`Status:` and `Objective:` with GLPK's words
+  and digits) and the column section with every variable under its MathProg name and its values on the next line, so
+  `stage3_results.parse_glpk_output`, `stage0_collect_outputs.py` and `stage4_apply.py ltsopt-limits` read it
+  unchanged. The columns follow CPLEX's order and the row section is not written. A problem CPLEX finds infeasible
+  gets the status glpsol prints for it (`UNDEFINED`, objective 0) and a conflict from CPLEX's conflict refiner in
+  `<output>.conflict.txt`. The problem file is deleted after the solve; a solution file over 500 MB after its
+  conversion. With `cplex`, the model's own post-solve tables (`SelectedResults.csv`) are not written.
+- The environment variable `LAC_SOLVE_LOG` names a CSV file to which every solve appends one row (time, data file,
+  solver, status, objective, seconds, CPLEX log file).
+- Both solvers are found by name on PATH. `stage0_run_all.bat`, `stage0_run_all.sh` and `stage3_run_all.bat` call
+  `solve.py`; `stage0_run.py` writes the Stage 0 batch and shell files again with the same text, so a run without a
+  harness follows the solver table. The batch files end without `pause`. The B1 runners keep their own `glpsol`
+  call: no later step reads a B1 solve output.
+- Two-solver gate: before a run with `cplex`, one model is solved with both solvers through `solve.py`; CPLEX must be
+  found, OPTIMAL and within `two_solver_objective_rel_tol` of GLPK on the objective. Otherwise the cell is set to
+  `glpk` and the whole run uses GLPK. Switching the solver is the one cell `solver`.
+- Tests: `py test_solve.py` (the small model of `tests/solve/`; a test that needs CPLEX is skipped when `cplex` is not
+  on PATH).
+
+---
+
+## Result tables (LAC_RUN, December 2026)
+
+```
+py -I results_tables.py <folder> --pace <folder>/pace_limits_by_group.csv
+py -I gates --point results --results-file <folder>/results_summary.csv --out <folder>/gates_results
+```
+
+`results_tables.py` reads the outputs of Stage 3 (BAU, NDC and LTS from the FINAL files), of the models without
+Stage 3 (their compiled files) and of Stage 4 (OPT, LTSOPT and the cases), and writes in the named folder:
+
+| File | What it holds |
+|---|---|
+| `results_summary.csv` | one row per model, scenario, case (empty for the base scenarios) and year: total discounted cost, energy emissions per `energy_report` label and their total, renewable share of power plant generation, generation and new capacity by plant group; the format the `results` point reads |
+| `paper_indicators.csv` | long format (country, model, scenario, case, year, indicator, value, unit): energy emissions by label and in total, generation, new capacity, renewable share, final fuel use by fuel, total and cumulative discounted cost and its parts (capital net of salvage, fixed, variable, fuel, emission penalty) by cost group; every indicator also as its difference from BAU of the same model and case; rows of model `country total` |
+| `technology_activity.csv` | activity and capital cost of every power plant, every year (read by X5) |
+| `build_limit_binding.csv` | OPT, LTSOPT and the cases on OPT: every power plant and year where new capacity reaches TotalAnnualMaxCapacityInvestment, with its plant group and the basis of the OPT rule 7 limit |
+| `fuel_balance.csv` | every fuel that power plants produce, every run and year: production, use by technologies and demand (read by X9) |
+| `capacity_left_out.csv` | the power plants left out of the new capacity columns and indicators (capital cost absent or at or below `placeholder_cost_at_or_below` after `history_end_year`, the plants X5 reads), with their new capacity and activity |
+| `smoothness.csv` | per model and scenario without a case, the three largest year-to-year changes of energy emissions and of generation by plant group whose later year is after `history_end_year` |
+
+Groups come from `config/scenarios/technology_types.csv`: `plant_group` (plant groups by name token, first matching
+row in table order, else `other`), `cost_group` (power plants, fuel supply and imports, vehicles, other, by name
+prefix, first matching row, else `other`), and the renewable share from `hydro_token` and `renewable_token`. Final
+fuel use is the use of a fuel that a fuel supply or import technology, or a transmission or distribution technology,
+produces, by every technology outside those groups and the power plants. Each output read is kept beside it as
+`<output>.extract.pkl` and used again while the output is unchanged.
+
+Country totals: `config/results/country_totals.csv` says which models enter the total of their country (column
+`in_country_total`). Jamaica's energy, emissions and costs come from JAM_ENERGY alone; JAM_TRANSPORT is reported in
+its own rows (country Jamaica, model JAM_TRANSPORT) and never summed into a Jamaica total (decision of 5 December
+2026).
+
+Results point: X1 to X4 read `results_summary.csv` keyed by country, model and scenario label (the scenario, or
+`<scenario>_<case>` for a case), so two models of one country and the cases stay apart. X5 (FAIL): every power plant
+whose capital cost is absent from the solved data file or at or below `placeholder_cost_at_or_below` in any year after
+`history_end_year` has zero activity, within `abs_tol`, in every year after `history_end_year` of every solved
+scenario and case (`technology_activity.csv` beside the results summary).
+
+LAC_RUN_FIX (decisions D1, D2 and D5 of 6 December 2026) adds five FAIL checks: X6, through `scenario_start_year` every
+scenario and case has the energy emissions and renewable share of BAU within `x6_identity_rel_tol` (labels of the start
+year exceptions left out); X7, after it NDC and LTS emit at most BAU plus `x3_tolerance`; X8, in BAU, NDC, LTS, OPT
+and LTSOPT no year-to-year change of energy emissions above `x1_emissions_jump` whose later year is after the start
+year (X1 lists the other pairs); X9, no fuel that power plants produce is produced beyond demand plus use by more than
+`x9_unused_share` (`fuel_balance.csv`); X10, no result at or above `no_limit_at_or_above`, money left out.
+
+## Start year and the plant generation a year needs (LAC_RUN_FIX, December 2026)
+
+Start year (decision D1 of 6 December 2026): through `scenario_start_year` of the stage controller every scenario
+equals BAU; scenarios differ from the year after. A value of NDC or LTS stays different before then only where a
+published document dates it there and the start year exceptions table (`config/scenarios/rules`) lists the key. The
+rule acts at the origin: the B1 runners copy the BAU values of those years into every other scenario before they print
+(`lac_tables.apply_start_year_rule`), the measures of a policy scenario move away from BAU after the start year at the
+earliest (`lac_tables.policy_start_year` on the initial year of the measures and on the linear adoption and mode shift
+lines), a biofuel blend line starts at the start year from the BAU share (`lac_tables.blend_shares`), and
+`scenario_rules.py` and `stage3_apply.py` hold the same rule on the compiled and the FINAL files. Suite check R14
+proves it on every file, the Stage 4 files included.
+
+Plant generation (decision D2): the generation the controller shares multiply in a year after `history_end_year` is
+the generation the demand of that year needs with the controller's mix. `stage0_collect_outputs.py` measures in each
+Stage 0 solve the electricity delivered after transmission and distribution (delivery factor of each plant's output
+fuel, `STAGE0_DELIVERY.csv`) and the plant need (delivered electricity less the non-plant supply, such as imports, at
+its anchor-year share; columns of `STAGE0_DENOMINATORS.xlsx`); `stage2_apply_v2.py` gives the plants the lower limits
+that deliver that need with the controller shares: one factor for every plant of a year, so the shares and the renewable share targets are kept exactly.
+
+## Normal hydrology, rule 8 in every scenario, routes, free output (LAC_RUN_FIX2, December 2026)
+
+Decisions of 7 December 2026: F1, every scenario and case keeps the solved BAU new capacity through
+`scenario_start_year`; F2, BAU shares rest on normal hydrology and drought belongs only to the dry hydro case; F3,
+normal hydrology is the mean of the last ten history years from each country's grid operator or regulator; no
+backstop in any solved file.
+
+- Normal hydrology (`normal_hydrology.py`, tables in `inputs/history`): the operator records by plant group and the
+  installed hydro capacity per year (`normal_hydrology_records.csv`, sources in `normal_hydrology_sources.csv`, record
+  groups that cover several plant groups in `normal_hydrology_groups.csv`) give the normal hydro capacity factor (mean
+  over `normal_hydrology_first_year` to `normal_hydrology_last_year` of the stage controller) and the normal share of
+  each other plant group in the non-hydro generation (`normal_hydrology.csv`, written by `py normal_hydrology.py`,
+  which also writes the operator columns and the factor used of `inputs/scenarios/dry_hydro_factors.csv`: lowest hydro
+  capacity factor of the record over the normal one). Stage 1 and Stage 2 use them in every year after
+  `history_end_year`: the hydro freeze of existing plants is the normal capacity factor times the hydro capacity in
+  service in `anchor_year` times `capacity_pj_per_gw_year`; the other plants take the normal shares of their groups,
+  split by their anchor-year proportions; the fossil decline starts from these shares (rule A replaces this in the
+  plateau years since LAC_RUN_FIX3, below). A BAU row of the Stage 2
+  correction files after the history years stays only with a published source; the others are comment lines.
+- Plant need (`stage0_collect_outputs.py`): the non-plant supply (imports) is counted at its anchor-year share only up
+  to what its activity and capacity limits let it give, and a backstop (a technology with a cost at or above
+  `backstop_cost_at_or_above`) is never counted as supply.
+- Rule 8 (`stage4_apply.hold_base`): every technology, every year up to the start year: maximum investment the solved
+  ceiling of the base new capacity, minimum investment the solved new capacity rounded down at the sixth significant
+  digit less `solver_abs_tol`. Used by OPT and LTSOPT, by the cases on BAU, NDC and LTS (`stage4_apply.py case`) and by
+  `stage3_apply.py --hold-base-builds`. `base-check` also proves that the solved BAU meets every limit of the NDC and
+  LTS FINAL files and of every case through the start year. R4 and R14 leave these build limits out.
+- Routes (`scenario_rules.py`, rule B of `config/scenarios/rules/route_rules.csv`): a domestic production route of a
+  fuel (group `domestic_production_prefix` of `config/scenarios/technology_types.csv`) that the national energy
+  balance shows with no production in any history year gets an activity upper limit of 0 in every year of every
+  scenario. Two routes that make one fuel with equal combustion factors would be booked on one label (rule A); no pair
+  of the models needs it.
+- Free output (`stage3_apply.py`): a power plant whose output costs nothing in the year (no variable cost and no input
+  fuel) gets the upper activity limit lower limit times `free_output_upper_factor`, every other plant lower limit
+  times `lower_to_upper_factor`, so that output the solver is indifferent to cannot leave electricity unused (X9).
+- Results: `results_tables.py` writes `backstop_activity.csv` (every backstop, every run and year); X11 (FAIL) requires
+  zero backstop activity in every solved file. X8 reads `config/gates/published_steps.csv`: a pair of years listed
+  there (a step that a published value dates) is a WARN.
+
+## Rule A for the plateau years, check X12, dry factors (LAC_RUN_FIX3, December 2026)
+
+Decision of 7 December 2026 (option A): for BAU in 2025 and 2026, and so for every scenario through
+`scenario_start_year`, each power plant keeps its anchor-year share of plant generation; hydro goes to its normal
+output, split among the hydro plants by their anchor-year output; the fossil plants take the difference in proportion to
+their anchor-year output, and the other non-hydro plants take what the fossil plants cannot give. The ten-year mean is
+used for hydro only. This replaces the normal shares of the plant groups of LAC_RUN_FIX2 in the plateau years (the
+normal shares rows of `normal_hydrology.csv` and `normal_hydrology.normal_shares` stay, used by nothing).
+
+- Anchor activity (`normal_hydrology.anchor_activity`): the activity the inputs fix for `anchor_year`
+  (`TotalTechnologyAnnualActivityLowerLimit` of `B1_Output_Params/<BAU>` where the same folder gives an upper limit
+  within `lower_to_upper_factor` of it), else the output of the Stage 0 BAU solve of the same run in `anchor_year`
+  (`_STAGE0_OUTPUT/STAGE0_SHARES.csv`). The recommended shares of Stage 0 still give the history years.
+- Stage 1 (`stage1_share_analyzer_v16.py`): the plateau years take `normal_hydrology.rule_a_shares` on the Stage 0 BAU
+  generation of the year; the projection after `cutoff_year` starts from the rule A shares of `cutoff_year`; the hydro
+  freeze of every later year is the normal hydro output split by the anchor-year output (`hydro_split`).
+- Stage 2 (`stage2_apply_v2.py`): the same hydro freeze; a correction row of a plateau year before `cutoff_year` does
+  not move the start of the forward rule; a partial correction row of a plateau year (Guatemala hydro 2025, observed)
+  sets its plants and gives the difference to the fossil plants (`normal_hydrology.rule_a_fixed`).
+- Check X12 (`gates/results.py`): at the results point, every model, scenario and case, years `anchor_year` + 1 to
+  `scenario_start_year`: each non-hydro, non-fossil plant with at least `join_min_pj` in `anchor_year` follows the change
+  of total plant generation within `join_ratio_tolerance`; the fossil plants together pass the same test once the
+  departure of hydro from the change of total generation is added back; new capacity of each plant group of
+  `config/scenarios/rules/build_rate_limits.csv` is at most its record year of additions, or the committed builds of
+  `config/gates/join_committed_builds.csv` where they need more; the step from `scenario_start_year` to the next year
+  takes the X8 limit. At the final point the input form compares the Stage 2 BAU shares of the plateau years with rule A
+  within `join_share_tolerance`. `results_tables.py` writes the new capacity of every plant in `technology_activity.csv`.
+- `stage3_test.py` T3 and T4 compare the years up to `scenario_start_year` of every scenario other than the base with
+  the base controller rows (the start year rule).
+- Dry factors (`normal_hydrology.write_dry_factors`): the operator's factor where its record has at least
+  `dry_factor_min_operator_years` years (stage controller), else the Ember factor.
+
+## Rule K, the plant need of plants without output, check X13 (LAC_RUN_FIX4, December 2026)
+
+- Rule K (`normal_hydrology.fossil_capacity_factor_floor`, switched on by the row `fossil_capacity_factor_floor` =
+  `anchor_year` of `config/scenarios/rules/stage_controller.csv`): a fossil plant whose anchor-year output is above the
+  output its capacity in service gives at a plateau year's capacity factor gets, in every year after `anchor_year` and
+  every time slice, a capacity factor of at least its `anchor_year` value. The condition is tested with the capacity
+  factors before the rule; the values come from `B1_Output_Params/<BAU>` and the Stage 0 BAU solve of the same run,
+  every run. A plant that can still give its own anchor-year output keeps its factors, even where its anchor share of
+  a grown generation asks for more: a higher factor applies to new capacity of the plant too and makes it cheaper per
+  PJ in every later year.
+  `output_potential` uses the capacity factors after the rule (`rule_a_inputs`), so rule A, the hydro freeze and the
+  fill see the potential the solver gets; `stage3_apply.py` writes the same capacity factors into every FINAL data file
+  (`write_capacity_factor_floor`) and the Stage 4 files inherit them. The `B1_Output_Params` tables and the Stage 0
+  files keep their values.
+- Plant need (`stage2_apply_v2.needed_lower`): in a year whose Stage 0 solve gives delivery factors, a plant without
+  one (it produces none of the fuels the plant need counts, as the emission-only plants of Ecuador) delivers nothing
+  to the need; the plants that deliver meet it. Before, such a plant counted with factor 1 and the plants that deliver
+  were scaled short of the need, so the solver bought a lossless route around the grid losses.
+- Check X13 (`gates/results.py`, WARN, results point): `results_tables.py` writes `capacity_use.csv` (every model, the
+  base scenario without a case, every technology, years `history_end_year` to `scenario_start_year`: capacity, new
+  capacity, activity, capital cost and required investment of the data file, cost group). For each year after
+  `history_end_year` up to `scenario_start_year`, the new capacity less the required investment and the committed
+  builds of `config/gates/join_committed_builds.csv`, times the capital cost, is read when it is at least
+  `join_capital_min_musd`; a row is written when the capacity or the activity of the year before is zero, or the
+  capacity grows faster than the activity by more than `join_capacity_use_tolerance`.
 
 ---
 

@@ -17,20 +17,43 @@ table:
   inputs/scenarios/dry_hydro_factors.csv    the dry hydro year factor of each country
   _STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx sheet FLOOR_LOWER: frozen output and committed builds of power plants
 
-Commands (from the repository root; nothing is solved):
-  py stage4_apply.py opt                      OPT_FINAL_0 of every energy-chain model from the BAU FINAL file
-  py stage4_apply.py ltsopt                   LTSOPT_FINAL_0 from the OPT file plus AnnualEmissionLimit rows on the
-                                              labels of group energy_cap after history_end_year, holding placeholder
-                                              values (the no-limit default) until the run writes them
+Commands (from the repository root; nothing is solved, but OPT and LTSOPT read the solved base scenario):
+  py stage4_apply.py opt                      OPT_FINAL_0 of every energy-chain model from the BAU FINAL file and the
+                                              solved BAU output beside it
+  py stage4_apply.py ltsopt                   LTSOPT_FINAL_0 from the LTS FINAL file and the solved LTS output beside
+                                              it, by the same rules as OPT, plus AnnualEmissionLimit rows on the labels
+                                              of group energy_cap after scenario_start_year: the solved LTS emissions
   py stage4_apply.py ltsopt-limits --lts-output <glpsol -o file of the solved LTS> --country <Country>
-                                              writes the LTSOPT limits of one country from the solved LTS energy
-                                              emissions of the same run (used by LAC_RUN)
+                                              writes the LTSOPT emission limits of one country again from an LTS output
   py stage4_apply.py case <fuel_high|fuel_low|dry_hydro> --scenarios BAU NDC LTS ...
                                               <scenario>_<case>_FINAL_0 from the FINAL file of each named scenario
+  py stage4_apply.py base-check [--out FILE]  feasibility gate before the Stage 4 solves: every limit of each OPT and
+                                              LTSOPT file is met by the solved values of its base scenario (BAU for OPT,
+                                              LTS for LTSOPT) within rel_tol and solver_abs_tol; every limit of a year up
+                                              to scenario_start_year of the NDC and LTS FINAL files and of every case
+                                              file on BAU, NDC and LTS is met by the solved BAU (LAC_RUN_FIX2, F1);
+                                              exit 1 on a failure
+
+Release of OPT and LTSOPT (decisions D2, D3 and D4 of 6 December 2026; stage controller scenario_start_year s and
+release_years N): through s the file equals its base scenario, except the build limits, which hold the solved
+builds of the base scenario of those years (rule 8, no building in the past: hold_base). After s a limit key of class
+pin is released little by little with the factor f(y) = max(0, 1 - (y - s) / N): a lower limit or minimum capacity
+is released value + f(y) x (base value - released value), never above the base value; an upper limit or maximum
+capacity takes its released value. OPT rule 7 gives each plant of a plant group, after s, the larger of the group
+limit shared equally among the plants of the group on the menu of the scenario, and the largest build of the plant in
+any year after s in the solved base scenario.
 Options: --countries ..., --root DIR, --log FILE (append one line per file written), --classes-out FILE (opt: the
 class of every limit key).
 
 A model without Stage 3 (JAM_TRANSPORT) has no FINAL file; its compiled <scenario>_0 file is the base.
+
+Rule 8 (hold_base; decision F1 of 7 December 2026): every scenario and case keeps the solved new capacity of BAU
+through scenario_start_year. For every technology of the file and every year up to s, TotalAnnualMaxCapacityInvestment
+is the solved new capacity of the base raised by solved_ceiling and TotalAnnualMinCapacityInvestment is it lowered
+by solved_floor (half a printed unit or solver_abs_tol, then rounded down at the sixth significant digit, not below
+0). The base is the solved BAU for OPT, for the NDC
+and LTS FINAL files (stage3_apply.py --hold-base-builds) and for the cases on BAU, NDC and LTS; the solved LTS (equal
+to BAU through s) for LTSOPT.
 """
 from __future__ import annotations
 
@@ -202,14 +225,131 @@ class DataFile:
 
 
 def fmt(v):
+    """Text of a value: FILE_DIGITS decimals, or 12 significant digits where those decimals would change the value
+    (a small value rounded up at its sixth significant digit keeps it)."""
     v = float(v)
     if v == int(v) and abs(v) < 1e12:
         return str(int(v))
-    return f"{v:.{FILE_DIGITS}f}".rstrip("0").rstrip(".")
+    t = f"{v:.{FILE_DIGITS}f}".rstrip("0").rstrip(".")
+    if abs(float(t) - v) > 1e-12 * max(1.0, abs(v)):
+        t = f"{v:.12g}"
+    return t
 
 
 def history_end():
     return int(LT.controller("history_end_year"))
+
+
+def start_year():
+    """scenario_start_year of the stage controller: the last year in which every scenario equals its base (D1)."""
+    return int(LT.controller("scenario_start_year"))
+
+
+def release_years():
+    return int(LT.controller("release_years"))
+
+
+def release_factor(y, s=None, n=None):
+    """f(y) of the gradual release (D4): 1 up to the start year s, max(0, 1 - (y - s) / N) after."""
+    s = start_year() if s is None else s
+    n = release_years() if n is None else n
+    y = int(y)
+    return 1.0 if y <= s else max(0.0, 1.0 - (y - s) / float(n))
+
+
+def ceil_sig(v, digits=6):
+    """v rounded up at its sixth significant digit (0 stays 0)."""
+    if v <= 0:
+        return 0.0 if v == 0 else -ceil_sig(-v, digits)
+    e = math.floor(math.log10(v)) - digits + 1
+    q = 10.0 ** e
+    return round(math.ceil(round(v / q, 6)) * q, max(0, -e) + 1)
+
+
+def floor_sig(v, digits=6):
+    """v rounded down at its sixth significant digit (0 stays 0)."""
+    if v <= 0:
+        return 0.0 if v == 0 else -ceil_sig(-v, digits)
+    e = math.floor(math.log10(v)) - digits + 1
+    q = 10.0 ** e
+    return round(math.floor(round(v / q, 6)) * q, max(0, -e) + 1)
+
+
+def solved_floor(v, digits=6, root=None):
+    """A solved value as a lower limit the solved run meets (rule 8, F1 of 7 December 2026): the mirror of
+    solved_ceiling. The output prints 6 significant digits, so a printed value may lie above the true one by half a
+    unit of its last digit; the value is lowered by the larger of that half unit and solver_abs_tol
+    (config/gates/thresholds.csv), then rounded down at the sixth significant digit, not below 0."""
+    if v <= 0:
+        return 0.0
+    tol = float(thresholds(root or ROOT)["solver_abs_tol"])
+    x = v - max(0.5 * 10.0 ** (math.floor(math.log10(abs(v))) - digits + 1), tol)
+    return max(0.0, floor_sig(x, digits)) if x > 0 else 0.0
+
+
+def solved_ceiling(v, digits=6, root=None):
+    """A solved value as a limit the solved run meets: the output prints 6 significant digits and the solver meets
+    its constraints within its feasibility tolerance, so the value is raised by the larger of half a unit of the last
+    printed digit and solver_abs_tol (config/gates/thresholds.csv), then rounded up at the sixth significant digit
+    (0 stays 0)."""
+    if v == 0:
+        return 0.0
+    tol = float(thresholds(root or ROOT)["solver_abs_tol"])
+    x = v + max(0.5 * 10.0 ** (math.floor(math.log10(abs(v))) - digits + 1), tol)
+    if x <= 0:  # a negative value: toward plus infinity at its sixth significant digit
+        q = 10.0 ** (math.floor(math.log10(abs(x))) - digits + 1) if x else 1.0
+        return math.ceil(round(x / q, 6)) * q
+    return ceil_sig(x, digits)
+
+
+def base_scenario_of(root, scenario):
+    """The scenario a Stage 4 scenario is written from: the base scenario for role opt, LTS for role lts_optimal."""
+    cat = catalogue(root)
+    if scenario == cat["lts_optimal"]["scenario"]:
+        return LT.scenario("lts")
+    return LT.scenario("base")
+
+
+def solved(output, variables):
+    """{variable: {indices: value}} of a solved output (stage3_results.parse_glpk_output)."""
+    from stage3_results import parse_glpk_output
+    res = parse_glpk_output(Path(output), list(variables))
+    return {v: {tuple(k): val for k, val in res[v]} for v in variables}
+
+
+HOLD_BUILD = ("TotalAnnualMaxCapacityInvestment", "TotalAnnualMinCapacityInvestment")
+
+
+def base_new_capacity(output):
+    """{(tech, year): GW} of NewCapacity of a solved output."""
+    sol = solved(output, ["NewCapacity"])
+    return {(k[1], int(k[2])): v for k, v in sol["NewCapacity"].items()}
+
+
+def hold_base(df, newcap, s=None, root=None, techs=None):
+    """Rule 8, no building in the past (decision F1 of 7 December 2026): for every technology of the data file (or of
+    techs) and every year up to s (scenario_start_year), TotalAnnualMaxCapacityInvestment = solved_ceiling of the
+    solved new capacity of the base and TotalAnnualMinCapacityInvestment = solved_floor of it (newcap:
+    {(tech, year): GW}; a technology the output does not list built 0). Writes the cells that change and returns one
+    row (parameter, key, value before, value after) per cell of the rule."""
+    s = start_year() if s is None else s
+    techs = sorted(techs if techs is not None else technologies(df))
+    out = []
+    for p in HOLD_BUILD:
+        if p not in df.blocks:
+            continue
+        cells = df.cells(p)
+        for t in techs:
+            for y in df.years:
+                if int(y) > s:
+                    continue
+                key = (df.region, t, y)
+                v = value_of(df, cells, p, key)
+                b = newcap.get((t, int(y)), 0.0)
+                new = solved_ceiling(b, root=root) if p == HOLD_BUILD[0] else solved_floor(b, root=root)
+                out.append((p, key, v, new))
+    write_values(df, [(p, k, n) for p, k, v, n in out if v is None or abs(n - v) > 1e-12])
+    return out
 
 
 def is_upper(param):
@@ -277,9 +417,10 @@ def placeholder_cost(root):
     return float(thresholds(root)["placeholder_cost_at_or_below"])
 
 
-def compiled_base_path(root, m):
-    """The compiled base data file of a model (Executables/<base>_0), the file before Stage 3."""
-    b = LT.scenario("base")
+def compiled_base_path(root, m, scenario=None):
+    """The compiled data file of the base scenario of a model (Executables/<base>_0, the file before Stage 3), or of
+    the given scenario (LTS for LTSOPT)."""
+    b = scenario or LT.scenario("base")
     return root / m["path"] / "Executables" / f"{b}_0" / f"{b}_0.txt"
 
 
@@ -432,14 +573,14 @@ def pathway_builds(v, groups, last):
 
 def pathway_pace(views, groups, last):
     """OPT rule 7, pathway pace: {group: (GW, scenarios, year)}, the largest build needed of the group over the
-    scenarios (views: {scenario: View} of their FINAL files) and every year after the first projection year, with
+    scenarios (views: {scenario: View} of their FINAL files) and every year after scenario_start_year, with
     the scenarios that reach it and the first year it is reached. A group whose pathways need no build has no pace.
     Also returns the rows of every scenario (pathway_builds plus the scenario)."""
     best, rows = {}, []
     for sc, v in views.items():
         for r in pathway_builds(v, groups, last):
             rows.append(dict(scenario=sc, **r))
-            if r["first_projection_year"] or r["build_needed_gw"] <= 0:
+            if int(r["year"]) <= start_year() or r["build_needed_gw"] <= 0:  # pathways read after the start year
                 continue
             b = r["build_needed_gw"]
             cur = best.get(r["group"])
@@ -513,14 +654,14 @@ COMPUTED = {"zero_in_compiled_base": _zero_in_compiled_base,
             "record_or_pathway_pace": _record_or_pathway_pace}
 
 
-def computed_sets(root, m, df, classes, compiled=None):
+def computed_sets(root, m, df, classes, compiled=None, base_scen=None):
     """Compute, for model m, the technology set of every computed row of the class table (stored on the row) and
     return {rule_id: {tech: details}}. A technology that an earlier row of parameter `all` already selects (a pattern
     row matching it or an earlier computed set) is not selected again, so each technology has one rule for all of its
     keys. compiled: the compiled base file (DataFile), read from disk when not given."""
     last = history_end()
     if compiled is None:
-        p = compiled_base_path(root, m)
+        p = compiled_base_path(root, m, base_scen)
         compiled = DataFile(p) if p.exists() else None
     techs = technologies(df)
     ctx = dict(root=root, m=m, df=df, compiled=compiled, classes=classes, last=last, techs=techs,
@@ -573,9 +714,8 @@ def limit_keys(df, params, last):
 
 
 def build_limit_value(limit, min_inv, file_max):
-    """OPT rule 7 for one technology and year: the limit of its group (group_limit), except where the base file
-    commits a larger build (TotalAnnualMinCapacityInvestment above the limit: the committed build) or already holds a
-    smaller maximum
+    """OPT rule 7 for one technology and year: the limit of the plant, except where the base file commits a larger
+    build (TotalAnnualMinCapacityInvestment above the limit: the committed build) or already holds a smaller maximum
     (TotalAnnualMaxCapacityInvestment below the limit: the file's value). Returns (value, guard)."""
     if file_max is not None and file_max < limit:
         return file_max, "file maximum below the limit kept"
@@ -584,17 +724,50 @@ def build_limit_value(limit, min_inv, file_max):
     return limit, ""
 
 
-def opt_release(root, m, df, classes, digits, compiled=None):
-    """OPT from the BAU FINAL data of model m: every pin key released, every kept and physical key as in BAU, the
-    computed rules applied (rule 2: plants at 0 in the compiled base keep 0; rule 7: build limits); return the
-    classification rows (one per limit key after history_end_year of the base file, plus the keys the computed rules
-    add)."""
-    last = history_end()
-    base = LT.scenario("base")
+def plant_build_limits(root, m, df, sets, newcap, held_zero):
+    """OPT rule 7 per plant (D3): {tech: (value GW, group, group limit, plants on the menu, share term, base term)} for
+    the plants of the computed rule record_or_pathway_pace. The value is the larger of (a) the group limit divided by
+    the number of plants of the group on the menu of the scenario (in the data file and not held at capacity 0 by OPT
+    rule 2) and (b) the largest new capacity of the plant in any year after scenario_start_year in the solved base
+    scenario of the file (newcap: {(tech, year): GW})."""
+    s = start_year()
+    det = {}
+    for rule, sel in sets.items():
+        for t, d in sel.items():
+            if "limit_gw" in d:
+                det[t] = d
+    groups = defaultdict(list)
+    for t, d in det.items():
+        groups[d["group"]].append(t)
+    techs = set(technologies(df))
+    out = {}
+    for g, members in groups.items():
+        lim = det[members[0]]["limit_gw"]
+        menu = sorted(t for t in build_rate_groups(root, m["country"]).get(g, ([], None))[0]
+                      if t in techs and t not in held_zero)
+        n = max(1, len(menu))
+        share = lim / n
+        for t in members:
+            b = max([v for (tt, y), v in newcap.items() if tt == t and y > s] or [0.0])
+            out[t] = dict(value=max(share, solved_ceiling(b)), group=g, group_limit_gw=lim, plants_on_menu=len(menu),
+                          share_term_gw=share, base_term_gw=solved_ceiling(b))
+    return out
+
+
+def opt_release(root, m, df, classes, digits, compiled=None, base_scen=None, newcap=None, capacity=None):
+    """OPT (or LTSOPT) from the FINAL data of its base scenario (BAU, or LTS for LTSOPT): through scenario_start_year
+    every key keeps the base value; after it a pin key is released gradually (release_factor; a lower-type limit never
+    above the base value, an upper-type limit at its released value), every kept and physical key stays, and the
+    computed rules apply (rule 2: plants at 0 in the compiled base keep 0; rule 7: build limits per plant). Rule 8 (no
+    building in the past): every power plant gets, in every year up to the start year, TotalAnnualMaxCapacityInvestment
+    equal to its solved new capacity of that year in the base scenario (newcap: {(tech, year): GW}), rounded up at
+    the sixth significant digit. Returns the classification rows (one per key written or examined) and the sets."""
+    s = start_year()
+    base_scen = base_scen or LT.scenario("base")
     params = limit_parameters(root)
-    sets = computed_sets(root, m, df, classes, compiled)
-    floors = floor_lower(root, m["country"], base) if m.get("stage3") == "yes" else {}
-    keys = limit_keys(df, params, last)
+    sets = computed_sets(root, m, df, classes, compiled, base_scen)
+    floors = floor_lower(root, m["country"], base_scen) if m.get("stage3") == "yes" else {}
+    keys = limit_keys(df, params, s)
     have = {(p, key) for p, key, *_ in keys}
     # keys the computed rules write that the base file does not hold (the block default applies there)
     for r in classes:
@@ -603,12 +776,12 @@ def opt_release(root, m, df, classes, digits, compiled=None):
             for t in sorted(r["_set"]):
                 for y in df.years:
                     k = (df.region, t, y)
-                    if int(y) > last and (r["parameter"], k) not in have and r["parameter"] in df.blocks:
+                    if int(y) > s and (r["parameter"], k) not in have and r["parameter"] in df.blocks:
                         keys.append((r["parameter"], k, t, y, df.default(r["parameter"])))
                         have.add((r["parameter"], k))
     c0 = compiled
     if c0 is None:
-        p0 = compiled_base_path(root, m)
+        p0 = compiled_base_path(root, m, base_scen)
         c0 = DataFile(p0) if p0.exists() else None
     cache = {}
 
@@ -616,34 +789,57 @@ def opt_release(root, m, df, classes, digits, compiled=None):
         if (id(f), p) not in cache:
             cache[(id(f), p)] = f.cells(p)
         return cache[(id(f), p)]
+    held_zero = {t for r in classes if r.get("computed_set") == "zero_in_compiled_base"
+                 for t in sets.get(r["rule_id"], {})}
+    plant_lim = plant_build_limits(root, m, df, sets, newcap or {}, held_zero)
     rows = []
     for p, key, tech, year, v in keys:
         cls = classify(classes, m["model"], p, tech)
         c = cls["class"] if cls else "physical"
         basis = cls["basis"] if cls else "no traceable origin: kept as physical"
         rel = cls.get("release_to", "") if cls else ""
-        new, guard = v, ""
+        new, guard, f = v, "", ""
         if c == "pin":
             if rel == "floor_lower":
-                new = round(floors.get(tech, {}).get(int(year), 0.0), digits) if year else 0.0
+                released = round(floors.get(tech, {}).get(int(year), 0.0), digits) if year else 0.0
             elif is_upper(p):
-                new = no_limit_default(root, m["model"], p, df)
+                released = no_limit_default(root, m["model"], p, df)
             else:
-                new = 0.0
+                released = 0.0
+            if is_upper(p) or not year:
+                new = released
+            else:
+                f = release_factor(year, s)
+                released = min(released, v)  # a release never tightens a lower limit
+                new = math.floor((released + f * (v - released)) * 10 ** FILE_DIGITS + 1e-6) / 10 ** FILE_DIGITS
+                if f >= 1.0:
+                    new = v
         elif rel == "compiled_base" and c0 is not None:
             new = value_of(c0, cells(p, c0), p, key)
+            if p == "TotalAnnualMaxCapacity" and capacity and year:  # never below the solved base capacity
+                new = max(new, solved_ceiling(capacity.get((tech, int(year)), 0.0)))
         elif rel == "build_rate_limit":
-            lim = sets[cls["rule_id"]][tech]["limit_gw"]
+            lim = plant_lim[tech]["value"] if tech in plant_lim else sets[cls["rule_id"]][tech]["limit_gw"]
             mi = value_of(df, cells("TotalAnnualMinCapacityInvestment"), "TotalAnnualMinCapacityInvestment", key)
             fm = cells(p)[key][2] if key in cells(p) else None
             new, guard = build_limit_value(lim, mi, fm)
         rows.append(dict(model=m["model"], parameter=p, technology=tech, year=year, key="|".join(key), value=v,
                          cls=c, basis=basis, rule=cls.get("rule_id", "") if cls else "none", opt_value=new,
                          traced="yes" if cls else "no", selection=cls.get("selection", "pattern") if cls else "",
-                         in_base_file="yes" if key in cells(p) else "no", guard=guard))
+                         in_base_file="yes" if key in cells(p) else "no", guard=guard, release_factor=f))
     write_values(df, [(r["parameter"], tuple(r["key"].split("|")), r["opt_value"]) for r in rows
                       if abs(r["opt_value"] - r["value"]) > 1e-12])
-    return rows, sets
+    # rule 8: no building in the past (every technology, maximum and minimum investment; F1 of 7 December 2026)
+    if newcap is not None:
+        before = {p: dict(cells(p)) for p in HOLD_BUILD if p in df.blocks}
+        for p, key, v, new in hold_base(df, newcap, s, root):
+            rows.append(dict(model=m["model"], parameter=p, technology=key[1], year=key[2], key="|".join(key),
+                             value=v if v is not None else 0.0, cls="past",
+                             basis="rule 8: solved new capacity of the base scenario up to the start year (no "
+                                   "building in the past)", rule="OPT8", opt_value=new, traced="yes",
+                             selection="computed", in_base_file="yes" if key in before.get(p, {}) else "no",
+                             guard="", release_factor=""))
+    return rows, dict(sets, _plant_limits=plant_lim)
 
 
 def write_values(df, items):
@@ -705,23 +901,25 @@ def lts_emissions(glpk_output, region, labels):
     return out
 
 
-def write_ltsopt_limits(ltsopt_file, glpk_output, country, out_file=None):
-    """The LTS-OPT rule: AnnualEmissionLimit of each energy_cap label in every year after history_end_year = the
-    solved LTS energy emissions of the label and year of the same run. Returns the values written."""
-    df = DataFile(ltsopt_file)
+def write_ltsopt_limits(ltsopt_file, glpk_output, country, out_file=None, df=None):
+    """The LTS-OPT rule: AnnualEmissionLimit of each energy_cap label in every year = the solved LTS energy emissions
+    of the label and year of the same run (solved_ceiling). The limit holds through scenario_start_year too: without
+    it the least-cost solve moves emissions into the years before the limit starts (found in LAC_RUN_FIX); with it
+    LTS-OPT emits at most as LTS in those years, where its other inputs equal LTS. Returns the values written."""
+    own = df is None
+    df = DataFile(ltsopt_file) if own else df
     labels = ltsopt_labels(country)
     em = lts_emissions(glpk_output, df.region, labels)
-    last = history_end()
     written = {}
     for lab in labels:
-        for y in df.years:
-            if int(y) > last:
-                v = round(em.get((lab, int(y)), 0.0), 6)
-                df.set("AnnualEmissionLimit", (df.region, lab, y), v)
-                written[(lab, int(y))] = v
+        for y in df.years:  # every year (see above)
+            v = solved_ceiling(em.get((lab, int(y)), 0.0))
+            df.set("AnnualEmissionLimit", (df.region, lab, y), v)
+            written[(lab, int(y))] = v
     df.lines = [ln for ln in df.lines if not ln.startswith("# LTSOPT: the AnnualEmissionLimit values")]
     df._index()
-    df.write(out_file or ltsopt_file)
+    if own:
+        df.write(out_file or ltsopt_file)
     return written
 
 
@@ -739,6 +937,8 @@ def apply_fuel(root, m, df, case, scenario):
     by = defaultdict(dict)
     for r in rows:
         by[(r["technology"], r["mode"])][r["year"]] = float(r["value"])
+    s = start_year()
+    by = {k: {y: v for y, v in ys.items() if int(y) > s} for k, ys in by.items()}  # through the start year: base
     for (tech, mode), ys in by.items():
         blend = {}
         if tech in supply:
@@ -801,7 +1001,7 @@ def plants_held_at_zero(root, m, df, classes=None):
 
 
 def apply_dry_hydro(root, m, df, cells_out=None, zero=None):
-    """The dry hydro case on any base file, in every year after history_end_year: CapacityFactor of every hydro plant
+    """The dry hydro case on any base file, in every year after scenario_start_year: CapacityFactor of every hydro plant
     times the country factor; the activity lower and upper limits of every hydro plant times the same factor (a
     limit at or above the declared no-limit value of its parameter stays), rounded to the Stage 2 limit digits; the
     activity upper limit of every fossil power plant set to the declared no-limit value, except the plants of OPT rule
@@ -811,7 +1011,7 @@ def apply_dry_hydro(root, m, df, cells_out=None, zero=None):
     f = fac[m["country"]]
     techs = technologies(df)
     hyd = hydro_techs(techs, m["country"])
-    last = history_end()
+    last = start_year()  # a case differs from its base only after the start year (D1)
     digits = int(LT.controller("limit_digits", "2"))
     zero = set(zero) if zero is not None else plants_held_at_zero(root, m, df)
     fos = [t for t in fossil_techs(techs, m["country"]) if t not in zero]
@@ -857,6 +1057,64 @@ def apply_dry_hydro(root, m, df, cells_out=None, zero=None):
     return n, hyd, no_row, f
 
 
+# ------------------------------------------------------------------------------------------------ base check
+CHECK_VARS = {"TotalAnnualMaxCapacity": ("TotalCapacityAnnual", "max"),
+              "TotalAnnualMinCapacity": ("TotalCapacityAnnual", "min"),
+              "TotalAnnualMaxCapacityInvestment": ("NewCapacity", "max"),
+              "TotalAnnualMinCapacityInvestment": ("NewCapacity", "min"),
+              "TotalTechnologyAnnualActivityUpperLimit": ("TotalTechnologyAnnualActivity", "max"),
+              "TotalTechnologyAnnualActivityLowerLimit": ("TotalTechnologyAnnualActivity", "min"),
+              "TotalTechnologyModelPeriodActivityUpperLimit": ("TotalTechnologyModelPeriodActivity", "max"),
+              "TotalTechnologyModelPeriodActivityLowerLimit": ("TotalTechnologyModelPeriodActivity", "min"),
+              "AnnualEmissionLimit": ("AnnualEmissions", "max"),
+              "ModelPeriodEmissionLimit": ("ModelPeriodEmissions", "max")}
+
+
+def print_step(v, digits=6):
+    """Half a unit of the last printed digit of a solved value (the output prints 6 significant digits)."""
+    if v == 0:
+        return 0.0
+    return 0.5 * 10.0 ** (math.floor(math.log10(abs(v))) - digits + 1)
+
+
+def base_check(root, m, scen, data, base_data, base_output, thr, last_year=None):
+    """Rows of the feasibility gate for one OPT or LTSOPT file: every explicit limit of the parameters of CHECK_VARS
+    (limit_parameters of the thresholds table and the emission limits) against the solved value of its base scenario.
+    A limit is met when the solved value lies on the right side within rel_tol x |limit| + solver_abs_tol + half a unit
+    of the last printed digit of the solved value (print_step); a limit
+    at or above the declared no-limit value is met. Every failing key and every key whose value differs from the base
+    file is written; the others are counted. With last_year, only the keys of a year up to last_year (F1: a file
+    that holds the solved BAU through the start year)."""
+    rel, ab = float(thr["rel_tol"]), float(thr["solver_abs_tol"])
+    df, bf = DataFile(data), DataFile(base_data)
+    want = {CHECK_VARS[p][0] for p in CHECK_VARS if p in df.blocks}
+    sol = solved(base_output, sorted(want))
+    rows, n, nfail = [], 0, 0
+    for p, (var, side) in CHECK_VARS.items():
+        if p not in df.blocks:
+            continue
+        nolim = no_limit_default(root, m["model"], p, df)
+        bcells = bf.cells(p)
+        for key, (_, _, lim) in df.cells(p).items():
+            if side == "max" and lim >= min(nolim, float(thr["no_limit_at_or_above"])):
+                continue
+            if last_year is not None and not (key[-1].isdigit() and int(key[-1]) <= last_year):
+                continue
+            n += 1
+            v = sol[var].get(tuple(key), 0.0)
+            tol = rel * abs(lim) + ab + print_step(v)
+            ok = v <= lim + tol if side == "max" else v >= lim - tol
+            base_v = bcells[key][2] if key in bcells else bf.default(p)
+            changed = base_v is None or abs(lim - base_v) > 1e-12
+            if not ok:
+                nfail += 1
+            if not ok or changed:
+                rows.append(dict(model=m["model"], scenario=scen, parameter=p, key="|".join(key), limit=lim,
+                                 base_value=round(v, 9), side=side, limit_in_base_file=base_v,
+                                 result="met" if ok else "FAIL"))
+    return rows, n, nfail
+
+
 # ------------------------------------------------------------------------------------------------ main
 def log(path, rows):
     if not path:
@@ -873,7 +1131,7 @@ def log(path, rows):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["opt", "ltsopt", "ltsopt-limits", "case"])
+    ap.add_argument("command", choices=["opt", "ltsopt", "ltsopt-limits", "case", "base-check"])
     ap.add_argument("case", nargs="?")
     ap.add_argument("--scenarios", nargs="*", default=[])
     ap.add_argument("--countries", nargs="*", default=[])
@@ -884,49 +1142,110 @@ def main(argv=None):
     ap.add_argument("--sets-out", default="", help="opt: CSV of the technologies of every computed rule")
     ap.add_argument("--cells-out", default="", help="case dry_hydro: CSV of every changed activity limit cell")
     ap.add_argument("--log", default="", help="CSV file to append one line per file written")
+    ap.add_argument("--out", default="", help="base-check: CSV of the checked keys that fail or differ from the base")
+    ap.add_argument("--limits-out", default="", help="opt and ltsopt: CSV of the build limit of every plant (rule 7)")
     a = ap.parse_args(argv)
     root = Path(a.root).resolve()
     cat = catalogue(root)
     opt, ltsopt, base = cat["opt"]["scenario"], cat["lts_optimal"]["scenario"], LT.scenario("base")
     ms = [m for m in models(root) if not a.countries or m["country"] in a.countries]
     out = []
-    if a.command == "opt":
+    if a.command in ("opt", "ltsopt"):
         classes = load_classes(root)
         digits = int(LT.controller("limit_digits", "2"))
-        allrows, allsets = [], []
+        name = opt if a.command == "opt" else ltsopt
+        bsc = base_scenario_of(root, name)
+        allrows, allsets, lims = [], [], []
         for m in ms:
-            src = data_path(root, m, base)
+            src = data_path(root, m, bsc)
             df = DataFile(src)
-            rows, sets = opt_release(root, m, df, classes, digits)
+            outp = src.with_name(src.stem + "_output.txt")
+            if not outp.exists():
+                raise SystemExit(f"{m['model']}: no solved {bsc} output {outp.name}; the base scenario is solved first")
+            sol = solved(outp, ["NewCapacity", "TotalCapacityAnnual"])
+            newcap = {(k[1], int(k[2])): v for k, v in sol["NewCapacity"].items()}
+            capacity = {(k[1], int(k[2])): v for k, v in sol["TotalCapacityAnnual"].items()}
+            classes = load_classes(root)
+            rows, sets = opt_release(root, m, df, classes, digits, base_scen=bsc, newcap=newcap, capacity=capacity)
+            note_extra = ""
+            if a.command == "ltsopt" and (m.get("stage3") == "yes" or m["kind"] == "energy"):
+                w = write_ltsopt_limits(None, outp, m["country"], df=df)
+                note_extra = f"; {len(w)} emission limits from the solved {bsc}"
             allrows += rows
+            for t, d in sorted(sets.pop("_plant_limits").items()):
+                lims.append(dict(model=m["model"], scenario=name, technology=t, **d))
             for rule, sel in sets.items():
                 for t, det in sorted(sel.items()):
                     allsets.append(dict(model=m["model"], rule=rule, technology=t,
                                         details=";".join(f"{k}={v}" for k, v in det.items())))
-            dst = out_path(root, m, opt)
+            dst = out_path(root, m, name)
             df.write(dst)
             n = sum(1 for r in rows if abs(r["opt_value"] - r["value"]) > 1e-12)
-            cnt = {c: sum(r["cls"] == c for r in rows) for c in ("pin", "physical", "kept")}
-            out.append(dict(command="opt", model=m["model"], scenario=opt, file=dst.relative_to(root).as_posix(),
-                            changed=n, note=", ".join(f"{v} {k} keys" for k, v in cnt.items())))
+            cnt = {c: sum(r["cls"] == c for r in rows) for c in ("pin", "physical", "kept", "past")}
+            out.append(dict(command=a.command, model=m["model"], scenario=name, file=dst.relative_to(root).as_posix(),
+                            changed=n, note=", ".join(f"{v} {k} keys" for k, v in cnt.items()) + note_extra))
             print(out[-1], flush=True)
-        for f, data in ((a.classes_out, allrows), (a.sets_out, allsets)):
+        for f, data in ((a.classes_out, allrows), (a.sets_out, allsets), (a.limits_out, lims)):
             if f and data:
                 with open(f, "w", newline="", encoding="utf-8") as fh:
                     w = csv.DictWriter(fh, fieldnames=list(data[0]), lineterminator="\n")
                     w.writeheader()
                     w.writerows(data)
-    elif a.command == "ltsopt":
+    elif a.command == "base-check":
+        thr = thresholds(root)
+        allrows, bad = [], 0
+        for name in (opt, ltsopt):
+            bsc = base_scenario_of(root, name)
+            for m in ms:
+                data, bdata = out_path(root, m, name), data_path(root, m, bsc)
+                outp = bdata.with_name(bdata.stem + "_output.txt")
+                if not data.exists() or not outp.exists():
+                    out.append(dict(command="base-check", model=m["model"], scenario=name, file="", changed=0,
+                                    note="no data file or no solved base output"))
+                    bad += 1
+                    continue
+                rows, n, nfail = base_check(root, m, name, data, bdata, outp, thr)
+                allrows += rows
+                bad += nfail
+                out.append(dict(command="base-check", model=m["model"], scenario=name,
+                                file=data.relative_to(root).as_posix(), changed=nfail,
+                                note=f"{n} limits checked against the solved {bsc}, {nfail} not met"))
+                print(out[-1], flush=True)
+        # F1 (LAC_RUN_FIX2): the NDC and LTS FINAL files and every case on BAU, NDC and LTS, through the start year,
+        # against the solved BAU
+        s = start_year()
+        held = [LT.scenario("ndc"), LT.scenario("lts")]
         for m in ms:
-            df = DataFile(out_path(root, m, opt))
-            n = write_ltsopt_placeholders(df, m["country"]) if m.get("stage3") == "yes" or m["kind"] == "energy" \
-                else 0
-            dst = out_path(root, m, ltsopt)
-            df.write(dst)
-            out.append(dict(command="ltsopt", model=m["model"], scenario=ltsopt, file=dst.relative_to(root).as_posix(),
-                            changed=n, note="placeholder limits on " + "|".join(ltsopt_labels(m["country"]))
-                            if n else "no energy_cap label written (transport model)"))
-            print(out[-1], flush=True)
+            bdata = data_path(root, m, base)
+            outp = bdata.with_name(bdata.stem + "_output.txt")
+            names = [x for x in held if m.get("stage3") == "yes"]
+            names += [f"{sc}_{c}" for sc in [base] + held for c in case_table(root)]
+            for name in names:
+                data = data_path(root, m, name) if name in held else out_path(root, m, name)
+                if not data.exists():
+                    continue
+                if not outp.exists():
+                    out.append(dict(command="base-check", model=m["model"], scenario=name, file="", changed=0,
+                                    note="no solved base output"))
+                    bad += 1
+                    continue
+                rows, n, nfail = base_check(root, m, name, data, bdata, outp, thr, last_year=s)
+                allrows += rows
+                bad += nfail
+                out.append(dict(command="base-check", model=m["model"], scenario=name,
+                                file=data.relative_to(root).as_posix(), changed=nfail,
+                                note=f"{n} limits up to {s} checked against the solved {base}, {nfail} not met"))
+                print(out[-1], flush=True)
+        if a.out:
+            with open(a.out, "w", newline="", encoding="utf-8") as fh:
+                w = csv.DictWriter(fh, fieldnames=["model", "scenario", "parameter", "key", "limit", "base_value",
+                                                   "side", "limit_in_base_file", "result"], lineterminator="\n")
+                w.writeheader()
+                w.writerows(allrows)
+        log(a.log, out)
+        if bad:
+            raise SystemExit(1)
+        return
     elif a.command == "ltsopt-limits":
         m = next(x for x in ms if x["country"] == a.country and x["kind"] == "energy")
         f = out_path(root, m, ltsopt)
@@ -939,7 +1258,11 @@ def main(argv=None):
         if case not in case_table(root):
             raise SystemExit(f"unknown case {case}")
         cells_rows = []
+        held = {base, LT.scenario("ndc"), LT.scenario("lts")}
         for m in ms:
+            bdata = data_path(root, m, base)
+            bout = bdata.with_name(bdata.stem + "_output.txt")
+            newcap = None
             for sc in a.scenarios:
                 src = data_path(root, m, sc)
                 if not src.exists():
@@ -957,6 +1280,13 @@ def main(argv=None):
                         f"; no CapacityFactor row: {'|'.join(no_row)}" if no_row else "")
                     cells_rows += [dict(model=m["model"], scenario=sc, technology=t, parameter=p, year=y, before=b,
                                         after=v) for t, p, y, b, v in ch]
+                if sc in held:  # rule 8 (F1 of 7 December 2026): the solved BAU builds through the start year
+                    if not bout.exists():
+                        raise SystemExit(f"{m['model']}: no solved {base} output {bout.name}; BAU is solved first")
+                    if newcap is None:
+                        newcap = base_new_capacity(bout)
+                    h = hold_base(df, newcap, root=root)
+                    note = (note + "; " if note else "") + f"rule 8: {len(h)} build limit cells from the solved {base}"
                 dst = out_path(root, m, f"{sc}_{case}")
                 df.write(dst)
                 out.append(dict(command=f"case {case}", model=m["model"], scenario=f"{sc}_{case}",

@@ -1,0 +1,667 @@
+country,model,scenario,series,rank,from_year,to_year,from_value,to_value,change,change_share
+CostaRica,CR_ENERGY,BAU,energy_emissions_kt,1,2025,2026,10982.3,11214.9,232.6,0.02118
+CostaRica,CR_ENERGY,BAU,energy_emissions_kt,2,2040,2041,14172.9,14453.5,280.6,0.019798
+CostaRica,CR_ENERGY,BAU,energy_emissions_kt,3,2041,2042,14453.5,14736.8,283.3,0.019601
+CostaRica,CR_ENERGY,BAU,gen_pj_geothermal,1,2024,2025,5.3259,6.1141,0.7882,0.147994
+CostaRica,CR_ENERGY,BAU,gen_pj_geothermal,2,2025,2026,6.1141,6.283,0.1689,0.027625
+CostaRica,CR_ENERGY,BAU,gen_pj_geothermal,3,2041,2042,6.2825,6.2815,-0.001,-0.000159
+CostaRica,CR_ENERGY,BAU,gen_pj_hydro,1,2024,2025,31.563,34.3356,2.7726,0.087843
+CostaRica,CR_ENERGY,BAU,gen_pj_hydro,2,2025,2026,34.3356,35.2837,0.9481,0.027613
+CostaRica,CR_ENERGY,BAU,gen_pj_hydro,3,2026,2027,35.2837,35.2953,0.0116,0.000329
+CostaRica,CR_ENERGY,BAU,gen_pj_oil products,1,2024,2025,5.6474,5.4319,-0.2155,-0.038159
+CostaRica,CR_ENERGY,BAU,gen_pj_oil products,2,2027,2028,5.7228,5.8828,0.16,0.027958
+CostaRica,CR_ENERGY,BAU,gen_pj_oil products,3,2025,2026,5.4319,5.5819,0.15,0.027615
+CostaRica,CR_ENERGY,BAU,gen_pj_wind,1,2026,2027,5.2081,6.3618,1.1537,0.22152
+CostaRica,CR_ENERGY,BAU,gen_pj_wind,2,2027,2028,6.3618,7.6848,1.323,0.20796
+CostaRica,CR_ENERGY,BAU,gen_pj_wind,3,2028,2029,7.6848,8.9141,1.2293,0.159965
+CostaRica,CR_ENERGY,LTS,energy_emissions_kt,1,2035,2036,9742.3,8054.9,-1687.4,-0.173203
+CostaRica,CR_ENERGY,LTS,energy_emissions_kt,2,2026,2027,11214.9,9555.0,-1659.9,-0.148008
+CostaRica,CR_ENERGY,LTS,energy_emissions_kt,3,2047,2048,6770.2,6622.4,-147.8,-0.021831
+CostaRica,CR_ENERGY,LTS,gen_pj_geothermal,1,2024,2025,5.3259,6.1141,0.7882,0.147994
+CostaRica,CR_ENERGY,LTS,gen_pj_geothermal,2,2025,2026,6.1141,6.283,0.1689,0.027625
+CostaRica,CR_ENERGY,LTS,gen_pj_geothermal,3,2041,2042,6.2829,6.2819,-0.001,-0.000159
+CostaRica,CR_ENERGY,LTS,gen_pj_hydro,1,2024,2025,31.563,34.3356,2.7726,0.087843
+CostaRica,CR_ENERGY,LTS,gen_pj_hydro,2,2025,2026,34.3356,35.2837,0.9481,0.027613
+CostaRica,CR_ENERGY,LTS,gen_pj_hydro,3,2041,2042,35.2831,35.2778,-0.0053,-0.00015
+CostaRica,CR_ENERGY,LTS,gen_pj_oil products,1,2035,2036,3.2291,0.0,-3.2291,-1.0
+CostaRica,CR_ENERGY,LTS,gen_pj_oil products,2,2026,2027,5.5819,2.6916,-2.8903,-0.517799
+CostaRica,CR_ENERGY,LTS,gen_pj_oil products,3,2024,2025,5.6474,5.4319,-0.2155,-0.038159
+CostaRica,CR_ENERGY,LTS,gen_pj_solar,1,2046,2047,0.973,1.0276,0.0546,0.056115
+CostaRica,CR_ENERGY,LTS,gen_pj_solar,2,2047,2048,1.0276,1.0838,0.0562,0.054691
+CostaRica,CR_ENERGY,LTS,gen_pj_solar,3,2048,2049,1.0838,1.1416,0.0578,0.053331
+CostaRica,CR_ENERGY,LTS,gen_pj_wind,1,2026,2027,5.2081,9.1251,3.917,0.752098
+CostaRica,CR_ENERGY,LTS,gen_pj_wind,2,2035,2036,19.1251,23.8173,4.6922,0.245343
+CostaRica,CR_ENERGY,LTS,gen_pj_wind,3,2027,2028,9.1251,10.544,1.4189,0.155494
+CostaRica,CR_ENERGY,LTSOPT,energy_emissions_kt,1,2026,2027,11214.4,9195.0,-2019.4,-0.180072
+CostaRica,CR_ENERGY,LTSOPT,energy_emissions_kt,2,2035,2036,6868.7,6093.0,-775.7,-0.112933
+CostaRica,CR_ENERGY,LTSOPT,energy_emissions_kt,3,2041,2042,4956.9,4497.8,-459.1,-0.092618
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_geothermal,1,2024,2025,5.3259,6.1141,0.7882,0.147994
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_geothermal,2,2025,2026,6.1141,6.283,0.1689,0.027625
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_geothermal,3,2035,2036,6.3143,6.2827,-0.0316,-0.005005
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_hydro,1,2024,2025,31.5633,34.3356,2.7723,0.087833
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_hydro,2,2025,2026,34.3356,35.2837,0.9481,0.027613
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_hydro,3,2026,2027,35.2837,36.0832,0.7995,0.022659
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_oil products,1,2035,2036,1.2916,0.0,-1.2916,-1.0
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_oil products,2,2026,2027,5.5819,2.5122,-3.0697,-0.549938
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_oil products,3,2034,2035,1.479,1.2916,-0.1874,-0.126707
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_solar,1,2047,2048,0.9602,1.0784,0.1182,0.123099
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_solar,2,2049,2050,1.1363,1.2392,0.1029,0.090557
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_solar,3,2048,2049,1.0784,1.1363,0.0579,0.053691
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_wind,1,2026,2027,5.2081,8.7587,3.5506,0.681746
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_wind,2,2027,2028,8.7587,10.9544,2.1957,0.250688
+CostaRica,CR_ENERGY,LTSOPT,gen_pj_wind,3,2028,2029,10.9544,13.0699,2.1155,0.193119
+CostaRica,CR_ENERGY,NDC,energy_emissions_kt,1,2026,2027,11214.9,9554.9,-1660.0,-0.148017
+CostaRica,CR_ENERGY,NDC,energy_emissions_kt,2,2025,2026,10982.3,11214.9,232.6,0.02118
+CostaRica,CR_ENERGY,NDC,energy_emissions_kt,3,2035,2036,9742.2,9931.8,189.6,0.019462
+CostaRica,CR_ENERGY,NDC,gen_pj_geothermal,1,2024,2025,5.3259,6.1141,0.7882,0.147994
+CostaRica,CR_ENERGY,NDC,gen_pj_geothermal,2,2025,2026,6.1141,6.283,0.1689,0.027625
+CostaRica,CR_ENERGY,NDC,gen_pj_geothermal,3,2049,2050,6.3004,6.3107,0.0103,0.001635
+CostaRica,CR_ENERGY,NDC,gen_pj_hydro,1,2024,2025,31.563,34.3356,2.7726,0.087843
+CostaRica,CR_ENERGY,NDC,gen_pj_hydro,2,2025,2026,34.3356,35.2837,0.9481,0.027613
+CostaRica,CR_ENERGY,NDC,gen_pj_hydro,3,2049,2050,35.3817,35.4396,0.0579,0.001636
+CostaRica,CR_ENERGY,NDC,gen_pj_oil products,1,2026,2027,5.5819,2.6916,-2.8903,-0.517799
+CostaRica,CR_ENERGY,NDC,gen_pj_oil products,2,2024,2025,5.6474,5.4319,-0.2155,-0.038159
+CostaRica,CR_ENERGY,NDC,gen_pj_oil products,3,2027,2028,2.6916,2.7679,0.0763,0.028347
+CostaRica,CR_ENERGY,NDC,gen_pj_wind,1,2026,2027,5.2081,9.1251,3.917,0.752098
+CostaRica,CR_ENERGY,NDC,gen_pj_wind,2,2027,2028,9.1251,10.544,1.4189,0.155494
+CostaRica,CR_ENERGY,NDC,gen_pj_wind,3,2028,2029,10.544,11.8644,1.3204,0.125228
+CostaRica,CR_ENERGY,OPT,energy_emissions_kt,1,2040,2041,5863.1,5324.8,-538.3,-0.091811
+CostaRica,CR_ENERGY,OPT,energy_emissions_kt,2,2041,2042,5324.8,4857.2,-467.6,-0.087816
+CostaRica,CR_ENERGY,OPT,energy_emissions_kt,3,2042,2043,4857.2,4460.9,-396.3,-0.08159
+CostaRica,CR_ENERGY,OPT,gen_pj_geothermal,1,2024,2025,5.3259,6.1141,0.7882,0.147994
+CostaRica,CR_ENERGY,OPT,gen_pj_geothermal,2,2025,2026,6.1141,6.283,0.1689,0.027625
+CostaRica,CR_ENERGY,OPT,gen_pj_geothermal,3,2027,2028,6.3048,6.3326,0.0278,0.004409
+CostaRica,CR_ENERGY,OPT,gen_pj_hydro,1,2024,2025,31.5633,34.3356,2.7723,0.087833
+CostaRica,CR_ENERGY,OPT,gen_pj_hydro,2,2025,2026,34.3356,35.2837,0.9481,0.027613
+CostaRica,CR_ENERGY,OPT,gen_pj_hydro,3,2026,2027,35.2837,36.0829,0.7992,0.022651
+CostaRica,CR_ENERGY,OPT,gen_pj_oil products,1,2038,2039,1.4266,0.9628,-0.4638,-0.325109
+CostaRica,CR_ENERGY,OPT,gen_pj_oil products,2,2037,2038,1.8774,1.4266,-0.4508,-0.240119
+CostaRica,CR_ENERGY,OPT,gen_pj_oil products,3,2036,2037,2.3119,1.8774,-0.4345,-0.187941
+CostaRica,CR_ENERGY,OPT,gen_pj_wind,1,2027,2028,6.4331,8.9795,2.5464,0.395828
+CostaRica,CR_ENERGY,OPT,gen_pj_wind,2,2028,2029,8.9795,11.5156,2.5361,0.282432
+CostaRica,CR_ENERGY,OPT,gen_pj_wind,3,2026,2027,5.2081,6.4331,1.225,0.235211
+DominicanRepublic,RD_ENERGY,BAU,energy_emissions_kt,1,2024,2025,25224.1,29044.9,3820.8,0.151474
+DominicanRepublic,RD_ENERGY,BAU,energy_emissions_kt,2,2029,2030,32755.0,33958.9,1203.9,0.036755
+DominicanRepublic,RD_ENERGY,BAU,energy_emissions_kt,3,2025,2026,29044.9,30100.8,1055.9,0.036354
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_bioenergy,1,2025,2026,1.0702,1.1065,0.0363,0.033919
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_bioenergy,2,2024,2025,1.0564,1.0702,0.0138,0.013063
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_bioenergy,3,2048,2049,1.0967,1.0959,-0.0008,-0.000729
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_coal and petcoke,1,2025,2026,26.2643,27.1553,0.891,0.033924
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_coal and petcoke,2,2049,2050,46.1446,47.2325,1.0879,0.023576
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_coal and petcoke,3,2048,2049,45.0822,46.1446,1.0624,0.023566
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_hydro,1,2025,2026,4.1248,4.2637,0.1389,0.033674
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_hydro,2,2024,2025,4.1918,4.1248,-0.067,-0.015984
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_hydro,3,2048,2049,4.2261,4.2231,-0.003,-0.00071
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_natural gas,1,2025,2026,30.5648,31.6016,1.0368,0.033921
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_natural gas,2,2049,2050,53.7002,54.9663,1.2661,0.023577
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_natural gas,3,2048,2049,52.4638,53.7002,1.2364,0.023567
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_oil products,1,2024,2025,19.6214,24.0847,4.4633,0.227471
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_oil products,2,2025,2026,24.0847,24.9016,0.8169,0.033918
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_oil products,3,2049,2050,42.315,43.3126,0.9976,0.023576
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_solar,1,2026,2027,8.375,9.3458,0.9708,0.115916
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_solar,2,2027,2028,9.3458,10.3557,1.0099,0.108059
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_solar,3,2028,2029,10.3557,11.4131,1.0574,0.102108
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_wind,1,2026,2027,4.1317,4.6106,0.4789,0.115909
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_wind,2,2027,2028,4.6106,5.1088,0.4982,0.108055
+DominicanRepublic,RD_ENERGY,BAU,gen_pj_wind,3,2028,2029,5.1088,5.6304,0.5216,0.102098
+DominicanRepublic,RD_ENERGY,LTS,energy_emissions_kt,1,2024,2025,25232.6,29021.2,3788.6,0.150147
+DominicanRepublic,RD_ENERGY,LTS,energy_emissions_kt,2,2025,2026,29021.2,30068.6,1047.4,0.036091
+DominicanRepublic,RD_ENERGY,LTS,energy_emissions_kt,3,2033,2034,34568.4,35627.2,1058.8,0.030629
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_bioenergy,1,2025,2026,1.0702,1.1065,0.0363,0.033919
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_bioenergy,2,2024,2025,1.0716,1.0702,-0.0014,-0.001306
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_bioenergy,3,2026,2027,1.1065,1.1078,0.0013,0.001175
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_coal and petcoke,1,2030,2031,28.3563,29.4375,1.0812,0.038129
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_coal and petcoke,2,2031,2032,29.4375,30.5548,1.1173,0.037955
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_coal and petcoke,3,2032,2033,30.5548,31.6707,1.1159,0.036521
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_hydro,1,2025,2026,4.1248,4.2637,0.1389,0.033674
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_hydro,2,2024,2025,4.1918,4.1248,-0.067,-0.015984
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_hydro,3,2026,2027,4.2637,4.2687,0.005,0.001173
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_natural gas,1,2030,2031,32.9993,34.2576,1.2583,0.038131
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_natural gas,2,2031,2032,34.2576,35.5578,1.3002,0.037954
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_natural gas,3,2032,2033,35.5578,36.8565,1.2987,0.036524
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_oil products,1,2024,2025,19.7138,24.0847,4.3709,0.221718
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_oil products,2,2030,2031,26.003,26.9944,0.9914,0.038126
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_oil products,3,2031,2032,26.9944,28.0192,1.0248,0.037963
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_solar,1,2027,2028,9.5724,10.9696,1.3972,0.145961
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_solar,2,2028,2029,10.9696,12.4344,1.4648,0.133533
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_solar,3,2029,2030,12.4344,13.9822,1.5478,0.124477
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_wind,1,2027,2028,4.7224,5.4117,0.6893,0.145964
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_wind,2,2026,2027,4.1317,4.7224,0.5907,0.142968
+DominicanRepublic,RD_ENERGY,LTS,gen_pj_wind,3,2028,2029,5.4117,6.1343,0.7226,0.133526
+DominicanRepublic,RD_ENERGY,LTSOPT,energy_emissions_kt,1,2024,2025,25232.7,29021.3,3788.6,0.150146
+DominicanRepublic,RD_ENERGY,LTSOPT,energy_emissions_kt,2,2044,2045,29171.6,30888.8,1717.2,0.058865
+DominicanRepublic,RD_ENERGY,LTSOPT,energy_emissions_kt,3,2043,2044,27960.7,29171.6,1210.9,0.043307
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_bioenergy,1,2025,2026,1.0702,1.1065,0.0363,0.033919
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_bioenergy,2,2026,2027,1.1065,1.1246,0.0181,0.016358
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_bioenergy,3,2024,2025,1.0716,1.0702,-0.0014,-0.001306
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_coal and petcoke,1,2044,2045,33.2372,40.5326,7.2954,0.219495
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_coal and petcoke,2,2043,2044,29.4302,33.2372,3.807,0.129357
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_coal and petcoke,3,2040,2041,27.1553,29.4302,2.2749,0.083774
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_hydro,1,2026,2027,4.2638,4.9131,0.6493,0.152282
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_hydro,2,2027,2028,4.9131,5.5573,0.6442,0.131119
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_hydro,3,2028,2029,5.5573,6.2016,0.6443,0.115938
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_natural gas,1,2033,2034,50.037,56.3812,6.3442,0.12679
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_natural gas,2,2032,2033,45.1448,50.037,4.8922,0.108367
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_natural gas,3,2044,2045,79.1656,72.012,-7.1536,-0.090362
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_oil products,1,2040,2041,2.4234,0.0,-2.4234,-1.0
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_oil products,2,2039,2040,4.6885,2.4234,-2.2651,-0.483118
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_oil products,3,2045,2046,0.8586,1.1458,0.2872,0.334498
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_solar,1,2026,2027,8.5522,10.5666,2.0144,0.235542
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_solar,2,2027,2028,10.5666,12.7669,2.2003,0.208232
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_solar,3,2028,2029,12.7669,14.8813,2.1144,0.165616
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_wind,1,2038,2039,5.0585,8.1379,3.0794,0.608758
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_wind,2,2039,2040,8.1379,11.2173,3.0794,0.378402
+DominicanRepublic,RD_ENERGY,LTSOPT,gen_pj_wind,3,2040,2041,11.2173,14.2967,3.0794,0.274522
+DominicanRepublic,RD_ENERGY,NDC,energy_emissions_kt,1,2024,2025,25236.7,29030.3,3793.6,0.150321
+DominicanRepublic,RD_ENERGY,NDC,energy_emissions_kt,2,2025,2026,29030.3,30091.3,1061.0,0.036548
+DominicanRepublic,RD_ENERGY,NDC,energy_emissions_kt,3,2033,2034,34568.3,35627.1,1058.8,0.030629
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_bioenergy,1,2025,2026,1.0702,1.1065,0.0363,0.033919
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_bioenergy,2,2026,2027,1.1065,1.1081,0.0016,0.001446
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_bioenergy,3,2024,2025,1.0716,1.0702,-0.0014,-0.001306
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_coal and petcoke,1,2030,2031,28.3563,29.4375,1.0812,0.038129
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_coal and petcoke,2,2031,2032,29.4375,30.5548,1.1173,0.037955
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_coal and petcoke,3,2032,2033,30.5548,31.6707,1.1159,0.036521
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_hydro,1,2025,2026,4.1918,4.2637,0.0719,0.017153
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_hydro,2,2026,2027,4.2637,4.2687,0.005,0.001173
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_hydro,3,2048,2049,4.2377,4.2349,-0.0028,-0.000661
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_natural gas,1,2030,2031,32.9993,34.2576,1.2583,0.038131
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_natural gas,2,2031,2032,34.2576,35.5578,1.3002,0.037954
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_natural gas,3,2032,2033,35.5578,36.8565,1.2987,0.036524
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_oil products,1,2024,2025,19.7179,24.0847,4.3668,0.221464
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_oil products,2,2030,2031,26.003,26.9944,0.9914,0.038126
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_oil products,3,2031,2032,26.9944,28.0192,1.0248,0.037963
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_solar,1,2027,2028,9.5724,10.9696,1.3972,0.145961
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_solar,2,2028,2029,10.9696,12.4344,1.4648,0.133533
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_solar,3,2029,2030,12.4344,13.9822,1.5478,0.124477
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_wind,1,2027,2028,4.7224,5.4117,0.6893,0.145964
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_wind,2,2026,2027,4.1317,4.7224,0.5907,0.142968
+DominicanRepublic,RD_ENERGY,NDC,gen_pj_wind,3,2028,2029,5.4117,6.1343,0.7226,0.133526
+DominicanRepublic,RD_ENERGY,OPT,energy_emissions_kt,1,2024,2025,25233.2,29033.8,3800.6,0.150619
+DominicanRepublic,RD_ENERGY,OPT,energy_emissions_kt,2,2044,2045,33047.1,35288.6,2241.5,0.067827
+DominicanRepublic,RD_ENERGY,OPT,energy_emissions_kt,3,2043,2044,31241.3,33047.1,1805.8,0.057802
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_bioenergy,1,2025,2026,1.0702,1.1065,0.0363,0.033919
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_bioenergy,2,2026,2027,1.1065,1.1229,0.0164,0.014822
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_bioenergy,3,2024,2025,1.0716,1.0702,-0.0014,-0.001306
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_coal and petcoke,1,2044,2045,39.3966,48.5161,9.1195,0.231479
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_coal and petcoke,2,2043,2044,33.2344,39.3966,6.1622,0.185416
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_coal and petcoke,3,2040,2041,27.1553,30.6573,3.502,0.128962
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_hydro,1,2026,2027,4.2638,4.9081,0.6443,0.151109
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_hydro,2,2027,2028,4.9081,5.5523,0.6442,0.131252
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_hydro,3,2028,2029,5.5523,6.1966,0.6443,0.116042
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_natural gas,1,2033,2034,59.1716,66.3653,7.1937,0.121574
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_natural gas,2,2032,2033,53.1463,59.1716,6.0253,0.113372
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_natural gas,3,2029,2030,41.123,44.9448,3.8218,0.092936
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_oil products,1,2040,2041,2.2879,0.0,-2.2879,-1.0
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_oil products,2,2039,2040,4.4707,2.2879,-2.1828,-0.488246
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_oil products,3,2038,2039,6.5519,4.4707,-2.0812,-0.317648
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_solar,1,2026,2027,8.6296,10.2795,1.6499,0.191191
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_solar,2,2027,2028,10.2795,12.0654,1.7859,0.173734
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_solar,3,2028,2029,12.0654,13.8166,1.7512,0.145142
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_wind,1,2038,2039,4.5289,7.3836,2.8547,0.63033
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_wind,2,2039,2040,7.3836,10.2383,2.8547,0.386627
+DominicanRepublic,RD_ENERGY,OPT,gen_pj_wind,3,2040,2041,10.2383,13.093,2.8547,0.278826
+Ecuador,ECU_Energy,BAU,energy_emissions_kt,1,2024,2025,30748.6,33674.6,2926.0,0.095159
+Ecuador,ECU_Energy,BAU,energy_emissions_kt,2,2025,2026,33674.6,31088.4,-2586.2,-0.0768
+Ecuador,ECU_Energy,BAU,energy_emissions_kt,3,2028,2029,30871.7,32430.4,1558.7,0.05049
+Ecuador,ECU_Energy,BAU,gen_pj_bioenergy,1,2024,2025,1.8146,5.9677,4.1531,2.288714
+Ecuador,ECU_Energy,BAU,gen_pj_bioenergy,2,2049,2050,5.756,5.6947,-0.0613,-0.01065
+Ecuador,ECU_Energy,BAU,gen_pj_bioenergy,3,2037,2038,5.8898,5.8378,-0.052,-0.008829
+Ecuador,ECU_Energy,BAU,gen_pj_hydro,1,2024,2025,96.963,91.0498,-5.9132,-0.060984
+Ecuador,ECU_Energy,BAU,gen_pj_hydro,2,2026,2027,91.0299,92.1817,1.1518,0.012653
+Ecuador,ECU_Energy,BAU,gen_pj_hydro,3,2035,2036,91.6481,91.0934,-0.5547,-0.006052
+Ecuador,ECU_Energy,BAU,gen_pj_natural gas,1,2024,2025,4.0006,6.7005,2.6999,0.674874
+Ecuador,ECU_Energy,BAU,gen_pj_natural gas,2,2035,2036,7.2628,7.4579,0.1951,0.026863
+Ecuador,ECU_Energy,BAU,gen_pj_natural gas,3,2027,2028,6.8346,6.9329,0.0983,0.014383
+Ecuador,ECU_Energy,BAU,gen_pj_oil products,1,2024,2025,23.7911,24.6485,0.8574,0.036039
+Ecuador,ECU_Energy,BAU,gen_pj_oil products,2,2035,2036,26.0972,26.3834,0.2862,0.010967
+Ecuador,ECU_Energy,BAU,gen_pj_oil products,3,2033,2034,25.667,25.947,0.28,0.010909
+Ecuador,ECU_Energy,BAU,gen_pj_solar,1,2025,2026,0.5144,1.2113,0.6969,1.354782
+Ecuador,ECU_Energy,BAU,gen_pj_solar,2,2027,2028,2.0407,3.9794,1.9387,0.950017
+Ecuador,ECU_Energy,BAU,gen_pj_solar,3,2026,2027,1.2113,2.0407,0.8294,0.684719
+Ecuador,ECU_Energy,BAU,gen_pj_wind,1,2027,2028,1.1337,2.21,1.0763,0.949369
+Ecuador,ECU_Energy,BAU,gen_pj_wind,2,2026,2027,0.682,1.1337,0.4517,0.662317
+Ecuador,ECU_Energy,BAU,gen_pj_wind,3,2029,2030,2.8953,3.9764,1.0811,0.373398
+Ecuador,ECU_Energy,LTS,energy_emissions_kt,1,2024,2025,30736.0,33959.0,3223.0,0.104861
+Ecuador,ECU_Energy,LTS,energy_emissions_kt,2,2025,2026,33959.0,31368.2,-2590.8,-0.076292
+Ecuador,ECU_Energy,LTS,energy_emissions_kt,3,2027,2028,30716.1,29619.8,-1096.3,-0.035691
+Ecuador,ECU_Energy,LTS,gen_pj_bioenergy,1,2024,2025,1.8146,5.9399,4.1253,2.273394
+Ecuador,ECU_Energy,LTS,gen_pj_bioenergy,2,2026,2027,5.9376,5.8779,-0.0597,-0.010055
+Ecuador,ECU_Energy,LTS,gen_pj_bioenergy,3,2037,2038,5.8023,5.7573,-0.045,-0.007756
+Ecuador,ECU_Energy,LTS,gen_pj_hydro,1,2024,2025,97.238,90.9114,-6.3266,-0.065063
+Ecuador,ECU_Energy,LTS,gen_pj_hydro,2,2026,2027,90.8915,91.6472,0.7557,0.008314
+Ecuador,ECU_Energy,LTS,gen_pj_hydro,3,2035,2036,90.7041,90.4166,-0.2875,-0.00317
+Ecuador,ECU_Energy,LTS,gen_pj_natural gas,1,2024,2025,3.7952,6.7005,2.9053,0.76552
+Ecuador,ECU_Energy,LTS,gen_pj_natural gas,2,2031,2032,3.9951,3.4132,-0.5819,-0.145653
+Ecuador,ECU_Energy,LTS,gen_pj_natural gas,3,2030,2031,4.562,3.9951,-0.5669,-0.124266
+Ecuador,ECU_Energy,LTS,gen_pj_oil products,1,2031,2032,14.3554,12.2645,-2.0909,-0.145653
+Ecuador,ECU_Energy,LTS,gen_pj_oil products,2,2030,2031,16.3923,14.3554,-2.0369,-0.12426
+Ecuador,ECU_Energy,LTS,gen_pj_oil products,3,2029,2030,18.3538,16.3923,-1.9615,-0.106872
+Ecuador,ECU_Energy,LTS,gen_pj_solar,1,2026,2027,1.2143,3.8955,2.6812,2.208021
+Ecuador,ECU_Energy,LTS,gen_pj_solar,2,2025,2026,0.5144,1.2143,0.6999,1.360614
+Ecuador,ECU_Energy,LTS,gen_pj_solar,3,2027,2028,3.8955,7.3311,3.4356,0.881941
+Ecuador,ECU_Energy,LTS,gen_pj_wind,1,2026,2027,0.7161,2.2715,1.5554,2.172043
+Ecuador,ECU_Energy,LTS,gen_pj_wind,2,2027,2028,2.2715,4.197,1.9255,0.847678
+Ecuador,ECU_Energy,LTS,gen_pj_wind,3,2028,2029,4.197,5.7493,1.5523,0.369859
+Ecuador,ECU_Energy,LTSOPT,energy_emissions_kt,1,2024,2025,30735.8,33694.7,2958.9,0.096269
+Ecuador,ECU_Energy,LTSOPT,energy_emissions_kt,2,2025,2026,33694.7,31103.9,-2590.8,-0.07689
+Ecuador,ECU_Energy,LTSOPT,energy_emissions_kt,3,2027,2028,30227.5,29084.2,-1143.3,-0.037823
+Ecuador,ECU_Energy,LTSOPT,gen_pj_bioenergy,1,2024,2025,1.8146,5.9399,4.1253,2.273394
+Ecuador,ECU_Energy,LTSOPT,gen_pj_bioenergy,2,2026,2027,5.9376,5.8614,-0.0762,-0.012833
+Ecuador,ECU_Energy,LTSOPT,gen_pj_bioenergy,3,2035,2036,5.8175,5.7748,-0.0427,-0.00734
+Ecuador,ECU_Energy,LTSOPT,gen_pj_hydro,1,2024,2025,97.2382,90.9116,-6.3266,-0.065063
+Ecuador,ECU_Energy,LTSOPT,gen_pj_hydro,2,2026,2027,90.8917,93.7378,2.8461,0.031313
+Ecuador,ECU_Energy,LTSOPT,gen_pj_hydro,3,2031,2032,98.9816,101.4023,2.4207,0.024456
+Ecuador,ECU_Energy,LTSOPT,gen_pj_natural gas,1,2024,2025,3.9835,6.7005,2.717,0.682064
+Ecuador,ECU_Energy,LTSOPT,gen_pj_natural gas,2,2028,2029,6.5501,7.5831,1.033,0.157708
+Ecuador,ECU_Energy,LTSOPT,gen_pj_natural gas,3,2029,2030,7.5831,8.6442,1.0611,0.13993
+Ecuador,ECU_Energy,LTSOPT,gen_pj_oil products,1,2039,2040,1.8703,0.9543,-0.916,-0.489761
+Ecuador,ECU_Energy,LTSOPT,gen_pj_oil products,2,2038,2039,2.754,1.8703,-0.8837,-0.320879
+Ecuador,ECU_Energy,LTSOPT,gen_pj_oil products,3,2037,2038,3.5942,2.754,-0.8402,-0.233766
+Ecuador,ECU_Energy,LTSOPT,gen_pj_solar,1,2026,2027,1.2143,3.6376,2.4233,1.995635
+Ecuador,ECU_Energy,LTSOPT,gen_pj_solar,2,2025,2026,0.5144,1.2143,0.6999,1.360614
+Ecuador,ECU_Energy,LTSOPT,gen_pj_solar,3,2027,2028,3.6376,6.2567,2.6191,0.720008
+Ecuador,ECU_Energy,LTSOPT,gen_pj_wind,1,2026,2027,0.7161,2.1298,1.4137,1.974166
+Ecuador,ECU_Energy,LTSOPT,gen_pj_wind,2,2027,2028,2.1298,3.6471,1.5173,0.712414
+Ecuador,ECU_Energy,LTSOPT,gen_pj_wind,3,2028,2029,3.6471,4.6091,0.962,0.263771
+Ecuador,ECU_Energy,NDC,energy_emissions_kt,1,2024,2025,30736.0,33959.0,3223.0,0.104861
+Ecuador,ECU_Energy,NDC,energy_emissions_kt,2,2025,2026,33959.0,31368.2,-2590.8,-0.076292
+Ecuador,ECU_Energy,NDC,energy_emissions_kt,3,2027,2028,30716.1,29619.8,-1096.3,-0.035691
+Ecuador,ECU_Energy,NDC,gen_pj_bioenergy,1,2024,2025,1.8146,5.9399,4.1253,2.273394
+Ecuador,ECU_Energy,NDC,gen_pj_bioenergy,2,2030,2031,5.8332,5.6859,-0.1473,-0.025252
+Ecuador,ECU_Energy,NDC,gen_pj_bioenergy,3,2031,2032,5.6859,5.8122,0.1263,0.022213
+Ecuador,ECU_Energy,NDC,gen_pj_hydro,1,2024,2025,97.238,90.9114,-6.3266,-0.065063
+Ecuador,ECU_Energy,NDC,gen_pj_hydro,2,2026,2027,90.8915,91.6472,0.7557,0.008314
+Ecuador,ECU_Energy,NDC,gen_pj_hydro,3,2031,2032,91.3453,90.9638,-0.3815,-0.004176
+Ecuador,ECU_Energy,NDC,gen_pj_natural gas,1,2024,2025,3.7952,6.7005,2.9053,0.76552
+Ecuador,ECU_Energy,NDC,gen_pj_natural gas,2,2031,2032,3.9951,3.4132,-0.5819,-0.145653
+Ecuador,ECU_Energy,NDC,gen_pj_natural gas,3,2030,2031,4.562,3.9951,-0.5669,-0.124266
+Ecuador,ECU_Energy,NDC,gen_pj_oil products,1,2031,2032,14.3554,12.2645,-2.0909,-0.145653
+Ecuador,ECU_Energy,NDC,gen_pj_oil products,2,2030,2031,16.3923,14.3554,-2.0369,-0.12426
+Ecuador,ECU_Energy,NDC,gen_pj_oil products,3,2029,2030,18.3538,16.3923,-1.9615,-0.106872
+Ecuador,ECU_Energy,NDC,gen_pj_solar,1,2026,2027,1.2143,3.8955,2.6812,2.208021
+Ecuador,ECU_Energy,NDC,gen_pj_solar,2,2025,2026,0.5144,1.2143,0.6999,1.360614
+Ecuador,ECU_Energy,NDC,gen_pj_solar,3,2027,2028,3.8955,7.3311,3.4356,0.881941
+Ecuador,ECU_Energy,NDC,gen_pj_wind,1,2026,2027,0.7161,2.2715,1.5554,2.172043
+Ecuador,ECU_Energy,NDC,gen_pj_wind,2,2027,2028,2.2715,4.197,1.9255,0.847678
+Ecuador,ECU_Energy,NDC,gen_pj_wind,3,2028,2029,4.197,5.7493,1.5523,0.369859
+Ecuador,ECU_Energy,OPT,energy_emissions_kt,1,2024,2025,30748.4,33694.7,2946.3,0.09582
+Ecuador,ECU_Energy,OPT,energy_emissions_kt,2,2025,2026,33694.7,31103.5,-2591.2,-0.076902
+Ecuador,ECU_Energy,OPT,energy_emissions_kt,3,2028,2029,30324.8,31583.8,1259.0,0.041517
+Ecuador,ECU_Energy,OPT,gen_pj_bioenergy,1,2024,2025,1.8146,5.9305,4.1159,2.268213
+Ecuador,ECU_Energy,OPT,gen_pj_bioenergy,2,2035,2036,5.8675,5.7008,-0.1667,-0.028411
+Ecuador,ECU_Energy,OPT,gen_pj_bioenergy,3,2036,2037,5.7008,5.8539,0.1531,0.026856
+Ecuador,ECU_Energy,OPT,gen_pj_hydro,1,2024,2025,96.9638,90.9197,-6.0441,-0.062334
+Ecuador,ECU_Energy,OPT,gen_pj_hydro,2,2026,2027,90.8996,94.0576,3.158,0.034742
+Ecuador,ECU_Energy,OPT,gen_pj_hydro,3,2035,2036,101.4236,103.7294,2.3058,0.022734
+Ecuador,ECU_Energy,OPT,gen_pj_natural gas,1,2024,2025,4.0006,6.7005,2.6999,0.674874
+Ecuador,ECU_Energy,OPT,gen_pj_natural gas,2,2027,2028,7.62,8.7986,1.1786,0.154672
+Ecuador,ECU_Energy,OPT,gen_pj_natural gas,3,2028,2029,8.7986,9.9557,1.1571,0.13151
+Ecuador,ECU_Energy,OPT,gen_pj_oil products,1,2040,2041,2.3522,0.6695,-1.6827,-0.715373
+Ecuador,ECU_Energy,OPT,gen_pj_oil products,2,2039,2040,3.5943,2.3522,-1.2421,-0.345575
+Ecuador,ECU_Energy,OPT,gen_pj_oil products,3,2038,2039,5.3554,3.5943,-1.7611,-0.328846
+Ecuador,ECU_Energy,OPT,gen_pj_solar,1,2025,2026,0.5144,1.2114,0.697,1.354977
+Ecuador,ECU_Energy,OPT,gen_pj_solar,2,2027,2028,1.8205,3.3002,1.4797,0.812799
+Ecuador,ECU_Energy,OPT,gen_pj_solar,3,2026,2027,1.2114,1.8205,0.6091,0.502807
+Ecuador,ECU_Energy,OPT,gen_pj_wind,1,2027,2028,1.0678,1.925,0.8572,0.802772
+Ecuador,ECU_Energy,OPT,gen_pj_wind,2,2026,2027,0.6821,1.0678,0.3857,0.56546
+Ecuador,ECU_Energy,OPT,gen_pj_wind,3,2029,2030,2.3259,2.8889,0.563,0.242057
+Guatemala,GUA_ENERGY,BAU,energy_emissions_kt,1,2024,2025,21726.6,23474.6,1748.0,0.080454
+Guatemala,GUA_ENERGY,BAU,energy_emissions_kt,2,2025,2026,23474.6,25183.0,1708.4,0.072777
+Guatemala,GUA_ENERGY,BAU,energy_emissions_kt,3,2030,2031,28939.0,30975.1,2036.1,0.070358
+Guatemala,GUA_ENERGY,BAU,gen_pj_bioenergy,1,2025,2026,6.1616,6.6978,0.5362,0.087023
+Guatemala,GUA_ENERGY,BAU,gen_pj_bioenergy,2,2024,2025,6.7283,6.1616,-0.5667,-0.084226
+Guatemala,GUA_ENERGY,BAU,gen_pj_bioenergy,3,2045,2046,6.639,6.9008,0.2618,0.039434
+Guatemala,GUA_ENERGY,BAU,gen_pj_coal and petcoke,1,2029,2030,16.4388,10.3409,-6.0979,-0.370946
+Guatemala,GUA_ENERGY,BAU,gen_pj_coal and petcoke,2,2030,2031,10.3409,12.1943,1.8534,0.17923
+Guatemala,GUA_ENERGY,BAU,gen_pj_coal and petcoke,3,2024,2025,12.0974,13.8562,1.7588,0.145387
+Guatemala,GUA_ENERGY,BAU,gen_pj_geothermal,1,2029,2030,1.118,3.0485,1.9305,1.726744
+Guatemala,GUA_ENERGY,BAU,gen_pj_geothermal,2,2039,2040,5.2523,9.7642,4.5119,0.859033
+Guatemala,GUA_ENERGY,BAU,gen_pj_geothermal,3,2033,2034,3.046,5.2528,2.2068,0.724491
+Guatemala,GUA_ENERGY,BAU,gen_pj_hydro,1,2029,2030,21.2967,22.618,1.3213,0.062042
+Guatemala,GUA_ENERGY,BAU,gen_pj_hydro,2,2024,2025,19.344,20.3633,1.0193,0.052693
+Guatemala,GUA_ENERGY,BAU,gen_pj_hydro,3,2028,2029,20.4786,21.2967,0.8181,0.039949
+Guatemala,GUA_ENERGY,BAU,gen_pj_natural gas,1,2029,2030,0.8041,7.0191,6.215,7.729138
+Guatemala,GUA_ENERGY,BAU,gen_pj_natural gas,2,2039,2040,7.2974,10.0309,2.7335,0.374585
+Guatemala,GUA_ENERGY,BAU,gen_pj_natural gas,3,2045,2046,10.032,10.4276,0.3956,0.039434
+Guatemala,GUA_ENERGY,BAU,gen_pj_oil products,1,2029,2030,2.5042,1.5753,-0.9289,-0.370937
+Guatemala,GUA_ENERGY,BAU,gen_pj_oil products,2,2030,2031,1.5753,1.8575,0.2822,0.17914
+Guatemala,GUA_ENERGY,BAU,gen_pj_oil products,3,2034,2035,2.136,2.4654,0.3294,0.154213
+Guatemala,GUA_ENERGY,BAU,gen_pj_solar,1,2027,2028,1.4558,3.2445,1.7887,1.228672
+Guatemala,GUA_ENERGY,BAU,gen_pj_solar,2,2032,2033,4.5617,6.2158,1.6541,0.362606
+Guatemala,GUA_ENERGY,BAU,gen_pj_solar,3,2039,2040,8.3669,6.2679,-2.099,-0.250869
+Guatemala,GUA_ENERGY,BAU,gen_pj_wind,1,2040,2041,2.2256,3.4813,1.2557,0.564207
+Guatemala,GUA_ENERGY,BAU,gen_pj_wind,2,2031,2032,1.4322,2.2267,0.7945,0.554741
+Guatemala,GUA_ENERGY,BAU,gen_pj_wind,3,2037,2038,2.268,3.4864,1.2184,0.537213
+Guatemala,GUA_ENERGY,LTS,energy_emissions_kt,1,2024,2025,21726.6,23474.6,1748.0,0.080454
+Guatemala,GUA_ENERGY,LTS,energy_emissions_kt,2,2025,2026,23474.6,24627.7,1153.1,0.049121
+Guatemala,GUA_ENERGY,LTS,energy_emissions_kt,3,2026,2027,24627.7,25701.5,1073.8,0.043601
+Guatemala,GUA_ENERGY,LTS,gen_pj_bioenergy,1,2025,2026,6.1616,6.6999,0.5383,0.087364
+Guatemala,GUA_ENERGY,LTS,gen_pj_bioenergy,2,2024,2025,6.7283,6.1616,-0.5667,-0.084226
+Guatemala,GUA_ENERGY,LTS,gen_pj_bioenergy,3,2026,2027,6.6999,6.8769,0.177,0.026418
+Guatemala,GUA_ENERGY,LTS,gen_pj_coal and petcoke,1,2029,2030,16.843,13.2798,-3.5632,-0.211554
+Guatemala,GUA_ENERGY,LTS,gen_pj_coal and petcoke,2,2024,2025,12.0974,13.8562,1.7588,0.145387
+Guatemala,GUA_ENERGY,LTS,gen_pj_coal and petcoke,3,2035,2036,12.4658,13.8078,1.342,0.107655
+Guatemala,GUA_ENERGY,LTS,gen_pj_geothermal,1,2029,2030,1.1203,3.0868,1.9665,1.755333
+Guatemala,GUA_ENERGY,LTS,gen_pj_geothermal,2,2024,2025,0.9696,1.0276,0.058,0.059818
+Guatemala,GUA_ENERGY,LTS,gen_pj_geothermal,3,2025,2026,1.0276,1.0833,0.0557,0.054204
+Guatemala,GUA_ENERGY,LTS,gen_pj_hydro,1,2026,2027,19.8742,16.501,-3.3732,-0.169728
+Guatemala,GUA_ENERGY,LTS,gen_pj_hydro,2,2029,2030,17.394,19.4042,2.0102,0.115569
+Guatemala,GUA_ENERGY,LTS,gen_pj_hydro,3,2024,2025,19.344,20.3633,1.0193,0.052693
+Guatemala,GUA_ENERGY,LTS,gen_pj_natural gas,1,2029,2030,0.8239,4.9348,4.1109,4.989562
+Guatemala,GUA_ENERGY,LTS,gen_pj_natural gas,2,2030,2031,4.9348,4.4398,-0.495,-0.100308
+Guatemala,GUA_ENERGY,LTS,gen_pj_natural gas,3,2034,2035,3.5605,3.2372,-0.3233,-0.090802
+Guatemala,GUA_ENERGY,LTS,gen_pj_oil products,1,2029,2030,2.5657,2.023,-0.5427,-0.211521
+Guatemala,GUA_ENERGY,LTS,gen_pj_oil products,2,2046,2047,4.2303,4.7,0.4697,0.111032
+Guatemala,GUA_ENERGY,LTS,gen_pj_oil products,3,2035,2036,1.8085,2.0032,0.1947,0.107658
+Guatemala,GUA_ENERGY,LTS,gen_pj_solar,1,2026,2027,1.2413,3.8156,2.5743,2.073874
+Guatemala,GUA_ENERGY,LTS,gen_pj_solar,2,2027,2028,3.8156,6.5149,2.6993,0.707438
+Guatemala,GUA_ENERGY,LTS,gen_pj_solar,3,2029,2030,8.4547,11.5497,3.095,0.366069
+Guatemala,GUA_ENERGY,LTS,gen_pj_wind,1,2026,2027,1.4439,4.2953,2.8514,1.97479
+Guatemala,GUA_ENERGY,LTS,gen_pj_wind,2,2031,2032,5.9987,10.0416,4.0429,0.673963
+Guatemala,GUA_ENERGY,LTS,gen_pj_wind,3,2030,2031,4.1298,5.9987,1.8689,0.45254
+Guatemala,GUA_ENERGY,LTSOPT,energy_emissions_kt,1,2024,2025,21726.6,23474.6,1748.0,0.080454
+Guatemala,GUA_ENERGY,LTSOPT,energy_emissions_kt,2,2025,2026,23474.6,24627.8,1153.2,0.049125
+Guatemala,GUA_ENERGY,LTSOPT,energy_emissions_kt,3,2049,2050,33165.5,34659.1,1493.6,0.045035
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_bioenergy,1,2025,2026,6.1616,6.6946,0.533,0.086504
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_bioenergy,2,2024,2025,6.7283,6.1616,-0.5667,-0.084226
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_bioenergy,3,2028,2029,6.5521,6.9171,0.365,0.055707
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_coal and petcoke,1,2042,2043,0.0,1.3218,1.3218,from 0
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_coal and petcoke,2,2040,2041,1.2409,0.0,-1.2409,-1.0
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_coal and petcoke,3,2044,2045,1.1413,0.0,-1.1413,-1.0
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_geothermal,1,2029,2030,1.1203,2.9398,1.8195,1.624119
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_geothermal,2,2024,2025,0.9696,1.0276,0.058,0.059818
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_geothermal,3,2025,2026,1.0276,1.0833,0.0557,0.054204
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_hydro,1,2026,2027,19.8742,25.0035,5.1293,0.258088
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_hydro,2,2029,2030,25.8347,28.1632,2.3285,0.090131
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_hydro,3,2024,2025,19.344,20.3633,1.0193,0.052693
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_natural gas,1,2029,2030,0.6591,4.9348,4.2757,6.487179
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_natural gas,2,2030,2031,4.9348,4.4398,-0.495,-0.100308
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_natural gas,3,2034,2035,3.5605,3.2372,-0.3233,-0.090802
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_oil products,1,2029,2030,2.0526,1.4835,-0.5691,-0.277258
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_oil products,2,2033,2034,1.0544,0.8883,-0.1661,-0.15753
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_oil products,3,2032,2033,1.2185,1.0544,-0.1641,-0.134674
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_solar,1,2026,2027,1.2413,6.4088,5.1675,4.162974
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_solar,2,2027,2028,6.4088,13.3931,6.9843,1.089798
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_solar,3,2028,2029,13.3931,18.8811,5.488,0.409763
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_wind,1,2026,2027,1.4439,4.0089,2.565,1.776439
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_wind,2,2031,2032,5.0025,6.7068,1.7043,0.34069
+Guatemala,GUA_ENERGY,LTSOPT,gen_pj_wind,3,2027,2028,4.0089,4.8983,0.8894,0.221856
+Guatemala,GUA_ENERGY,NDC,energy_emissions_kt,1,2024,2025,21726.6,23474.6,1748.0,0.080454
+Guatemala,GUA_ENERGY,NDC,energy_emissions_kt,2,2026,2027,24627.4,25844.8,1217.4,0.049433
+Guatemala,GUA_ENERGY,NDC,energy_emissions_kt,3,2025,2026,23474.6,24627.4,1152.8,0.049108
+Guatemala,GUA_ENERGY,NDC,gen_pj_bioenergy,1,2025,2026,6.1616,6.6999,0.5383,0.087364
+Guatemala,GUA_ENERGY,NDC,gen_pj_bioenergy,2,2024,2025,6.7283,6.1616,-0.5667,-0.084226
+Guatemala,GUA_ENERGY,NDC,gen_pj_bioenergy,3,2026,2027,6.6999,6.8769,0.177,0.026418
+Guatemala,GUA_ENERGY,NDC,gen_pj_coal and petcoke,1,2029,2030,16.843,13.2798,-3.5632,-0.211554
+Guatemala,GUA_ENERGY,NDC,gen_pj_coal and petcoke,2,2024,2025,12.0974,13.8562,1.7588,0.145387
+Guatemala,GUA_ENERGY,NDC,gen_pj_coal and petcoke,3,2025,2026,13.8562,15.0666,1.2104,0.087354
+Guatemala,GUA_ENERGY,NDC,gen_pj_geothermal,1,2029,2030,1.1203,3.0868,1.9665,1.755333
+Guatemala,GUA_ENERGY,NDC,gen_pj_geothermal,2,2024,2025,0.9696,1.0276,0.058,0.059818
+Guatemala,GUA_ENERGY,NDC,gen_pj_geothermal,3,2025,2026,1.0276,1.0833,0.0557,0.054204
+Guatemala,GUA_ENERGY,NDC,gen_pj_hydro,1,2026,2027,19.8742,16.501,-3.3732,-0.169728
+Guatemala,GUA_ENERGY,NDC,gen_pj_hydro,2,2029,2030,17.394,19.4042,2.0102,0.115569
+Guatemala,GUA_ENERGY,NDC,gen_pj_hydro,3,2024,2025,19.344,20.3633,1.0193,0.052693
+Guatemala,GUA_ENERGY,NDC,gen_pj_natural gas,1,2029,2030,0.8239,4.9348,4.1109,4.989562
+Guatemala,GUA_ENERGY,NDC,gen_pj_natural gas,2,2030,2031,4.9348,4.4398,-0.495,-0.100308
+Guatemala,GUA_ENERGY,NDC,gen_pj_natural gas,3,2034,2035,3.5605,3.2372,-0.3233,-0.090802
+Guatemala,GUA_ENERGY,NDC,gen_pj_oil products,1,2029,2030,2.5657,2.023,-0.5427,-0.211521
+Guatemala,GUA_ENERGY,NDC,gen_pj_oil products,2,2024,2025,1.9288,2.1107,0.1819,0.094307
+Guatemala,GUA_ENERGY,NDC,gen_pj_oil products,3,2025,2026,2.1107,2.2951,0.1844,0.087364
+Guatemala,GUA_ENERGY,NDC,gen_pj_solar,1,2026,2027,1.2413,3.8156,2.5743,2.073874
+Guatemala,GUA_ENERGY,NDC,gen_pj_solar,2,2027,2028,3.8156,6.5149,2.6993,0.707438
+Guatemala,GUA_ENERGY,NDC,gen_pj_solar,3,2029,2030,8.4547,11.5497,3.095,0.366069
+Guatemala,GUA_ENERGY,NDC,gen_pj_wind,1,2026,2027,1.4439,4.2953,2.8514,1.97479
+Guatemala,GUA_ENERGY,NDC,gen_pj_wind,2,2031,2032,5.9987,10.0416,4.0429,0.673963
+Guatemala,GUA_ENERGY,NDC,gen_pj_wind,3,2030,2031,4.1298,5.9987,1.8689,0.45254
+Guatemala,GUA_ENERGY,OPT,energy_emissions_kt,1,2024,2025,21726.6,23474.6,1748.0,0.080454
+Guatemala,GUA_ENERGY,OPT,energy_emissions_kt,2,2025,2026,23474.6,25258.7,1784.1,0.076001
+Guatemala,GUA_ENERGY,OPT,energy_emissions_kt,3,2042,2043,29820.8,31728.6,1907.8,0.063975
+Guatemala,GUA_ENERGY,OPT,gen_pj_bioenergy,1,2025,2026,6.1616,6.6958,0.5342,0.086698
+Guatemala,GUA_ENERGY,OPT,gen_pj_bioenergy,2,2024,2025,6.7283,6.1616,-0.5667,-0.084226
+Guatemala,GUA_ENERGY,OPT,gen_pj_bioenergy,3,2047,2048,7.1604,7.442,0.2816,0.039327
+Guatemala,GUA_ENERGY,OPT,gen_pj_coal and petcoke,1,2041,2042,0.0,1.3024,1.3024,from 0
+Guatemala,GUA_ENERGY,OPT,gen_pj_coal and petcoke,2,2042,2043,1.3024,4.5554,3.253,2.497697
+Guatemala,GUA_ENERGY,OPT,gen_pj_coal and petcoke,3,2040,2041,1.4914,0.0,-1.4914,-1.0
+Guatemala,GUA_ENERGY,OPT,gen_pj_geothermal,1,2029,2030,1.118,3.0485,1.9305,1.726744
+Guatemala,GUA_ENERGY,OPT,gen_pj_geothermal,2,2039,2040,5.2523,9.7642,4.5119,0.859033
+Guatemala,GUA_ENERGY,OPT,gen_pj_geothermal,3,2033,2034,3.046,5.2528,2.2068,0.724491
+Guatemala,GUA_ENERGY,OPT,gen_pj_hydro,1,2026,2027,19.8742,25.0035,5.1293,0.258088
+Guatemala,GUA_ENERGY,OPT,gen_pj_hydro,2,2029,2030,25.8347,28.1632,2.3285,0.090131
+Guatemala,GUA_ENERGY,OPT,gen_pj_hydro,3,2024,2025,19.344,20.3633,1.0193,0.052693
+Guatemala,GUA_ENERGY,OPT,gen_pj_natural gas,1,2029,2030,0.6433,7.0191,6.3758,9.911083
+Guatemala,GUA_ENERGY,OPT,gen_pj_natural gas,2,2039,2040,7.2974,10.0309,2.7335,0.374585
+Guatemala,GUA_ENERGY,OPT,gen_pj_natural gas,3,2045,2046,10.032,10.4276,0.3956,0.039434
+Guatemala,GUA_ENERGY,OPT,gen_pj_oil products,1,2029,2030,2.0034,1.1552,-0.8482,-0.42338
+Guatemala,GUA_ENERGY,OPT,gen_pj_oil products,2,2033,2034,1.1164,0.9968,-0.1196,-0.10713
+Guatemala,GUA_ENERGY,OPT,gen_pj_oil products,3,2024,2025,1.9288,2.1107,0.1819,0.094307
+Guatemala,GUA_ENERGY,OPT,gen_pj_solar,1,2026,2027,1.2413,6.0898,4.8485,3.905986
+Guatemala,GUA_ENERGY,OPT,gen_pj_solar,2,2027,2028,6.0898,10.5803,4.4905,0.737381
+Guatemala,GUA_ENERGY,OPT,gen_pj_solar,3,2028,2029,10.5803,15.0708,4.4905,0.424421
+Guatemala,GUA_ENERGY,OPT,gen_pj_wind,1,2026,2027,1.4439,4.2609,2.817,1.950966
+Guatemala,GUA_ENERGY,OPT,gen_pj_wind,2,2027,2028,4.2609,6.7292,2.4683,0.579291
+Guatemala,GUA_ENERGY,OPT,gen_pj_wind,3,2031,2032,8.1329,9.7485,1.6156,0.19865
+Honduras,HON_ENERGY,BAU,energy_emissions_kt,1,2025,2026,11020.2,11510.0,489.8,0.044446
+Honduras,HON_ENERGY,BAU,energy_emissions_kt,2,2027,2028,11784.8,12081.4,296.6,0.025168
+Honduras,HON_ENERGY,BAU,energy_emissions_kt,3,2028,2029,12081.4,12380.9,299.5,0.02479
+Honduras,HON_ENERGY,BAU,gen_pj_bioenergy,1,2024,2025,2.4895,3.225,0.7355,0.295441
+Honduras,HON_ENERGY,BAU,gen_pj_bioenergy,2,2026,2027,3.2134,3.295,0.0816,0.025394
+Honduras,HON_ENERGY,BAU,gen_pj_bioenergy,3,2038,2039,3.295,3.3105,0.0155,0.004704
+Honduras,HON_ENERGY,BAU,gen_pj_coal and petcoke,1,2025,2026,2.9297,3.131,0.2013,0.06871
+Honduras,HON_ENERGY,BAU,gen_pj_coal and petcoke,2,2024,2025,3.1388,2.9297,-0.2091,-0.066618
+Honduras,HON_ENERGY,BAU,gen_pj_coal and petcoke,3,2027,2028,3.1992,3.2822,0.083,0.025944
+Honduras,HON_ENERGY,BAU,gen_pj_geothermal,1,2024,2025,1.0975,1.3472,0.2497,0.227517
+Honduras,HON_ENERGY,BAU,gen_pj_geothermal,2,2025,2026,1.3472,1.3656,0.0184,0.013658
+Honduras,HON_ENERGY,BAU,gen_pj_geothermal,3,2026,2027,1.3656,1.3656,0.0,0.0
+Honduras,HON_ENERGY,BAU,gen_pj_hydro,1,2025,2026,13.9951,13.6753,-0.3198,-0.022851
+Honduras,HON_ENERGY,BAU,gen_pj_hydro,2,2024,2025,13.8032,13.9951,0.1919,0.013903
+Honduras,HON_ENERGY,BAU,gen_pj_hydro,3,2046,2047,13.6719,13.6683,-0.0036,-0.000263
+Honduras,HON_ENERGY,BAU,gen_pj_oil products,1,2025,2026,16.7525,18.2434,1.4909,0.088996
+Honduras,HON_ENERGY,BAU,gen_pj_oil products,2,2024,2025,17.2792,16.7525,-0.5267,-0.030482
+Honduras,HON_ENERGY,BAU,gen_pj_oil products,3,2027,2028,18.6411,19.1248,0.4837,0.025948
+Honduras,HON_ENERGY,BAU,gen_pj_solar,1,2024,2025,4.133,5.2149,1.0819,0.261771
+Honduras,HON_ENERGY,BAU,gen_pj_solar,2,2027,2028,5.8131,6.5736,0.7605,0.130825
+Honduras,HON_ENERGY,BAU,gen_pj_solar,3,2028,2029,6.5736,7.3407,0.7671,0.116694
+Honduras,HON_ENERGY,BAU,gen_pj_wind,1,2024,2025,2.3996,3.2711,0.8715,0.363186
+Honduras,HON_ENERGY,BAU,gen_pj_wind,2,2027,2028,3.7438,4.2371,0.4933,0.131765
+Honduras,HON_ENERGY,BAU,gen_pj_wind,3,2026,2027,3.3125,3.7438,0.4313,0.130204
+Honduras,HON_ENERGY,LTS,energy_emissions_kt,1,2025,2026,11020.2,11532.3,512.1,0.046469
+Honduras,HON_ENERGY,LTS,energy_emissions_kt,2,2031,2032,11368.5,11631.6,263.1,0.023143
+Honduras,HON_ENERGY,LTS,energy_emissions_kt,3,2030,2031,11119.4,11368.5,249.1,0.022402
+Honduras,HON_ENERGY,LTS,gen_pj_bioenergy,1,2024,2025,2.4895,3.225,0.7355,0.295441
+Honduras,HON_ENERGY,LTS,gen_pj_bioenergy,2,2034,2035,3.2565,3.3016,0.0451,0.013849
+Honduras,HON_ENERGY,LTS,gen_pj_bioenergy,3,2033,2034,3.225,3.2565,0.0315,0.009767
+Honduras,HON_ENERGY,LTS,gen_pj_coal and petcoke,1,2029,2030,2.6884,2.4864,-0.202,-0.075138
+Honduras,HON_ENERGY,LTS,gen_pj_coal and petcoke,2,2025,2026,2.9297,3.131,0.2013,0.06871
+Honduras,HON_ENERGY,LTS,gen_pj_coal and petcoke,3,2024,2025,3.1388,2.9297,-0.2091,-0.066618
+Honduras,HON_ENERGY,LTS,gen_pj_geothermal,1,2024,2025,1.0975,1.3472,0.2497,0.227517
+Honduras,HON_ENERGY,LTS,gen_pj_geothermal,2,2025,2026,1.3472,1.3656,0.0184,0.013658
+Honduras,HON_ENERGY,LTS,gen_pj_geothermal,3,2026,2027,1.3656,1.3656,0.0,0.0
+Honduras,HON_ENERGY,LTS,gen_pj_hydro,1,2025,2026,13.9951,13.6753,-0.3198,-0.022851
+Honduras,HON_ENERGY,LTS,gen_pj_hydro,2,2024,2025,13.8032,13.9951,0.1919,0.013903
+Honduras,HON_ENERGY,LTS,gen_pj_hydro,3,2026,2027,13.6753,13.6572,-0.0181,-0.001324
+Honduras,HON_ENERGY,LTS,gen_pj_oil products,1,2025,2026,16.7525,18.2434,1.4909,0.088996
+Honduras,HON_ENERGY,LTS,gen_pj_oil products,2,2026,2027,18.2434,16.8166,-1.4268,-0.078209
+Honduras,HON_ENERGY,LTS,gen_pj_oil products,3,2029,2030,14.9252,13.8033,-1.1219,-0.075168
+Honduras,HON_ENERGY,LTS,gen_pj_solar,1,2026,2027,5.2399,7.1804,1.9405,0.370331
+Honduras,HON_ENERGY,LTS,gen_pj_solar,2,2024,2025,4.133,5.2149,1.0819,0.261771
+Honduras,HON_ENERGY,LTS,gen_pj_solar,3,2027,2028,7.1804,8.881,1.7006,0.236839
+Honduras,HON_ENERGY,LTS,gen_pj_wind,1,2024,2025,2.3996,3.2711,0.8715,0.363186
+Honduras,HON_ENERGY,LTS,gen_pj_wind,2,2026,2027,3.3125,4.4117,1.0992,0.331834
+Honduras,HON_ENERGY,LTS,gen_pj_wind,3,2027,2028,4.4117,5.4565,1.0448,0.236825
+Honduras,HON_ENERGY,LTSOPT,energy_emissions_kt,1,2025,2026,11020.3,11513.9,493.6,0.04479
+Honduras,HON_ENERGY,LTSOPT,energy_emissions_kt,2,2029,2030,10736.9,10386.5,-350.4,-0.032635
+Honduras,HON_ENERGY,LTSOPT,energy_emissions_kt,3,2027,2028,11324.3,11025.9,-298.4,-0.02635
+Honduras,HON_ENERGY,LTSOPT,gen_pj_bioenergy,1,2024,2025,2.4895,3.225,0.7355,0.295441
+Honduras,HON_ENERGY,LTSOPT,gen_pj_bioenergy,2,2031,2032,3.225,3.3065,0.0815,0.025271
+Honduras,HON_ENERGY,LTSOPT,gen_pj_bioenergy,3,2026,2027,3.2134,3.225,0.0116,0.00361
+Honduras,HON_ENERGY,LTSOPT,gen_pj_coal and petcoke,1,2049,2050,3.131,2.8503,-0.2807,-0.089652
+Honduras,HON_ENERGY,LTSOPT,gen_pj_coal and petcoke,2,2025,2026,2.9297,3.131,0.2013,0.06871
+Honduras,HON_ENERGY,LTSOPT,gen_pj_coal and petcoke,3,2024,2025,3.1388,2.9297,-0.2091,-0.066618
+Honduras,HON_ENERGY,LTSOPT,gen_pj_geothermal,1,2024,2025,1.0975,1.3472,0.2497,0.227517
+Honduras,HON_ENERGY,LTSOPT,gen_pj_geothermal,2,2025,2026,1.3472,1.3656,0.0184,0.013658
+Honduras,HON_ENERGY,LTSOPT,gen_pj_geothermal,3,2026,2027,1.3656,1.3656,0.0,0.0
+Honduras,HON_ENERGY,LTSOPT,gen_pj_hydro,1,2025,2026,14.1949,13.6753,-0.5196,-0.036605
+Honduras,HON_ENERGY,LTSOPT,gen_pj_hydro,2,2024,2025,13.8032,14.1949,0.3917,0.028377
+Honduras,HON_ENERGY,LTSOPT,gen_pj_hydro,3,2026,2027,13.6753,13.6753,0.0,0.0
+Honduras,HON_ENERGY,LTSOPT,gen_pj_oil products,1,2040,2041,1.2369,0.0,-1.2369,-1.0
+Honduras,HON_ENERGY,LTSOPT,gen_pj_oil products,2,2039,2040,2.4047,1.2369,-1.1678,-0.485632
+Honduras,HON_ENERGY,LTSOPT,gen_pj_oil products,3,2038,2039,3.5055,2.4047,-1.1008,-0.314021
+Honduras,HON_ENERGY,LTSOPT,gen_pj_solar,1,2026,2027,5.2399,7.8815,2.6416,0.504132
+Honduras,HON_ENERGY,LTSOPT,gen_pj_solar,2,2027,2028,7.8815,10.0565,2.175,0.275963
+Honduras,HON_ENERGY,LTSOPT,gen_pj_solar,3,2024,2025,4.133,5.0151,0.8821,0.213429
+Honduras,HON_ENERGY,LTSOPT,gen_pj_wind,1,2026,2027,3.3125,4.8012,1.4887,0.449419
+Honduras,HON_ENERGY,LTSOPT,gen_pj_wind,2,2024,2025,2.3996,3.2711,0.8715,0.363186
+Honduras,HON_ENERGY,LTSOPT,gen_pj_wind,3,2027,2028,4.8012,6.4076,1.6064,0.334583
+Honduras,HON_ENERGY,NDC,energy_emissions_kt,1,2025,2026,11020.2,11532.3,512.1,0.046469
+Honduras,HON_ENERGY,NDC,energy_emissions_kt,2,2035,2036,12421.5,12763.1,341.6,0.027501
+Honduras,HON_ENERGY,NDC,energy_emissions_kt,3,2036,2037,12763.1,13111.0,347.9,0.027258
+Honduras,HON_ENERGY,NDC,gen_pj_bioenergy,1,2024,2025,2.4895,3.225,0.7355,0.295441
+Honduras,HON_ENERGY,NDC,gen_pj_bioenergy,2,2034,2035,3.2565,3.3016,0.0451,0.013849
+Honduras,HON_ENERGY,NDC,gen_pj_bioenergy,3,2033,2034,3.225,3.2565,0.0315,0.009767
+Honduras,HON_ENERGY,NDC,gen_pj_coal and petcoke,1,2029,2030,2.6884,2.4864,-0.202,-0.075138
+Honduras,HON_ENERGY,NDC,gen_pj_coal and petcoke,2,2025,2026,2.9297,3.131,0.2013,0.06871
+Honduras,HON_ENERGY,NDC,gen_pj_coal and petcoke,3,2024,2025,3.1388,2.9297,-0.2091,-0.066618
+Honduras,HON_ENERGY,NDC,gen_pj_geothermal,1,2024,2025,1.0975,1.3472,0.2497,0.227517
+Honduras,HON_ENERGY,NDC,gen_pj_geothermal,2,2025,2026,1.3472,1.3656,0.0184,0.013658
+Honduras,HON_ENERGY,NDC,gen_pj_geothermal,3,2026,2027,1.3656,1.3656,0.0,0.0
+Honduras,HON_ENERGY,NDC,gen_pj_hydro,1,2025,2026,13.9951,13.6753,-0.3198,-0.022851
+Honduras,HON_ENERGY,NDC,gen_pj_hydro,2,2024,2025,13.8032,13.9951,0.1919,0.013903
+Honduras,HON_ENERGY,NDC,gen_pj_hydro,3,2026,2027,13.6753,13.6572,-0.0181,-0.001324
+Honduras,HON_ENERGY,NDC,gen_pj_oil products,1,2025,2026,16.7525,18.2434,1.4909,0.088996
+Honduras,HON_ENERGY,NDC,gen_pj_oil products,2,2026,2027,18.2434,16.8166,-1.4268,-0.078209
+Honduras,HON_ENERGY,NDC,gen_pj_oil products,3,2029,2030,14.9252,13.8033,-1.1219,-0.075168
+Honduras,HON_ENERGY,NDC,gen_pj_solar,1,2026,2027,5.2399,7.1804,1.9405,0.370331
+Honduras,HON_ENERGY,NDC,gen_pj_solar,2,2024,2025,4.133,5.2149,1.0819,0.261771
+Honduras,HON_ENERGY,NDC,gen_pj_solar,3,2027,2028,7.1804,8.881,1.7006,0.236839
+Honduras,HON_ENERGY,NDC,gen_pj_wind,1,2024,2025,2.3996,3.2711,0.8715,0.363186
+Honduras,HON_ENERGY,NDC,gen_pj_wind,2,2026,2027,3.3125,4.4117,1.0992,0.331834
+Honduras,HON_ENERGY,NDC,gen_pj_wind,3,2027,2028,4.4117,5.4565,1.0448,0.236825
+Honduras,HON_ENERGY,OPT,energy_emissions_kt,1,2025,2026,11020.3,11510.6,490.3,0.044491
+Honduras,HON_ENERGY,OPT,energy_emissions_kt,2,2049,2050,10299.5,10506.6,207.1,0.020108
+Honduras,HON_ENERGY,OPT,energy_emissions_kt,3,2047,2048,9973.4,10145.0,171.6,0.017206
+Honduras,HON_ENERGY,OPT,gen_pj_bioenergy,1,2024,2025,2.4895,3.225,0.7355,0.295441
+Honduras,HON_ENERGY,OPT,gen_pj_bioenergy,2,2026,2027,3.2134,3.3218,0.1084,0.033734
+Honduras,HON_ENERGY,OPT,gen_pj_bioenergy,3,2025,2026,3.225,3.2134,-0.0116,-0.003597
+Honduras,HON_ENERGY,OPT,gen_pj_coal and petcoke,1,2049,2050,3.131,2.8503,-0.2807,-0.089652
+Honduras,HON_ENERGY,OPT,gen_pj_coal and petcoke,2,2025,2026,2.9297,3.131,0.2013,0.06871
+Honduras,HON_ENERGY,OPT,gen_pj_coal and petcoke,3,2024,2025,3.1388,2.9297,-0.2091,-0.066618
+Honduras,HON_ENERGY,OPT,gen_pj_geothermal,1,2024,2025,1.0975,1.3472,0.2497,0.227517
+Honduras,HON_ENERGY,OPT,gen_pj_geothermal,2,2025,2026,1.3472,1.3656,0.0184,0.013658
+Honduras,HON_ENERGY,OPT,gen_pj_geothermal,3,2026,2027,1.3656,1.3656,0.0,0.0
+Honduras,HON_ENERGY,OPT,gen_pj_hydro,1,2025,2026,14.1949,13.6753,-0.5196,-0.036605
+Honduras,HON_ENERGY,OPT,gen_pj_hydro,2,2024,2025,13.8032,14.1949,0.3917,0.028377
+Honduras,HON_ENERGY,OPT,gen_pj_hydro,3,2026,2027,13.6753,13.6753,0.0,0.0
+Honduras,HON_ENERGY,OPT,gen_pj_natural gas,1,2049,2050,0.1189,1.2916,1.1727,9.86291
+Honduras,HON_ENERGY,OPT,gen_pj_natural gas,2,2039,2040,0.6333,1.5223,0.889,1.403758
+Honduras,HON_ENERGY,OPT,gen_pj_natural gas,3,2040,2041,1.5223,2.6265,1.1042,0.72535
+Honduras,HON_ENERGY,OPT,gen_pj_oil products,1,2040,2041,1.6452,0.0,-1.6452,-1.0
+Honduras,HON_ENERGY,OPT,gen_pj_oil products,2,2039,2040,3.3408,1.6452,-1.6956,-0.507543
+Honduras,HON_ENERGY,OPT,gen_pj_oil products,3,2038,2039,5.1082,3.3408,-1.7674,-0.345993
+Honduras,HON_ENERGY,OPT,gen_pj_solar,1,2027,2028,5.7185,7.9821,2.2636,0.395838
+Honduras,HON_ENERGY,OPT,gen_pj_solar,2,2024,2025,4.133,5.0151,0.8821,0.213429
+Honduras,HON_ENERGY,OPT,gen_pj_solar,3,2028,2029,7.9821,9.4942,1.5121,0.189436
+Honduras,HON_ENERGY,OPT,gen_pj_wind,1,2026,2027,3.3125,4.714,1.4015,0.423094
+Honduras,HON_ENERGY,OPT,gen_pj_wind,2,2024,2025,2.3996,3.2711,0.8715,0.363186
+Honduras,HON_ENERGY,OPT,gen_pj_wind,3,2027,2028,4.714,6.1155,1.4015,0.297306
+Jamaica,JAM_ENERGY,BAU,energy_emissions_kt,1,2025,2026,5470.0,5646.7,176.7,0.032303
+Jamaica,JAM_ENERGY,BAU,energy_emissions_kt,2,2027,2028,5709.6,5567.8,-141.8,-0.024835
+Jamaica,JAM_ENERGY,BAU,energy_emissions_kt,3,2024,2025,5351.5,5470.0,118.5,0.022143
+Jamaica,JAM_ENERGY,BAU,gen_pj_hydro,1,2032,2033,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,BAU,gen_pj_hydro,2,2042,2043,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,BAU,gen_pj_hydro,3,2041,2042,1.0009,0.9812,-0.0197,-0.019682
+Jamaica,JAM_ENERGY,BAU,gen_pj_natural gas,1,2027,2028,8.7893,7.9972,-0.7921,-0.090121
+Jamaica,JAM_ENERGY,BAU,gen_pj_natural gas,2,2026,2027,9.1362,8.7893,-0.3469,-0.03797
+Jamaica,JAM_ENERGY,BAU,gen_pj_natural gas,3,2024,2025,9.38,9.0388,-0.3412,-0.036375
+Jamaica,JAM_ENERGY,BAU,gen_pj_oil products,1,2024,2025,4.0213,4.987,0.9657,0.240146
+Jamaica,JAM_ENERGY,BAU,gen_pj_oil products,2,2027,2028,4.8493,4.4123,-0.437,-0.090116
+Jamaica,JAM_ENERGY,BAU,gen_pj_oil products,3,2026,2027,5.0406,4.8493,-0.1913,-0.037952
+Jamaica,JAM_ENERGY,BAU,gen_pj_solar,1,2027,2028,1.0053,2.345,1.3397,1.332637
+Jamaica,JAM_ENERGY,BAU,gen_pj_solar,2,2026,2027,0.4962,1.0053,0.5091,1.025998
+Jamaica,JAM_ENERGY,BAU,gen_pj_solar,3,2040,2041,2.4432,2.6076,0.1644,0.067289
+Jamaica,JAM_ENERGY,BAU,gen_pj_wind,1,2045,2046,1.0378,1.1198,0.082,0.079013
+Jamaica,JAM_ENERGY,BAU,gen_pj_wind,2,2046,2047,1.1198,1.2061,0.0863,0.077067
+Jamaica,JAM_ENERGY,BAU,gen_pj_wind,3,2044,2045,0.9641,1.0378,0.0737,0.076444
+Jamaica,JAM_ENERGY,LTS,energy_emissions_kt,1,2039,2040,3582.7,3308.1,-274.6,-0.076646
+Jamaica,JAM_ENERGY,LTS,energy_emissions_kt,2,2049,2050,2066.9,1915.5,-151.4,-0.07325
+Jamaica,JAM_ENERGY,LTS,energy_emissions_kt,3,2038,2039,3842.1,3582.7,-259.4,-0.067515
+Jamaica,JAM_ENERGY,LTS,gen_pj_hydro,1,2032,2033,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,LTS,gen_pj_hydro,2,2034,2035,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,LTS,gen_pj_hydro,3,2039,2040,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,LTS,gen_pj_natural gas,1,2039,2040,2.2363,1.5122,-0.7241,-0.323794
+Jamaica,JAM_ENERGY,LTS,gen_pj_natural gas,2,2038,2039,2.8954,2.2363,-0.6591,-0.227637
+Jamaica,JAM_ENERGY,LTS,gen_pj_natural gas,3,2037,2038,3.4892,2.8954,-0.5938,-0.170182
+Jamaica,JAM_ENERGY,LTS,gen_pj_oil products,1,2039,2040,1.2338,0.8343,-0.3995,-0.323796
+Jamaica,JAM_ENERGY,LTS,gen_pj_oil products,2,2024,2025,4.0213,4.987,0.9657,0.240146
+Jamaica,JAM_ENERGY,LTS,gen_pj_oil products,3,2038,2039,1.5974,1.2338,-0.3636,-0.22762
+Jamaica,JAM_ENERGY,LTS,gen_pj_solar,1,2026,2027,0.4962,1.4987,1.0025,2.020355
+Jamaica,JAM_ENERGY,LTS,gen_pj_solar,2,2027,2028,1.4987,2.7586,1.2599,0.840662
+Jamaica,JAM_ENERGY,LTS,gen_pj_solar,3,2029,2030,3.6857,5.0779,1.3922,0.37773
+Jamaica,JAM_ENERGY,LTS,gen_pj_wind,1,2026,2027,0.7088,1.1096,0.4008,0.565463
+Jamaica,JAM_ENERGY,LTS,gen_pj_wind,2,2028,2029,1.422,2.0552,0.6332,0.445288
+Jamaica,JAM_ENERGY,LTS,gen_pj_wind,3,2027,2028,1.1096,1.422,0.3124,0.281543
+Jamaica,JAM_ENERGY,LTSOPT,energy_emissions_kt,1,2040,2041,3043.3,2853.4,-189.9,-0.062399
+Jamaica,JAM_ENERGY,LTSOPT,energy_emissions_kt,2,2027,2028,5369.2,5045.4,-323.8,-0.060307
+Jamaica,JAM_ENERGY,LTSOPT,energy_emissions_kt,3,2029,2030,4760.6,4489.5,-271.1,-0.056947
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_hydro,1,2028,2029,0.8404,1.0305,0.1901,0.226202
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_hydro,2,2030,2031,1.0305,1.0665,0.036,0.034934
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_hydro,3,2031,2032,1.0665,1.0853,0.0188,0.017628
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_natural gas,1,2036,2037,1.3393,0.9305,-0.4088,-0.305234
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_natural gas,2,2035,2036,1.7814,1.3393,-0.4421,-0.248176
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_natural gas,3,2029,2030,5.1561,4.0061,-1.15,-0.223037
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_oil products,1,2033,2034,1.8214,1.2016,-0.6198,-0.340288
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_oil products,2,2024,2025,4.0213,4.987,0.9657,0.240146
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_oil products,3,2029,2030,2.8447,2.2103,-0.6344,-0.223011
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_solar,1,2026,2027,0.4726,1.8095,1.3369,2.828819
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_solar,2,2027,2028,1.8095,3.4763,1.6668,0.921138
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_solar,3,2028,2029,3.4763,4.9315,1.4552,0.418606
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_wind,1,2026,2027,0.7088,1.5542,0.8454,1.19272
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_wind,2,2027,2028,1.5542,2.1298,0.5756,0.370351
+Jamaica,JAM_ENERGY,LTSOPT,gen_pj_wind,3,2028,2029,2.1298,2.7054,0.5756,0.27026
+Jamaica,JAM_ENERGY,NDC,energy_emissions_kt,1,2029,2030,5059.0,4826.8,-232.2,-0.045898
+Jamaica,JAM_ENERGY,NDC,energy_emissions_kt,2,2028,2029,5273.7,5059.0,-214.7,-0.040711
+Jamaica,JAM_ENERGY,NDC,energy_emissions_kt,3,2027,2028,5497.4,5273.7,-223.7,-0.040692
+Jamaica,JAM_ENERGY,NDC,gen_pj_hydro,1,2032,2033,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,NDC,gen_pj_hydro,2,2034,2035,0.9812,1.0009,0.0197,0.020077
+Jamaica,JAM_ENERGY,NDC,gen_pj_hydro,3,2050,2051,0.9814,1.0011,0.0197,0.020073
+Jamaica,JAM_ENERGY,NDC,gen_pj_natural gas,1,2029,2030,6.4451,5.4628,-0.9823,-0.15241
+Jamaica,JAM_ENERGY,NDC,gen_pj_natural gas,2,2028,2029,7.3936,6.4451,-0.9485,-0.128287
+Jamaica,JAM_ENERGY,NDC,gen_pj_natural gas,3,2027,2028,8.3083,7.3936,-0.9147,-0.110095
+Jamaica,JAM_ENERGY,NDC,gen_pj_oil products,1,2024,2025,4.0213,4.987,0.9657,0.240146
+Jamaica,JAM_ENERGY,NDC,gen_pj_oil products,2,2029,2030,3.5559,3.014,-0.5419,-0.152395
+Jamaica,JAM_ENERGY,NDC,gen_pj_oil products,3,2028,2029,4.0793,3.5559,-0.5234,-0.128306
+Jamaica,JAM_ENERGY,NDC,gen_pj_solar,1,2026,2027,0.4962,1.4987,1.0025,2.020355
+Jamaica,JAM_ENERGY,NDC,gen_pj_solar,2,2027,2028,1.4987,2.7586,1.2599,0.840662
+Jamaica,JAM_ENERGY,NDC,gen_pj_solar,3,2029,2030,3.6857,5.0779,1.3922,0.37773
+Jamaica,JAM_ENERGY,NDC,gen_pj_wind,1,2026,2027,0.7088,1.1096,0.4008,0.565463
+Jamaica,JAM_ENERGY,NDC,gen_pj_wind,2,2028,2029,1.422,2.0552,0.6332,0.445288
+Jamaica,JAM_ENERGY,NDC,gen_pj_wind,3,2027,2028,1.1096,1.422,0.3124,0.281543
+Jamaica,JAM_ENERGY,OPT,energy_emissions_kt,1,2025,2026,5470.0,5646.7,176.7,0.032303
+Jamaica,JAM_ENERGY,OPT,energy_emissions_kt,2,2028,2029,5429.4,5258.8,-170.6,-0.031422
+Jamaica,JAM_ENERGY,OPT,energy_emissions_kt,3,2027,2028,5573.9,5429.4,-144.5,-0.025924
+Jamaica,JAM_ENERGY,OPT,gen_pj_hydro,1,2028,2029,0.8404,1.0305,0.1901,0.226202
+Jamaica,JAM_ENERGY,OPT,gen_pj_hydro,2,2030,2031,1.0305,1.0665,0.036,0.034934
+Jamaica,JAM_ENERGY,OPT,gen_pj_hydro,3,2031,2032,1.0665,1.0853,0.0188,0.017628
+Jamaica,JAM_ENERGY,OPT,gen_pj_natural gas,1,2039,2040,1.2339,0.6224,-0.6115,-0.495583
+Jamaica,JAM_ENERGY,OPT,gen_pj_natural gas,2,2038,2039,1.8193,1.2339,-0.5854,-0.321772
+Jamaica,JAM_ENERGY,OPT,gen_pj_natural gas,3,2037,2038,2.3885,1.8193,-0.5692,-0.238309
+Jamaica,JAM_ENERGY,OPT,gen_pj_oil products,1,2038,2039,1.0038,0.6807,-0.3231,-0.321877
+Jamaica,JAM_ENERGY,OPT,gen_pj_oil products,2,2024,2025,4.0213,4.987,0.9657,0.240146
+Jamaica,JAM_ENERGY,OPT,gen_pj_oil products,3,2037,2038,1.3178,1.0038,-0.314,-0.238276
+Jamaica,JAM_ENERGY,OPT,gen_pj_solar,1,2026,2027,0.4726,1.5042,1.0316,2.182818
+Jamaica,JAM_ENERGY,OPT,gen_pj_solar,2,2027,2028,1.5042,2.9112,1.407,0.935381
+Jamaica,JAM_ENERGY,OPT,gen_pj_solar,3,2028,2029,2.9112,4.3182,1.407,0.483306
+Jamaica,JAM_TRANSPORT,BAU,energy_emissions_kt,1,2024,2025,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,BAU,energy_emissions_kt,2,2025,2026,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,BAU,energy_emissions_kt,3,2026,2027,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,LTS,energy_emissions_kt,1,2024,2025,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,LTS,energy_emissions_kt,2,2025,2026,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,LTS,energy_emissions_kt,3,2026,2027,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,LTSOPT,energy_emissions_kt,1,2024,2025,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,LTSOPT,energy_emissions_kt,2,2025,2026,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,LTSOPT,energy_emissions_kt,3,2026,2027,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,NDC,energy_emissions_kt,1,2024,2025,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,NDC,energy_emissions_kt,2,2025,2026,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,NDC,energy_emissions_kt,3,2026,2027,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,OPT,energy_emissions_kt,1,2024,2025,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,OPT,energy_emissions_kt,2,2025,2026,0.0,0.0,0.0,0.0
+Jamaica,JAM_TRANSPORT,OPT,energy_emissions_kt,3,2026,2027,0.0,0.0,0.0,0.0

@@ -19,7 +19,7 @@ Ecuador,LTS,PPWNDON,2035,4.0,Wind expansion LTS
 Ecuador,LTS,PPWNDON,2040,7.0,Wind ramp LTS
 Ecuador,LTS,PPWNDON,2045,9.0,Wind continued LTS
 Ecuador,LTS,PPWNDON,2050,10.0,LTS wind target
-Ecuador,BAU,PPWNDD,2025,0.0,No distributed wind in Ecuador
+# LAC_RUN_FIX2 step 4.4, replaced by the normal hydrology rule (no published source): Ecuador,BAU,PPWNDD,2025,0.0,No distributed wind in Ecuador
 Ecuador,BAU,PPWNDD,2030,0.0,No distributed wind in Ecuador
 Ecuador,BAU,PPWNDD,2035,0.0,No distributed wind in Ecuador
 Ecuador,BAU,PPWNDD,2040,0.0,No distributed wind in Ecuador

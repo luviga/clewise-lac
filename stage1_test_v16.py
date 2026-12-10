@@ -32,6 +32,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+import normal_hydrology as NHY  # LAC_RUN_FIX2
 import lac_tables as LT  # scenario names from config/scenarios/scenario_catalogue.csv
 
 # ── Config ──────────────────────────────────────────────────────────
@@ -198,8 +199,10 @@ def main():
         if not fossil_techs:
             continue
         f_sub = bau[bau["Tech"].isin(fossil_techs)]
-        if ANCHOR_YEAR in year_cols and 2050 in year_cols:
-            f_2024 = f_sub[ANCHOR_YEAR].sum()
+        # with normal hydrology (LAC_RUN_FIX2) the projection starts from the normal shares of cutoff_year
+        y0 = CUTOFF_YEAR if country in NHY.table() else ANCHOR_YEAR
+        if y0 in year_cols and 2050 in year_cols:
+            f_2024 = f_sub[y0].sum()
             f_2050 = f_sub[2050].sum()
             if f_2024 > 0.01 and f_2050 >= f_2024 + 0.02:  # 2pp tolerance for mincap
                 decline_fails += 1
@@ -287,8 +290,9 @@ def main():
         if bau.empty:
             continue
 
-        # 8a: Historical + plateau (≤2026) must be flat at anchor
-        hist_plateau = [y for y in year_cols if ANCHOR_YEAR <= y <= CUTOFF_YEAR]
+        # 8a: Historical + plateau (≤2026) must be flat at anchor (with normal hydrology, LAC_RUN_FIX2, the plateau
+        # rests on normal hydrology and is not checked here)
+        hist_plateau = [y for y in year_cols if ANCHOR_YEAR <= y <= CUTOFF_YEAR] if country not in NHY.table() else []
         for _, row in bau.iterrows():
             anchor_val = float(row.get(ANCHOR_YEAR, 0))
             for y in hist_plateau:
@@ -298,27 +302,29 @@ def main():
                         print(f"    CR plateau drift: {row['Tech']} {y}")
                     break
 
-        # 8b: Fossil should decline from 2024 to 2050
+        # 8b: Fossil should decline from 2024 to 2050 (LAC_RUN_FIX3: with normal hydrology the projection starts
+        # from the rule A shares of cutoff_year, where the fossil plants hold the hydro difference)
+        y0 = CUTOFF_YEAR if country in NHY.table() else ANCHOR_YEAR
         cat = dict(zip(tech_map["Tech"], tech_map["Sub_Group"]))
         fossil_techs_cr = [t for t in bau["Tech"] if cat.get(t) == "FOSSIL"]
         if fossil_techs_cr and ANCHOR_YEAR in year_cols and 2050 in year_cols:
             f_sub = bau[bau["Tech"].isin(fossil_techs_cr)]
-            f_2024 = f_sub[ANCHOR_YEAR].sum()
+            f_2024 = f_sub[y0].sum()
             f_2050 = f_sub[2050].sum()
             if f_2024 > 0.01 and f_2050 >= f_2024:
                 cr_fails += 1
-                print(f"    CR fossil not declining: 2024={f_2024:.4f} 2050={f_2050:.4f}")
+                print(f"    CR fossil not declining: {y0}={f_2024:.4f} 2050={f_2050:.4f}")
 
         # 8c: Renewable should grow from 2024 to 2050
         renew_techs_cr = [t for t in bau["Tech"]
                           if cat.get(t) in ("HYDRO", "NON_HYDRO_RENEWABLE")]
         if renew_techs_cr and ANCHOR_YEAR in year_cols and 2050 in year_cols:
             r_sub = bau[bau["Tech"].isin(renew_techs_cr)]
-            r_2024 = r_sub[ANCHOR_YEAR].sum()
+            r_2024 = r_sub[y0].sum()
             r_2050 = r_sub[2050].sum()
             if r_2024 > 0.01 and r_2050 < r_2024 - 0.005:
                 cr_fails += 1
-                print(f"    CR renewable not growing: 2024={r_2024:.4f} 2050={r_2050:.4f}")
+                print(f"    CR renewable not growing: {y0}={r_2024:.4f} 2050={r_2050:.4f}")
 
     record(8, cr_fails == 0,
            f"Costa Rica BAU (plateau flat, fossil decline, RE growth): {cr_fails} failures")

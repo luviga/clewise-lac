@@ -333,8 +333,8 @@ InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2021,,,,,,1.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2022,,,,,,1.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2023,,,,,,1.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2024,,,,,,1.0
-InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2025,,,,,,0.9778
-InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2026,,,,,,0.9551
+InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2025,,,,,,1.0
+InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2026,,,,,,1.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2027,,,,,,0.9319
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2028,,,,,,0.9201
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_PURGSL,,1,2029,,,,,,0.9081
@@ -363,8 +363,8 @@ InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2021,,,,,,0.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2022,,,,,,0.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2023,,,,,,0.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2024,,,,,,0.0
-InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2025,,,,,,0.0222
-InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2026,,,,,,0.0449
+InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2025,,,,,,0.0
+InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2026,,,,,,0.0
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2027,,,,,,0.0681
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2028,,,,,,0.0799
 InputActivityRatio,LTS,CR,BLEND_GSL,E1_ETA,,1,2029,,,,,,0.0919

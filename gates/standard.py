@@ -167,12 +167,18 @@ def history_identity(model, views, ctx, stage3_model):
     cls = WARN if (ctx["point"] == "b1" and stage3_model) else FAIL
     note = (" (the pipeline equalises history later with the scenario_rules.py history rule; checked as FAIL at "
             "the final point)") if cls == WARN else ""
+    rule8 = ctx.get("_rule8", set())  # files whose build limits up to the start year rule 8 writes (left out)
+    emlim = ctx.get("_emission_limit", rule8)  # files whose AnnualEmissionLimit is the solved LTS (left out)
     for name, sets in dims.items():
         if "YEAR" not in sets:
             continue
         yi = sets.index("YEAR")
+        ti = sets.index("TECHNOLOGY") if "TECHNOLOGY" in sets else None
         for sc in scen:
             if sc == base:
+                continue
+            skip8 = sc in rule8 and name in RULE8_PARAMETERS and ti is not None
+            if sc in emlim and name == "AnnualEmissionLimit":  # the LTS-OPT limit written from the solved LTS
                 continue
             vs = views[sc]
             pb, ps = vb.d.params.get(name), vs.d.params.get(name)
@@ -182,6 +188,8 @@ def history_identity(model, views, ctx, stage3_model):
             grp = defaultdict(list)
             for k in keys:
                 if int(k[yi]) > last:
+                    continue
+                if skip8:
                     continue
                 a = rd.get(pb, name, k)
                 b = rd.get(ps, name, k)
@@ -198,6 +206,9 @@ def history_identity(model, views, ctx, stage3_model):
     _record_no_default(ctx, rd)
 
 
+RULE8_PARAMETERS = ("TotalAnnualMaxCapacityInvestment", "TotalAnnualMinCapacityInvestment")
+
+
 def _power_plant_prefixes(root):
     """Name prefixes of power plants (config/scenarios/technology_types.csv, group power_plant_prefix)."""
     return tuple(r["technology"].strip().upper() for r in
@@ -211,20 +222,24 @@ def opt_placeholder_cost_open(views, ctx, roles):
     above, or a lower-type limit below, its base value after history_end_year), can be used in the file (activity
     upper limit and maximum capacity above 0 in some year after history_end_year) and has CapitalCost absent or at or
     below placeholder_cost_at_or_below in any of those years. Such a technology must keep its BAU limits (OPT rule 3).
-    roles: {scenario: role} of the scenario catalogue."""
+    roles: {scenario: role} of the scenario catalogue. The base of a file of role lts_optimal is the scenario of role
+    lts (LTSOPT is written from LTS since LAC_RUN_FIX, decision D3 of 6 December 2026)."""
     thr, root = ctx["thr"], ctx["root"]
-    base = ctx["base"]
-    if base not in views:
+    base0 = ctx["base"]
+    lts = next((s for s, r in roles.items() if r == "lts"), None)
+    if base0 not in views:
         return
     last = int(C.controller(root, thr["history_end_year_key"]))
+    start = int(float(C.controller(root, "scenario_start_year")))
     lim = float(thr["placeholder_cost_at_or_below"])
     params = [p for p in str(thr["limit_parameters"]).split("|") if p]
     pre = _power_plant_prefixes(root)
-    vb = views[base]
     rd = ValueReader(ctx)
     for sc, v in views.items():
         if roles.get(sc) not in ("opt", "lts_optimal"):
             continue
+        base = lts if (roles.get(sc) == "lts_optimal" and lts in views) else base0
+        vb = views[base]
         released = defaultdict(list)
         for name in params:
             dims = v.d.dims.get(name, [])
@@ -237,6 +252,8 @@ def opt_placeholder_cost_open(views, ctx, roles):
             for k in keys:
                 if yi is not None and int(k[yi]) <= last:
                     continue
+                if name in RULE8_PARAMETERS and yi is not None and int(k[yi]) <= start:
+                    continue  # rule 8 build limits up to the start year: the solved base builds, not a release
                 a, b = rd.get(pb, name, k), rd.get(ps, name, k)
                 if rd.equal(name, a, b):
                     continue
@@ -314,6 +331,73 @@ def lts_equals_ndc(model, views, ctx, stage3_model):
                       timeslice=l,
                       values=f"{ndc} {items[0][1]:.6g} vs {lts} {items[0][2]:.6g}" + (f" [{other}]" if other else ""),
                       message=f"LTS differs from {ndc} up to {until} in {_years_text([i[0] for i in items])}")
+    _record_no_default(ctx, rd)
+
+
+def _start_year_exceptions(root):
+    f = Path(root) / "config" / "scenarios" / "rules" / "start_year_exceptions.csv"
+    return C.read_csv(f) if f.exists() else []
+
+
+def start_year_identity(model, views, ctx, sources):
+    """R14 (points b1 and final, also on the Stage 4 files; decision D1 of 6 December 2026): in every scenario and case
+    that is not the base scenario, every key of a year up to scenario_start_year (stage controller) equals the key of
+    the file it starts from (sources: {scenario: source}; the base scenario for NDC, LTS and OPT, LTS for LTSOPT, the
+    scenario of a case), within b1_compare_tol (relative) and abs_tol, two declared no-limit values being equal. Left
+    out: the keys of config/scenarios/rules/start_year_exceptions.csv of the scenario, in the files that rule 8
+    writes (ctx _rule8: OPT, LTSOPT and the cases, and at the final point the NDC and LTS FINAL files) the
+    TotalAnnualMaxCapacityInvestment and TotalAnnualMinCapacityInvestment of every technology (the build limits of the
+    years up to the start year, which hold the solved builds of BAU; decision F1 of 7 December 2026), and in
+    lts_optimal the AnnualEmissionLimit (the solved LTS emissions)."""
+    thr, root = ctx["thr"], ctx["root"]
+    s = int(float(C.controller(root, "scenario_start_year")))
+    rd = ValueReader(ctx)
+    rd.rel = float(thr["b1_compare_tol"])
+    exc = [r for r in _start_year_exceptions(root) if r.get("model") == model["model"]]
+    roles = {r["scenario"]: r["role"] for r in C.catalogue(root)}
+    rule8 = ctx.get("_rule8", set())
+    for sc, src in sources.items():
+        if sc not in views or src not in views or sc == src:
+            continue
+        vb, vs = views[src], views[sc]
+        dims = vs.d.dims or vb.d.dims
+        held = sc in rule8
+        mine = [r for r in exc if r["scenario"] == sc]
+        c2 = dict(ctx, scenario=sc)
+        for name, sets in dims.items():
+            if "YEAR" not in sets:
+                continue
+            yi = sets.index("YEAR")
+            pb, ps = vb.d.params.get(name), vs.d.params.get(name)
+            if pb is None and ps is None:
+                continue
+            ex_par = [r for r in mine if r["parameter"] == name]
+            grp = defaultdict(list)
+            for k in set(pb.values if pb else {}) | set(ps.values if ps else {}):
+                y = int(k[yi])
+                if y > s:
+                    continue
+                t, f, e, _, _, _ = _key_parts(sets, k)
+                if held and name in RULE8_PARAMETERS:
+                    continue
+                if roles.get(sc) == "lts_optimal" and name == "AnnualEmissionLimit":  # the LTS-OPT limit (solved LTS)
+                    continue
+                if any(int(r["first_year"]) <= y <= int(r["last_year"]) and
+                       all(not r[c] or r[c] == v for c, v in (("technology", t), ("fuel", f), ("emission", e)))
+                       for r in ex_par):
+                    continue
+                a = rd.get(pb, name, k)
+                b = rd.get(ps, name, k)
+                if not rd.equal(name, a, b):
+                    grp[k[:yi] + k[yi + 1:]].append((k[yi], a, b))
+            for k, items in grp.items():
+                items.sort()
+                full = k[:yi] + (items[0][0],) + k[yi:]
+                t, f, e, y, l, other = _key_parts(sets, full)
+                yield row(c2, "R14", FAIL, parameter=name, technology=t, fuel=f, emission=e, year=items[0][0],
+                          timeslice=l,
+                          values=f"{src} {items[0][1]:.6g} vs {sc} {items[0][2]:.6g}" + (f" [{other}]" if other else ""),
+                          message=f"differs from {src} up to the start year {s} in {_years_text([i[0] for i in items])}")
     _record_no_default(ctx, rd)
 
 
@@ -611,6 +695,8 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
     last = int(C.controller(root, thr["history_end_year_key"]))
     hyd = {r["technology"] for r in C.read_csv(root / "config" / "scenarios" / "technology_types.csv")
            if r["group"] == "hydrogen"}
+    rf = root / "config" / "scenarios" / "rules" / "route_rules.csv"
+    routes = {r["technology"] for r in (C.read_csv(rf) if rf.exists() else []) if r["model"] == path}
     reg_idx = defaultdict(list)
     for r in regs:
         if r.get("model") == path and r.get("parameter") in params:
@@ -696,6 +782,8 @@ def provenance(model_row, views, ctx, regs, b1_views, root):
                     if b1val is None or abs(b1val - val) > thr["rel_tol"] * abs(val) + thr["abs_tol"]:
                         if t in hyd and name.startswith("TotalTechnologyAnnualActivity"):
                             kind, origin = "rule", "scenario_rules.py hydrogen rule"
+                        elif t in routes and name.startswith("TotalTechnologyAnnualActivity"):
+                            kind, origin = "rule", "scenario_rules.py route rule (config/scenarios/rules/route_rules.csv)"
                         elif y and int(y) <= last and sc != ctx["base"] and bb is not None and \
                                 bb.d.params.get(name) and abs((bb.d.params[name].get(k) or 0) - val) <= thr["abs_tol"]:
                             kind, origin = "rule", "scenario_rules.py history rule"

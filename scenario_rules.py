@@ -6,10 +6,16 @@ the tables read by lac_tables.py.
   hydrogen   every technology of group `hydrogen` of config/scenarios/technology_types.csv (production,
              distribution, vehicles and end uses that take or give a hydrogen fuel) gets an activity upper limit
              of 0 in every year, and every activity lower limit it has is set to 0 (removed).
-  history    every value of a policy scenario in a year up to history_end_year (stage_controller.csv) equals the
-             BAU value of the same parameter, indices and year (history is the same in every scenario). A row
-             that BAU lacks takes the parameter default in those years; a BAU row that the policy file lacks is
-             added with the BAU history and the default in later years.
+  routes     every technology of config/scenarios/rules/route_rules.csv (rule B of LAC_RUN_FIX2: a domestic
+             production route of a fuel with no production in the national energy balance in any history year; the
+             table gives the balance and its locator) gets an activity upper limit of 0 in every year, and every
+             activity lower limit it has is set to 0 (removed), in every scenario.
+  history    every value of a policy scenario in a year up to scenario_start_year (stage_controller.csv; decision
+             D1 of 6 December 2026: through that year every scenario is BAU) equals the BAU value of the same
+             parameter, indices and year, except the keys of config/scenarios/rules/start_year_exceptions.csv (a
+             published value dated in those years). A row that BAU lacks takes the parameter default in those
+             years; a BAU row that the policy file lacks is added with the BAU values and the default in later
+             years.
 
 Usage:  py scenario_rules.py --root .   [--countries ...]
 Writes _STAGE0_OUTPUT/SCENARIO_RULES_LOG.csv (country, scenario, rule, parameter, values changed).
@@ -152,8 +158,32 @@ def apply_hydrogen(content, country):
                      ('hydrogen', 'TotalTechnologyAnnualActivityLowerLimit', nl)]
 
 
-def apply_history(content, base_content, last_year):
-    """Policy values of years up to last_year take the BAU values (see the module text)."""
+def route_rules(model_path):
+    """Rows of config/scenarios/rules/route_rules.csv of a model (column model: the model folder path)."""
+    f = Path(LT.__file__).resolve().parent / 'config' / 'scenarios' / 'rules' / 'route_rules.csv'
+    if not f.exists():
+        return []
+    with open(f, encoding='utf-8', newline='') as fh:
+        return [r for r in csv.DictReader(fh) if r['model'] == model_path]
+
+
+def apply_routes(content, model_path):
+    """Route rule B: the technologies of the route rules table get activity upper limit 0 in every year and their
+    activity lower limits set to 0."""
+    ts = {r['technology'] for r in route_rules(model_path) if r['rule'] == 'B'} & techs_in_file(content)
+    if not ts:
+        return content, []
+    yrs, reg = years_of(content), region_of(content)
+    zero = {t: {y: 0.0 for y in yrs} for t in sorted(ts)}
+    content, nu = set_rows(content, 'TotalTechnologyAnnualActivityUpperLimit', zero, yrs, reg)
+    content, nl = set_rows(content, 'TotalTechnologyAnnualActivityLowerLimit', zero, yrs, reg, only_existing=True)
+    return content, [('routes', 'TotalTechnologyAnnualActivityUpperLimit', nu),
+                     ('routes', 'TotalTechnologyAnnualActivityLowerLimit', nl)]
+
+
+def apply_history(content, base_content, last_year, keep=None):
+    """Policy values of years up to last_year take the BAU values (see the module text). keep(param, tokens, year):
+    True for a key that keeps its own value (tokens: the slice indices and the row label)."""
     log = []
     pb, bb = blocks(content), blocks(base_content)
     for param in sorted(pb, key=lambda p: -pb[p][0]):   # from the end, so earlier offsets stay valid
@@ -210,8 +240,9 @@ def apply_history(content, base_content, last_year):
             if i > 0 and years is not None and len(parts) == len(years) + 1:
                 k, vals = parts[0], parts[1:]
                 bv = bmap.get((cur_slice, k))
+                toks = {t for t in cur_slice.strip('[]:').split(',')[1:] if t != '*'} | {k}
                 for j, y in enumerate(years):
-                    if y > last_year:
+                    if y > last_year or (keep is not None and keep(param, toks, y)):
                         continue
                     want = bv.get(y, dflt) if bv is not None else dflt
                     if abs(float(vals[j]) - float(want)) > 1e-12:
@@ -257,7 +288,7 @@ def main():
     ap.add_argument('--countries', nargs='*', default=[])
     a = ap.parse_args()
     root = Path(a.root).resolve()
-    last = LT.controller('history_end_year')
+    last = LT.controller('scenario_start_year')
     base = LT.scenario('base')
     rows = []
     for c in LT.countries():
@@ -270,6 +301,8 @@ def main():
             continue
         bcontent, bcrlf = _read(bpath)
         bcontent, lg = apply_hydrogen(bcontent, c)
+        bcontent, lgr = apply_routes(bcontent, LT.model_path(c))
+        lg += lgr
         _write(bpath, bcontent, bcrlf)
         rows += [(c, base) + r for r in lg]
         for sc in LT.scenarios('policy'):
@@ -278,7 +311,12 @@ def main():
                 continue
             content, crlf = _read(p)
             content, lg1 = apply_hydrogen(content, c)
-            content, lg2 = apply_history(content, bcontent, last)
+            content, lgr = apply_routes(content, LT.model_path(c))
+            lg1 += lgr
+            exc = LT.start_year_exceptions(LT.model_of_folder(ex.parent))
+            content, lg2 = apply_history(content, bcontent, last, keep=lambda par, toks, y, sc=sc, exc=exc: any(
+                r['scenario'] == sc and r['parameter'] == par and int(r['first_year']) <= y <= int(r['last_year'])
+                and all(not r[c] or r[c] in toks for c in ('technology', 'fuel', 'emission')) for r in exc))
             _write(p, content, crlf)
             rows += [(c, sc) + r for r in lg1 + lg2]
         print(c, 'done:', sum(r[4] for r in rows if r[0] == c), 'values changed')

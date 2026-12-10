@@ -1,0 +1,18 @@
+model,scenario,category,keys
+CR_ENERGY,BAU,rule K capacity factor,52
+CR_ENERGY,LTS,rule 8 follows,8
+CR_ENERGY,LTS,rule K capacity factor,52
+CR_ENERGY,NDC,rule 8 follows,8
+CR_ENERGY,NDC,rule K capacity factor,52
+ECU_Energy,BAU,plant activity limits,1400
+ECU_Energy,LTS,plant activity limits,1400
+ECU_Energy,LTS,rule 8 follows,80
+ECU_Energy,NDC,plant activity limits,1400
+ECU_Energy,NDC,rule 8 follows,80
+GUA_ENERGY,LTS,rule 8 follows,1864
+GUA_ENERGY,NDC,rule 8 follows,1864
+HON_ENERGY,BAU,rule K capacity factor,26
+HON_ENERGY,LTS,rule 8 follows,4
+HON_ENERGY,LTS,rule K capacity factor,26
+HON_ENERGY,NDC,rule 8 follows,4
+HON_ENERGY,NDC,rule K capacity factor,26

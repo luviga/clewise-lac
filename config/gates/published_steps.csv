@@ -1,0 +1,6 @@
+model,scenario,from_year,to_year,source_id,value_id,description
+CR_ENERGY,NDC,2026,2027,CR-01,CR-T032,"published step: the renewable share of generation 0.95 that NDC 3.0 (p.46) dates 2027 meets the BAU share of 2026, so energy emissions change in one year by more than the X8 threshold; no rule may smooth a published value"
+CR_ENERGY,LTS,2026,2027,CR-01,CR-T032,"published step: LTS equals NDC through 2035, so it carries the NDC 3.0 renewable share of 2027 (p.46)"
+CR_ENERGY,LTSOPT,2026,2027,CR-01,CR-T032,"published step: LTS-OPT is LTS with its measures, so it carries the NDC 3.0 renewable share of 2027 (p.46)"
+CR_ENERGY,LTS,2035,2036,CR-02,CR-T090,"published step: the renewable share 1.0 of the National Decarbonization Plan 2018-2050 (p.52) rules LTS from 2036"
+CR_ENERGY,LTSOPT,2035,2036,CR-02,CR-T090,"published step: LTS-OPT carries the LTS renewable share 1.0 of the National Decarbonization Plan 2018-2050 (p.52) from 2036"

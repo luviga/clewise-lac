@@ -2460,6 +2460,7 @@ if __name__ == '__main__':
                 #
                 elif modeshift_params[ scenario_list[s] ][ this_set ][ 'Type' ] == 'Linear':
                     y_ini = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 0 ]
+                    y_ini = LT.policy_start_year( y_ini, scenario_list[s] )  # LAC_RUN_FIX rule D1: the line starts at scenario_start_year at the earliest
                     v_2030 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1 ]
                     v_2040 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 2 ]                
                     v_2050 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 3 ]
@@ -2535,6 +2536,7 @@ if __name__ == '__main__':
                 #
                 if modeshift_params[ scenario_list[s] ][ this_set ][ 'Type' ] == 'Linear':
                     y_ini = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 0 ]
+                    y_ini = LT.policy_start_year( y_ini, scenario_list[s] )  # LAC_RUN_FIX rule D1: the line starts at scenario_start_year at the earliest
                     v_2030 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 1 ]
                     v_2040 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 2 ]                
                     v_2050 = modeshift_params[ scenario_list[s] ][ this_set ][ 'Values' ][ 3 ]
@@ -3970,6 +3972,10 @@ if __name__ == '__main__':
         #########################################################################################
 
     print('  finished, now to processing')
+    # LAC_RUN_FIX rule D1 (start year): in every scenario other than the base, every value of a year up to
+    # scenario_start_year (config/scenarios/rules/stage_controller.csv) takes the base value, except the keys of
+    # config/scenarios/rules/start_year_exceptions.csv (lac_tables.apply_start_year_rule)
+    print( '  start year rule, values changed:', LT.apply_start_year_rule( stable_scenarios, LT.model_of_folder( os.path.dirname( os.path.abspath( __file__ ) ) ), dict( zip( list_param_default_value_params, list_param_default_value_value ) ) ) )
     # sys.exit()
 
     scenario_list = list( stable_scenarios.keys() ) # This applies for all other scenarios

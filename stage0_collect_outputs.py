@@ -163,6 +163,168 @@ def get_loss(b1_dir, scenario, years):
     return result
 
 
+# ---------------------------------------------------------------------------------------------------- electricity the demand needs
+# LAC_RUN_FIX step 3 (decision D2 of 6 December 2026): Electricity the demand of a year needs, from a Stage 0 solve (LAC_RUN_FIX step 3, decision D2 of 6 December 2026).
+#
+# The controller multiplies the plant shares of a year by a plant generation. That generation must be the generation the
+# demand of the year needs with the plant mix of the controller, not the generation of the Stage 0 solve, whose mix
+# differs: the Stage 0 solve may move output between grid plants and distributed plants (whose output skips transmission
+# and distribution losses) and between plants and non-plant supply such as electricity imports. This module measures,
+# for one Stage 0 solve:
+#
+#   delivery factor e(f, y)  of an electricity fuel f in year y: 1 for a fuel that no transmission or distribution
+#                            technology (group transmission_distribution_token of config/scenarios/technology_types.csv)
+#                            takes; for a fuel that one takes, its output per unit of input in that year times the
+#                            delivery factor of its output fuel (the first such technology in name order; the output
+#                            fuel with the largest ratio). A power plant delivers e of its output fuel per unit of output.
+#   non-plant supply         technologies that are not power plants (group power_plant_prefix) and not transmission or
+#                            distribution technologies, that produce a fuel power plants produce and take no fuel that
+#                            power plants or the network carry (electricity imports), and that are not a backstop.
+#   backstop                 a technology whose VariableCost, FixedCost or CapitalCost in the data file is at or above
+#                            backstop_cost_at_or_above (config/gates/thresholds.csv): never counted as supply; what it
+#                            gives in the Stage 0 solve is delivered electricity the plants must give (LAC_RUN_FIX2)
+#   delivered (y)            sum over plants, non-plant supply and backstops of e x production in the Stage 0 solve (PJ)
+#   non-plant share          delivered by non-plant supply over delivered, in the anchor year (anchor_year of the stage
+#                            controller, a history year): the supply mix of the anchor year, which the controller shares
+#                            hold for the plants, is held for the non-plant supply too, as far as its limits allow
+#   most non-plant (y)       sum over non-plant supply of e x its largest output ratio x its largest yearly activity in
+#                            the data file (TotalTechnologyAnnualActivityUpperLimit, and TotalAnnualMaxCapacity x
+#                            CapacityToActivityUnit, the declared defaults applied; a value at or above
+#                            no_limit_at_or_above is no limit) (LAC_RUN_FIX2 step 1)
+#   plant need (y)           delivered (y) less the smaller of non-plant share x delivered (y) and most non-plant (y):
+#                            what the plants must deliver; the non-plant supply is never counted above what its limits
+#                            let it give, so the plants never need a backstop to meet the demand
+#
+# Stage 2 (stage2_apply_v2.recalc_limits) turns the plant need into the plant generation of each year after
+# history_end_year with the shares of the controller (see there). Values come from the solve and the data file only.
+from collections import defaultdict  # noqa: E402
+
+
+def _ratios(data_file):
+    """({(tech, year): {fuel: ratio}} of OutputActivityRatio and of InputActivityRatio) of a data file."""
+    import stage4_apply as S4
+    df = S4.DataFile(data_file)
+    oar, iar = defaultdict(dict), defaultdict(dict)
+    for k, (_, _, v) in df.cells("OutputActivityRatio").items():
+        oar[(k[1], int(k[4]))][k[2]] = max(v, oar[(k[1], int(k[4]))].get(k[2], 0.0))
+    for k, (_, _, v) in df.cells("InputActivityRatio").items():
+        iar[(k[1], int(k[4]))][k[2]] = max(v, iar[(k[1], int(k[4]))].get(k[2], 0.0))
+    return oar, iar
+
+
+def _supply_limits(data_file):
+    """{'backstops': technologies with a VariableCost, FixedCost or CapitalCost at or above backstop_cost_at_or_above,
+    'largest': f(tech, year) -> largest yearly activity the data file allows (the smaller of the activity upper limit
+    and the maximum capacity times CapacityToActivityUnit, the declared defaults applied; a value at or above
+    no_limit_at_or_above is no limit, inf)} (LAC_RUN_FIX2 step 1)."""
+    import stage4_apply as S4
+    thr = S4.thresholds(Path(__file__).resolve().parent)
+    big = float(thr["no_limit_at_or_above"])
+    cost_hi = float(thr["backstop_cost_at_or_above"])
+    df = S4.DataFile(data_file)
+    back = set()
+    for p in ("VariableCost", "FixedCost", "CapitalCost"):
+        for k, (_, _, v) in df.cells(p).items():
+            if v is not None and v >= cost_hi:
+                back.add(k[1])
+    tabs = {}
+    for p in ("TotalTechnologyAnnualActivityUpperLimit", "TotalAnnualMaxCapacity"):
+        tabs[p] = ({(k[1], int(k[2])): v for k, (_, _, v) in df.cells(p).items()}, df.default(p))
+    cau = {k[1]: v for k, (_, _, v) in df.cells("CapacityToActivityUnit").items()}
+    cau_d = df.default("CapacityToActivityUnit")
+
+    def largest(t, y):
+        out = float("inf")
+        cells, d = tabs["TotalTechnologyAnnualActivityUpperLimit"]
+        v = cells.get((t, y), d)
+        if v is not None and v < big:
+            out = min(out, v)
+        cells, d = tabs["TotalAnnualMaxCapacity"]
+        v = cells.get((t, y), d)
+        c = cau.get(t, cau_d)
+        if v is not None and v < big and c is not None:
+            out = min(out, v * c)
+        return max(out, 0.0)
+    return dict(backstops=back, largest=largest)
+
+
+def delivery(output_file, data_file, anchor_year=None):
+    """(rows by year, rows by plant and year) of one Stage 0 solve; see the module text. rows by year: Year,
+    Plant_Delivered_PJ, NonPlant_Delivered_PJ, Backstop_Delivered_PJ, Delivered_PJ, NonPlant_Share_Anchor,
+    NonPlant_Most_PJ, Plant_Need_Delivered_PJ.
+    rows by plant: Technology, Year, Output_Fuel, Delivery_Factor."""
+    from stage3_results import parse_glpk_output
+    anchor = int(anchor_year if anchor_year is not None else LT.controller("anchor_year"))
+    pre = tuple(LT.techs("power_plant_prefix"))
+    td = tuple(t.upper() for t in LT.techs("transmission_distribution_token"))
+    oar, iar = _ratios(data_file)
+    techs = {t for (t, y) in oar}
+    plants = {t for t in techs if t.upper().startswith(pre)}
+    tdt = sorted(t for t in techs if any(x in t.upper() for x in td) and t not in plants)
+    pfuels = {f for (t, y), o in oar.items() if t in plants for f in o}
+    net = set(pfuels) | {f for (t, y), o in oar.items() if t in tdt for f in o}
+    nonplant = {t for (t, y), o in oar.items() if t not in plants and t not in tdt and set(o) & pfuels
+                and not (set(iar.get((t, y), {})) & net)}
+    lim = _supply_limits(data_file)
+    back = nonplant & lim["backstops"]
+    nonplant -= back
+    memo = {}
+
+    def efac(f, y, seen=()):
+        key = (f, y)
+        if key in memo:
+            return memo[key]
+        val = 1.0
+        for t in tdt:
+            ins = iar.get((t, y), {})
+            outs = oar.get((t, y), {})
+            if f in ins and ins[f] > 0 and outs and f not in seen:
+                g, o = max(outs.items(), key=lambda kv: (kv[1], kv[0]))
+                val = o / ins[f] * efac(g, y, seen + (f,))
+                break
+        memo[key] = val
+        return val
+
+    res = parse_glpk_output(Path(output_file), ["ProductionByTechnologyAnnual"])["ProductionByTechnologyAnnual"]
+    pl, npl, bk = defaultdict(float), defaultdict(float), defaultdict(float)
+    for (r, t, f, y), v in res:
+        y = int(y)
+        if f not in pfuels:
+            continue
+        if t in plants:
+            pl[y] += efac(f, y) * v
+        elif t in nonplant:
+            npl[y] += efac(f, y) * v
+        elif t in back:
+            bk[y] += efac(f, y) * v
+    years = sorted({y for (t, y) in oar})
+    tot_a = pl.get(anchor, 0.0) + npl.get(anchor, 0.0) + bk.get(anchor, 0.0)
+    mu = npl.get(anchor, 0.0) / tot_a if tot_a > 0 else 0.0
+    most = defaultdict(float)  # most non-plant delivery of each year (LAC_RUN_FIX2 step 1)
+    for t in nonplant:
+        for y in years:
+            o = oar.get((t, y), {})
+            fs = [g for g in o if g in pfuels]
+            if fs:
+                most[y] += max(o[g] * efac(g, y) for g in fs) * lim["largest"](t, y)
+    by_year = []
+    for y in years:
+        dl = pl.get(y, 0.0) + npl.get(y, 0.0) + bk.get(y, 0.0)
+        held = min(mu * dl, most.get(y, 0.0))
+        by_year.append(dict(Year=y, Plant_Delivered_PJ=pl.get(y, 0.0), NonPlant_Delivered_PJ=npl.get(y, 0.0),
+                            Backstop_Delivered_PJ=bk.get(y, 0.0), Delivered_PJ=dl, NonPlant_Share_Anchor=mu,
+                            NonPlant_Most_PJ=most.get(y, 0.0) if most.get(y, 0.0) < float("inf") else "",
+                            Plant_Need_Delivered_PJ=dl - held))
+    by_plant = []
+    for t in sorted(plants):
+        for y in years:
+            o = oar.get((t, y), {})
+            f = next((g for g in sorted(o, key=lambda g: (-o[g], g)) if g in pfuels), None)
+            if f is not None:
+                by_plant.append(dict(Technology=t, Year=y, Output_Fuel=f, Delivery_Factor=efac(f, y)))
+    return by_year, by_plant
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--countries", nargs="*", default=[])
@@ -176,6 +338,7 @@ def main():
     print("="*70)
 
     all_denom, all_hr, all_shares = [], [], []
+    all_deliv_year, all_deliv_plant = [], []
     status_rows = []
 
     for cname, cfg in COUNTRY_CONFIG.items():
@@ -250,6 +413,13 @@ def main():
                 co / f"EMPIRICAL_GEN__{cname}__{sc_s0}.csv", index=False)
             by_tech.to_csv(co / f"PRODUCTION_BY_TECH__{cname}__{sc_s0}.csv")
 
+            # Electricity the demand needs (LAC_RUN_FIX step 3): delivered electricity and delivery factors
+            data_file = folder / f"{sc_s0}_0.txt"
+            if data_file.exists():
+                dy, dp = delivery(op, data_file)
+                all_deliv_year += [dict(Country=cname, Scenario=sc_s0, **r) for r in dy]
+                all_deliv_plant += [dict(Country=cname, Scenario=sc_s0, **r) for r in dp]
+
             # Shares: each tech as % of total generation per year
             # Only historical years (<=2024) — Stage 1 handles 2025+ composition
             for yr in sorted(by_tech.columns):
@@ -310,8 +480,13 @@ def main():
     inf = len(df_status[df_status.get("Status","")=="INFEASIBLE"]) if "Status" in df_status.columns else 0
     print(f"  Results: {ok} OK, {inf} INFEASIBLE, {len(df_status)-ok-inf} other")
 
+    if all_deliv_plant:
+        pd.DataFrame(all_deliv_plant).to_csv(out_dir / "STAGE0_DELIVERY.csv", index=False)
+        print(f"  [Wrote] STAGE0_DELIVERY.csv ({len(all_deliv_plant)} rows)")
     if all_denom:
         dd = pd.DataFrame(all_denom)
+        if all_deliv_year:  # delivered electricity and the plant need of each year (read by Stage 2)
+            dd = dd.merge(pd.DataFrame(all_deliv_year), on=["Country", "Scenario", "Year"], how="left")
         with pd.ExcelWriter(out_dir/"STAGE0_DENOMINATORS.xlsx", engine="openpyxl") as w:
             for sc in SOURCE_SCENARIOS:
                 sub=dd[dd["Scenario"]==f"{sc}{SUFFIX}"]

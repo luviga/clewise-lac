@@ -1,0 +1,6 @@
+set TECHNOLOGY := P1 P2;
+set YEAR := 2025 2030;
+param Cost := P1 3 P2 1;
+param Demand := 2025 10 2030 20;
+param MaxActivity := P1 2025 1 P1 2030 1 P2 2025 4 P2 2030 15;
+end;

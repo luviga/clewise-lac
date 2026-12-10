@@ -1,0 +1,7 @@
+model,scenario,parameter,key,first_year,last_year,n_keys,before,after,category
+RD_ENERGY,BAU,TotalTechnologyAnnualActivityUpperLimit,RD|EXTT_CRU,2018,2050,33,51.4942,0,step 3 route rule B
+RD_ENERGY,BAU,TotalTechnologyAnnualActivityUpperLimit,RD|PRO_COA,2018,2050,33,2.9593,0,step 3 route rule B
+RD_ENERGY,NDC,TotalTechnologyAnnualActivityUpperLimit,RD|EXTT_CRU,2018,2050,33,51.4942,0,step 3 route rule B
+RD_ENERGY,NDC,TotalTechnologyAnnualActivityUpperLimit,RD|PRO_COA,2018,2050,33,2.9593,0,step 3 route rule B
+RD_ENERGY,LTS,TotalTechnologyAnnualActivityUpperLimit,RD|EXTT_CRU,2018,2050,33,51.4942,0,step 3 route rule B
+RD_ENERGY,LTS,TotalTechnologyAnnualActivityUpperLimit,RD|PRO_COA,2018,2050,33,2.9593,0,step 3 route rule B

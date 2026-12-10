@@ -1,0 +1,5 @@
+Honduras A2 exit 0 14 s
+Honduras B1 exit 0 144 s
+   HON_ENERGY\\Executables\\BAU_0\BAU_0.txt OPTIMAL OFL_Cost = 48160.40015 (MINimum)
+   HON_ENERGY\\Executables\\LTS_0\LTS_0.txt OPTIMAL OFL_Cost = 48676.76294 (MINimum)
+   HON_ENERGY\\Executables\\NDC_0\NDC_0.txt OPTIMAL OFL_Cost = 48665.05527 (MINimum)

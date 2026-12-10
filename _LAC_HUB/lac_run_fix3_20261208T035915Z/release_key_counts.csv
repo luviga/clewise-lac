@@ -1,0 +1,153 @@
+model,scenario,key_class,year_group,keys_status,keys
+CR_ENERGY,LTSOPT,kept,after the release,as base,530
+CR_ENERGY,LTSOPT,kept,release years,as base,742
+CR_ENERGY,LTSOPT,past,up to the start year,as base,1792
+CR_ENERGY,LTSOPT,past,up to the start year,changed,20
+CR_ENERGY,LTSOPT,physical,after the release,as base,3240
+CR_ENERGY,LTSOPT,physical,after the release,changed,110
+CR_ENERGY,LTSOPT,physical,release years,as base,4536
+CR_ENERGY,LTSOPT,physical,release years,changed,154
+CR_ENERGY,LTSOPT,pin,after the release,as base,270
+CR_ENERGY,LTSOPT,pin,after the release,changed,660
+CR_ENERGY,LTSOPT,pin,release years,as base,321
+CR_ENERGY,LTSOPT,pin,release years,changed,981
+CR_ENERGY,OPT,kept,after the release,as base,300
+CR_ENERGY,OPT,kept,release years,as base,420
+CR_ENERGY,OPT,past,up to the start year,as base,315
+CR_ENERGY,OPT,past,up to the start year,changed,1497
+CR_ENERGY,OPT,physical,after the release,as base,920
+CR_ENERGY,OPT,physical,after the release,changed,110
+CR_ENERGY,OPT,physical,release years,as base,1288
+CR_ENERGY,OPT,physical,release years,changed,154
+CR_ENERGY,OPT,pin,after the release,as base,290
+CR_ENERGY,OPT,pin,after the release,changed,630
+CR_ENERGY,OPT,pin,release years,as base,339
+CR_ENERGY,OPT,pin,release years,changed,949
+ECU_Energy,LTSOPT,kept,after the release,as base,210
+ECU_Energy,LTSOPT,kept,release years,as base,294
+ECU_Energy,LTSOPT,past,up to the start year,as base,1654
+ECU_Energy,LTSOPT,past,up to the start year,changed,74
+ECU_Energy,LTSOPT,physical,after the release,as base,4220
+ECU_Energy,LTSOPT,physical,after the release,changed,290
+ECU_Energy,LTSOPT,physical,release years,as base,5908
+ECU_Energy,LTSOPT,physical,release years,changed,406
+ECU_Energy,LTSOPT,pin,after the release,as base,150
+ECU_Energy,LTSOPT,pin,after the release,changed,400
+ECU_Energy,LTSOPT,pin,release years,as base,210
+ECU_Energy,LTSOPT,pin,release years,changed,560
+ECU_Energy,OPT,kept,after the release,as base,70
+ECU_Energy,OPT,kept,release years,as base,98
+ECU_Energy,OPT,past,up to the start year,as base,196
+ECU_Energy,OPT,past,up to the start year,changed,1532
+ECU_Energy,OPT,physical,after the release,as base,1990
+ECU_Energy,OPT,physical,after the release,changed,310
+ECU_Energy,OPT,physical,release years,as base,2786
+ECU_Energy,OPT,physical,release years,changed,434
+ECU_Energy,OPT,pin,after the release,as base,140
+ECU_Energy,OPT,pin,after the release,changed,390
+ECU_Energy,OPT,pin,release years,as base,196
+ECU_Energy,OPT,pin,release years,changed,546
+GUA_ENERGY,LTSOPT,kept,after the release,as base,330
+GUA_ENERGY,LTSOPT,kept,release years,as base,462
+GUA_ENERGY,LTSOPT,past,up to the start year,as base,2338
+GUA_ENERGY,LTSOPT,past,up to the start year,changed,56
+GUA_ENERGY,LTSOPT,physical,after the release,as base,3090
+GUA_ENERGY,LTSOPT,physical,after the release,changed,150
+GUA_ENERGY,LTSOPT,physical,release years,as base,4326
+GUA_ENERGY,LTSOPT,physical,release years,changed,210
+GUA_ENERGY,LTSOPT,pin,after the release,as base,176
+GUA_ENERGY,LTSOPT,pin,after the release,changed,784
+GUA_ENERGY,LTSOPT,pin,release years,as base,262
+GUA_ENERGY,LTSOPT,pin,release years,changed,1082
+GUA_ENERGY,OPT,kept,after the release,as base,200
+GUA_ENERGY,OPT,kept,release years,as base,280
+GUA_ENERGY,OPT,past,up to the start year,as base,530
+GUA_ENERGY,OPT,past,up to the start year,changed,1864
+GUA_ENERGY,OPT,physical,after the release,as base,1130
+GUA_ENERGY,OPT,physical,after the release,changed,150
+GUA_ENERGY,OPT,physical,release years,as base,1582
+GUA_ENERGY,OPT,physical,release years,changed,210
+GUA_ENERGY,OPT,pin,after the release,as base,165
+GUA_ENERGY,OPT,pin,after the release,changed,765
+GUA_ENERGY,OPT,pin,release years,as base,286
+GUA_ENERGY,OPT,pin,release years,changed,1016
+HON_ENERGY,LTSOPT,kept,after the release,as base,300
+HON_ENERGY,LTSOPT,kept,release years,as base,420
+HON_ENERGY,LTSOPT,past,up to the start year,as base,2522
+HON_ENERGY,LTSOPT,past,up to the start year,changed,34
+HON_ENERGY,LTSOPT,physical,after the release,as base,3110
+HON_ENERGY,LTSOPT,physical,after the release,changed,170
+HON_ENERGY,LTSOPT,physical,release years,as base,4354
+HON_ENERGY,LTSOPT,physical,release years,changed,238
+HON_ENERGY,LTSOPT,pin,after the release,as base,137
+HON_ENERGY,LTSOPT,pin,after the release,changed,783
+HON_ENERGY,LTSOPT,pin,release years,as base,182
+HON_ENERGY,LTSOPT,pin,release years,changed,1106
+HON_ENERGY,OPT,kept,after the release,as base,180
+HON_ENERGY,OPT,kept,release years,as base,252
+HON_ENERGY,OPT,past,up to the start year,as base,434
+HON_ENERGY,OPT,past,up to the start year,changed,2122
+HON_ENERGY,OPT,physical,after the release,as base,870
+HON_ENERGY,OPT,physical,after the release,changed,210
+HON_ENERGY,OPT,physical,release years,as base,1218
+HON_ENERGY,OPT,physical,release years,changed,294
+HON_ENERGY,OPT,pin,after the release,as base,120
+HON_ENERGY,OPT,pin,after the release,changed,690
+HON_ENERGY,OPT,pin,release years,as base,120
+HON_ENERGY,OPT,pin,release years,changed,1014
+JAM_ENERGY,LTSOPT,past,up to the start year,as base,1772
+JAM_ENERGY,LTSOPT,past,up to the start year,changed,136
+JAM_ENERGY,LTSOPT,physical,after the release,as base,5460
+JAM_ENERGY,LTSOPT,physical,after the release,changed,195
+JAM_ENERGY,LTSOPT,physical,release years,as base,5096
+JAM_ENERGY,LTSOPT,physical,release years,changed,182
+JAM_ENERGY,LTSOPT,pin,after the release,as base,160
+JAM_ENERGY,LTSOPT,pin,after the release,changed,245
+JAM_ENERGY,LTSOPT,pin,release years,as base,140
+JAM_ENERGY,LTSOPT,pin,release years,changed,238
+JAM_ENERGY,OPT,past,up to the start year,as base,246
+JAM_ENERGY,OPT,past,up to the start year,changed,1662
+JAM_ENERGY,OPT,physical,after the release,as base,1245
+JAM_ENERGY,OPT,physical,after the release,changed,195
+JAM_ENERGY,OPT,physical,release years,as base,1162
+JAM_ENERGY,OPT,physical,release years,changed,182
+JAM_ENERGY,OPT,pin,after the release,as base,45
+JAM_ENERGY,OPT,pin,after the release,changed,255
+JAM_ENERGY,OPT,pin,release years,as base,54
+JAM_ENERGY,OPT,pin,release years,changed,226
+JAM_TRANSPORT,LTSOPT,kept,after the release,as base,1110
+JAM_TRANSPORT,LTSOPT,kept,release years,as base,1036
+JAM_TRANSPORT,LTSOPT,past,up to the start year,as base,142
+JAM_TRANSPORT,LTSOPT,past,up to the start year,changed,938
+JAM_TRANSPORT,LTSOPT,physical,after the release,as base,285
+JAM_TRANSPORT,LTSOPT,physical,release years,as base,266
+JAM_TRANSPORT,OPT,kept,after the release,as base,1080
+JAM_TRANSPORT,OPT,kept,release years,as base,1008
+JAM_TRANSPORT,OPT,past,up to the start year,as base,142
+JAM_TRANSPORT,OPT,past,up to the start year,changed,938
+JAM_TRANSPORT,OPT,physical,after the release,as base,285
+JAM_TRANSPORT,OPT,physical,release years,as base,266
+RD_ENERGY,LTSOPT,kept,after the release,as base,420
+RD_ENERGY,LTSOPT,kept,release years,as base,588
+RD_ENERGY,LTSOPT,past,up to the start year,as base,2982
+RD_ENERGY,LTSOPT,past,up to the start year,changed,132
+RD_ENERGY,LTSOPT,physical,after the release,as base,3890
+RD_ENERGY,LTSOPT,physical,after the release,changed,260
+RD_ENERGY,LTSOPT,physical,release years,as base,5446
+RD_ENERGY,LTSOPT,physical,release years,changed,364
+RD_ENERGY,LTSOPT,pin,after the release,as base,176
+RD_ENERGY,LTSOPT,pin,after the release,changed,1034
+RD_ENERGY,LTSOPT,pin,release years,as base,274
+RD_ENERGY,LTSOPT,pin,release years,changed,1420
+RD_ENERGY,OPT,kept,after the release,as base,260
+RD_ENERGY,OPT,kept,release years,as base,364
+RD_ENERGY,OPT,past,up to the start year,as base,549
+RD_ENERGY,OPT,past,up to the start year,changed,2565
+RD_ENERGY,OPT,physical,after the release,as base,1040
+RD_ENERGY,OPT,physical,after the release,changed,260
+RD_ENERGY,OPT,physical,release years,as base,1456
+RD_ENERGY,OPT,physical,release years,changed,364
+RD_ENERGY,OPT,pin,after the release,as base,200
+RD_ENERGY,OPT,pin,after the release,changed,930
+RD_ENERGY,OPT,pin,release years,as base,280
+RD_ENERGY,OPT,pin,release years,changed,1302

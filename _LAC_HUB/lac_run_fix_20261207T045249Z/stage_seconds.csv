@@ -1,0 +1,12 @@
+stage,seconds,note
+"compile A2 and B1, six energy models (final round)",1269.7,"full_run.py compile, one country after another; four rounds were compiled, see GAPS"
+"compile A2 and B1, JAM_TRANSPORT",66.0,"sector_run.py, one round"
+stage 0,1913.0,last run of each step
+stage 1,8.3,last run of each step
+stage 2,9.7,last run of each step; Stage 2 and Stage 3 apply ran twice (rule fix)
+stage 3,1936.0,last run of each step; Stage 2 and Stage 3 apply ran twice (rule fix)
+stage 4 base (JAM_TRANSPORT),150,stage4_run.py --steps base
+stage 4 apply and gates,290,"stage4_apply.py opt, ltsopt, cases, pace, base-check, register, suite (last run)"
+stage 4 solves,4059.1,"OPT, first LTS-OPT and 84 cases, three at a time"
+stage 4 LTS-OPT again,318.1,the seven LTS-OPT files with the limit in every year
+total,10019.9,"sum of the rows above; checks, result tables and the stopped Stage 4 run not counted"

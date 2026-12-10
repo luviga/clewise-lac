@@ -1,0 +1,12 @@
+check,class,model,point,count
+X1,WARN,CR_ENERGY,results,115
+X1,WARN,ECU_Energy,results,111
+X1,WARN,GUA_ENERGY,results,212
+X1,WARN,HON_ENERGY,results,60
+X1,WARN,JAM_ENERGY,results,66
+X1,WARN,RD_ENERGY,results,172
+X3,WARN,CR_ENERGY,results,26
+X3,WARN,ECU_Energy,results,66
+X3,WARN,GUA_ENERGY,results,1
+X3,WARN,JAM_ENERGY,results,8
+X3,WARN,RD_ENERGY,results,81

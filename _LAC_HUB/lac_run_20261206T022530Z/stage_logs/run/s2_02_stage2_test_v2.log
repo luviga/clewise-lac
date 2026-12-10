@@ -1,0 +1,60 @@
+$ python.exe stage2_test_v2.py --stage0-denom _STAGE0_OUTPUT\STAGE0_DENOMINATORS.xlsx
+======================================================================
+STAGE 2 TEST SUITE v2
+======================================================================
+  Controller: _STAGE2_OUTPUT\CONTROLLER_NEW_SCENARIOS.xlsx
+  Countries:  ['CostaRica', 'DominicanRepublic', 'Ecuador', 'Guatemala', 'Honduras', 'Jamaica']
+  Scenarios:  ['BAU', 'LTS', 'NDC']
+  Overrides:  2258 anchors
+
+── HARD TESTS ──
+  [PASS] T1_share_sums: 0 failures
+  [PASS] T2_anchors_exact: 0 failures
+  [PASS] T3_upper_ge_lower: 0 failures
+  [PASS] T4_no_negatives: 0 failures
+  [PASS] T5_bau_fossil_decline: 0 failures
+  [PASS] T6_policy_milestones: 0 failures
+  [PASS] T7_historical_alignment: 0 failures
+
+── SOFT TESTS (informational) ──
+  Ecuador: 9 techs with MinCapInvest across scenarios
+  Guatemala: 27 techs with MinCapInvest across scenarios
+  Jamaica: 9 techs with MinCapInvest across scenarios
+  [PASS] T8_continuity: 0 jumps >5pp
+  [PASS] T9_hydro_pj_freeze: 0 violations
+  [PASS] T12_hole_scan: 0 holes
+
+── COVERAGE SUMMARY ──
+  CostaRica           :   189 anchors, years 2018-2024, scenarios ['BAU', 'LTS', 'NDC'], [PARTIAL]
+  DominicanRepublic   :   114 anchors, years 2018-2019, scenarios ['BAU', 'LTS', 'NDC'], [PARTIAL]
+  Ecuador             :    38 anchors, years 2025-2050, scenarios ['BAU', 'LTS', 'NDC'], [FULL]
+  Guatemala           :  1386 anchors, years 2018-2050, scenarios ['BAU', 'LTS', 'NDC'], [FULL]
+  Honduras            :   315 anchors, years 2018-2026, scenarios ['BAU', 'LTS', 'NDC'], [PARTIAL]
+  Jamaica             :   216 anchors, years 2018-2026, scenarios ['BAU', 'LTS', 'NDC'], [PARTIAL]
+
+── RENEWABLE SHARE TRAJECTORY (Stage 2) ──
+             Country Scenario   2024   2026   2030   2035   2040   2050
+           CostaRica      BAU  89.4%  89.4%  89.4%  89.4%  89.4%  89.4%
+           CostaRica      NDC  89.4%  89.4%  95.0%  95.0%  95.0%  95.0%
+           CostaRica      LTS  89.4%  89.4%  95.0%  95.0% 100.0% 100.0%
+   DominicanRepublic      BAU  17.6%  17.6%  20.8%  24.7%  28.4%  35.3%
+   DominicanRepublic      NDC  17.6%  17.6%  23.1%  24.7%  28.4%  35.3%
+   DominicanRepublic      LTS  17.6%  17.6%  23.1%  24.7%  28.4%  35.3%
+             Ecuador      BAU  76.1%  76.1%  77.0%  78.1%  79.2%  81.2%
+             Ecuador      NDC  76.1%  76.1%  84.7%  89.0%  89.0%  89.0%
+             Ecuador      LTS  76.1%  76.1%  84.7%  89.0%  89.0%  89.0%
+           Guatemala      BAU  63.4%  61.5%  65.6%  61.3%  55.8%  61.4%
+           Guatemala      NDC  63.4%  58.3%  68.0%  80.0%  80.0%  80.0%
+           Guatemala      LTS  63.4%  58.3%  68.0%  80.0%  80.0%  80.0%
+            Honduras      BAU  59.6%  55.1%  56.8%  59.0%  61.0%  64.7%
+            Honduras      NDC  59.6%  56.4%  70.0%  70.0%  70.0%  70.0%
+            Honduras      LTS  59.6%  56.4%  70.0%  70.0%  70.0%  70.0%
+             Jamaica      BAU  10.0%  10.0%  23.6%  22.5%  21.8%  29.3%
+             Jamaica      NDC  10.0%  10.0%  50.0%  63.0%  63.0%  63.0%
+             Jamaica      LTS  10.0%  10.0%  50.0%  63.0%  90.0% 100.0%
+  [PASS] T10_growth_tech_check: 0 cases with zero solar+wind
+  [PASS] T11a_denom_alignment: 0 years with scenario spread >0.5 PJ
+  [PASS] T11b_share_alignment: 0 (c,t,y) with scenario divergence ≤2024
+
+======================================================================
+Hard tests: 7/7 PASS

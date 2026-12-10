@@ -1,0 +1,18 @@
+$ python.exe stage3_test.py --root .
+============================================================
+STAGE 3 TEST RESULTS
+============================================================
+  T1 folders_created                PASS   (18/18)
+  T10 rm_tags_populated              PASS   (18/18)
+  T11 upper_lower_ratio              PASS   (6879/6879)
+  T2 originals_untouched            PASS   (18/18)
+  T3 lower_match_controller         FAIL   (7800/7801)
+      DominicanRepublic/LTS/PPCOA/2025: ctrl=26.3613 patched=26.3402
+  T4 upper_match_paired_rule        PASS   (7983/7983)
+  T5 historical_intact              PASS   (1914/1914)
+  T6 lower_le_upper                 PASS   (9134/9134)
+  T7 non_pp_intact                  PASS   (24264/24264)
+  T8 reserve_margin                 PASS   (18/18)
+  T9 no_negative_lower              PASS   (9134/9134)
+
+SOME TESTS FAILED

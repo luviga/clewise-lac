@@ -1,0 +1,5 @@
+key,value,basis
+solver,cplex,"solver of every solve of a run, cplex or glpk: CPLEX, the solver of Climate-Lead-Group/OSTRAM, chosen by Luis on 2 to 5 December 2026, with GLPK as the fallback when CPLEX is missing or the two-solver test fails"
+cplex_threads,8,"cplex_threads of the OSTRAM execution settings of the LAC area (Climate-Lead-Group/OSTRAM, areas/lac/config/execution), passed to CPLEX as set threads"
+cplex_random_seed,12345,"cplex_random_seed of the same OSTRAM execution settings, passed to CPLEX as set randomseed; with set parallel 1 (deterministic mode) a solve gives the same answer each time"
+two_solver_objective_rel_tol,1e-6,"ASSUMPTION: two solvers of the same linear problem agree on the optimal objective to this share of it; a larger difference fails the two-solver test"

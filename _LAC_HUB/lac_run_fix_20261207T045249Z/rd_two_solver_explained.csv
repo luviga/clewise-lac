@@ -1,0 +1,329 @@
+year,technology,production_difference_pj,emission,factor,emission_difference,annual_emissions_difference
+2018,DIST_COA,0.0005,CO2e_sources,0.0946,4.7e-05,
+2020,DIST_COA,3.1204,CO2e_sources,0.0946,0.29519,
+2022,DIST_COA,3.5658,CO2e_sources,0.0946,0.337325,
+2023,DIST_COA,3.1492,CO2e_sources,0.0946,0.297914,
+2030,DIST_COA,3.1492,CO2e_sources,0.0946,0.297914,
+2034,DIST_COA,3.1492,CO2e_sources,0.0946,0.297914,
+2035,DIST_COA,3.149,CO2e_sources,0.0946,0.297895,
+2018,DIST_GSL,0.0007,CO2e_sources,0.0695538,4.9e-05,
+2019,DIST_GSL,0.0006,CO2e_sources,0.0695538,4.2e-05,
+2020,DIST_GSL,0.0008,CO2e_sources,0.0695538,5.6e-05,
+2021,DIST_GSL,0.0008,CO2e_sources,0.0695538,5.6e-05,
+2022,DIST_GSL,0.0008,CO2e_sources,0.0695538,5.6e-05,
+2023,DIST_GSL,0.0008,CO2e_sources,0.0695538,5.6e-05,
+2024,DIST_GSL,0.0008,CO2e_sources,0.0695538,5.6e-05,
+2025,DIST_GSL,0.0008,CO2e_sources,0.0695538,5.6e-05,
+2026,DIST_GSL,0.0009,CO2e_sources,0.0695538,6.3e-05,
+2027,DIST_GSL,0.0009,CO2e_sources,0.0695538,6.3e-05,
+2028,DIST_GSL,0.0009,CO2e_sources,0.0695538,6.3e-05,
+2029,DIST_GSL,0.001,CO2e_sources,0.0695538,7e-05,
+2030,DIST_GSL,0.001,CO2e_sources,0.0695538,7e-05,
+2018,EXTT_CRU,-51.4942,CO2e_FUG,0.000172367136150235,-0.008876,
+2019,EXTT_CRU,-49.3542,CO2e_FUG,0.000172367136150235,-0.008507,
+2022,EXTT_CRU,-46.2945,CO2e_FUG,0.000172367136150235,-0.00798,
+2023,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2024,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2027,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2028,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2030,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2032,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2033,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2035,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2037,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2038,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2040,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2042,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2044,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2045,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2047,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2049,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2050,EXTT_CRU,-43.1971,CO2e_FUG,0.000172367136150235,-0.007446,
+2018,PPCOA,0.0002,CO2e_PP,0.3347,6.7e-05,
+2018,PPCOA,0.0002,Health,0.004747278963327471,1e-06,
+2020,PRO_COA,-3.1204,CO2e_FUG,0.0392354948805461,-0.12243,
+2022,PRO_COA,-3.5658,CO2e_FUG,0.0392354948805461,-0.139906,
+2023,PRO_COA,-3.1492,CO2e_FUG,0.0392354948805461,-0.12356,
+2030,PRO_COA,-3.1492,CO2e_FUG,0.0392354948805461,-0.12356,
+2034,PRO_COA,-3.1492,CO2e_FUG,0.0392354948805461,-0.12356,
+2035,PRO_COA,-3.1492,CO2e_FUG,0.0392354948805461,-0.12356,
+2025,T4GSL_PUB,1e-05,Health,0.001153619019884822,0.0,
+2025,T4GSL_PUB,1e-05,CO2e_TRN,0.06955380000000001,1e-06,
+2018,T5GSLIND,0.000627,CO2e_DE,0.06954300000000001,4.4e-05,
+2019,T5GSLIND,0.000633,CO2e_DE,0.06954300000000001,4.4e-05,
+2020,T5GSLIND,0.000573,CO2e_DE,0.06954300000000001,4e-05,
+2021,T5GSLIND,0.000737,CO2e_DE,0.06954300000000001,5.1e-05,
+2022,T5GSLIND,0.000799,CO2e_DE,0.06954300000000001,5.6e-05,
+2023,T5GSLIND,0.000796,CO2e_DE,0.06954300000000001,5.5e-05,
+2024,T5GSLIND,0.000826,CO2e_DE,0.06954300000000001,5.7e-05,
+2025,T5GSLIND,0.000855,CO2e_DE,0.06954300000000001,5.9e-05,
+2026,T5GSLIND,0.000883,CO2e_DE,0.06954300000000001,6.1e-05,
+2027,T5GSLIND,0.000911,CO2e_DE,0.06954300000000001,6.3e-05,
+2028,T5GSLIND,0.000941,CO2e_DE,0.06954300000000001,6.5e-05,
+2029,T5GSLIND,0.00097,CO2e_DE,0.06954300000000001,6.7e-05,
+2030,T5GSLIND,0.000999,CO2e_DE,0.06954300000000001,6.9e-05,
+2020,T5GSLTAC,0.000245,CO2e_DE,0.070544,1.7e-05,
+2018,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2018,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2018,(sum of the rows of the label),,CO2e_DE,,4.4e-05,4e-05
+2018,(sum of the rows of the label),,CO2e_FUG,,-0.008876,-0.008876
+2018,(sum of the rows of the label),,CO2e_PP,,6.7e-05,0.0001
+2018,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2018,(sum of the rows of the label),,CO2e_sources,,9.6e-05,0.0001
+2018,(sum of the rows of the label),,Health,,1e-06,1e-06
+2019,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2019,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2019,(sum of the rows of the label),,CO2e_DE,,4.4e-05,5e-05
+2019,(sum of the rows of the label),,CO2e_FUG,,-0.008507,-0.008507
+2019,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2019,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2019,(sum of the rows of the label),,CO2e_sources,,4.2e-05,0.0
+2019,(sum of the rows of the label),,Health,,0.0,0.0
+2020,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2020,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2020,(sum of the rows of the label),,CO2e_DE,,5.7e-05,6e-05
+2020,(sum of the rows of the label),,CO2e_FUG,,-0.12243,-0.122431
+2020,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2020,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2020,(sum of the rows of the label),,CO2e_sources,,0.295245,0.2953
+2020,(sum of the rows of the label),,Health,,0.0,0.0
+2021,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2021,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2021,(sum of the rows of the label),,CO2e_DE,,5.1e-05,5e-05
+2021,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2021,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2021,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2021,(sum of the rows of the label),,CO2e_sources,,5.6e-05,0.0
+2021,(sum of the rows of the label),,Health,,0.0,0.0
+2022,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2022,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2022,(sum of the rows of the label),,CO2e_DE,,5.6e-05,6e-05
+2022,(sum of the rows of the label),,CO2e_FUG,,-0.147886,-0.147885
+2022,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2022,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2022,(sum of the rows of the label),,CO2e_sources,,0.33738,0.3374
+2022,(sum of the rows of the label),,Health,,0.0,0.0
+2023,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2023,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2023,(sum of the rows of the label),,CO2e_DE,,5.5e-05,5e-05
+2023,(sum of the rows of the label),,CO2e_FUG,,-0.131006,-0.131006
+2023,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2023,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2023,(sum of the rows of the label),,CO2e_sources,,0.29797,0.298
+2023,(sum of the rows of the label),,Health,,0.0,0.0
+2024,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2024,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2024,(sum of the rows of the label),,CO2e_DE,,5.7e-05,6e-05
+2024,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2024,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2024,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2024,(sum of the rows of the label),,CO2e_sources,,5.6e-05,0.0001
+2024,(sum of the rows of the label),,Health,,0.0,0.0
+2025,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2025,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2025,(sum of the rows of the label),,CO2e_DE,,5.9e-05,5e-05
+2025,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2025,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2025,(sum of the rows of the label),,CO2e_TRN,,1e-06,0.0
+2025,(sum of the rows of the label),,CO2e_sources,,5.6e-05,0.0001
+2025,(sum of the rows of the label),,Health,,0.0,0.0
+2026,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2026,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2026,(sum of the rows of the label),,CO2e_DE,,6.1e-05,6e-05
+2026,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2026,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2026,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2026,(sum of the rows of the label),,CO2e_sources,,6.3e-05,0.0
+2026,(sum of the rows of the label),,Health,,0.0,0.0
+2027,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2027,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2027,(sum of the rows of the label),,CO2e_DE,,6.3e-05,6e-05
+2027,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007445
+2027,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2027,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2027,(sum of the rows of the label),,CO2e_sources,,6.3e-05,0.0001
+2027,(sum of the rows of the label),,Health,,0.0,0.0
+2028,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2028,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2028,(sum of the rows of the label),,CO2e_DE,,6.5e-05,6e-05
+2028,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2028,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2028,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2028,(sum of the rows of the label),,CO2e_sources,,6.3e-05,0.0
+2028,(sum of the rows of the label),,Health,,0.0,0.0
+2029,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2029,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2029,(sum of the rows of the label),,CO2e_DE,,6.7e-05,7e-05
+2029,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2029,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2029,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2029,(sum of the rows of the label),,CO2e_sources,,7e-05,0.0001
+2029,(sum of the rows of the label),,Health,,0.0,0.0
+2030,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2030,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2030,(sum of the rows of the label),,CO2e_DE,,6.9e-05,7e-05
+2030,(sum of the rows of the label),,CO2e_FUG,,-0.131006,-0.131006
+2030,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2030,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2030,(sum of the rows of the label),,CO2e_sources,,0.297984,0.298
+2030,(sum of the rows of the label),,Health,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2031,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2031,(sum of the rows of the label),,Health,,0.0,0.0
+2032,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2032,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2032,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2032,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2032,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2032,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2032,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2032,(sum of the rows of the label),,Health,,0.0,0.0
+2033,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2033,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2033,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2033,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007445
+2033,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2033,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2033,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2033,(sum of the rows of the label),,Health,,0.0,0.0
+2034,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2034,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2034,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2034,(sum of the rows of the label),,CO2e_FUG,,-0.12356,-0.12356
+2034,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2034,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2034,(sum of the rows of the label),,CO2e_sources,,0.297914,0.2979
+2034,(sum of the rows of the label),,Health,,0.0,0.0
+2035,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2035,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2035,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2035,(sum of the rows of the label),,CO2e_FUG,,-0.131006,-0.131006
+2035,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2035,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2035,(sum of the rows of the label),,CO2e_sources,,0.297895,0.2979
+2035,(sum of the rows of the label),,Health,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2036,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2036,(sum of the rows of the label),,Health,,0.0,0.0
+2037,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2037,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2037,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2037,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2037,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2037,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2037,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2037,(sum of the rows of the label),,Health,,0.0,0.0
+2038,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2038,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2038,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2038,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007445
+2038,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2038,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2038,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2038,(sum of the rows of the label),,Health,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2039,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2039,(sum of the rows of the label),,Health,,0.0,0.0
+2040,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2040,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2040,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2040,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007445
+2040,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2040,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2040,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2040,(sum of the rows of the label),,Health,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2041,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2041,(sum of the rows of the label),,Health,,0.0,0.0
+2042,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2042,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2042,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2042,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2042,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2042,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2042,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2042,(sum of the rows of the label),,Health,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2043,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2043,(sum of the rows of the label),,Health,,0.0,0.0
+2044,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2044,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2044,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2044,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007445
+2044,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2044,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2044,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2044,(sum of the rows of the label),,Health,,0.0,0.0
+2045,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2045,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2045,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2045,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2045,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2045,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2045,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2045,(sum of the rows of the label),,Health,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2046,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2046,(sum of the rows of the label),,Health,,0.0,0.0
+2047,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2047,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2047,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2047,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2047,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2047,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2047,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2047,(sum of the rows of the label),,Health,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_FUG,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2048,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2048,(sum of the rows of the label),,Health,,0.0,0.0
+2049,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2049,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2049,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2049,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007445
+2049,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2049,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2049,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2049,(sum of the rows of the label),,Health,,0.0,0.0
+2050,(sum of the rows of the label),,CO2e_AP,,0.0,0.0
+2050,(sum of the rows of the label),,CO2e_CARBONERAS,,0.0,0.0
+2050,(sum of the rows of the label),,CO2e_DE,,0.0,0.0
+2050,(sum of the rows of the label),,CO2e_FUG,,-0.007446,-0.007446
+2050,(sum of the rows of the label),,CO2e_PP,,0.0,0.0
+2050,(sum of the rows of the label),,CO2e_TRN,,0.0,0.0
+2050,(sum of the rows of the label),,CO2e_sources,,0.0,0.0
+2050,(sum of the rows of the label),,Health,,0.0,0.0
