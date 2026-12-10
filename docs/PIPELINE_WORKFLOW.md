@@ -19,9 +19,9 @@ Stage 3 (done)     Patch .txt files + orphan capping + ReserveMargin + GLPK runs
 Stage 4 (inputs)   OPT, LTS-OPT, fuel prices high and low, dry hydro year (stage4_apply.py; solved by LAC_RUN)
 ```
 
-Input gates (LAC_INPUT_GATES, `FEASIBILITY_PROTOCOL.md`): run `py -I gates --point b1` after the A2 and B1 compile of every model, before any solve.
-Run `py -I gates --point final` after `scenario_rules.py`, `stage3_apply.py` and the emission cap write the FINAL data files, before `stage3_run_all.bat`.
-Run `py -I gates --point results` after results extraction; inputs change until the b1 and final points report no FAIL, and the chain is solved once at the end.
+Input gates (LAC_INPUT_GATES, `FEASIBILITY_PROTOCOL.md`): run `py -I run.py check --point b1` after the A2 and B1 compile of every model, before any solve.
+Run `py -I run.py check --point final` after `scenario_rules.py`, `stage3_apply.py` and the emission cap write the FINAL data files, before `clewise/pipeline/stage3_run_all.bat`.
+Run `py -I run.py check --point results` after results extraction; inputs change until the b1 and final points report no FAIL, and the chain is solved once at the end.
 
 ---
 
@@ -31,15 +31,15 @@ Run `py -I gates --point results` after results extraction; inputs change until 
 
 **Scripts** (run from `MODELS_LAC_4/`):
 ```
-py stage0_clean.py --confirm
-py stage0_run.py
-stage0_run_all.bat
-py stage0_collect_outputs.py
-py stage0_capacity_check.py
-py stage0_recommend_shares.py
+py clewise/pipeline/stage0_clean.py --confirm
+py clewise/pipeline/stage0_run.py
+clewise/pipeline/stage0_run_all.bat
+py clewise/pipeline/stage0_collect_outputs.py
+py clewise/pipeline/stage0_capacity_check.py
+py clewise/pipeline/stage0_recommend_shares.py
 ```
 
-**Key outputs** (`_STAGE0_OUTPUT/`):
+**Key outputs** (`results/stages/stage0/`):
 - `STAGE0_RECOMMENDED_SHARES_EDITED.csv` — per-tech/year shares (column E), summing to 100%
 - `EMPIRICAL_GEN__{Country}__{Scenario}_S0.csv` — total generation per year (the denominator)
 - `STAGE0_CAPACITY_CEILING.csv` — production potential ceiling per tech/year
@@ -62,12 +62,12 @@ py stage0_recommend_shares.py
 
 **Scripts**:
 ```
-py stage1_share_analyzer_v16.py
-py stage1_test_v16.py
-py stage1_test_v16.py --skip-run
+py clewise/pipeline/stage1_share_analyzer_v16.py
+py tests/stage1_test_v16.py
+py tests/stage1_test_v16.py --skip-run
 ```
 
-**Output** (`_STAGE1_OUTPUT/`):
+**Output** (`results/stages/stage1/`):
 - `CONTROLLER_NEW_SCENARIOS.xlsx` — 7 sheets: README, CURRENT_SHARES, TARGET_SHARES, CURRENT_LOWER, CURRENT_UPPER, TECH_MAP, AUDIT
 
 **Rules**:
@@ -76,7 +76,7 @@ py stage1_test_v16.py --skip-run
 - BAU 2027+: fossil 1%/yr decline (CR: 0%), hydro PJ freeze, NH-renewable gap-fill
 - Policy: `T = max(target, BAU_RE)`, solar/wind absorb increment, biomass/geo locked at BAU
 - Mincap floor: MinCapInvest × CF × AF × 31.536 from B1_Output_Params
-- Targets: published values only (`inputs/scenarios/scenario_values.csv`): renewable shares as published, and published new capacity turned into a share by the capacity rule of `renewable_targets.py` (capacity x anchor-year capacity factor x 31.536, added to the anchor-year renewable generation, over the Stage 0 generation of the target year). The last target is held after its year; a country and scenario without a target takes the BAU shares. Stage 1 writes the built targets to `_STAGE1_OUTPUT/RENEWABLE_TARGETS.csv`, which Stage 2, the Stage 3 results and the tests read.
+- Targets: published values only (`inputs/scenarios/scenario_values.csv`): renewable shares as published, and published new capacity turned into a share by the capacity rule of `renewable_targets.py` (capacity x anchor-year capacity factor x 31.536, added to the anchor-year renewable generation, over the Stage 0 generation of the target year). The last target is held after its year; a country and scenario without a target takes the BAU shares. Stage 1 writes the built targets to `results/stages/stage1/RENEWABLE_TARGETS.csv`, which Stage 2, the Stage 3 results and the tests read.
 
 **13 tests all passing.**
 
@@ -111,13 +111,13 @@ py stage1_test_v16.py --skip-run
 ### Scripts
 
 ```
-py stage2_apply_v2.py --root . --stage0-denom _STAGE0_OUTPUT\STAGE0_DENOMINATORS.xlsx
-py stage2_test_v2.py --stage0-denom _STAGE0_OUTPUT\STAGE0_DENOMINATORS.xlsx
+py clewise/pipeline/stage2_apply_v2.py --root . --stage0-denom results/stages/stage0\STAGE0_DENOMINATORS.xlsx
+py tests/stage2_test_v2.py --stage0-denom results/stages/stage0\STAGE0_DENOMINATORS.xlsx
 ```
 
 ### Output
 
-`_STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx` — same 7-sheet format as Stage 1, source column = "s2v2"
+`results/stages/stage2/CONTROLLER_NEW_SCENARIOS.xlsx`: same 7-sheet format as Stage 1, source column = "s2v2"
 
 ### Test results (7/7 hard PASS)
 
@@ -155,20 +155,20 @@ py stage2_test_v2.py --stage0-denom _STAGE0_OUTPUT\STAGE0_DENOMINATORS.xlsx
 
 ```batch
 REM From MODELS_LAC_4/ in Anaconda prompt:
-py stage3_apply.py --root . --clean --uncap-pp-maxcap
-py stage3_test.py --root .
-stage3_run_all.bat BAU
-py stage3_apply.py --root . --hold-base-builds
-py -I gates --point final
-stage3_run_all.bat NDC LTS
-py stage3_emission_cap.py --root .
-py stage3_results.py --root .
+py clewise/pipeline/stage3_apply.py --root . --clean --uncap-pp-maxcap
+py tests/stage3_test.py --root .
+clewise/pipeline/stage3_run_all.bat BAU
+py clewise/pipeline/stage3_apply.py --root . --hold-base-builds
+py -I run.py check --point final
+clewise/pipeline/stage3_run_all.bat NDC LTS
+py clewise/pipeline/stage3_emission_cap.py --root .
+py clewise/pipeline/stage3_results.py --root .
 ```
 
 Run order (LAC_RUN_FIX2, decision F1 of 7 December 2026): BAU FINAL is solved first; `--hold-base-builds` then gives
 the NDC and LTS FINAL files the solved BAU new capacity of every technology through `scenario_start_year` (rule 8 of
 `stage4_apply.py`, `hold_base`); the check suite at the final point runs before the NDC and LTS solves.
-`stage3_run_all.bat` solves only the scenarios it is given (all without arguments).
+`clewise/pipeline/stage3_run_all.bat` solves only the scenarios it is given (all without arguments).
 
 ### What stage3_apply.py does
 
@@ -255,14 +255,14 @@ Thresholds: PASS ≤0.3pp, WARN 0.3–1pp, FAIL >1pp. All 20 failures are 1.0–
 
 | Script | Purpose | Command |
 |--------|---------|---------|
-| `stage3_apply.py` | Patch .txt files with controller values | `py stage3_apply.py --root . --clean --uncap-pp-maxcap` |
-| `stage3_test.py` | 11-test validation suite (lower/upper/RM/orphans) | `py stage3_test.py --root .` |
-| `stage3_run_all.bat` | GLPK batch solver for all 18 scenarios | `stage3_run_all.bat` |
-| `stage3_results.py` | Parse GLPK output, extract variables, validate shares + RE targets | `py stage3_results.py --root .` |
+| `stage3_apply.py` | Patch .txt files with controller values | `py clewise/pipeline/stage3_apply.py --root . --clean --uncap-pp-maxcap` |
+| `stage3_test.py` | 11-test validation suite (lower/upper/RM/orphans) | `py tests/stage3_test.py --root .` |
+| `clewise/pipeline/stage3_run_all.bat` | GLPK batch solver for all 18 scenarios | `clewise/pipeline/stage3_run_all.bat` |
+| `stage3_results.py` | Parse GLPK output, extract variables, validate shares + RE targets | `py clewise/pipeline/stage3_results.py --root .` |
 
 ### Output
 
-- `_STAGE3_RESULTS/stage3_results.xlsx` — 7 sheets: TotalTechnologyAnnualActivity, AnnualEmissions, AnnualTechnologyEmission, NewCapacity, TotalCapacityAnnual, ProductionByTechnologyAnnual, ShareValidation
+- `results/stages/stage3/stage3_results.xlsx`: 7 sheets: TotalTechnologyAnnualActivity, AnnualEmissions, AnnualTechnologyEmission, NewCapacity, TotalCapacityAnnual, ProductionByTechnologyAnnual, ShareValidation
 - `{Country}/{ModelDir}/Executables/{Scenario}_FINAL_0/` — patched .txt + GLPK output
 
 ---
@@ -274,13 +274,13 @@ older plan and is not used. `stage4_apply.py` writes data files from the FINAL f
 file for JAM_TRANSPORT, which Stage 3 does not patch) and never solves:
 
 ```
-py stage4_apply.py opt                                   # OPT_FINAL_0 from BAU_FINAL_0 and the solved BAU
-py stage4_apply.py ltsopt                                # LTSOPT_FINAL_0 from LTS_FINAL_0 and the solved LTS
-py stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT   # <scenario>_fuel_high_FINAL_0
-py stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
-py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
-py stage4_apply.py base-check --out <folder>/base_feasibility_check.csv   # the solved base meets every limit
-py -I gates --point final --stage4                       # the suite on the base FINAL files and every Stage 4 file
+py clewise/pipeline/stage4_apply.py opt                                   # OPT_FINAL_0 from BAU_FINAL_0 and the solved BAU
+py clewise/pipeline/stage4_apply.py ltsopt                                # LTSOPT_FINAL_0 from LTS_FINAL_0 and the solved LTS
+py clewise/pipeline/stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT   # <scenario>_fuel_high_FINAL_0
+py clewise/pipeline/stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
+py clewise/pipeline/stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
+py clewise/pipeline/stage4_apply.py base-check --out <folder>/base_feasibility_check.csv   # the solved base meets every limit
+py -I run.py check --point final --stage4                       # the suite on the base FINAL files and every Stage 4 file
 ```
 
 | Table | What it holds |
@@ -366,15 +366,15 @@ written from the solved base, so Stage 3 (and the JAM_TRANSPORT base solves) com
 2026):
 
 ```
-py -I stage4_run.py --steps base --log <folder>/stage4_solves.csv          # JAM_TRANSPORT BAU, NDC, LTS
-py stage4_apply.py opt
-py stage4_apply.py ltsopt
-py stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT
-py stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
-py stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
-py stage4_apply.py base-check --out <folder>/base_feasibility_check.csv
-py -I gates --point final --stage4
-py -I stage4_run.py --steps opt ltsopt cases --jobs 3 --log <folder>/stage4_solves.csv
+py -I clewise/pipeline/stage4_run.py --steps base --log <folder>/stage4_solves.csv          # JAM_TRANSPORT BAU, NDC, LTS
+py clewise/pipeline/stage4_apply.py opt
+py clewise/pipeline/stage4_apply.py ltsopt
+py clewise/pipeline/stage4_apply.py case fuel_high --scenarios BAU NDC LTS OPT
+py clewise/pipeline/stage4_apply.py case fuel_low --scenarios BAU NDC LTS OPT
+py clewise/pipeline/stage4_apply.py case dry_hydro --scenarios BAU NDC LTS OPT
+py clewise/pipeline/stage4_apply.py base-check --out <folder>/base_feasibility_check.csv
+py -I run.py check --point final --stage4
+py -I clewise/pipeline/stage4_run.py --steps opt ltsopt cases --jobs 3 --log <folder>/stage4_solves.csv
 ```
 
 `stage4_run.py` solves through `solve.py`, one step after the other, writing each output beside its data file as
@@ -398,7 +398,7 @@ goes on with every solve that does not depend on it.
 Every solve of Stages 0, 3 and 4 goes through one entry point, `solve.py`, and the solver is one cell of a table:
 
 ```
-py -I solve.py -m <model> -d <data> -o <output>
+py -I clewise/pipeline/solve.py -m <model> -d <data> -o <output>
 ```
 
 | Key of `config/execution/solver.csv` | What it holds |
@@ -419,14 +419,14 @@ py -I solve.py -m <model> -d <data> -o <output>
   conversion. With `cplex`, the model's own post-solve tables (`SelectedResults.csv`) are not written.
 - The environment variable `LAC_SOLVE_LOG` names a CSV file to which every solve appends one row (time, data file,
   solver, status, objective, seconds, CPLEX log file).
-- Both solvers are found by name on PATH. `stage0_run_all.bat`, `stage0_run_all.sh` and `stage3_run_all.bat` call
+- Both solvers are found by name on PATH. `clewise/pipeline/stage0_run_all.bat`, `clewise/pipeline/stage0_run_all.sh` and `clewise/pipeline/stage3_run_all.bat` call
   `solve.py`; `stage0_run.py` writes the Stage 0 batch and shell files again with the same text, so a run without a
   harness follows the solver table. The batch files end without `pause`. The B1 runners keep their own `glpsol`
   call: no later step reads a B1 solve output.
 - Two-solver gate: before a run with `cplex`, one model is solved with both solvers through `solve.py`; CPLEX must be
   found, OPTIMAL and within `two_solver_objective_rel_tol` of GLPK on the objective. Otherwise the cell is set to
   `glpk` and the whole run uses GLPK. Switching the solver is the one cell `solver`.
-- Tests: `py test_solve.py` (the small model of `tests/solve/`; a test that needs CPLEX is skipped when `cplex` is not
+- Tests: `py tests/test_solve.py` (the small model of `tests/solve/`; a test that needs CPLEX is skipped when `cplex` is not
   on PATH).
 
 ---
@@ -434,8 +434,8 @@ py -I solve.py -m <model> -d <data> -o <output>
 ## Result tables (LAC_RUN, December 2026)
 
 ```
-py -I results_tables.py <folder> --pace <folder>/pace_limits_by_group.csv
-py -I gates --point results --results-file <folder>/results_summary.csv --out <folder>/gates_results
+py -I clewise/results/results_tables.py <folder> --pace <folder>/pace_limits_by_group.csv
+py -I run.py check --point results --results-file <folder>/results_summary.csv --out <folder>/gates_results
 ```
 
 `results_tables.py` reads the outputs of Stage 3 (BAU, NDC and LTS from the FINAL files), of the models without
@@ -505,8 +505,8 @@ backstop in any solved file.
 - Normal hydrology (`normal_hydrology.py`, tables in `inputs/history`): the operator records by plant group and the
   installed hydro capacity per year (`normal_hydrology_records.csv`, sources in `normal_hydrology_sources.csv`, record
   groups that cover several plant groups in `normal_hydrology_groups.csv`) give the normal hydro capacity factor (mean
-  over `normal_hydrology_first_year` to `normal_hydrology_last_year` of the stage controller) and the normal share of
-  each other plant group in the non-hydro generation (`normal_hydrology.csv`, written by `py normal_hydrology.py`,
+  over `normal_hydrology_first_year` to `normal_hydrology_last_year` of the stage controller) and the lowest hydro
+  capacity factor of the record (`normal_hydrology.csv`, written by `py clewise/pipeline/normal_hydrology.py`,
   which also writes the operator columns and the factor used of `inputs/scenarios/dry_hydro_factors.csv`: lowest hydro
   capacity factor of the record over the normal one). Stage 1 and Stage 2 use them in every year after
   `history_end_year`: the hydro freeze of existing plants is the normal capacity factor times the hydro capacity in
@@ -540,13 +540,12 @@ Decision of 7 December 2026 (option A): for BAU in 2025 and 2026, and so for eve
 `scenario_start_year`, each power plant keeps its anchor-year share of plant generation; hydro goes to its normal
 output, split among the hydro plants by their anchor-year output; the fossil plants take the difference in proportion to
 their anchor-year output, and the other non-hydro plants take what the fossil plants cannot give. The ten-year mean is
-used for hydro only. This replaces the normal shares of the plant groups of LAC_RUN_FIX2 in the plateau years (the
-normal shares rows of `normal_hydrology.csv` and `normal_hydrology.normal_shares` stay, used by nothing).
+used for hydro only. This replaces the normal shares of the plant groups of LAC_RUN_FIX2 in the plateau years.
 
 - Anchor activity (`normal_hydrology.anchor_activity`): the activity the inputs fix for `anchor_year`
   (`TotalTechnologyAnnualActivityLowerLimit` of `B1_Output_Params/<BAU>` where the same folder gives an upper limit
   within `lower_to_upper_factor` of it), else the output of the Stage 0 BAU solve of the same run in `anchor_year`
-  (`_STAGE0_OUTPUT/STAGE0_SHARES.csv`). The recommended shares of Stage 0 still give the history years.
+  (`results/stages/stage0/STAGE0_SHARES.csv`). The recommended shares of Stage 0 still give the history years.
 - Stage 1 (`stage1_share_analyzer_v16.py`): the plateau years take `normal_hydrology.rule_a_shares` on the Stage 0 BAU
   generation of the year; the projection after `cutoff_year` starts from the rule A shares of `cutoff_year`; the hydro
   freeze of every later year is the normal hydro output split by the anchor-year output (`hydro_split`).
@@ -599,13 +598,13 @@ normal shares rows of `normal_hydrology.csv` and `normal_hydrology.normal_shares
 From the repository root:
 
 ```
-py -I gates --point b1 [--models ...] --out <folder>
-py -I gates --point final [--stage4] [--models ...] --out <folder>
-py -I gates/models_table.py            # and --check
-py -I test_gates.py
-py -I test_ao_safe_save.py
-py -I test_ao_cost_repair_manager.py
-py -I test_stage4.py
+py -I run.py check --point b1 [--models ...] --out <folder>
+py -I run.py check --point final [--stage4] [--models ...] --out <folder>
+py -I clewise/gates/models_table.py            # and --check
+py tests/test_gates.py
+py tests/test_ao_safe_save.py
+py tests/test_ao_cost_repair_manager.py
+py tests/test_stage4.py
 ```
 
 - `config/gates/no_limit_values.csv`: every value a runner or compiler declares as "no limit" for a limit parameter
@@ -625,18 +624,18 @@ py -I test_stage4.py
 
 ```
 MODELS_LAC_4/
-├── _STAGE0_OUTPUT/              # Stage 0 artifacts (read-only)
+├── results/stages/stage0/              # Stage 0 artifacts (read-only)
 │   ├── STAGE0_RECOMMENDED_SHARES_EDITED.csv
 │   ├── STAGE0_CAPACITY_CEILING.csv
 │   ├── STAGE0_DENOMINATORS.xlsx       ← authoritative demand source
 │   └── {Country}/EMPIRICAL_GEN__*.csv
-├── _STAGE1_OUTPUT/              # Stage 1 artifacts (read-only after Stage 2)
+├── results/stages/stage1/              # Stage 1 artifacts (read-only after Stage 2)
 │   └── CONTROLLER_NEW_SCENARIOS.xlsx
-├── _STAGE2_INPUTS/              # Per-country correction CSVs
+├── inputs/stage2_corrections/              # Per-country correction CSVs
 │   └── STAGE2_OVERWRITES_*.csv
-├── _STAGE2_OUTPUT/              # Stage 2 artifacts
+├── results/stages/stage2/              # Stage 2 artifacts
 │   └── CONTROLLER_NEW_SCENARIOS.xlsx  ← authoritative final controller
-├── _STAGE3_RESULTS/             # Stage 3 results
+├── results/stages/stage3/             # Stage 3 results
 │   └── stage3_results.xlsx            ← extracted variables + share validation
 ├── stage0_*.py                  # Stage 0 scripts
 ├── stage1_share_analyzer_v16.py # Stage 1 main script
@@ -646,7 +645,7 @@ MODELS_LAC_4/
 ├── stage3_apply.py              # Stage 3 patching script
 ├── stage3_test.py               # Stage 3 test suite (11 tests)
 ├── stage3_results.py            # Stage 3 results extractor + validator
-├── stage3_run_all.bat           # GLPK batch runner
+├── clewise/pipeline/stage3_run_all.bat           # GLPK batch runner
 ├── PIPELINE_WORKFLOW.md         # This file
 ├── {Country}/                   # Country model directories
 │   └── {MODEL_DIR}/
@@ -695,15 +694,15 @@ MODELS_LAC_4/
 
 ## Rules added by LAC_ALIGN (November 2026)
 
-- **Scenario rules step** (`py scenario_rules.py --root .`, after the B1 runs and `stage0_clean.py`, before `stage0_run.py`): every
+- **Scenario rules step** (`py clewise/pipeline/scenario_rules.py --root .`, after the B1 runs and `stage0_clean.py`, before `stage0_run.py`): every
   `Executables/{scenario}_0/{scenario}_0.txt` gets the hydrogen rule (technologies of group `hydrogen` in
   `config/scenarios/technology_types.csv` at activity upper limit 0, no lower limit) and the history rule (every
-  value of a policy scenario up to `history_end_year` equals the BAU value). Log: `_STAGE0_OUTPUT/SCENARIO_RULES_LOG.csv`.
+  value of a policy scenario up to `history_end_year` equals the BAU value). Log: `results/stages/stage0/SCENARIO_RULES_LOG.csv`.
 - **Stage 2 overflow**: frozen output (hydro, bagasse, geothermal and other locked renewables) and committed builds
   are kept; when they and the fossil path overflow the total, the non-committed fossil part gives way. Stage 2
   writes the sheets FROZEN (frozen plants and the override row behind each value) and FLOOR_LOWER (PJ kept as a
   lower limit when share pins are released).
-- **Energy emission cap** (`py stage3_emission_cap.py --root .`, after `stage3_run_all.bat`): for a scenario with
+- **Energy emission cap** (`py clewise/pipeline/stage3_emission_cap.py --root .`, after `clewise/pipeline/stage3_run_all.bat`): for a scenario with
   an `energy_emission_reduction_vs_bau` row in `inputs/scenarios/scenario_values.csv`, the yearly limits from
   `cap_start_year` to `cap_target_year` run on a straight line from the solved NDC energy emissions of
   `cap_from_year` to the solved BAU emissions of `cap_target_year` times (1 - r), on the labels of group
@@ -720,6 +719,6 @@ MODELS_LAC_4/
   LTS scenario is compiled, a Tech_Adoption row takes the restriction type of the NDC row of the same `Tech_Set` for
   every year up to `lts_equals_ndc_until` and its own type for the years after; a technology with no NDC row keeps its
   own type. A limit the type of a year does not write keeps the value it has without the row.
-- **Models table** (`py -I gates/models_table.py` from the root): run it after every merge that changes a model's
+- **Models table** (`py -I clewise/gates/models_table.py` from the root): run it after every merge that changes a model's
   scenarios, and commit the regenerated `config/gates/models.csv` (the check suite reads its scenario lists;
   `test_gates.py` fails while the tracked table differs from the builder's output).

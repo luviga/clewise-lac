@@ -10,14 +10,14 @@ once at the end.
 
 | Point | When | What is read | Command |
 |---|---|---|---|
-| `b1` | after the A2 compile and the B1 runners of every model | `Executables/<scenario>_0/<scenario>_0.txt` of every scenario each model's `B1_Scenario_Config.xlsx` lists; the parsed values are also compared with `B1_Output_Params/<scenario>` | `py -I gates --point b1` |
-| `final` | after `scenario_rules.py`, `stage3_apply.py` and the emission cap of `stage3_emission_cap.py` | `Executables/<scenario>_FINAL_0/<scenario>_FINAL_0.txt` of the six energy models | `py -I gates --point final` |
-| `results` | after results extraction of a solved run | `results_summary.csv` of the latest merged job (or `--results-file`) | `py -I gates --point results` |
+| `b1` | after the A2 compile and the B1 runners of every model | `Executables/<scenario>_0/<scenario>_0.txt` of every scenario each model's `B1_Scenario_Config.xlsx` lists; the parsed values are also compared with `B1_Output_Params/<scenario>` | `py -I run.py check --point b1` |
+| `final` | after `scenario_rules.py`, `stage3_apply.py` and the emission cap of `stage3_emission_cap.py` | `Executables/<scenario>_FINAL_0/<scenario>_FINAL_0.txt` of the six energy models | `py -I run.py check --point final` |
+| `results` | after results extraction of a solved run | `results_summary.csv` of the latest merged job (or `--results-file`) | `py -I run.py check --point results` |
 
 Options: `--models`, `--scenarios`, `--out <folder>` (where `gate_results.csv`, `gate_summary.csv` and
 `provenance.csv` go), `--data-dir <copy of the model folders>`, `--jobs <n>`. The suite exits with 1 when any FAIL is
 found. Isolated mode leaves the working folder off the import path, so the package is run as a folder
-(`py -I gates ...`) from the repository root; `py -m gates ...` works as well.
+(`py -I run.py check ...`) from the repository root; `py -I run.py check ...` works as well.
 
 Translation itself is checked by the compile: the `glpsol` wrapper of the job scripts in check mode runs
 `glpsol --check -m <model> -d <data>` (translation and generation, no solve) on every data file; a translation
@@ -112,5 +112,5 @@ today). UNTRACED values are traced before a final run; once the fix jobs have tr
 
 ## Tests
 
-`py -I test_gates.py` builds, for every check, a tiny synthetic data file with one case that must be flagged and
+`py tests/test_gates.py` builds, for every check, a tiny synthetic data file with one case that must be flagged and
 one that must pass, and runs in a few seconds without the models.

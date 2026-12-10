@@ -21,10 +21,10 @@ This workflow repairs suspicious or missing energy costs in
 Create a dry-run plan:
 
 ```powershell
-py ao_cost_repair_manager.py plan --country Ecuador
+py clewise/workbooks/ao_cost_repair_manager.py plan --country Ecuador
 ```
 
-Review these files in the generated `_COST_REPAIR_OUTPUT/ao_cost_repair_*` folder:
+Review these files in the generated `tools/legacy/_COST_REPAIR_OUTPUT/ao_cost_repair_*` folder:
 
 - `summary.csv`: counts by source and decision.
 - `manifest.csv`: approved cell-level proposed edits.
@@ -35,22 +35,22 @@ Review these files in the generated `_COST_REPAIR_OUTPUT/ao_cost_repair_*` folde
 Validate the approved manifest without editing:
 
 ```powershell
-py ao_cost_repair_manager.py apply --manifest "_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --dry-run
-py ao_cost_repair_manager.py verify --manifest "_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --expect original
+py clewise/workbooks/ao_cost_repair_manager.py apply --manifest "tools/legacy/_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --dry-run
+py clewise/workbooks/ao_cost_repair_manager.py verify --manifest "tools/legacy/_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --expect original
 ```
 
 Apply only after reviewing `manifest.csv`:
 
 ```powershell
-py ao_cost_repair_manager.py apply --manifest "_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --apply
-py ao_cost_repair_manager.py verify --manifest "_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --expect applied
+py clewise/workbooks/ao_cost_repair_manager.py apply --manifest "tools/legacy/_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --apply
+py clewise/workbooks/ao_cost_repair_manager.py verify --manifest "tools/legacy/_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\manifest.csv" --expect applied
 ```
 
 Restore if needed:
 
 ```powershell
-py ao_cost_repair_manager.py restore --apply-log "_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\apply_YYYYMMDD_HHMMSS_apply_log.csv"
-py ao_cost_repair_manager.py restore --apply-log "_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\apply_YYYYMMDD_HHMMSS_apply_log.csv" --apply
+py clewise/workbooks/ao_cost_repair_manager.py restore --apply-log "tools/legacy/_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\apply_YYYYMMDD_HHMMSS_apply_log.csv"
+py clewise/workbooks/ao_cost_repair_manager.py restore --apply-log "tools/legacy/_COST_REPAIR_OUTPUT\ao_cost_repair_YYYYMMDD_HHMMSS\apply_YYYYMMDD_HHMMSS_apply_log.csv" --apply
 ```
 
 ## Tests
@@ -58,7 +58,7 @@ py ao_cost_repair_manager.py restore --apply-log "_COST_REPAIR_OUTPUT\ao_cost_re
 Run:
 
 ```powershell
-py -m unittest test_ao_cost_repair_manager.py
+py tests/test_ao_cost_repair_manager.py
 ```
 
 The tests cover fuel workbook conversion, smart Ecuador matching, the charcoal

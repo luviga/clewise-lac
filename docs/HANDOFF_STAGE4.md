@@ -10,14 +10,14 @@
 
 ## Context
 
-Stage 3 produced optimal GLPK solutions for all 18 (country × scenario) combinations with validated emission divergence and RE share targets. The `_FINAL_0` folders contain patched .txt files and 750MB+ GLPK output files. Results are extracted in `_STAGE3_RESULTS/stage3_results.xlsx`.
+Stage 3 produced optimal GLPK solutions for all 18 (country × scenario) combinations with validated emission divergence and RE share targets. The `_FINAL_0` folders contain patched .txt files and 750MB+ GLPK output files. Results are extracted in `results/stages/stage3/stage3_results.xlsx`.
 
 **Stage 3 exact reproduction command:**
 ```batch
-py stage3_apply.py --root . --clean --uncap-pp-maxcap
-py stage3_test.py --root .
-stage3_run_all.bat
-py stage3_results.py --root .
+py clewise/pipeline/stage3_apply.py --root . --clean --uncap-pp-maxcap
+py tests/stage3_test.py --root .
+clewise/pipeline/stage3_run_all.bat
+py clewise/pipeline/stage3_results.py --root .
 ```
 
 ---
@@ -51,8 +51,8 @@ Run the existing B1 `data_processor()` function against all `_FINAL_0_output.txt
 
 | File | Location | Purpose |
 |------|----------|---------|
-| Stage 3 results | `_STAGE3_RESULTS/stage3_results.xlsx` | Extracted variables + share validation |
-| Controller | `_STAGE2_OUTPUT/CONTROLLER_NEW_SCENARIOS.xlsx` | Authoritative shares/limits (TECH_MAP for RE classification) |
+| Stage 3 results | `results/stages/stage3/stage3_results.xlsx` | Extracted variables + share validation |
+| Controller | `results/stages/stage2/CONTROLLER_NEW_SCENARIOS.xlsx` | Authoritative shares/limits (TECH_MAP for RE classification) |
 | Fuel prices | `LAC_Fuel_Price_Projections_2026_v2_audit.xlsx` | REF/HIGH/LOW fuel price scenarios |
 | B1 runner | `B1_Base_Scenarios_Adj_Parallel_{Country}.py` | data_processor function for output parsing |
 | GLPK outputs | `{Country}/{ModelDir}/Executables/{Scenario}_FINAL_0/{Scenario}_FINAL_0_output.txt` | 750MB+ solver output files |
@@ -63,7 +63,7 @@ Run the existing B1 `data_processor()` function against all `_FINAL_0_output.txt
 
 ### Command
 ```
-py stage3_apply.py --root . --clean --uncap-pp-maxcap
+py clewise/pipeline/stage3_apply.py --root . --clean --uncap-pp-maxcap
 ```
 
 ### Design decisions and rationale
