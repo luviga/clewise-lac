@@ -4,3 +4,4 @@ check_jobs,4,"models checked at the same time by the check suite in one point (t
 prune_below_free_gb,80,"solver outputs of a finished stage are deleted only when free space on the drive of the repository is below this many GB"
 prune_output_over_mb,500,"a solver output larger than this many MB counts for the pruning above; smaller outputs stay"
 mtime_wait_seconds,1,"pause before an A2 compiler runs, so the files it writes get a modification time later than the one recorded before it (the A2 mode copy_base copies only those files)"
+python_hash_seed,0,"hash seed of every Python process of a run (PYTHONHASHSEED): the B1 runners build their tables from Python sets of names, whose order follows the seed; a fixed seed gives the same order, so the same data file bytes, in every run"

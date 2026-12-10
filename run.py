@@ -15,8 +15,11 @@ the checks at results; the reproduction table when --reference-results is given;
 A step that fails, and a check point with a FAIL, stop the run with exit 1; --from restarts at a step.
 
 --reference DIR: before each solve, each data file is compared byte for byte with the same file of a solved clone
-(DIR/<area folder>/<model path>/..., or DIR/<model path>/... for a clone of the earlier layout); the run stops at
-the first difference, naming the file and the first differing line. --reference-results DIR: after the results,
+(DIR/<area folder>/<model path>/..., or DIR/<model path>/... for a clone of the earlier layout). A file whose bytes
+differ is read by parameter and key (sets as sets): the run stops at the first file whose values differ, naming the
+file, the first differing line and the first differing value; a file with the same values in another order is listed
+in results/checks/reference_files.csv with every other file compared. Every step runs with the Python hash seed of
+config/execution/run_settings.csv, so the order of the sets the B1 runners build is the same in every run. --reference-results DIR: after the results,
 each table of results/ is compared by value with the table of the same name in DIR (results/checks/reproduction.csv).
 
 Machine paths: the Python interpreter of the pipeline, glpsol and CPLEX are found on PATH or in the untracked file
@@ -85,8 +88,11 @@ class Run:
         self.env["LAC_SOLVE_LOG"] = str(self.ws / "solve_log_raw.csv")
         self.env["TMP"] = self.env["TEMP"] = str(self.ws / "tmp")
         self.set = _settings()
+        self.env["PYTHONHASHSEED"] = self.set["python_hash_seed"]
         self.jobs = int(self.set["solve_jobs"])
         self.steps_run = []
+        prev = CHECKS / "reference_files.csv"
+        self.ref_rows = _csv(prev) if (a.reference and a.start and prev.exists()) else []
 
     # -------------------------------------------------------------------------------------------- helpers
     def log(self, **kw):
@@ -137,6 +143,7 @@ class Run:
             r = next((c for c in cand if c.exists()), None)
             if r is None:
                 raise Stop(f"reference: no file {rel.as_posix()} in the reference clone")
+            result = "equal bytes"
             if f.stat().st_size != r.stat().st_size or f.read_bytes() != r.read_bytes():
                 with open(f, "rb") as fa, open(r, "rb") as fb:
                     for i, (la, lb) in enumerate(zip(fa, fb), start=1):
@@ -144,10 +151,21 @@ class Run:
                             break
                     else:
                         i, la, lb = i + 1, b"(end of one file)", b""
-                raise Stop(f"reference: {rel.as_posix()} differs from the reference at line {i}: "
-                           f"{la[:120]!r} against {lb[:120]!r}")
+                first = f"first differing line {i}: {la[:120]!r} against {lb[:120]!r}"
+                diff = _value_difference(f, r)
+                if diff:
+                    raise Stop(f"reference: {rel.as_posix()} differs from the reference; {first}; {diff}")
+                result = "same values, another order"
             n += 1
-        self.log(reference_check=n, equal=n)
+            self.ref_rows.append(dict(file=rel.as_posix(), result=result))
+        self.log(reference_check=n, order_only=sum(1 for x in self.ref_rows[-n:] if x["result"] != "equal bytes")
+                 if n else 0)
+        out = CHECKS / "reference_files.csv"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with open(out, "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, ["file", "result"], lineterminator="\n")
+            w.writeheader()
+            w.writerows(sorted({x["file"]: x for x in self.ref_rows}.values(), key=lambda x: x["file"]))
 
     # -------------------------------------------------------------------------------------------- solves
     def solve(self, label, runs):
@@ -403,6 +421,29 @@ class Run:
 STEPS = ["compile_energy", "compile_models", "check_b1", "stage0", "stage1", "stage2", "stage3_apply",
          "stage3_base", "stage3_hold", "check_final", "stage3_policy", "stage4_base", "stage4_apply",
          "check_final_stage4", "stage4_solves", "results", "check_results", "reproduction", "record"]
+
+
+def _value_difference(f, r):
+    """'' when two data files hold the same sets (as sets) and the same parameter values by key; else the first
+    difference found. The model file of the folder that holds Executables gives the parameter dimensions."""
+    from clewise.gates import gmpl
+    model = Path(f).resolve().parents[2] / "OSeMOSYS_Model.txt"
+    dims = gmpl.model_dims(str(model))
+    a, b = gmpl.read_data(str(f), dims), gmpl.read_data(str(r), dims)
+    for name in sorted(set(a.sets) | set(b.sets)):
+        sa, sb = set(a.sets.get(name, [])), set(b.sets.get(name, []))
+        if sa != sb:
+            return f"set {name}: {sorted(sa ^ sb)[:5]} in one file only"
+    for name in sorted(set(a.params) | set(b.params)):
+        pa, pb = a.params.get(name), b.params.get(name)
+        da, db = (pa.default if pa else None), (pb.default if pb else None)
+        if da != db:
+            return f"{name}: default {da} against {db}"
+        va, vb = (pa.values if pa else {}), (pb.values if pb else {})
+        if va != vb:
+            k = next(k for k in sorted(set(va) | set(vb)) if va.get(k) != vb.get(k))
+            return f"{name} {k}: {va.get(k)} against {vb.get(k)}"
+    return ""
 
 
 def _tracked(f):
