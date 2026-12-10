@@ -1,0 +1,99 @@
+model,scenario,category,keys
+CR_ENERGY,BAU_dry_hydro,rule 8 follows,8
+CR_ENERGY,BAU_dry_hydro,rule K capacity factor,52
+CR_ENERGY,BAU_fuel_high,rule 8 follows,8
+CR_ENERGY,BAU_fuel_high,rule K capacity factor,52
+CR_ENERGY,BAU_fuel_low,rule 8 follows,8
+CR_ENERGY,BAU_fuel_low,rule K capacity factor,52
+CR_ENERGY,LTSOPT,rule 8 follows,8
+CR_ENERGY,LTSOPT,rule K capacity factor,52
+CR_ENERGY,LTS_dry_hydro,rule 8 follows,8
+CR_ENERGY,LTS_dry_hydro,rule K capacity factor,52
+CR_ENERGY,LTS_fuel_high,rule 8 follows,8
+CR_ENERGY,LTS_fuel_high,rule K capacity factor,52
+CR_ENERGY,LTS_fuel_low,rule 8 follows,8
+CR_ENERGY,LTS_fuel_low,rule K capacity factor,52
+CR_ENERGY,NDC_dry_hydro,rule 8 follows,8
+CR_ENERGY,NDC_dry_hydro,rule K capacity factor,52
+CR_ENERGY,NDC_fuel_high,rule 8 follows,8
+CR_ENERGY,NDC_fuel_high,rule K capacity factor,52
+CR_ENERGY,NDC_fuel_low,rule 8 follows,8
+CR_ENERGY,NDC_fuel_low,rule K capacity factor,52
+CR_ENERGY,OPT,rule 8 follows,8
+CR_ENERGY,OPT,rule K capacity factor,52
+CR_ENERGY,OPT,stage 4 pace limits,48
+CR_ENERGY,OPT_dry_hydro,rule 8 follows,8
+CR_ENERGY,OPT_dry_hydro,rule K capacity factor,52
+CR_ENERGY,OPT_dry_hydro,stage 4 pace limits,48
+CR_ENERGY,OPT_fuel_high,rule 8 follows,8
+CR_ENERGY,OPT_fuel_high,rule K capacity factor,52
+CR_ENERGY,OPT_fuel_high,stage 4 pace limits,48
+CR_ENERGY,OPT_fuel_low,rule 8 follows,8
+CR_ENERGY,OPT_fuel_low,rule K capacity factor,52
+CR_ENERGY,OPT_fuel_low,stage 4 pace limits,48
+ECU_Energy,BAU_dry_hydro,plant activity limits,1184
+ECU_Energy,BAU_dry_hydro,rule 8 follows,80
+ECU_Energy,BAU_fuel_high,plant activity limits,1400
+ECU_Energy,BAU_fuel_high,rule 8 follows,80
+ECU_Energy,BAU_fuel_low,plant activity limits,1400
+ECU_Energy,BAU_fuel_low,rule 8 follows,80
+ECU_Energy,LTSOPT,LTSOPT emission limit,30
+ECU_Energy,LTSOPT,plant activity limits,636
+ECU_Energy,LTSOPT,rule 8 follows,86
+ECU_Energy,LTSOPT,stage 4 pace limits,144
+ECU_Energy,LTS_dry_hydro,plant activity limits,1184
+ECU_Energy,LTS_dry_hydro,rule 8 follows,80
+ECU_Energy,LTS_fuel_high,plant activity limits,1400
+ECU_Energy,LTS_fuel_high,rule 8 follows,80
+ECU_Energy,LTS_fuel_low,plant activity limits,1400
+ECU_Energy,LTS_fuel_low,rule 8 follows,80
+ECU_Energy,NDC_dry_hydro,plant activity limits,1184
+ECU_Energy,NDC_dry_hydro,rule 8 follows,80
+ECU_Energy,NDC_fuel_high,plant activity limits,1400
+ECU_Energy,NDC_fuel_high,rule 8 follows,80
+ECU_Energy,NDC_fuel_low,plant activity limits,1400
+ECU_Energy,NDC_fuel_low,rule 8 follows,80
+ECU_Energy,OPT,plant activity limits,646
+ECU_Energy,OPT,rule 8 follows,80
+ECU_Energy,OPT,stage 4 pace limits,168
+ECU_Energy,OPT_dry_hydro,plant activity limits,646
+ECU_Energy,OPT_dry_hydro,rule 8 follows,80
+ECU_Energy,OPT_dry_hydro,stage 4 pace limits,168
+ECU_Energy,OPT_fuel_high,plant activity limits,646
+ECU_Energy,OPT_fuel_high,rule 8 follows,80
+ECU_Energy,OPT_fuel_high,stage 4 pace limits,168
+ECU_Energy,OPT_fuel_low,plant activity limits,646
+ECU_Energy,OPT_fuel_low,rule 8 follows,80
+ECU_Energy,OPT_fuel_low,stage 4 pace limits,168
+HON_ENERGY,BAU_dry_hydro,rule 8 follows,4
+HON_ENERGY,BAU_dry_hydro,rule K capacity factor,26
+HON_ENERGY,BAU_fuel_high,rule 8 follows,4
+HON_ENERGY,BAU_fuel_high,rule K capacity factor,26
+HON_ENERGY,BAU_fuel_low,rule 8 follows,4
+HON_ENERGY,BAU_fuel_low,rule K capacity factor,26
+HON_ENERGY,LTSOPT,rule 8 follows,4
+HON_ENERGY,LTSOPT,rule K capacity factor,26
+HON_ENERGY,LTS_dry_hydro,rule 8 follows,4
+HON_ENERGY,LTS_dry_hydro,rule K capacity factor,26
+HON_ENERGY,LTS_fuel_high,rule 8 follows,4
+HON_ENERGY,LTS_fuel_high,rule K capacity factor,26
+HON_ENERGY,LTS_fuel_low,rule 8 follows,4
+HON_ENERGY,LTS_fuel_low,rule K capacity factor,26
+HON_ENERGY,NDC_dry_hydro,rule 8 follows,4
+HON_ENERGY,NDC_dry_hydro,rule K capacity factor,26
+HON_ENERGY,NDC_fuel_high,rule 8 follows,4
+HON_ENERGY,NDC_fuel_high,rule K capacity factor,26
+HON_ENERGY,NDC_fuel_low,rule 8 follows,4
+HON_ENERGY,NDC_fuel_low,rule K capacity factor,26
+HON_ENERGY,OPT,OPT capacity at least solved BAU,12
+HON_ENERGY,OPT,rule 8 follows,4
+HON_ENERGY,OPT,rule K capacity factor,26
+HON_ENERGY,OPT_dry_hydro,OPT capacity at least solved BAU,12
+HON_ENERGY,OPT_dry_hydro,rule 8 follows,4
+HON_ENERGY,OPT_dry_hydro,rule K capacity factor,26
+HON_ENERGY,OPT_fuel_high,OPT capacity at least solved BAU,12
+HON_ENERGY,OPT_fuel_high,rule 8 follows,4
+HON_ENERGY,OPT_fuel_high,rule K capacity factor,26
+HON_ENERGY,OPT_fuel_low,OPT capacity at least solved BAU,12
+HON_ENERGY,OPT_fuel_low,rule 8 follows,4
+HON_ENERGY,OPT_fuel_low,rule K capacity factor,26

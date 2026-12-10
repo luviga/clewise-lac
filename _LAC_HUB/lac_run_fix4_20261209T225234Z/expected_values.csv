@@ -1,0 +1,23 @@
+item,model,expected,solved,fix3,met,note
+BAU new capacity PWRFOI 2025 (GW),CR_ENERGY,about 0.013,0.012555,0.150031,yes,
+BAU new capacity PWRDSL 2025 (GW),CR_ENERGY,about 0.014,0.01411,0.473824,yes,
+BAU new capacity oil 2025 (GW),CR_ENERGY,"about 0.027, under the record 0.2408",0.026665,0.623855,yes,
+"X12 FAIL rows, every model, scenario and case",all,0,0,17,yes,
+BAU output PWRFOI 2025 (PJ),CR_ENERGY,3.497,3.4974,3.4974,yes,
+BAU output PWRDSL 2025 (PJ),CR_ENERGY,1.663,1.6632,1.6632,yes,
+BAU renewable share 2025,CR_ENERGY,0.899,0.8994,0.8994,yes,
+BAU renewable share 2026,CR_ENERGY,0.899,0.8994,0.8994,yes,
+"BAU energy emissions, every year, within x6_identity_rel_tol of LAC_RUN_FIX3",CR_ENERGY,relative change <= 0.005,0.0,0.0,yes,"no year differs; 2025 10,841.0 kt (before 10,841.0), 2050 16,950.9 kt (before 16,950.9)"
+"BAU energy emissions, every year, within x6_identity_rel_tol of LAC_RUN_FIX3",HON_ENERGY,relative change <= 0.005,0.0,0.0,yes,"no year differs; 2025 11,526.4 kt (before 11,526.4), 2050 20,001.3 kt (before 20,001.3)"
+BAU objective,CR_ENERGY,"below 92,326.39",91314.76911,92326.38531,yes,
+BAU new capacity PPCOK 2025 (GW),HON_ENERGY,below 0.0252,0.004912,0.025232,yes,
+"discounted_cost:other:capital 2025, every Ecuador run (largest)",ECU_Energy,at or below 344.1,0.0,10913.2,yes,largest in OPT fuel_low; 17 runs
+BAU total discounted cost 2025 below 2024,ECU_Energy,"2025 < 2024 (9,699.4)",7539.47,18562.1,yes,
+BAU objective,ECU_Energy,"below 156,214.43",143790.2989,156214.4251,yes,
+BAU new capacity PPHDAMPM 2025 (GW),ECU_Energy,0.0685,0.0685,0.0685,yes,
+BAU energy emissions 2024 to 2025 (percent),RD_ENERGY,+4.1,4.117216,4.117216,yes,
+BAU energy emissions 2024 to 2025 (percent),CR_ENERGY,+2.8,2.790446,2.790446,yes,
+BAU energy emissions 2024 to 2025 (percent),GUA_ENERGY,+6.6,6.576731,6.576731,yes,
+BAU energy emissions 2024 to 2025 (percent),HON_ENERGY,+3.3,3.307222,3.307222,yes,
+BAU energy emissions 2024 to 2025 (percent),JAM_ENERGY,+0.3,0.310495,0.310495,yes,
+runs OPTIMAL,all,every run,119,119,yes,119 runs in results_runs.csv
