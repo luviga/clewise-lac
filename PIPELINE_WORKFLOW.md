@@ -566,6 +566,32 @@ normal shares rows of `normal_hydrology.csv` and `normal_hydrology.normal_shares
 - Dry factors (`normal_hydrology.write_dry_factors`): the operator's factor where its record has at least
   `dry_factor_min_operator_years` years (stage controller), else the Ember factor.
 
+## Rule K, the plant need of plants without output, check X13 (LAC_RUN_FIX4, December 2026)
+
+- Rule K (`normal_hydrology.fossil_capacity_factor_floor`, switched on by the row `fossil_capacity_factor_floor` =
+  `anchor_year` of `config/scenarios/rules/stage_controller.csv`): a fossil plant whose anchor-year output is above the
+  output its capacity in service gives at a plateau year's capacity factor gets, in every year after `anchor_year` and
+  every time slice, a capacity factor of at least its `anchor_year` value. The condition is tested with the capacity
+  factors before the rule; the values come from `B1_Output_Params/<BAU>` and the Stage 0 BAU solve of the same run,
+  every run. A plant that can still give its own anchor-year output keeps its factors, even where its anchor share of
+  a grown generation asks for more: a higher factor applies to new capacity of the plant too and makes it cheaper per
+  PJ in every later year.
+  `output_potential` uses the capacity factors after the rule (`rule_a_inputs`), so rule A, the hydro freeze and the
+  fill see the potential the solver gets; `stage3_apply.py` writes the same capacity factors into every FINAL data file
+  (`write_capacity_factor_floor`) and the Stage 4 files inherit them. The `B1_Output_Params` tables and the Stage 0
+  files keep their values.
+- Plant need (`stage2_apply_v2.needed_lower`): in a year whose Stage 0 solve gives delivery factors, a plant without
+  one (it produces none of the fuels the plant need counts, as the emission-only plants of Ecuador) delivers nothing
+  to the need; the plants that deliver meet it. Before, such a plant counted with factor 1 and the plants that deliver
+  were scaled short of the need, so the solver bought a lossless route around the grid losses.
+- Check X13 (`gates/results.py`, WARN, results point): `results_tables.py` writes `capacity_use.csv` (every model, the
+  base scenario without a case, every technology, years `history_end_year` to `scenario_start_year`: capacity, new
+  capacity, activity, capital cost and required investment of the data file, cost group). For each year after
+  `history_end_year` up to `scenario_start_year`, the new capacity less the required investment and the committed
+  builds of `config/gates/join_committed_builds.csv`, times the capital cost, is read when it is at least
+  `join_capital_min_musd`; a row is written when the capacity or the activity of the year before is zero, or the
+  capacity grows faster than the activity by more than `join_capacity_use_tolerance`.
+
 ---
 
 ## Check suite commands and tables (LAC_STAGE4_INPUTS, December 2026)
