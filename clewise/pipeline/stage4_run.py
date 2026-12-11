@@ -132,7 +132,7 @@ class Run:
             return
         out = output_of(data)
         t0 = time.time()
-        r = subprocess.run([sys.executable, '-I', str(self.root / 'solve.py'), '-m', str(model_file(self.root, m)),
+        r = subprocess.run([sys.executable, '-I', str(Path(__file__).parent / 'solve.py'), '-m', str(model_file(self.root, m)),
                             '-d', str(data), '-o', str(out)], cwd=str(data.parent), capture_output=True, text=True,
                            encoding='utf-8', errors='replace')
         status, obj = SV.header_of(out) if out.exists() else ('no output', '')
@@ -154,7 +154,7 @@ class Run:
             self.record(**base, status='not written', note=f'LTS output {self.rel(out)}: {status}')
             return
         t0 = time.time()
-        r = subprocess.run([sys.executable, '-I', str(self.root / 'stage4_apply.py'), 'ltsopt-limits', '--lts-output',
+        r = subprocess.run([sys.executable, '-I', str(Path(__file__).parent / 'stage4_apply.py'), 'ltsopt-limits', '--lts-output',
                             str(out), '--country', m['country'], '--root', str(self.root)], cwd=str(self.root),
                            capture_output=True, text=True, encoding='utf-8', errors='replace')
         if r.returncode != 0:
