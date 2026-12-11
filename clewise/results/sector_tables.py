@@ -71,7 +71,7 @@ def emissions_of(folder, scen):
     out = {}
     if out_txt.exists():
         from stage3_results import parse_glpk_output
-        res = parse_glpk_output(str(out_txt), {"AnnualEmissions"})
+        res = parse_glpk_output(out_txt, {"AnnualEmissions"})
         for idx, v in res.get("AnnualEmissions", []):
             out[(idx[1], int(idx[2]))] = out.get((idx[1], int(idx[2])), 0.0) + float(v)
         return out
