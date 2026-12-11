@@ -1,0 +1,3 @@
+table,key,column,reference,value
+rule_a_shares.csv,Guatemala|GUA_ENERGY|PPCOA|coal and petcoke|fossil|2025|stage0,output_potential_pj,13.9197,13.8761
+rule_a_shares.csv,Guatemala|GUA_ENERGY|PPCOA|coal and petcoke|fossil|2026|stage0,output_potential_pj,13.9197,13.8342
