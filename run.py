@@ -410,13 +410,13 @@ class Run:
                 self.a.reference_results, "--out", CHECKS / "reproduction.csv", ok=(0, 1))
 
     def step_record(self):
+        self.py("run_record", str(ROOT / "clewise" / "results" / "run_record.py"), RESULTS / "run_record.csv",
+                "--solves", self.ws / "solve_log_raw.csv", "--b1-solves", self.ws / "b1_solves.jsonl",
+                "--stage4-solves", self.ws / "stage4_solves.csv", "--steps", self.ws / "steps.jsonl")
         missing = [r["table"] for r in _csv(ROOT / "config" / "results" / "paper_tables.csv")
                    if r["written_by"] != "input" and not (RESULTS / r["table"]).exists()]
         if missing:
             raise Stop(f"paper tables missing from {LT.folder_rel('results')}: {', '.join(missing)}")
-        self.py("run_record", str(ROOT / "clewise" / "results" / "run_record.py"), RESULTS / "run_record.csv",
-                "--solves", self.ws / "solve_log_raw.csv", "--b1-solves", self.ws / "b1_solves.jsonl",
-                "--stage4-solves", self.ws / "stage4_solves.csv", "--steps", self.ws / "steps.jsonl")
 
 
 STEPS = ["compile_energy", "compile_models", "check_b1", "stage0", "stage1", "stage2", "stage3_apply",
