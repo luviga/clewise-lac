@@ -18,9 +18,10 @@ A step that fails, and a check point with a FAIL, stop the run with exit 1; --fr
 (DIR/<area folder>/<model path>/..., or DIR/<model path>/... for a clone of the earlier layout). A file whose bytes
 differ is read by parameter and key (sets as sets): the run stops at the first file whose values differ, naming the
 file, the first differing line and the first differing value; a file with the same values in another order is listed
-in results/checks/reference_files.csv with every other file compared. Every step runs with the Python hash seed of
-config/execution/run_settings.csv, so the order of the sets the B1 runners build is the same in every run. --reference-results DIR: after the results,
-each table of results/ is compared by value with the table of the same name in DIR (results/checks/reproduction.csv).
+in results/checks/reference_files.csv with every other file compared. The compilers and runners sort every list
+they build from a set, so the order of the compiled rows follows the names and no hash seed is set.
+--reference-results DIR: after the results, each table of results/ is compared by value with the table of the same
+name in DIR (results/checks/reproduction.csv).
 
 Machine paths: the Python interpreter of the pipeline, glpsol and CPLEX are found on PATH or in the untracked file
 config/execution/machine.local.json (keys python, glpsol, cplex; see config/execution/machine.example.json). The
@@ -88,7 +89,6 @@ class Run:
         self.env["LAC_SOLVE_LOG"] = str(self.ws / "solve_log_raw.csv")
         self.env["TMP"] = self.env["TEMP"] = str(self.ws / "tmp")
         self.set = _settings()
-        self.env["PYTHONHASHSEED"] = self.set["python_hash_seed"]
         self.jobs = int(self.set["solve_jobs"])
         self.steps_run = []
         prev = CHECKS / "reference_files.csv"

@@ -55,6 +55,46 @@ def test_published_total_cut_against_bau():
     assert r["model_kt"] == "" and r["difference_kt"] == "", r
 
 
+def _code(line):
+    """The part of a line before a # that is outside a string literal."""
+    q = None
+    for i, ch in enumerate(line):
+        if q:
+            if ch == q and line[i - 1] != "\\":
+                q = None
+        elif ch in "'\"":
+            q = ch
+        elif ch == "#":
+            return line[:i]
+    return line
+
+
+def test_compilers_and_runners_sort_the_lists_they_build_from_sets():
+    """No A2 compiler or B1 runner of the models table builds a list from a set in Python's hash order: every
+    list(set(...)) is sorted(set(...)), apart from a membership test (x in list(set(...))), whose order reaches no
+    file. So the compiled rows come in the order of their names whatever the hash seed of the process."""
+    import re
+    built = re.compile(r"\blist\s*\(\s*set\s*\(")
+    member = re.compile(r"\bin\s+list\s*\(\s*set\s*\(")
+    bad = []
+    for m in csv.DictReader(open(HERE / "config" / "gates" / "models.csv", encoding="utf-8")):
+        for col in ("a2_compiler", "b1_runner"):
+            f = LT.area(m["path"], m[col])
+            for n, line in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), start=1):
+                code = _code(line)
+                if built.search(code) and not (member.search(code) and not code.lstrip().startswith("for ")):
+                    bad.append(f"{m['model']} {m[col]}:{n}")
+    assert not bad, bad[:10]
+
+
+def test_no_hash_seed_is_set():
+    """The run sets no Python hash seed: no row of the run settings names one and run.py does not set
+    PYTHONHASHSEED."""
+    rows = list(csv.DictReader(open(HERE / "config" / "execution" / "run_settings.csv", encoding="utf-8")))
+    assert not [r for r in rows if "hash" in r["key"]], rows
+    assert "PYTHONHASHSEED" not in (HERE / "run.py").read_text(encoding="utf-8")
+
+
 def test_run_lists_its_steps():
     """py -I run.py --steps lists the steps from the compile to the run record."""
     r = subprocess.run([sys.executable, "-I", str(HERE / "run.py"), "--steps"], capture_output=True, text=True)
