@@ -12,6 +12,7 @@ Every value and every name of a country, scenario, technology, fuel or emission 
   inputs/scenarios/scenario_values.csv           scenario targets (country, scenario, lever, year, value)
   config/compilation/Config_MOMF_T1_A.yaml       numbers of the A2 compilers (general and per country)
   config/execution/Config_MOMF_T1_AB.yaml        numbers of the B1 runners (general and per country)
+  config/execution/paths.csv                     folders of the repository (areas, stage outputs, results)
 
 Scripts in a model folder find this file by walking up from their own folder. Lookups that return a name or a
 number are cached (the tables are read once per process); lookups that return a list or a dict return a new
@@ -35,6 +36,27 @@ _ALL = 'all'
 
 def _path(*parts):
     return ROOT.joinpath(*parts)
+
+
+@lru_cache(maxsize=None)
+def _paths():
+    with open(_path('config', 'execution', 'paths.csv'), encoding='utf-8', newline='') as fh:
+        return {r['key']: r['path'] for r in csv.DictReader(fh)}
+
+
+def folder_rel(key):
+    """A folder of config/execution/paths.csv, relative to the repository root, with forward slashes."""
+    return _paths()[key]
+
+
+def folder(key):
+    """A folder of config/execution/paths.csv as an absolute path."""
+    return _path(*folder_rel(key).split('/'))
+
+
+def area(*parts):
+    """A path inside the area folder (the country folders): model paths of the tables are relative to it."""
+    return folder('areas').joinpath(*parts)
 
 
 def _num(text):
@@ -102,7 +124,7 @@ def country_of(script_path):
     """Name of the country whose model folder holds script_path."""
     p = Path(script_path).resolve()
     for c in _countries():
-        d = _path(c['country_folder'], *c['model_dir'].split('/')).resolve()
+        d = area(c['country_folder'], *c['model_dir'].split('/')).resolve()
         if p.parent == d:
             return c['name']
     raise KeyError(f'no country model folder holds {p}')
@@ -115,7 +137,7 @@ def country_value(name, field):
 
 
 def model_path(name):
-    """Model folder of a country, relative to the repository root, with forward slashes."""
+    """Model folder of a country, relative to the area folder (paths table key areas), with forward slashes."""
     c = country(name)
     return c['country_folder'] + '/' + c['model_dir']
 
@@ -381,10 +403,10 @@ def is_start_year_exception(rows, scenario_name, parameter, year, technology='',
 
 
 def model_of_folder(folder):
-    """Model name of config/gates/models.csv whose path is the given folder (absolute or relative to the root)."""
+    """Model name of config/gates/models.csv whose path is the given folder (absolute, or relative to the root)."""
     p = Path(folder).resolve()
     for r in _csv('config', 'gates', 'models.csv'):
-        if _path(*r['path'].split('/')).resolve() == p:
+        if area(*r['path'].split('/')).resolve() == p:
             return r['model']
     for r in _csv('config', 'gates', 'models.csv'):  # a copy of the model folders under another root
         if p.as_posix().endswith('/' + r['path'].strip('/')):
@@ -589,7 +611,7 @@ def solver_runs(tag, only=None):
     take its builds, LAC_RUN_FIX2)."""
     runs = []
     for c in countries():
-        mdir = Path(*model_path(c).split('/'))
+        mdir = Path(*folder_rel('areas').split('/'), *model_path(c).split('/'))
         model = mdir / country(c)['osemosys_file']
         for s in scenarios():
             if only and s not in only:

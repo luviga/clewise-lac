@@ -1,6 +1,8 @@
 # Countries of the six energy models: name used by the stage pipeline, name for display, model region code, country folder,
 # model folder (relative to the country folder), model file (relative to the country folder) and the names of
-# each country's A2 compiler and B1 runner. Order = order in which the stage scripts process the countries.
+# each country's A2 compiler and B1 runner, the A2 mode (copy_base: the base files the compiler writes are copied over
+# each policy scenario folder; direct: the compiler writes each folder) and, where set, a2_pandas_compat (run.py starts
+# the compiler through clewise/pipeline/pandas_compat.py). Order = order in which the stage scripts process the countries.
 # Read through lac_tables.py (countries, country_map, country_table, country_of).
 country_data:
 - name: CostaRica
@@ -12,6 +14,7 @@ country_data:
   osemosys_file: OSeMOSYS_Model.txt
   a2_script: A2_Compiler_CostaRica.py
   b1_script: B1_Base_Scenarios_Adj_Parallel_CostaRica.py
+  a2_mode: copy_base  # the compiler writes the base scenario folder only
 - name: DominicanRepublic
   display_name: Dominican Republic
   code: RD
@@ -21,6 +24,7 @@ country_data:
   osemosys_file: OSeMOSYS_Model.txt
   a2_script: A2_Compiler_DominicanRepublic.py
   b1_script: B1_Base_Scenarios_Adj_Parallel_DominicanRepublic.py
+  a2_mode: direct  # the compiler writes every scenario folder
 - name: Ecuador
   display_name: Ecuador
   code: ECU
@@ -30,6 +34,7 @@ country_data:
   osemosys_file: OSeMOSYS_Model.txt
   a2_script: A2_Compiler_Ecuador.py
   b1_script: B1_Base_Scenarios_Adj_Parallel.py
+  a2_mode: copy_base  # the compiler writes the base scenario folder only
 - name: Guatemala
   display_name: Guatemala
   code: GUA
@@ -39,6 +44,8 @@ country_data:
   osemosys_file: OSeMOSYS_Model.txt
   a2_script: A2_Compiler_Guatemala.py
   b1_script: B1_Base_Scenarios_Adj_Parallel_Guatemala.py
+  a2_mode: direct  # the compiler writes every scenario folder
+  a2_pandas_compat: "yes"  # the compiler calls DataFrame.append and ExcelWriter.save, removed in pandas 2.0
 - name: Honduras
   display_name: Honduras
   code: HON
@@ -48,6 +55,7 @@ country_data:
   osemosys_file: OSeMOSYS_Model.txt
   a2_script: A2_Compiler_Honduras.py
   b1_script: B1_Base_Scenarios_Adj_Parallel_Honduras.py
+  a2_mode: direct  # the compiler writes every scenario folder
 - name: Jamaica
   display_name: Jamaica
   code: JAM
@@ -57,3 +65,4 @@ country_data:
   osemosys_file: OSeMOSYS_Model.txt
   a2_script: A2_Compiler_Jamaica.py
   b1_script: B1_Base_Scenarios_Adj_Parallel_Jamaica.py
+  a2_mode: direct  # the compiler writes every scenario folder

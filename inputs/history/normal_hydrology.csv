@@ -1,45 +1,13 @@
 country,item,group,value,unit,years_used,note
 CostaRica,normal_hydro_capacity_factor,hydro,0.425797,share,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly hydro capacity factors
 CostaRica,lowest_hydro_capacity_factor,hydro,0.378921,share,2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025,lowest year 2019
-CostaRica,normal_share,bioenergy,0.02249,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-CostaRica,normal_share,geothermal,0.450096,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-CostaRica,normal_share,oil products,0.073194,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-CostaRica,normal_share,solar,0.002504,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-CostaRica,normal_share,wind,0.451716,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
 DominicanRepublic,normal_hydro_capacity_factor,hydro,0.261362,share,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly hydro capacity factors
 DominicanRepublic,lowest_hydro_capacity_factor,hydro,0.173245,share,2001|2002|2003|2004|2005|2006|2007|2008|2009|2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025,lowest year 2015
-DominicanRepublic,normal_share,bioenergy,0.009517,share of non-hydro generation,2015|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro; left out (groups short of the printed total): 2016
-DominicanRepublic,normal_share,coal and petcoke,0.257462,share of non-hydro generation,2015|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro; left out (groups short of the printed total): 2016
-DominicanRepublic,normal_share,natural gas,0.385771,share of non-hydro generation,2015|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro; left out (groups short of the printed total): 2016
-DominicanRepublic,normal_share,oil products,0.278719,share of non-hydro generation,2015|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro; left out (groups short of the printed total): 2016
-DominicanRepublic,normal_share,solar,0.023889,share of non-hydro generation,2015|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro; left out (groups short of the printed total): 2016
-DominicanRepublic,normal_share,wind,0.044642,share of non-hydro generation,2015|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro; left out (groups short of the printed total): 2016
 Ecuador,normal_hydro_capacity_factor,hydro,0.543268,share,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly hydro capacity factors
 Ecuador,lowest_hydro_capacity_factor,hydro,0.442096,share,2001|2002|2003|2004|2005|2006|2007|2008|2009|2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025,lowest year 2005
-Ecuador,normal_share,bioenergy,0.049656,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Ecuador,normal_share,fossil thermal,0.934782,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Ecuador,normal_share,solar,0.004323,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Ecuador,normal_share,wind,0.011238,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
 Guatemala,normal_hydro_capacity_factor,hydro,0.416984,share,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly hydro capacity factors
 Guatemala,lowest_hydro_capacity_factor,hydro,0.327,share,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025,lowest year 2019
-Guatemala,normal_share,bioenergy,0.262983,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Guatemala,normal_share,coal and petcoke,0.506754,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Guatemala,normal_share,geothermal,0.042206,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Guatemala,normal_share,natural gas,0.001476,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Guatemala,normal_share,oil products,0.109462,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Guatemala,normal_share,solar,0.033636,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Guatemala,normal_share,wind,0.043482,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
 Honduras,normal_hydro_capacity_factor,hydro,0.474471,share,2021|2022|2023|2024,mean of the yearly hydro capacity factors
 Honduras,lowest_hydro_capacity_factor,hydro,0.401174,share,2021|2022|2023|2024|2025,lowest year 2023
-Honduras,normal_share,bioenergy,0.104507,share of non-hydro generation,2018|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Honduras,normal_share,coal and petcoke,0.1118,share of non-hydro generation,2018|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Honduras,normal_share,geothermal,0.042133,share of non-hydro generation,2018|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Honduras,normal_share,oil products,0.50269,share of non-hydro generation,2018|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Honduras,normal_share,solar,0.13486,share of non-hydro generation,2018|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Honduras,normal_share,wind,0.10401,share of non-hydro generation,2018|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
 Jamaica,normal_hydro_capacity_factor,hydro,0.486968,share,2021|2022|2023|2024,mean of the yearly hydro capacity factors
 Jamaica,lowest_hydro_capacity_factor,hydro,0.439255,share,2021|2022|2023|2024,lowest year 2023
-Jamaica,normal_share,natural gas,0.371696,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Jamaica,normal_share,oil products,0.549975,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Jamaica,normal_share,solar,0.020011,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro
-Jamaica,normal_share,wind,0.058318,share of non-hydro generation,2015|2016|2017|2018|2019|2020|2021|2022|2023|2024,mean of the yearly shares of the generation of the plant groups other than hydro

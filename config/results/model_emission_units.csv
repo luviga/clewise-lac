@@ -1,0 +1,19 @@
+model,unit,kt_per_unit,basis
+CR_AFOLU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+CR_IPPU,t CO2e,0.001,unit of the emission activity ratios of the compiled model inputs
+CR_WASTE,t CO2e,0.001,unit of the emission activity ratios of the compiled model inputs
+RD_AFOLU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+RD_IPPU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+RD_WASTE,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+ECU_AGR,kt CO2e,1,unit of the emission activity ratios of the compiled model inputs
+ECU_IPPU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+ECU_USCUSS,kt CO2e,1,unit of the emission activity ratios of the compiled model inputs
+ECU_WASTE,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+GUA_IPPU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+GUA_WASTE,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+HON_AFOLU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+HON_IPPU,kt CO2e,1,unit of the emission activity ratios of the compiled model inputs
+HON_WASTE,kt CO2e,1,unit of the emission activity ratios of the compiled model inputs
+JAM_AFOLU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+JAM_WASTE,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+JAM_TRANSPORT,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs; the energy-chain models report energy emissions in kt (Mt times 1000)
