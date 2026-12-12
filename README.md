@@ -1,9 +1,10 @@
 # CLEWISE LAC models
 
 OSeMOSYS models of six countries of Latin America and the Caribbean (Costa Rica, the Dominican Republic, Ecuador,
-Guatemala, Honduras and Jamaica): one energy model per country, a road transport model for Jamaica and 17 sector
-models (agriculture and land use, industrial processes, waste). One command compiles every model, runs the scenario
-stages, solves every scenario and writes the tables the papers analyse into `results/`.
+Guatemala, Honduras and Jamaica): one energy model per country, a road transport model for Jamaica and 18 sector
+models (agriculture and land use, industrial processes, waste), 17 compiled by their A2 compilers and B1 runners and
+the Guatemala land use model run by its own scripts. One command compiles every model, runs the scenario stages,
+solves every scenario and writes the tables the papers analyse into `results/`.
 
 ## Layout
 
@@ -38,7 +39,14 @@ py -I run.py check --point <b1|final|results> [...]
 
 The Python interpreter of the pipeline (with pandas and openpyxl), glpsol and CPLEX are found on PATH or in the
 untracked file `config/execution/machine.local.json`; `config/execution/machine.example.json` lists its keys. The
-solver of every solve is the one of `config/execution/solver.csv`. The steps follow
+solver of every solve is the one of `config/execution/solver.csv`. A solve counts only when that solve wrote its
+output and the status is OPTIMAL (`clewise/pipeline/solve.py` and the glpsol wrapper delete an earlier output before
+the solver starts); any other solve of Stage 0, Stage 3, Stage 4, a B1 runner or a model script stops the run with
+the model, the scenario and the status. The compilers and runners sort every list they build from a set, so the
+compiled rows come in the order of their names and no Python hash seed is set. A model of kind `scripts` of
+`config/gates/models.csv` runs the script steps of `config/execution/model_scripts.csv`. The published energy and
+sector totals (`inputs/scenarios/published_energy_totals.csv`, `published_sector_totals.csv`) are each compared with
+the model quantity of their kind: a level, a cut against BAU or a cumulative cut against BAU. The steps follow
 [the pipeline workflow](docs/PIPELINE_WORKFLOW.md); every table the command writes into `results/` is listed in
 `config/results/paper_tables.csv`.
 

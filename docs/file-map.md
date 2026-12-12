@@ -29,13 +29,13 @@ relative to the area folder `areas/`.
 |---|---|---|
 | `clewise/__init__.py` | Puts the root and the folders `pipeline/`, `results/` and `workbooks/` on the import path, so the modules import each other by their plain names. | Every module of the package. |
 | `clewise/pipeline/stage0_*.py`, `stage1_share_analyzer_v16.py`, `stage2_apply_v2.py`, `stage3_*.py` | Stages 0 to 3. | `run.py`. |
-| `clewise/pipeline/stage4_apply.py`, `stage4_run.py` | Stage 4 inputs (OPT, LTSOPT, stress cases, base check), the scenario difference register, the Stage 4 tables of `results/`, and the Stage 4 solves. | `run.py`. |
+| `clewise/pipeline/stage4_apply.py`, `stage4_run.py` | Stage 4 inputs (OPT, LTSOPT, stress cases, base check), the scenario difference register, the Stage 4 tables of `results/`, and the Stage 4 solves (`stage4_run.py` records a failed solve as FAILED and exits 1 when any solve is not OPTIMAL). | `run.py`. |
 | `clewise/pipeline/scenario_rules.py`, `normal_hydrology.py`, `renewable_targets.py` | The scenario rules on the compiled files, the normal hydrology rules (rule A, rule K) with their tables, the renewable target curves. | The stages and `run.py`. |
-| `clewise/pipeline/solve.py` | One solve with the solver of `config/execution/solver.csv`. | `run.py`, `stage4_run.py`, the batch files. |
+| `clewise/pipeline/solve.py` | One solve with the solver of `config/execution/solver.csv`; it deletes an earlier output and conflict file first and exits 1 unless this solve wrote an OPTIMAL output. | `run.py`, `stage4_run.py`, the batch files. |
 | `clewise/pipeline/stage0_run_all.bat`, `.sh`, `stage3_run_all.bat` | The Stage 0 and Stage 3 solves by hand (`run.py` solves them itself). `stage0_run.py` writes the Stage 0 files again with the same text. | People. |
-| `clewise/pipeline/glpsol_wrap.py`, `pandas_compat.py` | The glpsol wrapper that records each solve of the B1 runners, and the pandas 1.x methods for the A2 compiler that needs them (`a2_pandas_compat` of the country table). | `run.py`. |
+| `clewise/pipeline/glpsol_wrap.py`, `pandas_compat.py` | The glpsol wrapper that records each solve of the B1 runners and model scripts (after it deletes an earlier output), and the pandas 1.x methods for the A2 compiler that needs them (`a2_pandas_compat` of the country table). | `run.py`. |
 | `clewise/results/results_tables.py` | The result tables of the energy-chain models. | `run.py`. |
-| `clewise/results/sector_tables.py` | Sector emissions, the sector rows of `results_runs.csv` and the published totals comparison. | `run.py`. |
+| `clewise/results/sector_tables.py` | Sector emissions, the sector rows of `results_runs.csv` and the published totals comparison (each total beside the model quantity of its kind). | `run.py`. |
 | `clewise/results/reproduction.py`, `run_record.py` | The comparison of `results/` with a reference run, and `results/run_record.csv`. | `run.py`. |
 | `clewise/gates/` | The check suite (`python -I clewise/gates --point ...`, or `py -I run.py check`) and `models_table.py`, which builds `config/gates/models.csv`. | `run.py` and the tests. |
 | `clewise/workbooks/ao_safe_save.py`, `ao_cost_repair_manager.py` | Safe save of the A-O workbooks through Excel, and the A-O cost repair (`docs/AO_COST_REPAIR_WORKFLOW.md`). | Their tests; people. |
@@ -48,13 +48,14 @@ relative to the area folder `areas/`.
 | `config/compilation/Config_MOMF_T1_A.yaml`, `config/execution/Config_MOMF_T1_AB.yaml` | Numbers of the A2 compilers and the B1 runners. | `lac_tables.py`. |
 | `config/execution/paths.csv` | The folders of the repository. | `lac_tables.py`, the check suite, `run.py`. |
 | `config/execution/solver.csv` | The solver and its settings. | `solve.py`, `run_record.py`. |
-| `config/execution/run_settings.csv` | Solves at the same time, check jobs, pruning limits. | `run.py`. |
+| `config/execution/run_settings.csv` | Solves at the same time, check jobs, pruning limits (no hash seed: the compilers sort the lists they build from sets). | `run.py`. |
+| `config/execution/model_scripts.csv` | The script steps of each model of kind `scripts` (scripts, order, arguments) and the data file and model file of its solving step. | `run.py`, `models_table.py`, `sector_tables.py`. |
 | `config/execution/machine.example.json` | The keys of the untracked `machine.local.json`. | People. |
 | `config/scenarios/scenario_catalogue.csv`, `stage4_cases.csv`, `opt_limit_classes.csv`, `technology_types.csv`, `fuel_types.csv`, `emission_labels.csv` | Scenarios, cases, rule classes and the name groups of technologies, fuels and emissions. | The stages and the check suite. |
 | `config/scenarios/rules/` | The stage controller and the rule tables (build rates, routes, start year exceptions). | The stages. |
 | `config/scenarios/scenario_differences.csv` | The policy measures of the compiled inputs, with their sources, as rows of the scenario difference register. | `stage4_apply.py register`. |
 | `config/scenarios/register_measures.csv` | The measure sentences of the register rows the rules of a run write. | `stage4_apply.py register`. |
-| `config/gates/` | The tables of the check suite: checks, thresholds, models, process words and the other check tables. | The check suite. |
+| `config/gates/` | The tables of the check suite: checks, thresholds, models, process words and the other check tables. In `models.csv`, column `checks` gives the reason a model is left out of the checks (the models of kind `scripts`). | The check suite. |
 | `config/gates/registers/` | The value tables and published values tables of earlier runs, one file per origin, read in the order of the number in their name. | The check suite (R1, R6, R7, X2), `sector_tables.py`. |
 | `config/results/paper_tables.csv` | Every table a paper analyses, with the module that writes it. | `run.py` (each must exist after a run). |
 | `config/results/country_totals.csv`, `model_emission_units.csv` | The models in a country total; the emission unit of each sector and transport model. | `results_tables.py`, `sector_tables.py`. |
@@ -63,7 +64,7 @@ relative to the area folder `areas/`.
 
 | Path | What it holds | Read by |
 |---|---|---|
-| `inputs/scenarios/` | Published scenario values, blend shares, biofuel and fuel prices, heating values, dry hydro factors, published sector totals. | `lac_tables.py`, the stages, `sector_tables.py`. |
+| `inputs/scenarios/` | Published scenario values, blend shares, biofuel and fuel prices, heating values, dry hydro factors, published energy totals (`published_energy_totals.csv`) and sector totals, each with its document, page and kind of comparison. | `lac_tables.py`, the stages, `sector_tables.py`. |
 | `inputs/history/` | The operator records of normal hydrology and their sources. | `normal_hydrology.py`. |
 | `inputs/stage2_corrections/` | The per-country correction tables of Stage 2. | `stage2_apply_v2.py`, the check suite. |
 
@@ -80,8 +81,9 @@ relative to the area folder `areas/`.
 
 Each country folder holds its model folders as they were: the A2 compilers, B1 runners, workbooks,
 `A2_Output_Params`, `B1_Output_Params` and the model file `OSeMOSYS_Model.txt`. `Executables/` (the compiled data
-files and solver outputs) is generated by each run and ignored by Git. The 24 model files come in four versions
-(column `model_file_version` of `config/gates/models.csv`):
+files and solver outputs) is generated by each run and ignored by Git. GUA_AFOLU (kind `scripts`) has its own scripts,
+workbooks and model file `Long_Model.txt`, and keeps its data files and solver outputs in `2_Model/<scenario>/`. The 25
+model files come in four versions (column `model_file_version` of `config/gates/models.csv`):
 
 | Model file | Model | Kind | Version |
 |---|---|---|---|
@@ -109,3 +111,4 @@ files and solver outputs) is generated by each run and ignored by Git. The 24 mo
 | `areas/Jamaica/JAM_ENERGY/OSeMOSYS_Model.txt` | JAM_ENERGY | energy | v2 |
 | `areas/Jamaica/JAM_TRANSPORT/OSeMOSYS_Model.txt` | JAM_TRANSPORT | transport | v1 |
 | `areas/Jamaica/JAM_WASTE/OSeMOSYS_Model.txt` | JAM_WASTE | sector | v2 |
+| `areas/Guatemala/GUA_AFOLU/Long_Model.txt` | GUA_AFOLU | scripts | v1 |
