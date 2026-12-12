@@ -99,20 +99,25 @@ def _code(line):
 
 
 def test_compilers_and_runners_sort_the_lists_they_build_from_sets():
-    """No A2 compiler or B1 runner of the models table builds a list from a set in Python's hash order: every
-    list(set(...)) is sorted(set(...)), apart from a membership test (x in list(set(...))), whose order reaches no
-    file. So the compiled rows come in the order of their names whatever the hash seed of the process."""
+    """No A2 compiler or B1 runner of the models table, and no script of the script table, builds a list from a set in
+    Python's hash order: every list(set(...)) is sorted(set(...)), apart from a membership test (x in list(set(...))),
+    whose order reaches no file. So the compiled rows come in the order of their names whatever the hash seed of the
+    process."""
     import re
     built = re.compile(r"\blist\s*\(\s*set\s*\(")
     member = re.compile(r"\bin\s+list\s*\(\s*set\s*\(")
+    files = [(m["model"], m["path"], m[col]) for m in csv.DictReader(open(HERE / "config" / "gates" / "models.csv",
+                                                                         encoding="utf-8"))
+             for col in ("a2_compiler", "b1_runner") if m[col]]  # a model of kind scripts has neither
+    files += [(r["model"], r["path"], r["script"]) for r in csv.DictReader(open(
+        HERE / "config" / "execution" / "model_scripts.csv", encoding="utf-8"))]  # its script steps
     bad = []
-    for m in csv.DictReader(open(HERE / "config" / "gates" / "models.csv", encoding="utf-8")):
-        for col in ("a2_compiler", "b1_runner"):
-            f = LT.area(m["path"], m[col])
-            for n, line in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), start=1):
-                code = _code(line)
-                if built.search(code) and not (member.search(code) and not code.lstrip().startswith("for ")):
-                    bad.append(f"{m['model']} {m[col]}:{n}")
+    for model, path, script in files:
+        for n, line in enumerate(LT.area(path, script).read_text(encoding="utf-8", errors="replace").splitlines(),
+                                 start=1):
+            code = _code(line)
+            if built.search(code) and not (member.search(code) and not code.lstrip().startswith("for ")):
+                bad.append(f"{model} {script}:{n}")
     assert not bad, bad[:10]
 
 

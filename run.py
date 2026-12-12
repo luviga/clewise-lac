@@ -6,7 +6,8 @@
     py -I run.py check --point <point> ...   the check suite (the arguments of python -I clewise/gates)
 
 The steps run in the order of docs/PIPELINE_WORKFLOW.md: the A2 compiler and B1 runner of the six energy models
-(config/preparation/Config_country_codes.yaml), then of the transport and sector models (config/gates/models.csv);
+(config/preparation/Config_country_codes.yaml), then of the transport and sector models (config/gates/models.csv),
+and the script steps of each model of kind scripts (config/execution/model_scripts.csv, in their order);
 the checks at b1; the scenario rules and Stage 0; Stages 1 and 2 with their tests; Stage 3 (the base scenario solved
 before rule 8 writes the NDC and LTS build limits, the checks at final, then the NDC and LTS solves, the emission
 caps and the Stage 3 results); Stage 4 (the base files of the models without Stage 3, OPT, LTSOPT and the stress
@@ -47,6 +48,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))  # run with -I
 import lac_tables as LT  # noqa: E402
+from clewise.gates import config as GC  # noqa: E402
 
 PIPE = ROOT / "clewise" / "pipeline"
 RESULTS = LT.folder("results")
@@ -273,28 +275,41 @@ class Run:
                     shutil.copy2(f, a2 / s / f.name)
         self.restore_side_files(folder)
 
-    def b1(self, name, folder, script, env, scenarios):
+    def b1(self, m, folder, script, env):
         (folder / "Executables").mkdir(exist_ok=True)
         log = Path(env["GLPSOL_WRAP_LOG"])
         start = log.stat().st_size if log.exists() else 0
-        self.sh(f"{name}_b1", [PY, script], cwd=folder, env=env)
+        self.sh(f"{m['model']}_b1", [PY, script], cwd=folder, env=env)
         self.keep_compiled(folder)
-        self.b1_solves(name, log, start, scenarios)
+        self.b1_solves(m, log, start)
 
-    def b1_solves(self, name, log, start, scenarios):
-        """The solves a B1 runner made (the lines glpsol_wrap.py appended to the log after byte start): every
-        scenario of the model needs a solve of its data file (Executables/<scenario>_0) with exit 0 and status
-        OPTIMAL, else the run stops."""
+    def scripts(self, m, env):
+        """The script steps of a model of kind scripts (config/execution/model_scripts.csv, in their order), run from
+        its folder with the glpsol wrapper of the B1 runners; then its solves are checked as a B1 runner's."""
+        folder = LT.area(m["path"])
+        log = Path(env["GLPSOL_WRAP_LOG"])
+        start = log.stat().st_size if log.exists() else 0
+        steps = sorted((r for r in GC.script_steps(ROOT) if r["model"] == m["model"]), key=lambda r: int(r["order"]))
+        for r in steps:
+            self.sh(f"{m['model']}_{r['order']}_{Path(r['script']).stem}", [PY, r["script"]] + r["arguments"].split(),
+                    cwd=folder, env=env)
+        self.b1_solves(m, log, start)
+
+    def b1_solves(self, m, log, start):
+        """The solves of a model's compile (the lines glpsol_wrap.py appended to the log after byte start): every
+        scenario of the model needs a solve of its data file (clewise/gates/config.py data_file) with exit 0 and
+        status OPTIMAL, else the run stops."""
+        name = m["model"]
         with open(log, "rb") as fh:
             fh.seek(start)
             recs = [json.loads(x) for x in fh.read().decode("utf-8").splitlines() if x.strip()]
         last = {}
         for r in recs:
             if r.get("output") and r.get("data"):
-                last[Path(r["data"]).parent.name] = r
+                last[Path(r["data"]).resolve()] = r
         bad = []
-        for s in scenarios:
-            r = last.get(f"{s}_0")
+        for s in m["scenarios"].split("|"):
+            r = last.get(GC.data_file(ROOT, m, s).resolve())
             if r is None:
                 bad.append(f"model {name}, scenario {s}, status no solve")
             elif r["returncode"] != 0 or r["status"] != "OPTIMAL":
@@ -306,21 +321,26 @@ class Run:
 
     def step_compile_energy(self):
         env = self.glpsol_wrap()
+        models = {r["path"]: r for r in _csv(ROOT / "config" / "gates" / "models.csv")}
         for c in LT.countries():
             folder = LT.area(LT.model_path(c))
             rec = LT.country(c)
             self.a2(c, folder, rec["a2_script"], rec["a2_mode"], str(rec.get("a2_pandas_compat", "")) == "yes")
-            self.b1(c, folder, rec["b1_script"], env, LT.scenarios())
+            self.b1(dict(models[LT.model_path(c)], model=c), folder, rec["b1_script"], env)
 
     def step_compile_models(self):
-        """The transport and sector models of config/gates/models.csv: A2 compiler, then B1 runner (which solves)."""
+        """The transport and sector models of config/gates/models.csv: A2 compiler, then B1 runner (which solves);
+        a model of kind scripts: its script steps."""
         env = self.glpsol_wrap()
         for m in _csv(ROOT / "config" / "gates" / "models.csv"):
             if m["kind"] == "energy":
                 continue
+            if m["kind"] == "scripts":
+                self.scripts(m, env)
+                continue
             folder = LT.area(m["path"])
             self.a2(m["model"], folder, m["a2_compiler"], "direct", False)
-            self.b1(m["model"], folder, m["b1_runner"], env, m["scenarios"].split("|"))
+            self.b1(m, folder, m["b1_runner"], env)
 
     def step_check_b1(self):
         self.register()

@@ -243,7 +243,7 @@ def main(argv=None):
     else:
         data_dir = Path(a.data_dir) if a.data_dir else C.area(root)
         b1_dir = Path(a.b1_data_dir) if a.b1_data_dir else data_dir
-        ms = [m for m in C.models(root) if not a.models or m["model"] in a.models]
+        ms = [m for m in C.models(root) if (not a.models or m["model"] in a.models) and not m.get("checks")]
         jobs = [(m, a.point, a.scenarios, data_dir, b1_dir, root, a.stage4) for m in ms]
         if a.jobs > 1:
             with ProcessPoolExecutor(max_workers=a.jobs) as ex:
