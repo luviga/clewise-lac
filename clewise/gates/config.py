@@ -45,6 +45,29 @@ def models(root: Path):
     return read_csv(root / "config" / "gates" / "models.csv")
 
 
+# the data file a B1 runner writes and solves for a scenario, relative to the model folder
+B1_DATA_FILE = "Executables/{scenario}_0/{scenario}_0.txt"
+
+
+def script_steps(root: Path):
+    """Rows of config/execution/model_scripts.csv: the script steps of the models run by their own scripts."""
+    f = Path(root) / "config" / "execution" / "model_scripts.csv"
+    return read_csv(f) if f.exists() else []
+
+
+def data_file(root: Path, m, scenario) -> Path:
+    """The data file the compile of model row m writes and solves for a scenario: the one the solving step of its
+    script table names for a model run by its own scripts, else the one of the B1 runners."""
+    pattern = next((r["data_file"] for r in script_steps(root) if r["model"] == m["model"] and r["data_file"]),
+                   B1_DATA_FILE)
+    return area(root) / m["path"] / pattern.format(scenario=scenario)
+
+
+def output_file(data: Path) -> Path:
+    """The solver output of a data file, beside it (<data file stem>_output.txt), as the runners and scripts write it."""
+    return Path(data).with_name(Path(data).stem + "_output.txt")
+
+
 def checks(root: Path):
     return read_csv(root / "config" / "gates" / "checks.csv")
 

@@ -1,0 +1,23 @@
+value_id,comparison,scenario,year,from_year,published_kt,model_kt_new,model_kt_hand,new_equals_hand,model_kt_main,comparison_main,model_kt_unchanged
+ECU-T020,level,LTS,2035,,39200.0,31042.6,31042.6,True,31042.6,level,True
+ECU-T021,level,LTS,2050,,35800.0,33275.7,33275.7,True,33275.7,level,True
+ECU-T022,level,LTS,2070,,33900.0,,,True,,level,True
+ECU-P105,level,LTS,2018,,38400.0,,,True,,level,True
+ECU-P106,level,LTS,2035,,39200.0,31042.6,31042.6,True,31042.6,level,True
+ECU-P107,level,LTS,2050,,35800.0,33275.7,33275.7,True,33275.7,level,True
+ECU-P108,level,LTS,2070,,33900.0,,,True,,level,True
+GUA-T005,cut against BAU,NDC,2035,,1184.9,6392.4000000000015,6392.4,True,30503.6,level,False
+GUA-T006,level,NDC,2035,,27320.2,30503.6,30503.6,True,30503.6,level,True
+GUA-T007,cumulative cut against BAU,NDC,2035,2026,7211.6,24216.499999999993,24216.5,True,30503.6,level,False
+GUA-P028,level,NDC,2035,,27320.2,30503.6,30503.6,True,30503.6,level,True
+HON-T008,cut against BAU,NDC,2030,,2519.1,2091.5999999999985,2091.6,True,11152.7,level,False
+HON-T009,cut against BAU,NDC,2035,,3778.6,2368.0,2368.0,True,12466.3,level,False
+HON-T055,level,NDC,2022,,10880.0,9790.01,9790.01,True,9790.01,level,True
+JAM-T017,level,NDC,2030,,5800.0,4826.75,4826.75,True,4826.75,level,True
+JAM-T018,level,NDC,2035,,5700.0,4522.66,4522.66,True,4522.66,level,True
+JAM-T019,level,NDC,2030,,5500.0,4826.75,4826.75,True,4826.75,level,True
+JAM-T020,level,NDC,2035,,4900.0,4522.66,4522.66,True,4522.66,level,True
+JAM-P004,level,NDC,2030,,5800.0,4826.75,4826.75,True,4826.75,level,True
+JAM-P005,level,NDC,2035,,5700.0,4522.66,4522.66,True,4522.66,level,True
+JAM-P006,level,NDC,2030,,5500.0,4826.75,4826.75,True,4826.75,level,True
+JAM-P007,level,NDC,2035,,4900.0,4522.66,4522.66,True,4522.66,level,True

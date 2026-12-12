@@ -1,0 +1,5 @@
+source,status,count
+results_runs energy and transport,OPTIMAL,119
+results_runs sector and scripts,OPTIMAL,54
+solve.py log,OPTIMAL,137
+glpsol wrapper log (B1 runners and model scripts),OPTIMAL,75

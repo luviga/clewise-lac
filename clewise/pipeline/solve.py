@@ -20,9 +20,14 @@ cplex: the recipe of Climate-Lead-Group/OSTRAM. glpsol translates the model and 
        MathProg names, to <output>.conflict.txt. The problem file is deleted after the solve; a solution
        file over sol_keep_max_bytes is deleted after its conversion.
 
+A solve counts only when this solve wrote its output and the status is OPTIMAL: the output and the conflict files
+of an earlier solve of the same output are deleted before any solver starts, and any other status, a missing
+output, a solver that cannot start or a failed step is FAILED.
+
 Both solvers are found by name on PATH. When the environment variable LAC_SOLVE_LOG names a file, every solve
-appends one row to it (time, data file, solver, status, objective, seconds, CPLEX log file, detail).
-Exit code: the solver's, or 1 when a step fails. Standard library only.
+appends one row to it (time, data file, solver, status, objective, seconds, CPLEX log file, detail); a solver that
+cannot start appends status FAILED.
+Exit code: 0 when the solve counts (OPTIMAL output written by this solve), else 1. Standard library only.
 """
 import argparse
 import csv
@@ -45,6 +50,8 @@ LOG_FIELDS = ['time_utc', 'data', 'output', 'solver', 'status', 'objective', 'se
 # CPLEX solution status (header solutionStatusValue of the .sol file) -> the status word glpsol prints
 CPLEX_TO_GLPK = {1: 'OPTIMAL', 2: 'UNBOUNDED', 3: 'UNDEFINED', 4: 'UNDEFINED', 5: 'FEASIBLE'}
 INFEASIBLE_CODES = {3, 4}
+OPTIMAL = 'OPTIMAL'  # the only status glpsol prints (and the CPLEX path writes) for a solve that counts
+OLD_FILE_SUFFIXES = ('', '.conflict.txt', '.conflict.log')  # the output and the conflict files of a solve
 GLPK_STAT = {'BS': 'B ', 'LL': 'NL', 'UL': 'NU', 'FR': 'NF', 'ZR': 'NF', 'SB': 'B '}
 
 
@@ -348,6 +355,29 @@ def solve_cplex(model, data, output, table):
     return 0 if r.returncode == 0 else r.returncode
 
 
+def clear_old(output):
+    """Delete the output and the conflict files an earlier solve of the same output left, so that no reader takes
+    them for the result of this solve."""
+    for suffix in OLD_FILE_SUFFIXES:
+        if os.path.exists(output + suffix):
+            os.remove(output + suffix)
+
+
+def failed(data, output, solver, why):
+    sys.stderr.write(f'solve.py: FAILED, {why}\n')
+    log_solve(data=rel(data), output=rel(output), solver=solver, status='FAILED', detail=why)
+    return 1
+
+
+def counts(rc, output):
+    """0 when the solver ended and this solve's output holds the status OPTIMAL, else 1 (FAILED)."""
+    status = header_of(output)[0] if os.path.exists(output) else ''
+    if rc == 0 and status == OPTIMAL:
+        return 0
+    sys.stderr.write(f'solve.py: FAILED, solver exit {rc}, status {status or "no output"} in {output}\n')
+    return 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('-m', required=True, help='MathProg model file')
@@ -355,17 +385,16 @@ def main(argv=None):
     ap.add_argument('-o', required=True, help='output file (GLPK -o layout)')
     ap.add_argument('--table', default=str(TABLE), help='solver table (default config/execution/solver.csv)')
     a = ap.parse_args(argv)
+    clear_old(a.o)
     table = read_table(a.table)
     solver = table.get('solver', '').strip().lower()
-    if solver == 'glpk':
-        return solve_glpk(a.m, a.d, a.o)
-    if solver == 'cplex':
-        if shutil.which('cplex') is None:
-            sys.stderr.write('solve.py: the solver table names cplex, which is not on PATH\n')
-            return 1
-        return solve_cplex(a.m, a.d, a.o, table)
-    sys.stderr.write(f'solve.py: unknown solver {solver!r} in {a.table}\n')
-    return 1
+    if solver not in ('glpk', 'cplex'):
+        return failed(a.d, a.o, solver, f'unknown solver {solver!r} in {a.table}')
+    for exe in ['glpsol'] + (['cplex'] if solver == 'cplex' else []):
+        if shutil.which(exe) is None:
+            return failed(a.d, a.o, solver, f'{exe} is not on PATH')
+    rc = solve_glpk(a.m, a.d, a.o) if solver == 'glpk' else solve_cplex(a.m, a.d, a.o, table)
+    return counts(rc, a.o)
 
 
 if __name__ == '__main__':

@@ -357,9 +357,9 @@ overall_param_list = []
 for s in range( len( param_sheets ) ):
     this_df = Parametrization.parse( param_sheets[s] )
     overall_param_list_raw = this_df[ 'Parameter' ].tolist()
-    for p in range( len( list( set( overall_param_list_raw ) ) ) ):
-        if list( set( overall_param_list_raw ) )[p] not in overall_param_list:
-            overall_param_list.append( list( set( overall_param_list_raw ) )[p] )
+    for p in range( len( sorted( set( overall_param_list_raw ) ) ) ):
+        if sorted( set( overall_param_list_raw ) )[p] not in overall_param_list:
+            overall_param_list.append( sorted( set( overall_param_list_raw ) )[p] )
 #
 overall_param_df_dict = {}
 overall_param_df_dict.update( { 'InputActivityRatio':df_IAR } )
@@ -708,7 +708,7 @@ Emissions = pd.ExcelFile('./A2_Extra_Inputs/A-Xtra_Emissions.xlsx')
 Emissions_ghg_df = Emissions.parse( 'GHGs' )
 Emissions_ext_df = Emissions.parse( 'Externalities' )
 #
-emissions_list = list( set( Emissions_ghg_df['Emission'].tolist() + Emissions_ext_df['External Cost'].tolist() ) )
+emissions_list = sorted( set( Emissions_ghg_df['Emission'].tolist() + Emissions_ext_df['External Cost'].tolist() ) )
 #
 df_Emissions = pd.DataFrame( columns = Wide_Param_Header )
 these_emissions = Emissions_ghg_df['Emission'].tolist()

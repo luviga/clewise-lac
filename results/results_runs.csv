@@ -148,6 +148,9 @@ ECU_USCUSS,NDC,,Ecuador/ECU_USCUSS/Executables/NDC_0/NDC_0_output.txt,OPTIMAL,94
 ECU_WASTE,BAU,,Ecuador/ECU_WASTE/Executables/BAU_0/BAU_0_output.txt,OPTIMAL,18126.30556
 ECU_WASTE,LTS,,Ecuador/ECU_WASTE/Executables/LTS_0/LTS_0_output.txt,OPTIMAL,18026.65391
 ECU_WASTE,NDC,,Ecuador/ECU_WASTE/Executables/NDC_0/NDC_0_output.txt,OPTIMAL,18026.65391
+GUA_AFOLU,BAU,,Guatemala/GUA_AFOLU/2_Model/BAU/data_land_output.txt,OPTIMAL,6450.390903
+GUA_AFOLU,LTS,,Guatemala/GUA_AFOLU/2_Model/LTS/data_land_output.txt,OPTIMAL,6532.001161
+GUA_AFOLU,NDC,,Guatemala/GUA_AFOLU/2_Model/NDC/data_land_output.txt,OPTIMAL,6515.149307
 GUA_IPPU,BAU,,Guatemala/GUA_IPPU/Executables/BAU_0/BAU_0_output.txt,OPTIMAL,1470.143756
 GUA_IPPU,LTS,,Guatemala/GUA_IPPU/Executables/LTS_0/LTS_0_output.txt,OPTIMAL,283.7637639
 GUA_IPPU,NDC,,Guatemala/GUA_IPPU/Executables/NDC_0/NDC_0_output.txt,OPTIMAL,283.9077826
