@@ -13,6 +13,9 @@ caps and the Stage 3 results); Stage 4 (the base files of the models without Sta
 cases, the base check, the checks at final --stage4, the solves); the result tables of config/results/paper_tables.csv;
 the checks at results; the reproduction table when --reference-results is given; results/run_record.csv.
 A step that fails, and a check point with a FAIL, stop the run with exit 1; --from restarts at a step.
+A solve counts only when that solve wrote its output and the status is OPTIMAL (clewise/pipeline/solve.py deletes an
+earlier output before the solver starts); any other solve of Stage 0, Stage 3, Stage 4 or a B1 runner stops the run,
+naming the model, the scenario and the status.
 
 --reference DIR: before each solve, each data file is compared byte for byte with the same file of a solved clone
 (DIR/<area folder>/<model path>/..., or DIR/<model path>/... for a clone of the earlier layout). A file whose bytes
@@ -186,10 +189,11 @@ class Run:
         with ThreadPoolExecutor(self.jobs) as ex:
             res = list(ex.map(one, runs))
         self.tidy(ROOT)
-        bad = [lab for lab, rc in res if rc]
+        outs = {r[0]: r for r in runs}
+        bad = [_failed_solve(lab, outs[lab][1], outs[lab][3]) for lab, rc in res if rc]
         self.log(command=label, solves=len(runs), failed=len(bad), seconds=round(time.time() - t0, 1))
         if bad:
-            raise Stop(f"{label}: solve failed for {', '.join(bad)}")
+            raise Stop(f"{label}: not OPTIMAL: {'; '.join(bad)}")
 
     def solver_runs(self, tag, scenarios=()):
         return LT.solver_runs(tag, list(scenarios))
@@ -269,10 +273,36 @@ class Run:
                     shutil.copy2(f, a2 / s / f.name)
         self.restore_side_files(folder)
 
-    def b1(self, name, folder, script, env):
+    def b1(self, name, folder, script, env, scenarios):
         (folder / "Executables").mkdir(exist_ok=True)
+        log = Path(env["GLPSOL_WRAP_LOG"])
+        start = log.stat().st_size if log.exists() else 0
         self.sh(f"{name}_b1", [PY, script], cwd=folder, env=env)
         self.keep_compiled(folder)
+        self.b1_solves(name, log, start, scenarios)
+
+    def b1_solves(self, name, log, start, scenarios):
+        """The solves a B1 runner made (the lines glpsol_wrap.py appended to the log after byte start): every
+        scenario of the model needs a solve of its data file (Executables/<scenario>_0) with exit 0 and status
+        OPTIMAL, else the run stops."""
+        with open(log, "rb") as fh:
+            fh.seek(start)
+            recs = [json.loads(x) for x in fh.read().decode("utf-8").splitlines() if x.strip()]
+        last = {}
+        for r in recs:
+            if r.get("output") and r.get("data"):
+                last[Path(r["data"]).parent.name] = r
+        bad = []
+        for s in scenarios:
+            r = last.get(f"{s}_0")
+            if r is None:
+                bad.append(f"model {name}, scenario {s}, status no solve")
+            elif r["returncode"] != 0 or r["status"] != "OPTIMAL":
+                bad.append(f"model {name}, scenario {s}, status {r['status'] or 'no output'} (glpsol exit "
+                           f"{r['returncode']})")
+        self.log(b1_solves=name, solves=len(last), not_optimal=len(bad))
+        if bad:
+            raise Stop(f"{name}_b1: not OPTIMAL: {'; '.join(bad)}")
 
     def step_compile_energy(self):
         env = self.glpsol_wrap()
@@ -280,7 +310,7 @@ class Run:
             folder = LT.area(LT.model_path(c))
             rec = LT.country(c)
             self.a2(c, folder, rec["a2_script"], rec["a2_mode"], str(rec.get("a2_pandas_compat", "")) == "yes")
-            self.b1(c, folder, rec["b1_script"], env)
+            self.b1(c, folder, rec["b1_script"], env, LT.scenarios())
 
     def step_compile_models(self):
         """The transport and sector models of config/gates/models.csv: A2 compiler, then B1 runner (which solves)."""
@@ -290,7 +320,7 @@ class Run:
                 continue
             folder = LT.area(m["path"])
             self.a2(m["model"], folder, m["a2_compiler"], "direct", False)
-            self.b1(m["model"], folder, m["b1_runner"], env)
+            self.b1(m["model"], folder, m["b1_runner"], env, m["scenarios"].split("|"))
 
     def step_check_b1(self):
         self.register()
@@ -445,6 +475,18 @@ def _value_difference(f, r):
             k = next(k for k in sorted(set(va) | set(vb)) if va.get(k) != vb.get(k))
             return f"{name} {k}: {va.get(k)} against {vb.get(k)}"
     return ""
+
+
+def _failed_solve(label, model, output):
+    """'model <folder>, scenario <scenario>, status <status>' of a solve that does not count (the output, if any,
+    was written by this solve: solve.py deletes an earlier one before the solver starts)."""
+    out = ROOT / output
+    status = "no output"
+    if out.exists():
+        with open(out, encoding="utf-8", errors="replace") as fh:
+            status = next((ln.split(":", 1)[1].strip() for ln in fh if ln.startswith("Status:")), "no status")
+    return f"model {Path(model).parent.relative_to(LT.folder_rel('areas')).as_posix()}, scenario " \
+           f"{label.split(' ', 1)[-1]}, status {status}"
 
 
 def _tracked(f):
