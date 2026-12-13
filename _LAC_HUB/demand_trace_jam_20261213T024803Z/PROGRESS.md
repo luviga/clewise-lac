@@ -11,3 +11,4 @@
 - Next: build tables (scripts/build_tables.py), losses, refinery note, candidates, outputs.
 - Tables built (scripts/build_tables.py, build_other.py, build_candidates.py): 120 rows, 45 method recoverable, 75 unexplained; 58 history matches, 18 mismatches; losses, GDP, hydrocarbon chain, candidates, sources (14), manual downloads (3). Gates 2-4 pass (scripts/gates.py). OUR 2023 determination downloaded for loss split.
 - REPORT, GAPS, CHANGES written. Next: gates 1 and 5, commit, push, draft PR, PR number in a second commit.
+- Gates 1 and 5 pass; job folder committed and pushed; draft PR #39 opened; PR number added in a second commit. Done.

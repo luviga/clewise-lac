@@ -1,6 +1,6 @@
 # REPORT LAC_DEMAND_TRACE Jamaica (JAM), stamp 20261213T024803Z
 
-Pull request: draft, number recorded in PROGRESS.md and in the pull request itself after opening.
+Pull request: #39 (draft).
 Base: `main` at the head named in the brief (#34, the tree named in the brief). No model file, workbook, input table or config row changed.
 
 ## 1. Counts by class and mode
