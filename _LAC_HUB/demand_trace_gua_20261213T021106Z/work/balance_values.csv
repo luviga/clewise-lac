@@ -1,0 +1,121 @@
+year,source_id,table,pdf_page,activity,column,value_kbep
+2018,BE2018,Tabla 1,6,Residencial,LENA,48375.61
+2018,BE2018,Tabla 1,6,Comercio y Servicios,LENA,1496.15
+2018,BE2018,Tabla 1,6,Industria,BCAN,0.00
+2018,BE2018,Tabla 1,6,Industria,BIOGAS,0.00
+2018,BE2018,Tabla 1,6,Exportacion,PETR,2243.60
+2018,BE2018,Tabla 2,7,Comercio y Servicios,ELEC,1768.16
+2018,BE2018,Tabla 2,7,Comercio y Servicios,GLP,64.24
+2018,BE2018,Tabla 2,7,Comercio y Servicios,GAS,60.53
+2018,BE2018,Tabla 2,7,Comercio y Servicios,KER,0.17
+2018,BE2018,Tabla 2,7,Industria,ELEC,2289.70
+2018,BE2018,Tabla 2,7,Industria,GLP,642.37
+2018,BE2018,Tabla 2,7,Industria,GAS,242.14
+2018,BE2018,Tabla 2,7,Industria,KER,0.51
+2018,BE2018,Tabla 2,7,Industria,DOIL,992.65
+2018,BE2018,Tabla 2,7,Industria,FOIL,1194.24
+2018,BE2018,Tabla 2,7,Industria,COQE,1140.50
+2018,BE2018,Tabla 2,7,Residencial,ELEC,2274.64
+2018,BE2018,Tabla 2,7,Residencial,GLP,2473.13
+2018,BE2018,Tabla 2,7,Residencial,KER,3.56
+2018,BE2018,Tabla 2,7,Exportacion,ELEC,1549.24
+2018,BE2018,Tabla 2,7,Exportacion,GLP,1198.69
+2018,BE2018,Tabla 2,7,Transporte,ELEC,0.00
+2018,BE2018,Tabla 2,7,Transporte,GLP,32.12
+2018,BE2018,Tabla 2,7,Transporte,GAS,11814.16
+2018,BE2018,Tabla 2,7,Transporte,KER,761.00
+2018,BE2018,Tabla 2,7,Transporte,DOIL,11415.44
+2018,BE2018,Tabla 2,7,Perdidas,ELEC,903.27
+2018,BE2018,Tabla 2,7,Consumo Propio,ELEC,480.02
+2018,BE2018,Tabla 2,7,Consumo Propio,COQE,947.08
+2018,BE2018,Tabla 2,7,Importacion,ELEC,511.62
+2021,BE2021,Tabla 1,9,Residencial,LENA,52322.96
+2021,BE2021,Tabla 1,9,Comercio y Servicios,LENA,1618.24
+2021,BE2021,Tabla 1,9,Industria,BCAN,0.00
+2021,BE2021,Tabla 1,9,Industria,BIOGAS,0.00
+2021,BE2021,Tabla 1,9,Exportacion,PETR,1113.78
+2021,BE2021,Tabla 2,12,Comercio y Servicios,ELEC,1862.04
+2021,BE2021,Tabla 2,12,Comercio y Servicios,GLP,78.54
+2021,BE2021,Tabla 2,12,Comercio y Servicios,GAS,72.66
+2021,BE2021,Tabla 2,12,Comercio y Servicios,KER,0.00
+2021,BE2021,Tabla 2,12,Industria,ELEC,2784.90
+2021,BE2021,Tabla 2,12,Industria,GLP,785.36
+2021,BE2021,Tabla 2,12,Industria,GAS,290.64
+2021,BE2021,Tabla 2,12,Industria,KER,0.00
+2021,BE2021,Tabla 2,12,Industria,DOIL,1175.38
+2021,BE2021,Tabla 2,12,Industria,FOIL,1237.67
+2021,BE2021,Tabla 2,12,Industria,COQE,2683.80
+2021,BE2021,Tabla 2,12,Residencial,ELEC,2639.72
+2021,BE2021,Tabla 2,12,Residencial,GLP,3023.62
+2021,BE2021,Tabla 2,12,Residencial,KER,0.00
+2021,BE2021,Tabla 2,12,Exportacion,ELEC,691.32
+2021,BE2021,Tabla 2,12,Exportacion,GLP,1003.28
+2021,BE2021,Tabla 2,12,Transporte,ELEC,0.00
+2021,BE2021,Tabla 2,12,Transporte,GLP,39.27
+2021,BE2021,Tabla 2,12,Transporte,GAS,14179.93
+2021,BE2021,Tabla 2,12,Transporte,KER,594.91
+2021,BE2021,Tabla 2,12,Transporte,DOIL,13516.91
+2021,BE2021,Tabla 2,12,Perdidas,ELEC,1060.30
+2021,BE2021,Tabla 2,12,Consumo Propio,ELEC,583.40
+2021,BE2021,Tabla 2,12,Consumo Propio,COQE,0.00
+2021,BE2021,Tabla 2,12,Importacion,ELEC,706.93
+2023,BE2023,Tabla 1,9,Residencial,LENA,55525.11
+2023,BE2023,Tabla 1,9,Comercio y Servicios,LENA,1717.27
+2023,BE2023,Tabla 1,9,Industria,BCAN,0.00
+2023,BE2023,Tabla 1,9,Industria,BIOGAS,0.00
+2023,BE2023,Tabla 1,9,Exportacion,PETR,556.92
+2023,BE2023,Tabla 3,12,Comercio y Servicios,ELEC,1972.29
+2023,BE2023,Tabla 3,12,Comercio y Servicios,GLP,86.02
+2023,BE2023,Tabla 3,12,Comercio y Servicios,GAS,76.36
+2023,BE2023,Tabla 3,12,Comercio y Servicios,KER,0.00
+2023,BE2023,Tabla 3,12,Industria,ELEC,2921.45
+2023,BE2023,Tabla 3,12,Industria,GLP,860.22
+2023,BE2023,Tabla 3,12,Industria,GAS,305.45
+2023,BE2023,Tabla 3,12,Industria,KER,0.00
+2023,BE2023,Tabla 3,12,Industria,DOIL,1185.50
+2023,BE2023,Tabla 3,12,Industria,FOIL,1404.97
+2023,BE2023,Tabla 3,12,Industria,COQE,4309.59
+2023,BE2023,Tabla 3,12,Residencial,ELEC,2680.76
+2023,BE2023,Tabla 3,12,Residencial,GLP,3311.83
+2023,BE2023,Tabla 3,12,Residencial,KER,0.00
+2023,BE2023,Tabla 3,12,Exportacion,ELEC,659.41
+2023,BE2023,Tabla 3,12,Exportacion,GLP,876.79
+2023,BE2023,Tabla 3,12,Transporte,ELEC,1.99
+2023,BE2023,Tabla 3,12,Transporte,GLP,43.01
+2023,BE2023,Tabla 3,12,Transporte,GAS,14906.74
+2023,BE2023,Tabla 3,12,Transporte,KER,905.81
+2023,BE2023,Tabla 3,12,Transporte,DOIL,13633.20
+2023,BE2023,Tabla 3,12,Perdidas,ELEC,1092.72
+2023,BE2023,Tabla 3,12,Consumo Propio,ELEC,315.75
+2023,BE2023,Tabla 3,12,Consumo Propio,COQE,0.00
+2023,BE2023,Tabla 3,12,Importacion,ELEC,1204.66
+2024,BE2024,Tabla 1,9,Residencial,LENA,57198.94
+2024,BE2024,Tabla 1,9,Comercio y Servicios,LENA,1769.04
+2024,BE2024,Tabla 1,9,Industria,BCAN,0.00
+2024,BE2024,Tabla 1,9,Industria,BIOGAS,0.00
+2024,BE2024,Tabla 1,9,Exportacion,PETR,1119.66
+2024,BE2024,Tabla 3,12,Comercio y Servicios,ELEC,2075.59
+2024,BE2024,Tabla 3,12,Comercio y Servicios,GLP,88.70
+2024,BE2024,Tabla 3,12,Comercio y Servicios,GAS,82.69
+2024,BE2024,Tabla 3,12,Comercio y Servicios,KER,0.00
+2024,BE2024,Tabla 3,12,Industria,ELEC,2995.39
+2024,BE2024,Tabla 3,12,Industria,GLP,886.96
+2024,BE2024,Tabla 3,12,Industria,GAS,330.76
+2024,BE2024,Tabla 3,12,Industria,KER,0.00
+2024,BE2024,Tabla 3,12,Industria,DOIL,1264.28
+2024,BE2024,Tabla 3,12,Industria,FOIL,1249.44
+2024,BE2024,Tabla 3,12,Industria,COQE,5170.16
+2024,BE2024,Tabla 3,12,Residencial,ELEC,2888.46
+2024,BE2024,Tabla 3,12,Residencial,GLP,3414.80
+2024,BE2024,Tabla 3,12,Residencial,KER,0.00
+2024,BE2024,Tabla 3,12,Exportacion,ELEC,635.94
+2024,BE2024,Tabla 3,12,Exportacion,GLP,1354.50
+2024,BE2024,Tabla 3,12,Transporte,ELEC,5.03
+2024,BE2024,Tabla 3,12,Transporte,GLP,44.35
+2024,BE2024,Tabla 3,12,Transporte,GAS,16177.34
+2024,BE2024,Tabla 3,12,Transporte,KER,965.77
+2024,BE2024,Tabla 3,12,Transporte,DOIL,14539.18
+2024,BE2024,Tabla 3,12,Perdidas,ELEC,1208.01
+2024,BE2024,Tabla 3,12,Consumo Propio,ELEC,504.06
+2024,BE2024,Tabla 3,12,Consumo Propio,COQE,0.00
+2024,BE2024,Tabla 3,12,Importacion,ELEC,1154.24

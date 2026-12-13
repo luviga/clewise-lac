@@ -1,0 +1,7 @@
+year,flow,balance_kbep,regulator_gwh,gwh_per_kbep,mem_factor_gwh_per_kbep,model_factor_gwh_per_kbep,source_ids
+2018,electricity imports,511.62,826,1.6145,1.6139,1.6994,BE2018;CNEE2022
+2018,electricity exports,1549.24,2500,1.6137,1.6139,1.6994,BE2018;CNEE2022
+2021,electricity imports,706.93,1141,1.614,1.6139,1.6994,BE2021;CNEE2024
+2021,electricity exports,691.32,1116,1.6143,1.6139,1.6994,BE2021;CNEE2024
+2023,electricity imports,1204.66,1900,1.5772,1.6139,1.6994,BE2023;CNEE2024
+2023,electricity exports,659.41,1053,1.5969,1.6139,1.6994,BE2023;CNEE2024
