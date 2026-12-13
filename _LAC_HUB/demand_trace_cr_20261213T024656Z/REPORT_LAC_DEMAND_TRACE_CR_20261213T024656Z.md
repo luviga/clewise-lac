@@ -2,6 +2,8 @@
 
 Pull request: #38 (draft).
 
+Follow-up (second pass, same branch): the World Bank GDP series was the only international source. It is replaced by the central bank's (BCCR) annual reports in every table; sources.csv now holds national official documents only. Counts by class are unchanged.
+
 Model: CostaRica/CR_ENERGY/t1_confection, BAU compiled files at the brief's start commit (main had not moved). No model file, workbook, input table or config row changed.
 
 ## Counts by class and mode
@@ -66,20 +68,20 @@ Transmission losses are percent of generation energy, distribution losses percen
 
 ## GDP basis
 
-The four transport demands read `A2_Extra_Inputs/A-Xtra_Projections.xlsx`. `_GDP_Ref.xlsx` is read by the B1 runner only to divide results by GDP; its GDP sheet is not Costa Rica data (+3.87 percent in 2019 and -1.52 in 2020, against 2.71 and -4.14 in the World Bank series).
+The four transport demands read `A2_Extra_Inputs/A-Xtra_Projections.xlsx`. `_GDP_Ref.xlsx` is read by the B1 runner only to divide results by GDP; its GDP sheet is not Costa Rica data (+3.87 percent in 2019 and -1.52 in 2020, against 2.1 and -4.1 printed by the central bank in its 2019 and 2021 annual reports).
 
 | Year | Model GDP growth | Official | Source |
 |---|---|---|---|
-| 2022 | 4.551 | 5.461 | World Bank |
-| 2023 | 5.112 | 4.792 | World Bank |
-| 2024 | 4.321 | 4.083 | World Bank |
-| 2025 | 3.443 | 4.560 | World Bank |
+| 2022 | 4.551 | 4.6 | central bank, annual report 2023 (estimate of March 2024) |
+| 2023 | 5.112 | 5.1 | central bank, annual report 2024 (estimate of March 2025) |
+| 2024 | 4.321 | 4.1 | central bank, annual report 2025 (4.3 in the 2024 report) |
+| 2025 | 3.443 | 4.6 | central bank, annual report 2025 |
 | 2026 | 3.434 | 3.2 | central bank, October 2026 |
 | 2027 | 3.536 | 3.3 | central bank, October 2026 |
 | 2028 | 3.529 | 3.6 | central bank, October 2026 |
 | 2029-2050 | 3.509, then 3.5 | none read | |
 
-Elasticities have no source: passenger 1.272 (2022), 0.01 (2023), 0.7264 from 2024; freight 1.782, 0.01, 0.6504; public transport 0.01, 0.01, then one tenth of the passenger value (a cell formula). The model's GDP column may be an IMF World Economic Outlook vintage; the IMF site refused the download (manual_downloads.csv).
+Elasticities have no source: passenger 1.272 (2022), 0.01 (2023), 0.7264 from 2024; freight 1.782, 0.01, 0.6504; public transport 0.01, 0.01, then one tenth of the passenger value (a cell formula). The model's 2022-2024 values round to the rates the central bank printed in its 2023 and 2024 annual reports (4.6, 5.1, 4.3): the column was most likely taken from the central bank's national accounts series of early 2025, whose unrounded values sit in the central bank's database, which refused connections from this machine (manual_downloads.csv). The values from 2025 (3.443 to 3.509, then 3.5) match no central bank projection read: the monetary policy reports of January 2024 to October 2025 project 3.6 to 4.2 for 2025 (GAPS lists them). The 2025 annual report prints an average of 3.7 percent for 2020-2024, while the rates printed in the earlier reports (-4.1, 7.8, 4.6, 5.1, 4.1) average 3.5, so the central bank has since revised 2020-2023; the revised rates were not read.
 
 ## Country notes
 
@@ -91,24 +93,24 @@ Ranked by 2050 emissions at the model's factors (recalculation_candidates.csv, 3
 
 | Rank | Row or step | kt 2050 | Model 2050 | Proposed 2050 | Plain method |
 |---|---|---|---|---|---|
-| 1 | DEMTRNPASPRI | 6,047.5 | 45.38 | 46.03 | official GDP path in the compiler rule; check the base against road fuel |
-| 2 | DEMTRNFREHEA | 2,438.3 | 39.07 | 39.78 | same |
-| 3 | DEMTRNFRELIG | 2,407.5 | 15.65 | 15.93 | same |
-| 4 | E5INDCOK | 593.1 | 6.07 | 9.97 | 2022 balance grown with official GDP, elasticity 1 |
-| 5 | E5INDFOI | 403.5 | 5.20 | 8.54 | same |
+| 1 | DEMTRNPASPRI | 6,047.5 | 45.38 | 45.58 | official GDP path in the compiler rule; check the base against road fuel |
+| 2 | DEMTRNFREHEA | 2,438.3 | 39.07 | 39.24 | same |
+| 3 | DEMTRNFRELIG | 2,407.5 | 15.65 | 15.72 | same |
+| 4 | E5INDCOK | 593.1 | 6.07 | 10.00 | 2022 balance grown with official GDP, elasticity 1 |
+| 5 | E5INDFOI | 403.5 | 5.20 | 8.57 | same |
 | 6 | DEMTRNPASPUB | 374.8 | 4.76 | 4.77 | official GDP path in the compiler rule |
-| 7 | E5INDLPG | 349.9 | 5.57 | 9.15 | 2022 balance grown with official GDP, elasticity 1 |
-| 8 | E5RESLPG | 295.2 | 4.69 | 9.98 | same |
-| 9 | E5INDPURDSL | 265.8 | 3.81 | 6.27 | same |
-| 10 | E5COMLPG | 153.7 | 2.44 | 4.72 | same |
+| 7 | E5INDLPG | 349.9 | 5.57 | 9.19 | 2022 balance grown with official GDP, elasticity 1 |
+| 8 | E5RESLPG | 295.2 | 4.69 | 10.02 | same |
+| 9 | E5INDPURDSL | 265.8 | 3.81 | 6.29 | same |
+| 10 | E5COMLPG | 153.7 | 2.44 | 4.73 | same |
 | 11 | E5TAEJTF | 102.1 | 1.42 | none | domestic aviation share needed first |
 
-Ranks 12 to 24 are the smaller fossil and biomass rows (98 kt and less), rank 25 is the loss steps (operator factors ELE_TRN 1.0245 and ELE_DTR 1.0778 from 2040, no direct emissions), and ranks 26 to 35 are the ten share rows. The GDP path of every proposal is the World Bank series for 2022-2025, the central bank's projection for 2026-2028 and 3.5 percent held after (ASSUMPTION: 3.5 percent a year from 2029, the central bank's average of about 3.5 percent for 2027-2028 held; the October 2026 release prints it on p.1). Elasticity 1 for the E5 rows is an ASSUMPTION: no official sector elasticity was read, and equal growth with GDP is the plainest reference; the 2023 and 2024 balances, once read, would replace the first two projected years.
+With the central bank's rates the 2050 proposals move by less than 1.5 percent from the first pass and the ranking is unchanged. Ranks 12 to 24 are the smaller fossil and biomass rows (98 kt and less), rank 25 is the loss steps (operator factors ELE_TRN 1.0245 and ELE_DTR 1.0778 from 2040, no direct emissions), and ranks 26 to 35 are the ten share rows. The GDP path of every proposal is the central bank's printed growth for 2022-2025 (4.6, 5.1, 4.1, 4.6 from the annual reports 2023 to 2025; 2022 and 2023 are earlier estimates, revised since), the central bank's projection for 2026-2028 and 3.5 percent held after (ASSUMPTION: 3.5 percent a year from 2029, the central bank's average of about 3.5 percent for 2027-2028 held; the October 2026 release prints it on p.1). Elasticity 1 for the E5 rows is an ASSUMPTION: no official sector elasticity was read, and equal growth with GDP is the plainest reference; the 2023 and 2024 balances, once read, would replace the first two projected years.
 
 ## Gates
 
 1. `git status --short` shows only the job folder: pass.
 2. 49 inventory rows, 49 rows in demand_basis.csv, each with one class (0 sourced, 15 method recoverable, 34 unexplained; 15 + 34 = 49): pass.
-3. 8 source_ids in the tables, all in sources.csv with a URL and pages (sources.csv lists 9: the earlier PEG 2022-2040 was read and not used); all 9 documents are in downloads/; 5 documents that could not be read are in manual_downloads.csv; scripts/check_values.py finds all 101 transcribed values on their cited pages: pass.
+3. 12 source_ids in the tables, all in sources.csv with a URL and pages (sources.csv lists 14: the central bank's 2022 annual report backs the revision check in GAPS, and the earlier PEG 2022-2040 was read and not used); every source is national official; all 14 documents are in downloads/; 5 documents that could not be read are in manual_downloads.csv; scripts/check_values.py finds all 111 transcribed values on their cited pages: pass.
 4. No internal file, CLG documentation page or CLG repository in sources.csv (search for readthedocs, github, repository paths): pass.
-5. `git diff --check` clean on the commit: pass.
+5. `git diff --check` clean on each commit: pass.

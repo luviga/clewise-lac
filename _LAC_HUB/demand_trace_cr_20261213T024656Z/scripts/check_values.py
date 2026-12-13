@@ -33,6 +33,12 @@ checks.append(("PEG long term", "ice/CR_ICE_PEG_2024-2040.pdf", 76, "2.3% en ene
 checks.append(("PEG 2022 long term", "ice/PEG_2022-2040.pdf", 76, "1.6% en energía"))
 for y, g in bt.BCCR.items():
     checks.append((f"BCCR {y}", "gdp/cp-bccr-026-2026-ipm-octubre-2026.pdf", 1, f"{g:.1f}".replace(".", ",") + "%"))
+for y, (g, sid, page, printed) in bt.GDP_HIST.items():
+    checks.append((f"BCCR GDP {y}", f"gdp/memoria-anual-{sid[-4:]}.pdf", page, printed))
+for what, (g, sid, page, printed) in (("BCCR GDP 2024 earlier print", bt.GDP_2024_EARLIER), ("BCCR GDP average 2020-2024", bt.GDP_AVG_2020_2024)):
+    checks.append((what, f"gdp/memoria-anual-{sid[-4:]}.pdf", page, printed))
+checks.append(("BCCR GDP 2023 first print", "gdp/memoria-anual-2023.pdf", 21, "creció 5,1%"))
+checks.append(("BCCR GDP 2021 print", "gdp/memoria-anual-2022.pdf", 37, "7,8%"))
 for s in ("3 109.786", "4 228.113", "3 312.069"):
     checks.append(("BEN electricity GWh", "BEN_2022.pdf", 39, s))
 for s in ("4,210.55", "2,075.77", "38,339.88", "2,786.35", "34,439.70", "21,305.96", "22,192.76", "1,446.56", "43.77",

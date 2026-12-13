@@ -98,11 +98,19 @@ PEG_G_SALES = {2023: 4.6, 2024: 4.2, 2025: 3.4, 2026: 3.0, 2027: 2.6, 2028: 2.8,
 PEG_G_GEN_2023 = 3.6
 PEG_LONG = 2.3  # Table 6.3 row 2023-2040, medium energy
 
-# GDP: World Bank NY.GDP.MKTP.KD.ZG (national accounts of the central bank), downloaded file
-WB = {}
-for r in __import__("json").load(open(os.path.join(JOB, "downloads", "gdp", "wb_NY.GDP.MKTP.KD.ZG_CRI.json"), encoding="utf-8"))[1]:
-    if r["value"] is not None:
-        WB[int(r["date"])] = float(r["value"])
+# GDP: real growth as printed by the central bank (BCCR) in its annual reports (Memoria Anual), latest edition that prints each year
+# year: (percent, source_id, PDF page, printed text)
+GDP_HIST = {
+    2019: (2.1, "CR-BCCR-MA2019", 35, "creció 2,1%"),
+    2020: (-4.1, "CR-BCCR-MA2021", 16, "contracción de 4,1% en el 2020"),
+    2022: (4.6, "CR-BCCR-MA2023", 21, "superior al 4,6% registrado"),
+    2023: (5.1, "CR-BCCR-MA2024", 34, "inferior al 5,1% registrado"),
+    2024: (4.1, "CR-BCCR-MA2025", 17, "(4,1%)"),
+    2025: (4.6, "CR-BCCR-MA2025", 34, "Bruto (PIB) creció 4,6%"),
+}
+GDP_2024_EARLIER = (4.3, "CR-BCCR-MA2024", 34, "En el 2024 el PIB creció 4,3%")  # earlier print of 2024
+GDP_AVG_2020_2024 = (3.7, "CR-BCCR-MA2025", 17, "promedio del quinquenio previo (3,7%)")
+GH = {y: v[0] for y, v in GDP_HIST.items()}
 BCCR = {2026: 3.2, 2027: 3.3, 2028: 3.6}  # BCCR IPM October 2026 press release, p.1
 
 ELE_ROWS = ("E5COMELE", "E5INDELE", "E5RESELE")
@@ -397,9 +405,9 @@ def main():
                         "(compiler rule, reproduced within " + f"{gdp_worst[code]:.4f}" + ")")
                 psrc = ""
                 ecol = el[code]
-                note = (f"GDP growth used 4.551, 5.112, 4.321 percent (2022-2024) then 3.443 to 3.5; World Bank prints "
-                        f"{WB[2022]:.2f}, {WB[2023]:.2f}, {WB[2024]:.2f}, {WB[2025]:.2f} for 2022-2025 and the central bank projects "
-                        f"3.2, 3.3, 3.6 for 2026-2028; elasticity {ecol} has no source "
+                note = (f"GDP growth used 4.551, 5.112, 4.321 percent (2022-2024) then 3.443 to 3.5; the central bank printed "
+                        f"4.6, 5.1 and 4.3 for 2022-2024 in its 2023 and 2024 annual reports (the model's 2022-2024 values round to these), "
+                        f"now prints {GH[2024]:.1f} for 2024 and {GH[2025]:.1f} for 2025, and projects 3.2, 3.3, 3.6 for 2026-2028; elasticity {ecol} has no source "
                         + {"e_Public": "(0.01 in 2022 and 2023, 0.0726 from 2024: one tenth of the passenger elasticity)",
                            "e_Passenger": "(1.272 in 2022, 0.01 in 2023, 0.7264 from 2024)",
                            "e_Freight": "(1.782 in 2022, 0.01 in 2023, 0.6504 from 2024)"}[ecol]
@@ -464,11 +472,17 @@ def main():
        "balance_2022_loss_pct_of_final_plus_losses", "source", "note"], loss_rows)
 
     # ---- gdp_basis
+    GDP_NOTE = {
+        2022: "BCCR Memoria Anual 2023 (March 2024 estimate); the 2025 annual report's 2020-2024 average of 3.7 percent implies a later revision; the revised value is in the BCCR national accounts database, not opened (manual_downloads.csv)",
+        2023: "BCCR Memoria Anual 2024 (March 2025 estimate, also 5.1 in the 2023 report); later revision implied as for 2022; revised value not opened (manual_downloads.csv)",
+        2024: f"BCCR Memoria Anual 2025 (July 2026); the 2024 report printed {GDP_2024_EARLIER[0]} percent, to which the model value rounds",
+        2025: "BCCR Memoria Anual 2025 (July 2026); the October 2026 monetary policy report prints the same 4.6",
+    }
     g = []
     for y in range(2022, 2051):
         mv = float(pj.loc[y, "Variation_GDP"])
-        if y in WB:
-            ov, sid = WB[y], "CR-WB-GDP"
+        if y in GDP_HIST:
+            ov, sid = GDP_HIST[y][0], GDP_HIST[y][1]
         elif y in BCCR:
             ov, sid = BCCR[y], "CR-BCCR-IPM2026-10"
         else:
@@ -476,7 +490,7 @@ def main():
         g.append(["GDP growth (percent)", "A2_Extra_Inputs/A-Xtra_Projections.xlsx", "Projections", y, mv,
                   "" if ov is None else round(ov, 3), sid, "" if ov is None else f"diff {mv - ov:+.3f}",
                   "drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100))",
-                  "no official projection read beyond 2028" if ov is None else ""])
+                  GDP_NOTE.get(y, "no official projection read beyond 2028" if ov is None else "")])
     xl = openpyxl.load_workbook(os.path.join(MODEL, "A2_Extra_Inputs", "A-Xtra_Projections.xlsx"))
     ws = xl.worksheets[0]
     hdr = [c.value for c in ws[1]]
@@ -498,11 +512,12 @@ def main():
             for j, hname in enumerate(hh[1:], start=1):
                 if hname is None or row[j] is None:
                     continue
-                g.append([f"_GDP_Ref {s.title} {hname}", "_GDP_Ref.xlsx", s.title, row[0], row[j], "", "", "",
+                g.append([f"_GDP_Ref {s.title} {hname}", "_GDP_Ref.xlsx", s.title, row[0], row[j], "",
+                          "CR-BCCR-MA2019;CR-BCCR-MA2021" if s.title == "GDP" else "", "",
                           "read by the B1 runner only to divide results by GDP (GDP sheet); not used for demand" if s.title == "GDP"
                           else "not read by the compiler or the B1 runner",
-                          "not Costa Rica data (2019 +3.87 and 2020 -1.52 percent; Costa Rica: World Bank "
-                          f"{WB[2019]:.2f} and {WB[2020]:.2f}); the same table sits in other countries' folders" if s.title == "GDP" else "no source"])
+                          "not Costa Rica data (2019 +3.87 and 2020 -1.52 percent; Costa Rica: central bank "
+                          f"{GH[2019]:.1f} and {GH[2020]:.1f}); the same table sits in other countries' folders" if s.title == "GDP" else "no source"])
     w(os.path.join(JOB, "gdp_basis.csv"),
       ["item", "file", "sheet", "year", "model_value", "official_value", "source_id", "difference", "use_in_model", "note"], g)
 

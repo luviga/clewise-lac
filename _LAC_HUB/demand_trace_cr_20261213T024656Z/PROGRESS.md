@@ -10,3 +10,5 @@
 - sources.csv (9), manual_downloads.csv (5), recalculation_candidates.csv (35) written; scripts/check_values.py finds all 101 transcribed values on their cited pages.
 - Next: REPORT, GAPS, CHANGES; gates; commit; draft PR; PR number in a second commit.
 - REPORT, GAPS, CHANGES written; page renders moved to downloads/renders (untracked). Gates 1 to 5 pass; job folder committed and pushed; draft PR #38 opened; PR number added in a second commit. Done.
+- Second pass (national sources first): no files had been added to downloads/ by hand (BEN 2021, 2023, 2024 there are the saved error pages). The only international row was the World Bank GDP series. The central bank's database host refuses connections; its annual reports and monetary policy reports were reached through its publication lists and read. GDP citations now: annual reports 2019, 2021, 2023, 2024, 2025 (2022 report for the revision check); October 2026 release for 2026-2028. Tables rebuilt, 111 values found on their cited pages, classes unchanged (15 method recoverable, 34 unexplained).
+- REPORT, GAPS, CHANGES updated; gates rerun; one new commit pushed; PR stays draft.

@@ -6,23 +6,22 @@ Reads demand_basis.csv and loss_basis.csv of the job folder, writes recalculatio
 Proposals only; no model value changes.
 """
 import csv
-import json
 import os
 
 JOB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(JOB))
 MODEL = os.path.join(ROOT, "areas", "CostaRica", "CR_ENERGY", "t1_confection")
 
-WB = {int(r["date"]): float(r["value"]) for r in
-      json.load(open(os.path.join(JOB, "downloads", "gdp", "wb_NY.GDP.MKTP.KD.ZG_CRI.json"), encoding="utf-8"))[1]
-      if r["value"] is not None}
+import sys  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_tables import GH  # noqa: E402  central bank annual-report growth, 2019-2025
 BCCR = {2026: 3.2, 2027: 3.3, 2028: 3.6}
 LONG = 3.5  # ASSUMPTION: the central bank's 2027-2028 average of about 3.5 percent, held from 2029
 
 
 def gdp(y):
-    if y in WB:
-        return WB[y]
+    if y in GH:
+        return GH[y]
     if y in BCCR:
         return BCCR[y]
     return LONG
@@ -47,8 +46,8 @@ def main():
         pj[c] = pj[c].astype(float).interpolate(limit_direction="forward")
     el = {"DEMTRNPASPUB": "e_Public", "DEMTRNPASPRI": "e_Passenger", "DEMTRNFREHEA": "e_Freight", "DEMTRNFRELIG": "e_Freight"}
 
-    gdp_txt = (f"Costa Rica real GDP growth: World Bank {WB[2023]:.2f}, {WB[2024]:.2f}, {WB[2025]:.2f} for 2023-2025, "
-               "central bank 3.2, 3.3, 3.6 for 2026-2028, then 3.5 held")
+    gdp_txt = (f"Costa Rica real GDP growth printed by the central bank: {GH[2023]:.1f}, {GH[2024]:.1f}, {GH[2025]:.1f} for 2023-2025 "
+               "(annual reports 2024 and 2025), 3.2, 3.3, 3.6 projected for 2026-2028, then 3.5 held")
     out = []
     for r in rows:
         if r["projection_class"] != "unexplained":
@@ -69,7 +68,7 @@ def main():
                           "2024 balances and an official sector outlook are read")
                 p35 = round(grow(v[2022], 2022, 2035), 4)
                 p50 = round(grow(v[2022], 2022, 2050), 4)
-                srcs = "CR-BEN2022;CR-WB-GDP;CR-BCCR-IPM2026-10"
+                srcs = "CR-BEN2022;CR-BCCR-MA2024;CR-BCCR-MA2025;CR-BCCR-IPM2026-10"
             note = "proposed values in PJ; " + r["note"]
             known = r["note"].split("; no official document read")[0]
         elif code.startswith("DEMTRN"):
@@ -77,14 +76,14 @@ def main():
             path = f"2021 {v[2021]:.4f}, 2024 {v[2024]:.4f}, 2030 {v[2030]:.4f}, 2035 {v[2035]:.4f}, 2050 {v[2050]:.4f} ({r['unit']})"
             col = el[code]
             elof = lambda y, c=col: float(pj.loc[y, c])
-            gdp22 = WB[2022]
+            gdp22 = GH[2022]
             v22 = v[2021] * (1 + elof(2022) * gdp22 / 100)
             p35 = round(grow(v22, 2022, 2035, el_of=elof), 4)
             p50 = round(grow(v22, 2022, 2050, el_of=elof), 4)
-            method = ("keep the compiler rule and the model's elasticities, replace the GDP column by " + gdp_txt.replace("2023-2025", "2023-2025 (and 5.46 for 2022)") +
+            method = ("keep the compiler rule and the model's elasticities, replace the GDP column by " + gdp_txt.replace("for 2023-2025", f"for 2023-2025 (and {GH[2022]:.1f} for 2022, annual report 2023)") +
                       "; then check the 2022 base against the balance road fuel (diesel at the vehicle floors is 28.5 percent above the "
                       "balance, gasoline 2.2 percent below, LPG 36.6 percent below) before any scaling")
-            srcs = "CR-WB-GDP;CR-BCCR-IPM2026-10;CR-BEN2022"
+            srcs = "CR-BCCR-MA2023;CR-BCCR-MA2024;CR-BCCR-MA2025;CR-BCCR-IPM2026-10;CR-BEN2022"
             known = r["note"]
             note = f"proposed values in {r['unit']}; the elasticities stay unsourced"
         else:

@@ -1,5 +1,9 @@
 # CHANGES LAC_DEMAND_TRACE CR (stamp 20261213T024656Z)
 
+Counts by class: 49 demand rows, 0 sourced, 15 method recoverable, 34 unexplained (unchanged by the second pass).
+
+Second pass (national sources first): the World Bank GDP series, the only international source, is replaced by the central bank's annual reports (Memoria Anual 2019, 2021, 2022, 2023, 2024, 2025) in gdp_basis.csv, demand_basis.csv notes, recalculation_candidates.csv, sources.csv and manual_downloads.csv. The revised 2019-2023 rates and the unrounded series are in the central bank's database, which refused connections, and are listed for manual download. The model's 2022-2024 GDP values round to the central bank's early-2025 rates. Proposals move by less than 1.5 percent; the ranking is unchanged. No model file changed.
+
 Files of the job folder (downloads/ is not tracked):
 
 - BRIEF_LAC_DEMAND_TRACE.md: copy of the brief.
@@ -10,8 +14,8 @@ Files of the job folder (downloads/ is not tracked):
 - demand_basis.csv: one row per demand workbook row (49), with history check, class, rule, values, fuel and kt CO2 eq.
 - loss_basis.csv: ELE_TRN and ELE_DTR ratios by year against the operator's loss factors.
 - gdp_basis.csv: GDP growth, elasticities and the _GDP_Ref.xlsx tables against official values.
-- sources.csv: the nine official documents read, with URLs and pages.
-- manual_downloads.csv: five documents that could not be read.
+- sources.csv: the fourteen national official documents read, with URLs and pages.
+- manual_downloads.csv: five documents that could not be read (the central bank's national accounts database replaces the earlier interactive-page row).
 - recalculation_candidates.csv: 35 candidates ranked by 2050 emissions at the model's factors.
 - scripts/build_tables.py: builds demand_basis.csv, loss_basis.csv, gdp_basis.csv and the work checks.
 - scripts/build_candidates.py: builds recalculation_candidates.csv.
