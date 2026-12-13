@@ -1,0 +1,8 @@
+mode,fuel,year,model_pj_at_vehicle_floors,balance_pj,printed,source_id,locator,difference_pj,difference_pct
+road,DSL,2022,44.2594,34.4397,"34,439.70 TJ",CR-BEN2022,"PDF p.57 matrix row 33-a Terrestre, column Diesel",9.8197,28.5
+road,GSL,2022,42.5624,43.4987,"21,305.96 + 22,192.76 TJ",CR-BEN2022,"PDF p.57 matrix row 33-a, columns Gasolina Regular and Gasolina Super",-0.9364,-2.2
+road,LPG,2022,0.9173,1.4466,"1,446.56 TJ",CR-BEN2022,"PDF p.57 matrix row 33-a, column GLP",-0.5293,-36.6
+rail,DSL,2022,0.0559,0.0438,43.77 TJ,CR-BEN2022,"PDF p.57 matrix row 33-c Ferroviario, column Diesel",0.0122,27.8
+road,ELE,2022,0.0469,,,,no column or zero in the balance,,
+road,HYD,2022,0.0,,,,no column or zero in the balance,,
+road,NGS,2022,0.0,,,,no column or zero in the balance,,
