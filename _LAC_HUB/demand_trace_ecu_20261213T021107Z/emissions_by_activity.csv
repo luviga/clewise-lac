@@ -1,0 +1,40 @@
+year,activity,balance_kt_co2e,model_demand_side_kt_co2e,difference_kt,note,source_ids
+2021,TRANSPORTE,19338,19400.2,62.2,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2021,INDUSTRIA,4978,4104.4,-873.6,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2021,RESIDENCIAL,3368,2593.9,-774.1,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2021,"COMERCIAL, SERV. PUB.",518,519.2,1.2,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2021,"AGRO, PESCA, MINER.",489,489.3,0.3,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2021,OTROS SECTORES,2793,2076.4,-716.6,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2021,PRODUCCION,183,,,model: EXTT_CRU fugitive label CO2e_FUG (activity endogenous),ECU-S01
+2021,CENTRALES ELECTRICAS,1505,,,"model: power plants, label CO2e_PP (activity endogenous)",ECU-S01
+2021,AUTOPRODUCTORES,3161,,,"model: oil-field and industrial own generation only through PPCRU, PPRDSL, PPRNGS, PPILPG, PPIBIM (label CO2e_PP)",ECU-S01
+2021,CENTRO DE GAS,734,,,model holds no gas processing centre,ECU-S01
+2021,CONSUMO PROPIO,1664,,,"model: PROCRU label CO2e_REF on refined crude only; no crude, field or pipeline own use",ECU-S01
+2021,SUM OF FINAL CONSUMPTION ACTIVITIES,31484,29183.5,-2300.5,,ECU-S01
+2021,TOTAL,38730,,,,ECU-S01
+2022,TRANSPORTE,20381,20446.3,65.3,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2022,INDUSTRIA,5102,4317.5,-784.5,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2022,RESIDENCIAL,3402,2676.6,-725.4,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2022,"COMERCIAL, SERV. PUB.",645,646.4,1.4,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2022,"AGRO, PESCA, MINER.",471,471.8,0.8,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2022,OTROS SECTORES,3452,2560.8,-891.2,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2022,PRODUCCION,187,,,model: EXTT_CRU fugitive label CO2e_FUG (activity endogenous),ECU-S01
+2022,CENTRALES ELECTRICAS,2557,,,"model: power plants, label CO2e_PP (activity endogenous)",ECU-S01
+2022,AUTOPRODUCTORES,3281,,,"model: oil-field and industrial own generation only through PPCRU, PPRDSL, PPRNGS, PPILPG, PPIBIM (label CO2e_PP)",ECU-S01
+2022,CENTRO DE GAS,601,,,model holds no gas processing centre,ECU-S01
+2022,CONSUMO PROPIO,1675,,,"model: PROCRU label CO2e_REF on refined crude only; no crude, field or pipeline own use",ECU-S01
+2022,SUM OF FINAL CONSUMPTION ACTIVITIES,33453,31119.3,-2333.7,,ECU-S01
+2022,TOTAL,41754,,,,ECU-S01
+2023,TRANSPORTE,22319,22394.9,75.9,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2023,INDUSTRIA,4552,3681.3,-870.7,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2023,RESIDENCIAL,3461,2785.2,-675.8,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2023,"COMERCIAL, SERV. PUB.",529,529.8,0.8,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2023,"AGRO, PESCA, MINER.",461,461.6,0.6,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2023,OTROS SECTORES,2551,1732.8,-818.2,model: demand rows times the CO2e_DE factor of the supplying technology,ECU-S01
+2023,PRODUCCION,185,,,model: EXTT_CRU fugitive label CO2e_FUG (activity endogenous),ECU-S01
+2023,CENTRALES ELECTRICAS,3785,,,"model: power plants, label CO2e_PP (activity endogenous)",ECU-S01
+2023,AUTOPRODUCTORES,3225,,,"model: oil-field and industrial own generation only through PPCRU, PPRDSL, PPRNGS, PPILPG, PPIBIM (label CO2e_PP)",ECU-S01
+2023,CENTRO DE GAS,554,,,model holds no gas processing centre,ECU-S01
+2023,CONSUMO PROPIO,1622,,,"model: PROCRU label CO2e_REF on refined crude only; no crude, field or pipeline own use",ECU-S01
+2023,SUM OF FINAL CONSUMPTION ACTIVITIES,33873,31585.7,-2287.3,,ECU-S01
+2023,TOTAL,43243,,,,ECU-S01

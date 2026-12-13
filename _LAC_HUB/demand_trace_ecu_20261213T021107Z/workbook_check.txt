@@ -1,0 +1,5 @@
+A-O_Demand.xlsx (sheet Demand_Projection) vs compiled BAU SpecifiedAnnualDemand: 62 demand rows, max abs difference 1.78e-15 PJ
+A-O_Demand_COMPLETED.xlsx vs compiled: max abs difference 656 PJ; rows differing by more than 1e-9: 46
+A-O_Demand_Ecuador.xlsx vs compiled: max abs difference 656 PJ; rows differing by more than 1e-9: 1
+NDC compiled demand rows differing from BAU by more than 1e-6 PJ in any year: 23 of 62
+LTS compiled demand rows differing from BAU by more than 1e-6 PJ in any year: 23 of 62
