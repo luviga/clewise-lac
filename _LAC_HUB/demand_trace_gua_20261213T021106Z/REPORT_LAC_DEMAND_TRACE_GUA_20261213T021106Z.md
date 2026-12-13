@@ -4,6 +4,8 @@ Pull request: #36 (draft).
 
 Branch job/demand-gua from main at the #34 merge; the start tree equals the tree the brief names, so main had not moved. No model file, workbook, input table or configuration row was changed.
 
+Source order follow-up (second job commit after the draft opened): national official sources first, an international one only where no national source publishes the value. The trace cited one international source, the World Bank GDP in constant 2015 US dollars, for the _GDP_Ref.xlsx GDP levels of 2018 to 2020. It is replaced by two Banguat tables (section 4). No international source remains: all 20 sources in sources.csv are national official. No demand row and no loss step used the World Bank, so the demand counts below are unchanged. No file had been added to downloads/ by hand, so the balances of 2019, 2020 and 2022 and the vehicle registry are still pending.
+
 ## 1. Counts
 
 43 rows in sheet Demand_Projection of the model's demand workbook (29 demand rows and 14 transport share rows): 25 User defined, 14 Flat, 4 GDP coupling, as the hub counted.
@@ -62,8 +64,9 @@ Transport (GDP coupled): the 2018 base of each demand is fleet times occupancy t
 ## 4. GDP basis (gdp_basis.csv, gdp_basis_years.csv)
 
 - The GDP that drives transport is in A-Xtra_Projections.xlsx, not in _GDP_Ref.xlsx. Its 3.8 percent a year from 2024 equals the high GDP case of PEGT 2020-2034 (p.28 printed, sourced). Its 3.2 percent for 2019 to 2023 appears in no plan. Banguat's observed growth is 4.02, -1.79, 8.04, 4.15 and 3.52 percent (average 3.54).
-- _GDP_Ref.xlsx GDP feeds only an output column (externality cost per unit of GDP); no demand uses it. Its 2018 to 2020 levels are within 0.25 percent of the World Bank's GDP in constant 2015 US$ (sourced, international, from an earlier release). Its growth of 3.5 percent for 2021 to 2023 is unexplained (Banguat: 8.04, 4.15, 3.52), and its 3.8 percent from 2024 is the PEGT 2020-2034 high case.
+- _GDP_Ref.xlsx GDP feeds only an output column (externality cost per unit of GDP); no demand uses it. Its 2018 to 2020 levels (68,004; 70,634; 69,561 million constant 2015 US dollars) are method recoverable from Banguat alone: Banguat's 2015 GDP in US dollars (population 15,567.4 thousand times GDP per capita 3,994.2 dollars, table 5: 62,179 million), carried forward by Banguat's real GDP volume (table 1.1), gives 68,053; 70,787; 69,524, within 0.22 percent. Banguat does not print GDP in constant 2015 dollars, so the class is method recoverable, not sourced. Its 2020 growth of -1.52 percent is an earlier estimate of Banguat's -1.79. Its growth of 3.5 percent for 2021 to 2023 is unexplained (Banguat: 8.04, 4.15, 3.52), and its 3.8 percent from 2024 is the PEGT 2020-2034 high case.
 - The Elasticities and Intensities sheets of _GDP_Ref.xlsx are read by no script.
+- Counts by class in gdp_basis.csv (9 inputs): sourced 2, method recoverable 1, unexplained 6 (before the follow-up: sourced 3, method recoverable 0, unexplained 6).
 
 ## 5. Grid losses (step 4, loss_basis.csv)
 
@@ -110,8 +113,8 @@ The GDP-path method for fuels (elasticity 1 on 3.8 percent) is a proposal for th
 
 ## 8. Gates
 
-1. git status shows only the job folder (checked before the commit; downloads/ is ignored).
+1. git status shows only the job folder (checked before each commit; downloads/ is ignored).
 2. 43 inventory rows, 43 basis rows, each with one class: 0 sourced + 19 method recoverable + 24 unexplained = 43.
-3. 20 source_ids used in the tables, all 20 in sources.csv with URL and page or table, and every one of them in downloads/ (ignored); the four documents that could not be opened are in manual_downloads.csv. All 163 transcribed values were found on their cited page or file (scripts/check_values.py, work/value_check.csv).
-4. No internal file, CLG documentation page or CLG repository is a source: sources.csv hosts are mem.gob.gt, amm.org.gt, cnee.gob.gt, banguat.gob.gt and api.worldbank.org.
-5. git diff --check clean on the commit.
+3. 20 source_ids used in the tables, all 20 in sources.csv with URL and page or table, and every one of them in downloads/ (ignored); the four documents that could not be opened are in manual_downloads.csv. All 166 transcribed values were found on their cited page or file (scripts/check_values.py, work/value_check.csv).
+4. No internal file, CLG documentation page or CLG repository is a source: sources.csv hosts are mem.gob.gt, amm.org.gt, cnee.gob.gt and banguat.gob.gt.
+5. git diff --check clean on each commit, the follow-up commit included.

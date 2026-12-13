@@ -1,6 +1,9 @@
 # CHANGES LAC_DEMAND_TRACE Guatemala (GUA), stamp 20261213T021106Z
 
 Counts by class (43 rows of the demand workbook): sourced 0, method recoverable 19, unexplained 24. Every row with a material value is unexplained.
+GDP inputs (9 rows of gdp_basis.csv): sourced 2, method recoverable 1, unexplained 6.
+
+Source order follow-up: the one international citation (World Bank GDP in constant 2015 US dollars, for the _GDP_Ref.xlsx levels of 2018 to 2020) is replaced by Banguat tables 1.1 and 5, which rebuild those levels within 0.22 percent. That row moves from sourced to method recoverable. All 20 sources are now national official. The demand and loss tables did not use the World Bank and are unchanged. Files changed: sources.csv, gdp_basis.csv, gdp_basis_years.csv, work/value_check.csv, scripts/sources_tables.py, scripts/build_tables.py, scripts/check_values.py, REPORT, GAPS, CHANGES, PROGRESS.md.
 
 Main findings:
 - The demand rows equal the national energy balance in kBEP, but they were converted at 6.1178 GJ per BEP instead of MEM's own 0.6196 BEP per MWh (5.810 GJ per BEP). Every balance-derived row is 5.3 percent high in PJ in every year.
@@ -20,7 +23,7 @@ No model file, workbook, input table or configuration row changed. All files bel
 - history_check.csv: each row against the balance for 2018, 2021, 2023 (and 2024 as a projected year), at MEM's and the model's conversion; transport group and aviation rows.
 - loss_basis.csv: model transmission and distribution loss ratios each year against AMM transmission losses and the balance's total losses.
 - gdp_basis.csv: class and basis of each GDP, elasticity, intensity and transport base input.
-- gdp_basis_years.csv: the GDP inputs year by year beside Banguat and World Bank values.
+- gdp_basis_years.csv: the GDP inputs year by year beside Banguat's real growth and GDP in constant 2015 US dollars built from Banguat's tables 1.1 and 5.
 - conversion_check.csv: balance electricity imports and exports in kBEP against the regulator's GWh, the evidence for MEM's conversion.
 - recalculation_candidates.csv: candidates ranked by 2050 emissions at the model's factors, with proposed methods and 2035 and 2050 values.
 - sources.csv: every cited document with issuer, URL, file name and pages.
@@ -37,4 +40,4 @@ No model file, workbook, input table or configuration row changed. All files bel
 - work/inventory_gdp_ref.csv: the GDP reference table with computed growth.
 - work/inventory_projection_drivers.csv: the transport projection drivers.
 - work/workbook_vs_compiled.csv: the three demand workbooks against the compiled demand.
-- work/value_check.csv: result of the value check (163 of 163 found).
+- work/value_check.csv: result of the value check (166 of 166 found).

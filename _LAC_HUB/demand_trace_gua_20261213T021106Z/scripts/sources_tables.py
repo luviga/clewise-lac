@@ -60,9 +60,9 @@ SOURCES += [
     ("BANGUAT", "Producto Interno Bruto, ano de referencia 2013, anos 2013-2026 (cuadro 1.1)", "Banco de Guatemala (Banguat)", "national official", "2026",
      "https://banguat.gob.gt/sites/default/files/banguat/cuentasnac/PIB2013/resumidos/1.1_PIB_Tasa_de_Variacion_AR2013.xlsx",
      "banguat_1.1_PIB_Tasa_de_Variacion_AR2013.xlsx", "single sheet: real GDP (chained volume, reference 2013) and variation percent 2014 to 2025, projection 2026"),
-    ("WBWDI", "World Development Indicators, GDP (constant 2015 US$), NY.GDP.MKTP.KD, Guatemala", "World Bank", "international official", "2026",
-     "https://api.worldbank.org/v2/country/GTM/indicator/NY.GDP.MKTP.KD?format=json&date=2015:2024&per_page=50",
-     "wb_GTM_NY.GDP.MKTP.KD.json", "values 2015 to 2024 (last updated 2026-11-11)"),
+    ("BANGUATPC", "PIB per capita, anos 2013-2025 (cuadro 5)", "Banco de Guatemala (Banguat), population from the Instituto Nacional de Estadistica (INE)", "national official", "2026",
+     "https://banguat.gob.gt/sites/default/files/banguat/cuentasnac/PIB2013/resumidos/5._PIB_per_capita.xlsx",
+     "banguat_5_PIB_per_capita.xlsx", "single sheet (PDF version one page): 2015 population 15,567.4 thousand, GDP per capita 30,578.1 quetzales and 3,994.2 US dollars"),
 ]
 MANUAL = [
     ("https://mem.gob.gt/que-hacemos/area-energetica/estadisticas/balance-energetico/", "MEM Balance Energetico 2019",
@@ -82,7 +82,7 @@ def main():
 
     gdp = [
         ("_GDP_Ref.xlsx GDP 2018 to 2020 (level)", "68,004; 70,634; 69,561 (millions, constant 2015 US$)", "output only: B1 divides externality costs by it (Externalities_GDP column); no demand uses it",
-         "sourced", "World Bank GDP in constant 2015 US$ (an earlier release): 68,060; 70,795; 69,531 today, within 0.25 percent; Banguat holds the national growth (4.02 and -1.79 percent; the table's -1.52 percent for 2020 is an earlier estimate)", "WBWDI;BANGUAT"),
+         "method recoverable", "Banguat's 2015 GDP in US dollars (population 15,567.4 thousand times 3,994.2 dollars per person: 62,179 million) carried forward by Banguat's real GDP volume gives 68,053; 70,787; 69,524, within 0.25 percent; the table's -1.52 percent for 2020 is an earlier estimate of Banguat's -1.79 percent", "BANGUATPC;BANGUAT"),
         ("_GDP_Ref.xlsx GDP growth 2021 to 2023", "3.5 percent a year", "output only", "unexplained",
          "Banguat gives 8.04, 4.15 and 3.52 percent", "BANGUAT"),
         ("_GDP_Ref.xlsx GDP growth 2024 to 2050", "3.8 percent a year", "output only", "sourced",

@@ -338,21 +338,28 @@ def main():
     gref = pd.read_csv(WORK / "inventory_gdp_ref.csv")
     drv = pd.read_csv(WORK / "inventory_projection_drivers.csv")
     drv["e_Freight"] = drv["e_Freight"].interpolate(method="linear", limit_direction="forward")
-    wb = json.load(open(DL / "wb_GTM_NY.GDP.MKTP.KD.json"))[1]
-    wb = {int(x["date"]): x["value"] / 1e6 for x in wb}
     bg = pd.read_excel(DL / "banguat_1.1_PIB_Tasa_de_Variacion_AR2013.xlsx", header=None)
-    bgr = {}
+    bgr, bgv = {}, {}
     for _, x in bg.iterrows():
         yr = str(x[1]).split(" ")[0]
         if yr.isdigit() and not pd.isna(x[3]) and "py" not in str(x[1]):
             bgr[int(yr)] = float(x[3])
+            bgv[int(yr)] = float(x[2])
+    # constant 2015 US dollars from national tables only: Banguat 2015 GDP in dollars (population times GDP per capita in dollars, cuadro 5)
+    # carried by Banguat real GDP volume (cuadro 1.1)
+    pc = pd.read_excel(DL / "banguat_5_PIB_per_capita.xlsx", header=None)
+    usd2015 = None
+    for _, x in pc.iterrows():
+        if str(x[1]).strip() == "2015":
+            usd2015 = float(x[2]) * float(x[5]) / 1000.0
+    nat = {y: usd2015 * v / bgv[2015] for y, v in bgv.items()}
     grows = []
     for _, g in gref.iterrows():
         y = int(g.Year)
         d = drv[drv.Year == y]
         row = {"year": y, "gdp_ref_value": g.GDP, "gdp_ref_growth_pct": round(g.GDP_growth_computed, 3) if not pd.isna(g.GDP_growth_computed) else None,
-               "gdp_ref_growth_column": g.GDP_Growth, "world_bank_gdp_const2015_musd": round(wb[y], 1) if y in wb else None,
-               "gdp_ref_vs_world_bank_pct": round((g.GDP / wb[y] - 1) * 100, 3) if y in wb else None,
+               "gdp_ref_growth_column": g.GDP_Growth, "banguat_gdp_const2015_musd": round(nat[y], 1) if y in nat else None,
+               "gdp_ref_vs_banguat_pct": round((g.GDP / nat[y] - 1) * 100, 3) if y in nat else None,
                "banguat_real_growth_pct": round(bgr[y], 3) if y in bgr else None,
                "transport_driver_gdp_growth_pct": float(d.Variation_GDP.iloc[0]) if len(d) else None,
                "transport_driver_e_passenger": round(float(d.e_Passenger.iloc[0]), 4) if len(d) else None,

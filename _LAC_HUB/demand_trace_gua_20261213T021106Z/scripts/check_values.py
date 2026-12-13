@@ -53,9 +53,12 @@ def main():
           if isinstance(c, (int, float)) and not pd.isna(c)]
     for val in ["4.017898", "-1.785552", "8.041704", "4.154925", "3.524303", "3.715586"]:
         rows.append({"source_id": "BANGUAT", "pdf_page": "", "item": "real GDP variation", "value": val, "found": float(val) in bg})
-    wb = {x["date"]: x["value"] for x in json.load(open(DL / SRC.loc["WBWDI", "download_file"]))[1]}
-    for y, lead in [("2018", "68060"), ("2019", "70794"), ("2020", "69530")]:
-        rows.append({"source_id": "WBWDI", "pdf_page": "", "item": f"GDP {y}", "value": lead, "found": str(int(wb[y]))[:5] == lead})
+    pc = [round(float(c), 6) for c in pd.read_excel(DL / SRC.loc["BANGUATPC", "download_file"], header=None).values.ravel()
+          if isinstance(c, (int, float)) and not pd.isna(c)]
+    for item, val in [("population 2015, thousand", "15567.419"), ("GDP per capita 2015, US dollars", "3994.198612")]:
+        rows.append({"source_id": "BANGUATPC", "pdf_page": "", "item": item, "value": val, "found": float(val) in pc})
+    for item, val in [("real GDP 2015", "452683.52492"), ("real GDP 2018", "495443.854637"), ("real GDP 2019", "515350.283003"), ("real GDP 2020", "506148.435994")]:
+        rows.append({"source_id": "BANGUAT", "pdf_page": "", "item": item, "value": val, "found": float(val) in bg})
     df = pd.DataFrame(rows)
     df.to_csv(JOB / "work" / "value_check.csv", index=False, lineterminator="\n")
     print(len(df), "values,", int(df.found.sum()), "found")

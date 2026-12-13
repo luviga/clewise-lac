@@ -10,3 +10,4 @@ Branch job/demand-gua from main at the #34 merge; start tree checked equal to th
 - [x] REPORT, GAPS, CHANGES.
 - [x] Gates 2 to 4 and text checks pass (scripts/gates.py).
 - [x] Commit, push, draft pull request #36; PR number written into REPORT in a second commit (recorded in GAPS).
+- [x] Source order follow-up: World Bank GDP replaced by Banguat tables 1.1 and 5 (GDP level row now method recoverable); downloads/ checked, nothing added by hand; value check 166 of 166; tables, REPORT, GAPS, CHANGES updated; gates 1 to 5 rerun; third commit pushed.

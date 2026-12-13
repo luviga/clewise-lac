@@ -13,6 +13,14 @@
 - Distribution loss: the balance gives total losses only. I took transmission losses from AMM and treated the remainder as distribution loss, as a share of the energy entering distribution (final electricity plus distribution loss).
 - The brief's facts table gives Guatemala ELE_DIST 1.0 and calls the total "about 3 percent losses in all". The compiled values agree (ELE_TRANS 1.0297 to 1.035, ELE_DIST 1.0 in every year).
 
+## Source order (follow-up)
+
+- International rows found: one. sources.csv cited the World Bank (World Development Indicators, GDP in constant 2015 US dollars) for the _GDP_Ref.xlsx GDP levels of 2018 to 2020. No other table row cited an international source.
+- National sources tried for that value: Banguat table 1.1 (real GDP, chained volume in quetzales, reference 2013; opened, values read) and Banguat table 5 (population from INE and GDP per capita in quetzales and US dollars; opened, values read on the xlsx and the one-page PDF). Neither prints GDP in constant 2015 US dollars, the form of the model value. Together they give it in one step: 2015 GDP in dollars (population times dollars per person) carried by the real GDP volume. That rebuilds the model's levels within 0.22 percent, so the row is method recoverable from national sources and the World Bank citation is dropped.
+- International sources kept: none.
+- downloads/ was checked for files added by hand: none had been added since the first commit. The World Bank files stay in downloads/ (ignored by Git) but are cited nowhere. The US EIA unit pages in downloads/ were read only to name the model's 5.8 million Btu per barrel factor and are not a source of any value.
+- The blocked national sites (mem.gob.gt balances 2019, 2020, 2022; the SAT vehicle registry) were not retried in the follow-up; they stay in manual_downloads.csv and those values stay not yet sourced. No international source was used in their place.
+
 ## Documents that could not be opened
 
 - MEM Balance Energetico 2019, 2020 and 2022: mem.gob.gt answers scripts with HTTP 403 and the in-app browser with a block page (not a challenge; not retried). Not in the sources archive, and a web search found no other copy. Listed in manual_downloads.csv. History years 2019, 2020 and 2022 are unchecked for every balance-derived row.
@@ -41,4 +49,5 @@
 
 - A git grep over the remote main in the partial clone started fetching missing file contents. It hit the two-minute limit, moved to the background and was stopped; nothing was written.
 - The sparse checkout was widened to the shared code folders (clewise, tools) to confirm that no script reads the GDP reference sheets. Checkout scope only; no file changed.
+- The source order follow-up is a third commit on the branch (no force push).
 - The PR number is written into REPORT in a second commit after the draft pull request was opened (the brief asks for one commit; a force push to amend is not allowed). PROGRESS.md is updated in the same commit.
