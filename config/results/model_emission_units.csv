@@ -9,6 +9,7 @@ ECU_AGR,kt CO2e,1,unit of the emission activity ratios of the compiled model inp
 ECU_IPPU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
 ECU_USCUSS,kt CO2e,1,unit of the emission activity ratios of the compiled model inputs
 ECU_WASTE,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
+GUA_AFOLU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
 GUA_IPPU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
 GUA_WASTE,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs
 HON_AFOLU,Mt CO2e,1000,unit of the emission activity ratios of the compiled model inputs

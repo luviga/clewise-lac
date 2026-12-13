@@ -55,6 +55,80 @@ def test_published_total_cut_against_bau():
     assert r["model_kt"] == "" and r["difference_kt"] == "", r
 
 
+def test_published_energy_totals_compared_by_kind():
+    """A published energy level is set beside the scenario in the year, a cut against BAU beside BAU minus the
+    scenario in the year, a cumulative cut beside the sum of BAU minus the scenario from from_year to the year; a year
+    the model lacks gives no model value."""
+    import sector_tables as ST
+    head = ["value_id", "country", "sector", "model", "labels", "comparison", "scenario", "year", "published_value",
+            "unit", "document", "page", "quantity_as_printed", "basis", "from_year"]
+    base = LT.scenario("base")
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        (t / "inputs" / "scenarios").mkdir(parents=True)
+        (t / "config" / "results").mkdir(parents=True)
+        rows = [dict(value_id=v, country="X", sector="energy", model="M", labels="E", comparison=c, scenario="NDC",
+                     year=y, published_value="1", unit="kt CO2 eq", from_year=f)
+                for v, c, y, f in (("L", "level", "2031", ""), ("C", "cut against BAU", "2031", ""),
+                                   ("S", "cumulative cut against BAU", "2031", "2030"), ("N", "level", "2029", ""))]
+        _write(t / "inputs" / "scenarios" / "published_energy_totals.csv", [{k: r.get(k, "") for k in head}
+                                                                            for r in rows])
+        (t / "inputs" / "scenarios" / "published_sector_totals.csv").write_text(",".join(head[:-1]) + "\n",
+                                                                               encoding="utf-8")
+        _write(t / "config" / "results" / "model_emission_units.csv", [dict(model="M", kt_per_unit="1")])
+        ind = [dict(country="X", model="M", scenario=s, case="", year=y, indicator="energy_emissions:E", value=v,
+                    unit="kt CO2 eq") for s, y, v in ((base, "2030", "10"), (base, "2031", "12"), ("NDC", "2030", "7"),
+                                                      ("NDC", "2031", "8"))]
+        _write(t / "paper_indicators.csv", ind)
+        got = {r["value_id"]: r["model_kt"] for r in ST.published_totals(t, t, [])}
+    assert got == {"L": 8.0, "C": 4.0, "S": 7.0, "N": ""}, got
+
+
+def _code(line):
+    """The part of a line before a # that is outside a string literal."""
+    q = None
+    for i, ch in enumerate(line):
+        if q:
+            if ch == q and line[i - 1] != "\\":
+                q = None
+        elif ch in "'\"":
+            q = ch
+        elif ch == "#":
+            return line[:i]
+    return line
+
+
+def test_compilers_and_runners_sort_the_lists_they_build_from_sets():
+    """No A2 compiler or B1 runner of the models table, and no script of the script table, builds a list from a set in
+    Python's hash order: every list(set(...)) is sorted(set(...)), apart from a membership test (x in list(set(...))),
+    whose order reaches no file. So the compiled rows come in the order of their names whatever the hash seed of the
+    process."""
+    import re
+    built = re.compile(r"\blist\s*\(\s*set\s*\(")
+    member = re.compile(r"\bin\s+list\s*\(\s*set\s*\(")
+    files = [(m["model"], m["path"], m[col]) for m in csv.DictReader(open(HERE / "config" / "gates" / "models.csv",
+                                                                         encoding="utf-8"))
+             for col in ("a2_compiler", "b1_runner") if m[col]]  # a model of kind scripts has neither
+    files += [(r["model"], r["path"], r["script"]) for r in csv.DictReader(open(
+        HERE / "config" / "execution" / "model_scripts.csv", encoding="utf-8"))]  # its script steps
+    bad = []
+    for model, path, script in files:
+        for n, line in enumerate(LT.area(path, script).read_text(encoding="utf-8", errors="replace").splitlines(),
+                                 start=1):
+            code = _code(line)
+            if built.search(code) and not (member.search(code) and not code.lstrip().startswith("for ")):
+                bad.append(f"{model} {script}:{n}")
+    assert not bad, bad[:10]
+
+
+def test_no_hash_seed_is_set():
+    """The run sets no Python hash seed: no row of the run settings names one and run.py does not set
+    PYTHONHASHSEED."""
+    rows = list(csv.DictReader(open(HERE / "config" / "execution" / "run_settings.csv", encoding="utf-8")))
+    assert not [r for r in rows if "hash" in r["key"]], rows
+    assert "PYTHONHASHSEED" not in (HERE / "run.py").read_text(encoding="utf-8")
+
+
 def test_run_lists_its_steps():
     """py -I run.py --steps lists the steps from the compile to the run record."""
     r = subprocess.run([sys.executable, "-I", str(HERE / "run.py"), "--steps"], capture_output=True, text=True)

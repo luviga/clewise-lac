@@ -46,3 +46,7 @@ desktop.ini
 # Generated files of a run outside the model folders, and the paths of this machine (run.py)
 workspace/
 config/execution/machine.local.json
+
+# Side files the model files (glpsol table output) and the B1 runners write into the model folders; nothing reads them
+/areas/**/SelectedResults.csv
+/areas/**/Blend_Shares_0.pickle

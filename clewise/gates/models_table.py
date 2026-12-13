@@ -10,6 +10,11 @@ Scripts: the A2 compiler and B1 runner of the country table for energy models; o
 folder holds it, else the first A2_Compiler*.py whose name holds none of models_table_a2_skip_markers, and the first
 B1_*Parallel*.py whose name holds none of models_table_b1_skip_markers (all markers in config/gates/thresholds.csv).
 model_file_version numbers the distinct OSeMOSYS_Model.txt contents in path order.
+Then one row per model of config/execution/model_scripts.csv (models run by their own scripts, in table order): kind
+scripts, no A2 compiler or B1 runner, the scenarios of the run (catalogue group in_use) with its base scenario,
+model_file_version of the model file its solving step names (numbered after the others). Column checks: empty for a
+model the check suite reads; for a model of kind scripts the reason it is left out of the checks (the suite reads
+the model file and the B1 tables of the standard layout, which such a model does not have).
 
     py -I gates/models_table.py            write config/gates/models.csv (from the repository root)
     py -I gates/models_table.py --check    exit 1 when the tracked table differs from the builder's output
@@ -35,7 +40,9 @@ else:
 
 ROOT = Path(__file__).resolve().parents[2]
 FIELDS = ["model", "path", "kind", "a2_compiler", "b1_runner", "scenarios", "base_scenario", "stage3",
-          "model_file_version", "description"]
+          "model_file_version", "description", "checks"]
+SCRIPTS_OUT_OF_CHECKS = ("left out of the checks: the check suite reads the model file and the B1 tables of the "
+                         "standard layout, and this model, run by its own scripts, has neither")
 
 
 def _lac_tables(root: Path):
@@ -101,7 +108,18 @@ def build(root: Path = ROOT):
         rows.append(dict(model=model, path=rel, kind=kind, a2_compiler=a2, b1_runner=b1, scenarios="|".join(scen),
                          base_scenario=base[0] if base else "", stage3="yes" if kind == "energy" else "no",
                          model_file_version=f"v{versions[h]}",
-                         description=f"{kind} model {model}; scenarios activated in its scenario configuration"))
+                         description=f"{kind} model {model}; scenarios activated in its scenario configuration",
+                         checks=""))
+    for model in dict.fromkeys(r["model"] for r in C.script_steps(root)):
+        steps = [r for r in C.script_steps(root) if r["model"] == model]
+        mf = next(r["model_file"] for r in steps if r["model_file"])
+        h = hashlib.sha1((C.area(root) / steps[0]["path"] / mf).read_bytes()).hexdigest()
+        versions.setdefault(h, len(versions) + 1)
+        rows.append(dict(model=model, path=steps[0]["path"], kind="scripts", a2_compiler="", b1_runner="",
+                         scenarios="|".join(lt.scenarios()), base_scenario=lt.scenario("base"), stage3="no",
+                         model_file_version=f"v{versions[h]}",
+                         description=f"scripts model {model}; scenarios of the run, steps in its step table",
+                         checks=SCRIPTS_OUT_OF_CHECKS))
     return rows
 
 

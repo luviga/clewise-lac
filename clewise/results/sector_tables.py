@@ -5,22 +5,26 @@
 Writes in <results folder>:
   sector_emissions.csv          country, model, scenario, emission label, year, value, unit: every label with the
                                 carbon dioxide token (group co2_token of config/scenarios/emission_labels.csv) of the
-                                transport and sector models of config/gates/models.csv, every scenario of the model,
-                                read from the solved outputs of the run: the glpsol output of the compiled file where it
-                                is kept, else the output table the B1 runner writes beside it (<scenario>_0_Output.csv,
-                                column AnnualEmissions); unit from config/results/model_emission_units.csv
-  results_runs.csv              gains one row per solve of a sector model (model, scenario, empty case, output, status,
-                                objective), from the solve log of the B1 runners that run.py keeps
-                                (clewise/pipeline/glpsol_wrap.py); the rows of the energy-chain models stay as
-                                results_tables.py wrote them
-  published_totals_comparison.csv  one row per published emission total: the energy totals of the newest published
-                                values table of the check suite (config/gates/registers, unit kt CO2 eq, the levels it
-                                does not load but reports after the solve) beside the energy emissions of the labels of group energy_report of the
-                                country (paper_indicators.csv of the same folder); the sector totals of
-                                inputs/scenarios/published_sector_totals.csv beside sector_emissions.csv (a level is
-                                compared with the scenario, a cut against BAU with BAU minus the scenario); model value
-                                empty where the model has no such year, label or unit in kt; signed difference in kt and
-                                in percent of the published value. No pass or fail column: the comparison is data.
+                                transport, sector and scripts models of config/gates/models.csv, every scenario of the
+                                model, read from the solved outputs of the run: the glpsol output of the compiled data
+                                file (clewise/gates/config.py data_file) where it is kept, else the output table the B1
+                                runner writes beside it (<data file stem>_Output.csv, column AnnualEmissions); unit from
+                                config/results/model_emission_units.csv
+  results_runs.csv              gains one row per solve of a model outside the energy chain (kind sector or scripts;
+                                model, scenario, empty case, output, status, objective), from the solve log of the B1
+                                runners and model scripts that run.py keeps (clewise/pipeline/glpsol_wrap.py); the rows
+                                of the energy-chain models stay as results_tables.py wrote them
+  published_totals_comparison.csv  one row per published emission total: the energy totals of
+                                inputs/scenarios/published_energy_totals.csv beside the energy emissions of the labels
+                                of the row, or of group energy_report of the country when the row names none
+                                (paper_indicators.csv of the same folder); the sector totals of
+                                inputs/scenarios/published_sector_totals.csv beside sector_emissions.csv. Each total is
+                                compared with the model quantity of its kind (column comparison): a level with the
+                                scenario in the year, a cut against BAU with BAU minus the scenario in the year, a
+                                cumulative cut against BAU with the sum of BAU minus the scenario from from_year to the
+                                year. Model value empty where the model has no such year, label or unit in kt; signed
+                                difference in kt and in percent of the published value. No pass or fail column: the
+                                comparison is data.
 """
 from __future__ import annotations
 
@@ -36,10 +40,11 @@ import sys as _sys, os as _os  # noqa: E401
 _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))  # the repository root
 import clewise  # noqa: E402,F401  (puts clewise/pipeline, results and workbooks on the import path)
 import lac_tables as LT  # noqa: E402
+from clewise.gates import config as GC  # noqa: E402
 
 ROOT = LT.ROOT
-# the reason the published values table gives an energy emission level that is not loaded but reported after the solve
-ENERGY_LEVEL_REASON = "not imposed: an emission level"
+ENERGY_CHAIN = ("energy", "transport")  # the kinds of config/gates/models.csv that Stages 0 to 4 solve
+LEVEL, CUT, CUMULATIVE = "level", "cut against BAU", "cumulative cut against BAU"  # the kinds of a published total
 KT_UNITS = {"kt CO2e": 1.0, "kt CO2 eq": 1.0, "Mt CO2e": 1000.0, "Mt CO2 eq": 1000.0}  # published units read as kt
 
 
@@ -65,9 +70,10 @@ def country_of(m):
     return next((c for c in LT.countries() if LT.country_value(c, "country_folder") == top), top)
 
 
-def emissions_of(folder, scen):
-    """{(label, year): value} of one solved scenario of a model folder."""
-    out_txt = folder / "Executables" / f"{scen}_0" / f"{scen}_0_output.txt"
+def emissions_of(root, m, scen):
+    """{(label, year): value} of one solved scenario of model row m."""
+    data = GC.data_file(root, m, scen)
+    out_txt = GC.output_file(data)
     out = {}
     if out_txt.exists():
         from stage3_results import parse_glpk_output
@@ -75,7 +81,7 @@ def emissions_of(folder, scen):
         for idx, v in res.get("AnnualEmissions", []):
             out[(idx[1], int(idx[2]))] = out.get((idx[1], int(idx[2])), 0.0) + float(v)
         return out
-    tab = folder / "Executables" / f"{scen}_0" / f"{scen}_0_Output.csv"
+    tab = data.with_name(data.stem + "_Output.csv")
     if tab.exists():
         with open(tab, encoding="utf-8", newline="") as fh:
             for r in csv.DictReader(fh):
@@ -90,9 +96,8 @@ def sector_emissions(root=ROOT):
     units = {r["model"]: r for r in _csv(Path(root) / "config" / "results" / "model_emission_units.csv")}
     rows = []
     for m in models(root):
-        folder = Path(root) / LT.folder_rel("areas") / m["path"]
         for s in m["scenarios"].split("|"):
-            em = emissions_of(folder, s)
+            em = emissions_of(root, m, s)
             for (lab, y), v in sorted(em.items()):
                 if token in lab.upper():
                     rows.append(dict(country=country_of(m), model=m["model"], scenario=s, emission=lab, year=y,
@@ -111,19 +116,17 @@ def sector_runs(root, solves):
             d = json.loads(ln)
             if d.get("output"):
                 last[Path(d["output"]).resolve()] = d
-    by_path = {m["path"]: m for m in models(root) if m["kind"] == "sector"}
+    by_out = {GC.output_file(GC.data_file(root, m, s)).resolve(): (m, s) for m in models(root)
+              if m["kind"] not in ENERGY_CHAIN for s in m["scenarios"].split("|")}
     rows = []
     for out, d in sorted(last.items(), key=lambda kv: str(kv[0])):
-        try:
-            rel = out.relative_to(areas).as_posix()
-        except ValueError:
+        if out not in by_out:
             continue
-        mp = rel.split("/Executables/")[0]
-        if mp not in by_path:
-            continue
+        rel = out.relative_to(areas).as_posix()
+        m, s = by_out[out]
         mo = re.search(r"=\s*([-0-9.eE+]+)", d.get("objective") or "")
         st = (d.get("status") or "").strip()
-        rows.append(dict(model=by_path[mp]["model"], scenario=out.parent.name[:-2], case="", output=rel,
+        rows.append(dict(model=m["model"], scenario=s, case="", output=rel,
                          status="OPTIMAL" if st.upper().startswith("OPTIMAL") else st,
                          objective=mo.group(1) if mo else ""))
     return rows
@@ -131,14 +134,7 @@ def sector_runs(root, solves):
 
 def published_totals(root, results_dir, sector_rows):
     """Rows of published_totals_comparison.csv (see the module text)."""
-    from clewise.gates import config as GC
-    thr = GC.thresholds(root)
-    pub = GC.latest_job_file(root, thr["register_published"])
-    energy_model = {LT.model_path(c): c for c in LT.countries()}
-    model_of_country = {}
-    for m in _csv(Path(root) / "config" / "gates" / "models.csv"):
-        if m["path"] in energy_model:
-            model_of_country[energy_model[m["path"]]] = m["model"]
+    base = LT.scenario("base")
     display = {LT.country_value(c, "display_name"): c for c in LT.countries()}
     ind = defaultdict(float)
     have = set()
@@ -150,17 +146,30 @@ def published_totals(root, results_dir, sector_rows):
                     k = (r["model"], r["scenario"], int(r["year"]), r["indicator"].split(":", 1)[1])
                     ind[k] += float(r["value"])
                     have.add(k)
+    def level(mo, scen, y, labs):
+        keys = [(mo, scen, y, lab) for lab in labs]
+        return sum(ind[k] for k in keys) if keys and all(k in have for k in keys) else None
+
     rows = []
-    for r in (_csv(pub) if pub else []):
-        if r.get("unit_standard") not in KT_UNITS or not r.get("reason", "").startswith(ENERGY_LEVEL_REASON):
-            continue
+    for r in _csv(Path(root) / "inputs" / "scenarios" / "published_energy_totals.csv"):
         c = display.get(r["country"], r["country"])
-        mo = model_of_country.get(c, "")
-        labs = LT.emissions("energy_report", c) if c in LT.countries() else []
-        keys = [(mo, r["scenario"], int(r["year"]), lab) for lab in labs] if r["year"].isdigit() else []
-        mv = sum(ind[k] for k in keys) if keys and all(k in have for k in keys) else None
-        rows.append(_comparison(r["value_id"], r["country"], "energy", mo, "|".join(labs), "level", r["scenario"],
-                                r["year"], float(r["value_standard"]), r["unit_standard"], mv))
+        mo = r["model"]
+        labs = [x for x in r["labels"].split("|") if x] or (LT.emissions("energy_report", c) if c in LT.countries()
+                                                           else [])
+        mv = None
+        if r["year"].isdigit() and r["unit"] in KT_UNITS:
+            y = int(r["year"])
+            if r["comparison"] == LEVEL:
+                mv = level(mo, r["scenario"], y, labs)
+            elif r["comparison"] in (CUT, CUMULATIVE):
+                years = range(int(r["from_year"]) if r["comparison"] == CUMULATIVE else y, y + 1)
+                pairs = [(level(mo, base, yy, labs), level(mo, r["scenario"], yy, labs)) for yy in years]
+                if pairs and all(b is not None and s is not None for b, s in pairs):
+                    mv = sum(b - s for b, s in pairs)
+            else:
+                raise SystemExit(f"published_energy_totals.csv {r['value_id']}: unknown comparison {r['comparison']!r}")
+        rows.append(_comparison(r["value_id"], r["country"], r["sector"], mo, "|".join(labs), r["comparison"],
+                                r["scenario"], r["year"], float(r["published_value"]), r["unit"], mv))
     em = defaultdict(float)
     labels_of = defaultdict(set)
     units = {u["model"]: float(u["kt_per_unit"]) for u in _csv(Path(root) / "config" / "results" /
@@ -168,7 +177,6 @@ def published_totals(root, results_dir, sector_rows):
     for s in sector_rows:
         em[(s["model"], s["scenario"], s["emission"], int(s["year"]))] = float(s["value"]) * units.get(s["model"], 1.0)
         labels_of[s["model"]].add(s["emission"])
-    base = LT.scenario("base")
     for r in _csv(Path(root) / "inputs" / "scenarios" / "published_sector_totals.csv"):
         mo, labs = r["model"], [x for x in r["labels"].split("|") if x] or sorted(labels_of.get(r["model"], []))
         mv = None
@@ -176,9 +184,9 @@ def published_totals(root, results_dir, sector_rows):
             y = int(r["year"])
             ks = [(mo, r["scenario"], lab, y) for lab in labs]
             kb = [(mo, base, lab, y) for lab in labs]
-            if all(k in em for k in ks) and (r["comparison"] != "cut against BAU" or all(k in em for k in kb)):
+            if all(k in em for k in ks) and (r["comparison"] != CUT or all(k in em for k in kb)):
                 mv = sum(em[k] for k in ks)
-                if r["comparison"] == "cut against BAU":
+                if r["comparison"] == CUT:
                     mv = sum(em[k] for k in kb) - mv
         try:
             pv = float(r["published_value"])
@@ -212,7 +220,7 @@ def main(argv=None):
     runs = out / "results_runs.csv"
     if runs.exists() and a.solves:
         old = _csv(runs)
-        keep = [r for r in old if r["model"] not in {m["model"] for m in models(root) if m["kind"] == "sector"}]
+        keep = [r for r in old if r["model"] not in {m["model"] for m in models(root) if m["kind"] not in ENERGY_CHAIN}]
         _write(runs, keep + sector_runs(root, a.solves), ["model", "scenario", "case", "output", "status", "objective"])
     pt = published_totals(root, out, se)
     _write(out / "published_totals_comparison.csv", pt,

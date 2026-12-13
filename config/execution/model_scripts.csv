@@ -1,0 +1,4 @@
+model,path,order,script,arguments,data_file,model_file,description
+GUA_AFOLU,Guatemala/GUA_AFOLU,1,1_csv_generation.py,,,,"writes the parameter tables of each scenario (1_Parameters) and its data file from the scenario values (2_Model, ModeloSuelo)"
+GUA_AFOLU,Guatemala/GUA_AFOLU,2,7_run_model_mathprog.py,,2_Model/{scenario}/data_land.txt,Long_Model.txt,"solves the data file of each scenario with glpsol and the model file (output beside the data file) and writes the input and output tables of the scenario"
+GUA_AFOLU,Guatemala/GUA_AFOLU,3,3_append.py,,,,"gathers the input and output tables of the scenarios into one table each (2_Model)"

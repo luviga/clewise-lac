@@ -17,14 +17,18 @@ config/gates/models.csv (kind energy or transport); the folders and the order co
   ltsopt-limits  for each country with a model of kind energy: stage4_apply.py ltsopt-limits from the solved
                  output of the scenario of role lts of the same run (the LTS-OPT emission limits, which
                  stage4_apply.py ltsopt already writes from the same output since LAC_RUN_FIX; the step writes them
-                 again); a country whose LTS output is missing or not OPTIMAL gets no limits and its LTSOPT file is
-                 not solved;
+                 again); the limits are written only when the solve log of the run (the file LAC_SOLVE_LOG names,
+                 where solve.py records every solve) shows the last solve of that output OPTIMAL; any other country
+                 gets no limits and its LTSOPT file is not solved;
   ltsopt         the scenario of role lts_optimal, every model;
   cases          every case of config/scenarios/stage4_cases.csv (in table order) on the scenarios of group in_use
                  and the scenario of role opt (never on lts_optimal), every model.
 
-A data file that does not exist is recorded and skipped. A solve that is not OPTIMAL is recorded; the run goes on
-with every solve that does not depend on it.
+A data file that does not exist is recorded and skipped. A solve counts only when solve.py exits 0 (this solve
+wrote its output and the status is OPTIMAL); any other solve is recorded FAILED with an empty objective, and an
+output file is read only after the solve of this call wrote it (it is deleted before solve.py starts). The run goes
+on with every solve that does not depend on a failed one; the exit code is 1 when any record of the call is not
+OPTIMAL (for the ltsopt-limits step: not written), else 0.
 """
 from __future__ import annotations
 
@@ -48,6 +52,7 @@ import stage4_apply as S4  # noqa: E402
 ROOT = LT.ROOT
 STEPS = ['base', 'opt', 'ltsopt-limits', 'ltsopt', 'cases']
 LOG_FIELDS = ['time_utc', 'step', 'model', 'scenario', 'case', 'data', 'status', 'objective', 'seconds', 'note']
+PASSED = {'OPTIMAL', 'written'}  # the record of a solve that counts and of LTS-OPT limits that were written
 
 
 def output_of(data):
@@ -99,10 +104,13 @@ class Run:
     def __init__(self, root, log, jobs):
         self.root, self.log, self.jobs = root, log, jobs
         self.blocked = set()  # countries whose LTSOPT limits were not written
+        self.not_passed = []  # records of this call that are not OPTIMAL (or limits not written)
 
     def record(self, **kw):
         kw['time_utc'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         print(' '.join(f'{k}={kw.get(k, "")}' for k in LOG_FIELDS[1:]), flush=True)
+        if kw.get('status') not in PASSED:
+            self.not_passed.append(kw)
         if not self.log:
             return
         new = not os.path.exists(self.log) or os.path.getsize(self.log) == 0
@@ -131,16 +139,21 @@ class Run:
             self.record(**base, status='not solved', note='the LTS-OPT limits are still placeholders')
             return
         out = output_of(data)
+        SV.clear_old(str(out))  # an output of an earlier solve is never read as the result of this one
         t0 = time.time()
         r = subprocess.run([sys.executable, '-I', str(Path(__file__).parent / 'solve.py'), '-m', str(model_file(self.root, m)),
                             '-d', str(data), '-o', str(out)], cwd=str(data.parent), capture_output=True, text=True,
                            encoding='utf-8', errors='replace')
-        status, obj = SV.header_of(out) if out.exists() else ('no output', '')
-        note = '' if r.returncode == 0 else f'solve.py exit {r.returncode}: ' + (r.stderr or r.stdout)[-300:].strip()
+        if r.returncode == 0:
+            status, obj = SV.header_of(out)
+            self.record(**base, status=status, objective=obj, seconds=round(time.time() - t0, 1))
+            return
+        shown = SV.header_of(out)[0] if out.exists() else 'no output'
+        note = f'solve.py exit {r.returncode}, output status {shown}: ' + (r.stderr or r.stdout)[-300:].strip()
         conflict = Path(str(out) + '.conflict.txt')
-        if conflict.exists() and status != 'OPTIMAL':
-            note = (note + '; ' if note else '') + f'conflict in {conflict.name}'
-        self.record(**base, status=status, objective=obj, seconds=round(time.time() - t0, 1), note=note)
+        if conflict.exists():
+            note += f'; conflict in {conflict.name}'
+        self.record(**base, status='FAILED', objective='', seconds=round(time.time() - t0, 1), note=note)
 
     def limits(self, item):
         _, m, s, _, data = item
@@ -148,8 +161,8 @@ class Run:
         lts = S4.data_path(self.root, m, cat['lts']['scenario'])
         out = output_of(lts)
         base = dict(step='ltsopt-limits', model=m['model'], scenario=s, data=self.rel(data))
-        status = SV.header_of(out)[0] if out.exists() else 'no output'
-        if status != 'OPTIMAL':
+        status = solved_in_this_run(out)
+        if status != SV.OPTIMAL:
             self.blocked.add(m['country'])
             self.record(**base, status='not written', note=f'LTS output {self.rel(out)}: {status}')
             return
@@ -178,6 +191,16 @@ class Run:
             else:
                 for it in group:
                     self.solve(it)
+        return len(self.not_passed)
+
+
+def solved_in_this_run(out):
+    """The status of the last solve of output file out in the solve log of the run (the file LAC_SOLVE_LOG names,
+    one row per solve.py call), 'not in the solve log of the run' when no row names it."""
+    log = os.environ.get('LAC_SOLVE_LOG')
+    rows = S4._csv(Path(log)) if log and os.path.exists(log) else []
+    mine = [r for r in rows if (SV.ROOT / r['output']).resolve() == Path(out).resolve()]
+    return mine[-1]['status'] if mine else 'not in the solve log of the run'
 
 
 def main(argv=None):
@@ -198,8 +221,13 @@ def main(argv=None):
         if missing:
             raise SystemExit('not a Stage 4 data file of the tables: ' + ', '.join(map(str, missing)))
         items = [by[f] for f in want]
-    Run(root, a.log, a.jobs).run(items)
+    run = Run(root, a.log, a.jobs)
+    run.run(items)
+    for r in run.not_passed:
+        print(f"not OPTIMAL: {r.get('step')} {r.get('model')} {r.get('scenario')} {r.get('case')}: {r.get('status')}",
+              file=sys.stderr)
+    return 1 if run.not_passed else 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

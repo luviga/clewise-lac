@@ -1,3 +1,5 @@
 table,key,column,reference,value
-rule_a_shares.csv,Guatemala|GUA_ENERGY|PPCOA|coal and petcoke|fossil|2025|stage0,output_potential_pj,13.9197,13.8761
-rule_a_shares.csv,Guatemala|GUA_ENERGY|PPCOA|coal and petcoke|fossil|2026|stage0,output_potential_pj,13.9197,13.8342
+published_totals_comparison.csv,GUA-T005|Guatemala|energy|GUA_ENERGY|CO2e_sources|level|NDC|2035|kt CO2 eq,(row),present,missing
+published_totals_comparison.csv,GUA-T007|Guatemala|energy|GUA_ENERGY|CO2e_sources|level|NDC|2035|kt CO2 eq,(row),present,missing
+published_totals_comparison.csv,HON-T008|Honduras|energy|HON_ENERGY|CO2e_sources|level|NDC|2030|kt CO2 eq,(row),present,missing
+published_totals_comparison.csv,HON-T009|Honduras|energy|HON_ENERGY|CO2e_sources|level|NDC|2035|kt CO2 eq,(row),present,missing

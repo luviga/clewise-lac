@@ -184,7 +184,7 @@ def history_identity(model, views, ctx, stage3_model):
             pb, ps = vb.d.params.get(name), vs.d.params.get(name)
             if pb is None and ps is None:
                 continue
-            keys = set(pb.values if pb else {}) | set(ps.values if ps else {})
+            keys = sorted(set(pb.values if pb else {}) | set(ps.values if ps else {}))
             grp = defaultdict(list)
             for k in keys:
                 if int(k[yi]) > last:
@@ -247,7 +247,7 @@ def opt_placeholder_cost_open(views, ctx, roles):
                 continue
             ti, yi = dims.index("TECHNOLOGY"), (dims.index("YEAR") if "YEAR" in dims else None)
             pb, ps = vb.d.params.get(name), v.d.params.get(name)
-            keys = set(pb.values if pb else {}) | set(ps.values if ps else {})
+            keys = sorted(set(pb.values if pb else {}) | set(ps.values if ps else {}))
             up = any(w in name for w in ("Max", "Upper"))
             for k in keys:
                 if yi is not None and int(k[yi]) <= last:
@@ -309,7 +309,7 @@ def lts_equals_ndc(model, views, ctx, stage3_model):
         if pn is None and pl is None:
             continue
         grp = defaultdict(list)
-        for k in set(pn.values if pn else {}) | set(pl.values if pl else {}):
+        for k in sorted(set(pn.values if pn else {}) | set(pl.values if pl else {})):
             y = int(k[yi])
             if y > until:
                 continue
@@ -373,7 +373,7 @@ def start_year_identity(model, views, ctx, sources):
                 continue
             ex_par = [r for r in mine if r["parameter"] == name]
             grp = defaultdict(list)
-            for k in set(pb.values if pb else {}) | set(ps.values if ps else {}):
+            for k in sorted(set(pb.values if pb else {}) | set(ps.values if ps else {})):
                 y = int(k[yi])
                 if y > s:
                     continue
@@ -431,7 +431,7 @@ def bau_differences(model_path, views, ctx, reg):
             pb, ps = vb.d.params.get(name), vs.d.params.get(name)
             if pb is None and ps is None:
                 continue
-            keys = set(pb.values if pb else {}) | set(ps.values if ps else {})
+            keys = sorted(set(pb.values if pb else {}) | set(ps.values if ps else {}))
             yi = sets.index("YEAR") if "YEAR" in sets else None
             grp = defaultdict(list)
             for k in keys:

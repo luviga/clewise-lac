@@ -42,7 +42,7 @@ import subprocess
 We implement OSEMOSYS-ECU in a csv based system for semi-automatic manipulation of parameters.
 '''
 def intersection_2(lst1, lst2): 
-    return list(set(lst1) & set(lst2))
+    return sorted(set(lst1) & set(lst2))
 #
 def interp_max_cap( x ):
     x_change_known = []
@@ -1004,7 +1004,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements ):
                     for i in range( 2, len(header_indices)-1 ):
                         if header_indices[i] == this_param_keys[pkey]:
                             this_set_element = this_scenario_data[ this_param ][ header_indices[i] ]
-                    this_set_element_unique_all.append( list( set( this_set_element ) ) )
+                    this_set_element_unique_all.append( sorted( set( this_set_element ) ) )
                 #
                 this_set_element_unique_1 = deepcopy( this_set_element_unique_all[0] )
                 #
@@ -1054,7 +1054,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements ):
                     for i in range( 2, len(header_indices)-1 ):
                         if header_indices[i] == this_param_keys[pkey]:
                             this_set_element = this_scenario_data[ this_param ][ header_indices[i] ]
-                            this_set_element_unique_all.append( list( set( this_set_element ) ) )
+                            this_set_element_unique_all.append( sorted( set( this_set_element ) ) )
                 #
                 this_set_element_unique_1 = deepcopy( this_set_element_unique_all[0] )
                 this_set_element_unique_2 = deepcopy( this_set_element_unique_all[1] )
@@ -1165,7 +1165,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements ):
                     for i in range(2, len(header_indices)-1):
                         if header_indices[i] == this_param_keys[pkey]:
                             this_set_element = this_scenario_data[this_param][header_indices[i]]
-                            this_set_element_unique_all.append(list(set(this_set_element)))
+                            this_set_element_unique_all.append(sorted(set(this_set_element)))
                 #
                 this_set_element_unique_1 = deepcopy(this_set_element_unique_all[0])
                 this_set_element_unique_2 = deepcopy(this_set_element_unique_all[1])
@@ -1180,7 +1180,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements ):
                 long_list1 = this_scenario_data[this_param][this_param_keys[1]]
                 long_list2 = this_scenario_data[this_param][this_param_keys[2]]
                 concat_result = list(map(lambda x, y: x + '-' + y, long_list1, long_list2))
-                concat_result_set = list(set(concat_result))
+                concat_result_set = sorted(set(concat_result))
 
                 short_list1, short_list2 = \
                     zip(*(s.split('-') for s in concat_result_set))
@@ -3633,9 +3633,9 @@ if __name__ == '__main__':
         #***********************************************************************************************
         #'''
         # Let's define rules to limit the adoption of technology in the early years:
-        unique_residual_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'ResidualCapacity' ][ 't' ] ) )
-        unique_max_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
-        unique_low_lim_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
+        unique_residual_cap_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'ResidualCapacity' ][ 't' ] ) )
+        unique_max_cap_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
+        unique_low_lim_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
         #
         # for g in range( len( transport_group_sets ) ): # this actually avoids the maxcap issue
         #     this_group_set = transport_group_sets[g]
@@ -3677,7 +3677,7 @@ if __name__ == '__main__':
         #                 else:
         #                     stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ]['value'].append( 9999 ) # this 99 is a top that is hardly ever reached
         #
-        unique_min_cap_techs = list( set( stable_scenarios[ scenario_list[ s ] ][ 'TotalAnnualMinCapacity' ][ 't' ] ) )
+        unique_min_cap_techs = sorted( set( stable_scenarios[ scenario_list[ s ] ][ 'TotalAnnualMinCapacity' ][ 't' ] ) )
         for t in range( len( unique_min_cap_techs ) ):
             this_tech = unique_min_cap_techs[t]
             
@@ -3869,11 +3869,11 @@ if __name__ == '__main__':
         for iter_scen in local_application_iter:
             this_scenario_df = deepcopy( base_configuration_electrical.loc[ base_configuration_electrical['Scenario'].isin( [ iter_scen ] ) ] )
             #
-            set_list = list( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
+            set_list = sorted( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
             for l in range( len( set_list ) ):
                 this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Tech_Set'] == set_list[l] ]
                 #
-                param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+                param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
                 for p in range( len( param_list ) ):
                     this_scenario_tech_param_df = this_scenario_tech_df.loc[ this_scenario_tech_df['Parameter'] == param_list[p] ]
                     #
@@ -3952,7 +3952,7 @@ if __name__ == '__main__':
         this_scenario_df = deepcopy( base_configuration_smartGrid.loc[ base_configuration_smartGrid['Scenario'].isin( [ this_scenario_name ] ) ] )
         #
         
-        set_list = list( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
+        set_list = sorted( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
         for l in range( len( set_list ) ):
             this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Tech_Set'] == set_list[l] ]
             #
@@ -3966,7 +3966,7 @@ if __name__ == '__main__':
             #
             for t in range( len( tech_list ) ):
                 this_set = tech_list[t]
-                param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+                param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
                 for p in range( len( param_list ) ):
                     this_scenario_tech_param_df = this_scenario_tech_df.loc[ this_scenario_tech_df['Parameter'] == param_list[p] ]
                     #
@@ -3983,7 +3983,7 @@ if __name__ == '__main__':
                             emis_list = [i for i in list(set(stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ])) if 'CO2' in i]
                             for anemis in emis_list:
                                 this_param_indices_2 += [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ] ) if x == str( anemis ) ]
-                            this_param_indices = list(set(this_param_indices) & set(this_param_indices_2))
+                            this_param_indices = sorted(set(this_param_indices) & set(this_param_indices_2))
                             this_param_indices.sort()
 
                         this_param_values = deepcopy( stable_scenarios[ this_scenario_name ][ param_list[p] ]['value'][ this_param_indices[0]:this_param_indices[-1]+1 ] )
@@ -4023,7 +4023,7 @@ if __name__ == '__main__':
                             emis_list = [i for i in list(set(stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ])) if 'CO2' in i]
                             for anemis in emis_list:
                                 this_param_indices_2 += [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ] ) if x == str( anemis ) ]
-                            this_param_indices = list(set(this_param_indices) & set(this_param_indices_2))
+                            this_param_indices = sorted(set(this_param_indices) & set(this_param_indices_2))
                             this_param_indices.sort()
                         value_list = deepcopy( stable_scenarios[ smartGrid_Params_reference ][ param_list[p] ]['value'][ this_param_indices[0]:this_param_indices[-1]+1 ] )
                     #------------------------------
@@ -4037,7 +4037,7 @@ if __name__ == '__main__':
                             emis_list = [i for i in list(set(stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ])) if 'CO2' in i]
                             for anemis in emis_list:
                                 this_param_indices_2 += [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ] ) if x == str( anemis ) ]
-                            this_param_indices = list(set(this_param_indices) & set(this_param_indices_2))
+                            this_param_indices = sorted(set(this_param_indices) & set(this_param_indices_2))
                             this_param_indices.sort()
                         stable_scenarios[ this_scenario_name ][ param_list[p] ]['value'][ this_param_indices[0]:this_param_indices[-1]+1 ] = deepcopy( value_list )
 
@@ -4045,11 +4045,11 @@ if __name__ == '__main__':
         ''' MODIFYING *base_configuration_E_and_D* '''
         this_scenario_df = deepcopy( base_configuration_E_and_D.loc[ base_configuration_E_and_D['Scenario'].isin( [ this_scenario_name ] ) ] )
         #
-        set_list = list( set( this_scenario_df[ 'Set' ].tolist() ) )
+        set_list = sorted( set( this_scenario_df[ 'Set' ].tolist() ) )
         for l in range( len( set_list ) ):
             this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Set'] == set_list[l] ]
             #
-            param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+            param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
             for p in range( len( param_list ) ):
                 this_scenario_tech_param_df = this_scenario_tech_df.loc[ this_scenario_tech_df['Parameter'] == param_list[p] ]
                 #

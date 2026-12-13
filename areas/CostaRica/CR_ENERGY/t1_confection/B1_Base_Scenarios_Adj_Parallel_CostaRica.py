@@ -46,7 +46,7 @@ import platform
 We implement OSEMOSYS-CR in a csv based system for semi-automatic manipulation of parameters.
 '''
 def intersection_2(lst1, lst2): 
-    return list(set(lst1) & set(lst2))
+    return sorted(set(lst1) & set(lst2))
 #
 # new_value_list_rounded_2 = deepcopy( interp_max_cap_comment( new_value_list_rounded ) )
 def interp_max_cap_comment( x ):
@@ -507,7 +507,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
         this_var_techs = this_var_dict_out1['t']
         this_var_techs_unique = list( Fleet_Groups_inv.keys() )  # transport techs only
         this_var_years = this_var_dict_out1['y']
-        this_var_years_unique = list(set(this_var_dict_out1['y']))
+        this_var_years_unique = sorted(set(this_var_dict_out1['y']))
         this_var_years_unique.sort()
         aide_dict_accumnewcap = {}
         for t_aid in this_var_techs_unique:
@@ -518,7 +518,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
                 year_indices = \
                     [i for i, x in enumerate(this_var_years) if (y_aid in x )]
                 position_idx_list = \
-                    list(set(tech_indices) & set(year_indices))
+                    sorted(set(tech_indices) & set(year_indices))
                 if len(position_idx_list) != 0:
                     position_idx = position_idx_list[0]
                     this_value = float(this_var_dict_out1[this_var_out1][position_idx])
@@ -535,7 +535,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
         this_var_techs = this_var_dict_out2['t']
         this_var_techs_unique = list( Fleet_Groups_inv.keys() )  # transport techs only
         this_var_years = this_var_dict_out2['y']
-        this_var_years_unique = list(set(this_var_dict_out2['y']))
+        this_var_years_unique = sorted(set(this_var_dict_out2['y']))
         this_var_years_unique.sort()
         aide_dict_capitalcost = {}
         for t_aid in this_var_techs_unique:
@@ -546,7 +546,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
                 year_indices = \
                     [i for i, x in enumerate(this_var_years) if (y_aid in x )]
                 position_idx_list = \
-                    list(set(tech_indices) & set(year_indices))
+                    sorted(set(tech_indices) & set(year_indices))
                 if len(position_idx_list) != 0:
                     position_idx = position_idx_list[0]
                     this_value = float(this_var_dict_out2[this_var_out2][position_idx])
@@ -563,7 +563,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
         this_var_techs = this_var_dict_out3['t']
         this_var_techs_unique = list( Fleet_Groups_inv.keys() )  # transport techs only
         this_var_years = this_var_dict_out3['y']
-        this_var_years_unique = list(set(this_var_dict_out3['y']))
+        this_var_years_unique = sorted(set(this_var_dict_out3['y']))
         this_var_years_unique.sort()
         aide_dict_newcap = {}
         for t_aid in this_var_techs_unique:
@@ -574,7 +574,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
                 year_indices = \
                     [i for i, x in enumerate(this_var_years) if (y_aid in x )]
                 position_idx_list = \
-                    list(set(tech_indices) & set(year_indices))
+                    sorted(set(tech_indices) & set(year_indices))
                 if len(position_idx_list) != 0:
                     position_idx = position_idx_list[0]
                     this_value = float(this_var_dict_out3[this_var_out3][position_idx])
@@ -591,7 +591,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
         this_var_techs = this_var_dict_out4['t']
         this_var_techs_unique = list( Fleet_Groups_inv.keys() )  # transport techs only
         this_var_years = this_var_dict_out4['y']
-        this_var_years_unique = list(set(this_var_dict_out4['y']))
+        this_var_years_unique = sorted(set(this_var_dict_out4['y']))
         this_var_years_unique.sort()
         aide_dict_totalcap = {}
         for t_aid in this_var_techs_unique:
@@ -602,7 +602,7 @@ def data_processor( case, unpackaged_useful_elements, params ):
                 year_indices = \
                     [i for i, x in enumerate(this_var_years) if (y_aid in x )]
                 position_idx_list = \
-                    list(set(tech_indices) & set(year_indices))
+                    sorted(set(tech_indices) & set(year_indices))
                 if len(position_idx_list) != 0:
                     position_idx = position_idx_list[0]
                     this_value = float(this_var_dict_out4[this_var_out4][position_idx])
@@ -1172,7 +1172,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements, par
                     for i in range( 2, len(header_indices)-1 ):
                         if header_indices[i] == this_param_keys[pkey]:
                             this_set_element = this_scenario_data[ this_param ][ header_indices[i] ]
-                    this_set_element_unique_all.append( list( set( this_set_element ) ) )
+                    this_set_element_unique_all.append( sorted( set( this_set_element ) ) )
                 #
                 this_set_element_unique_1 = deepcopy( this_set_element_unique_all[0] )
                 #
@@ -1222,7 +1222,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements, par
                     for i in range( 2, len(header_indices)-1 ):
                         if header_indices[i] == this_param_keys[pkey]:
                             this_set_element = this_scenario_data[ this_param ][ header_indices[i] ]
-                            this_set_element_unique_all.append( list( set( this_set_element ) ) )
+                            this_set_element_unique_all.append( sorted( set( this_set_element ) ) )
                 #
                 this_set_element_unique_1 = deepcopy( this_set_element_unique_all[0] )
                 this_set_element_unique_2 = deepcopy( this_set_element_unique_all[1] )
@@ -1274,7 +1274,7 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements, par
                     for i in range(2, len(header_indices)-1):
                         if header_indices[i] == this_param_keys[pkey]:
                             this_set_element = this_scenario_data[this_param][header_indices[i]]
-                            this_set_element_unique_all.append(list(set(this_set_element)))
+                            this_set_element_unique_all.append(sorted(set(this_set_element)))
 
                 #
                 this_set_element_unique_1 = deepcopy(this_set_element_unique_all[0])
@@ -1291,12 +1291,12 @@ def function_C_mathprog( scen, stable_scenarios, unpackaged_useful_elements, par
                 long_list1 = this_scenario_data[this_param][this_param_keys[1]]
                 long_list2 = this_scenario_data[this_param][this_param_keys[2]]
                 concat_result = list(map(lambda x, y: x + '-' + y, long_list1, long_list2))
-                concat_result_set = list(set(concat_result))
+                concat_result_set = sorted(set(concat_result))
 
                 short_list1, short_list2 = \
                     zip(*(s.split('-') for s in concat_result_set))
-                short_list1_set = list(set(short_list1))
-                short_list2_set = list(set(short_list2))
+                short_list1_set = sorted(set(short_list1))
+                short_list2_set = sorted(set(short_list2))
 
                 for n1 in range(len(this_set_element_unique_1)):
                     # for n2 in range(len(this_set_element_unique_2)):
@@ -3252,22 +3252,22 @@ if __name__ == '__main__':
                 #
                 set_list_group_dict = params['set_list_group_dict']
                 #
-                set_list_group = list( set( this_scenario_df[ 'Set' ].tolist() ) )
+                set_list_group = sorted( set( this_scenario_df[ 'Set' ].tolist() ) )
                 #
                 unique_demand_list = []
                 unique_demand = {}
                 #
-                elasticity_Params_built_in_all = list(set(this_scenario_df['Built-in Parameter-Set'].tolist()))[0]
-                elasticity_Params_reference_all = list(set(this_scenario_df['Reference'].tolist()))[0]
-                elasticity_Params_method_all = list(set(this_scenario_df['Method'].tolist()))[0]
-                elasticity_Params_setIndex_all = list(set(this_scenario_df['Set_Index'].tolist()))[0]
+                elasticity_Params_built_in_all = sorted(set(this_scenario_df['Built-in Parameter-Set'].tolist()))[0]
+                elasticity_Params_reference_all = sorted(set(this_scenario_df['Reference'].tolist()))[0]
+                elasticity_Params_method_all = sorted(set(this_scenario_df['Method'].tolist()))[0]
+                elasticity_Params_setIndex_all = sorted(set(this_scenario_df['Set_Index'].tolist()))[0]
                 #
                 for l0 in range( len( set_list_group ) ):
                     this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Set'] == set_list_group[l0] ]
                     set_list = set_list_group_dict[set_list_group[l0]]
                     #
                     for l in range( len( set_list ) ):
-                        param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+                        param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
                         for p in range( len( param_list ) ):
                             this_scenario_tech_param_df = this_scenario_tech_df.loc[ this_scenario_tech_df['Parameter'] == param_list[p] ]
                             #
@@ -3302,8 +3302,8 @@ if __name__ == '__main__':
                 
         if params['Use_Transport_B1']:
             # This is necessary to lose the restrictions we already defined
-            unique_max_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
-            unique_low_lim_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
+            unique_max_cap_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
+            unique_low_lim_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
             ignore_techs = params['ignore_techs']
             rewrite_techs_maxcap = \
                 [e for e in unique_max_cap_techs 
@@ -3660,7 +3660,7 @@ if __name__ == '__main__':
                 if scenario_list[s] != params[LT.scenario('base')]:
                     cap_vars = params['cap_vars']
                     for cp in range( len( cap_vars ) ):
-                        all_sets = list( set( stable_scenarios[ scenario_list[s] ][ cap_vars[ cp ] ]['t'] ) )
+                        all_sets = sorted( set( stable_scenarios[ scenario_list[s] ][ cap_vars[ cp ] ]['t'] ) )
                         all_sets.sort()
                         ref_dict = deepcopy( stable_scenarios[ scenario_list[s] ][ cap_vars[ cp ] ] )
                         stable_scenarios[ scenario_list[s] ][ cap_vars[ cp ] ]['r'] = []
@@ -3948,9 +3948,9 @@ if __name__ == '__main__':
             _n4_keep = [ i not in set( _n4_idx ) for i in range( len( _n4_mc['t'] ) ) ]
             for _n4_k in ( 'r', 't', 'y', 'value' ):
                 _n4_mc[ _n4_k ] = [ x for x, k in zip( _n4_mc[ _n4_k ], _n4_keep ) if k ]
-        unique_residual_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'ResidualCapacity' ][ 't' ] ) )
-        unique_max_cap_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
-        unique_low_lim_techs = list( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
+        unique_residual_cap_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'ResidualCapacity' ][ 't' ] ) )
+        unique_max_cap_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'TotalAnnualMaxCapacity' ][ 't' ] ) )
+        unique_low_lim_techs = sorted( set( stable_scenarios[ scenario_list[s] ][ 'TotalTechnologyAnnualActivityLowerLimit' ][ 't' ] ) )
         #
         if params['Use_Transport_B1']:
             for g in range( len( transport_group_sets ) ): # this actually avoids the maxcap issue
@@ -4012,7 +4012,7 @@ if __name__ == '__main__':
                     _n4_mc['value'].append( params['default_val_params'][ 'TotalAnnualMaxCapacity' ] if _n4_fill[ _n4_tech ][ _n4_y ] else _n4_v[ _n4_y ] )
                 elif not _n4_fill[ _n4_tech ][ _n4_y ]:
                     _n4_mc['value'][ _n4_idx[ _n4_y ] ] = _n4_v[ _n4_y ]
-        unique_min_cap_techs = list(set(stable_scenarios[scenario_list[s]]['TotalAnnualMinCapacity']['t']))
+        unique_min_cap_techs = sorted(set(stable_scenarios[scenario_list[s]]['TotalAnnualMinCapacity']['t']))
         for t in range( len( unique_min_cap_techs ) ):
             this_tech = unique_min_cap_techs[t]
             
@@ -4109,7 +4109,7 @@ if __name__ == '__main__':
             # BLOCK 11: Integrate emission restriction
             if scenario_list[s] in list(set(base_configuration_emi_res['Scenario'].tolist())):
                 this_scenario_df = deepcopy(base_configuration_emi_res.loc[base_configuration_emi_res['Scenario'].isin([scenario_list[s]])])
-                set_list = list(set(this_scenario_df['Emission'].tolist()))
+                set_list = sorted(set(this_scenario_df['Emission'].tolist()))
                 for l in range(len(set_list)):
                     this_scenario_tech_df = this_scenario_df.loc[this_scenario_df['Emission'] == set_list[l]]
                     # Assuming you are only interested in the first row based on some condition, as your code suggests.
@@ -4167,11 +4167,11 @@ if __name__ == '__main__':
         for iter_scen in local_application_iter:
             this_scenario_df = deepcopy( base_configuration_electrical.loc[ base_configuration_electrical['Scenario'].isin( [ iter_scen ] ) ] )
             #
-            set_list = list( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
+            set_list = sorted( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
             for l in range( len( set_list ) ):
                 this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Tech_Set'] == set_list[l] ]
                 #
-                param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+                param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
                 for p in range( len( param_list ) ):
                     this_scenario_tech_param_df = this_scenario_tech_df.loc[ this_scenario_tech_df['Parameter'] == param_list[p] ]
                     #
@@ -4252,7 +4252,7 @@ if __name__ == '__main__':
         ''' MODIFYING *base_configuration_smartGrid* '''
         this_scenario_df = deepcopy( base_configuration_smartGrid.loc[ base_configuration_smartGrid['Scenario'].isin( [ this_scenario_name ] ) ] )
         #
-        set_list = list( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
+        set_list = sorted( set( this_scenario_df[ 'Tech_Set' ].tolist() ) )
         for l in range( len( set_list ) ):
             this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Tech_Set'] == set_list[l] ]
             #
@@ -4266,9 +4266,9 @@ if __name__ == '__main__':
             #
             for t in range( len( tech_list ) ):
                 this_set = tech_list[t]
-                param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+                param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
                 for p in range( len( param_list ) ):
-                    emission_list = list(set(this_scenario_tech_df['Emission_Set'].tolist()))
+                    emission_list = sorted(set(this_scenario_tech_df['Emission_Set'].tolist()))
                     for emis in emission_list:   
                         if type(emis)==str: 
                             this_scenario_tech_param_df = this_scenario_tech_df.loc[(this_scenario_tech_df['Parameter'] == param_list[p]) & (this_scenario_tech_df['Emission_Set'] == emis)]
@@ -4289,7 +4289,7 @@ if __name__ == '__main__':
                                            )) and param_list[p] == 'EmissionActivityRatio':
                                     this_param_indices_t = [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 't' ] ) if x == str( this_set ) ]
                                     this_param_indices_e = [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ] ) if x == str( emis ) ]
-                                    this_param_indices = list(set(this_param_indices_t) & set(this_param_indices_e))
+                                    this_param_indices = sorted(set(this_param_indices_t) & set(this_param_indices_e))
                                     this_param_indices.sort()
                                 else:
                                     this_param_indices = [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 't' ] ) if x == str( this_set ) ]
@@ -4338,7 +4338,7 @@ if __name__ == '__main__':
                                            )) and param_list[p] == 'EmissionActivityRatio':
                                     this_param_indices_t = [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 't' ] ) if x == str( this_set ) ]                                             
                                     this_param_indices_e = [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 'e' ] ) if x == str( emis ) ]
-                                    this_param_indices = list(set(this_param_indices_t) & set(this_param_indices_e))
+                                    this_param_indices = sorted(set(this_param_indices_t) & set(this_param_indices_e))
                                     this_param_indices.sort()
                                 else:
                                     this_param_indices = [ i for i, x in enumerate( stable_scenarios[ this_scenario_name ][ param_list[p] ][ 't' ] ) if x == str( this_set ) ]                                 
@@ -4348,11 +4348,11 @@ if __name__ == '__main__':
         ''' MODIFYING *base_configuration_E_and_D* '''
         this_scenario_df = deepcopy( base_configuration_E_and_D.loc[ base_configuration_E_and_D['Scenario'].isin( [ this_scenario_name ] ) ] )
         #
-        set_list = list( set( this_scenario_df[ 'Set' ].tolist() ) )
+        set_list = sorted( set( this_scenario_df[ 'Set' ].tolist() ) )
         for l in range( len( set_list ) ):
             this_scenario_tech_df = this_scenario_df.loc[ this_scenario_df['Set'] == set_list[l] ]
             #
-            param_list = list( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
+            param_list = sorted( set( this_scenario_tech_df[ 'Parameter' ].tolist() ) )
             for p in range( len( param_list ) ):
                 this_scenario_tech_param_df = this_scenario_tech_df.loc[ this_scenario_tech_df['Parameter'] == param_list[p] ]
                 #

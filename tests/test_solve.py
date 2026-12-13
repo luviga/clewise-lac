@@ -143,8 +143,93 @@ def test_lp_bounds_read():
 def test_glpk_infeasible_status():
     _need('glpsol')
     with tempfile.TemporaryDirectory() as d:
-        out, _ = _solve('glpk', INFEASIBLE, d)
+        out, r = _solve('glpk', INFEASIBLE, d)
         assert SV.header_of(out)[0] == 'UNDEFINED'
+        assert r.returncode == 1, (r.returncode, r.stderr)  # (b) an infeasible model does not count
+
+
+OLD_OPTIMAL = 'Problem:    model\nRows:       1\nColumns:    1\nNon-zeros:  1\nStatus:     OPTIMAL\n' \
+              'Objective:  cost = 52 (MINimum)\n\nEnd of output\n'
+
+
+def test_old_optimal_output_is_not_read_when_the_solver_cannot_start():
+    """(a) An OPTIMAL output and a conflict file left by an earlier solve sit beside a call of solve.py whose solver
+    is not on PATH: the call is reported FAILED in the solve log, exits 1, and the old files are gone."""
+    with tempfile.TemporaryDirectory() as d:
+        out = Path(d) / 'glpk_data_output.txt'
+        out.write_text(OLD_OPTIMAL, encoding='utf-8')
+        Path(str(out) + '.conflict.txt').write_text('old conflict\n', encoding='utf-8')
+        env = dict(os.environ, PATH=os.path.dirname(sys.executable), LAC_SOLVE_LOG=str(Path(d) / 'solve_log.csv'))
+        r = subprocess.run([sys.executable, '-I', str(HERE / 'clewise' / 'pipeline' / 'solve.py'), '-m', str(MODEL),
+                            '-d', str(DATA), '-o', str(out), '--table', str(_table(d, 'glpk'))],
+                           capture_output=True, text=True, env=env)
+        assert r.returncode == 1, (r.returncode, r.stderr)
+        assert not out.exists() and not Path(str(out) + '.conflict.txt').exists()
+        log = list(csv.DictReader(open(Path(d) / 'solve_log.csv', encoding='utf-8')))
+        assert [x['status'] for x in log] == ['FAILED'], log
+
+
+def stage4_with_one_failed_solve(folder):
+    """stage4_run.py's main on two solves of the small model (one feasible, one infeasible beside an OPTIMAL output
+    left by an earlier solve), with the plan and the model file of the tables replaced by these. Returns main's exit
+    code and the rows of its log."""
+    import stage4_run as R4
+    items = []
+    for name, src in (('OK', DATA), ('BAD', INFEASIBLE)):
+        f = Path(folder) / name / f'{name}.txt'
+        f.parent.mkdir(parents=True)
+        shutil.copy(src, f)
+        items.append(('opt', dict(model='SMALL', kind='transport', country='', path=''), name, '', f))
+    R4.output_of(items[1][4]).write_text(OLD_OPTIMAL, encoding='utf-8')
+    R4.plan = lambda root, steps, countries: items
+    R4.model_file = lambda root, m: MODEL
+    log = Path(folder) / 'stage4_log.csv'
+    rc = R4.main(['--root', str(folder), '--log', str(log)])
+    return rc, list(csv.DictReader(open(log, encoding='utf-8')))
+
+
+def test_stage4_run_exits_1_when_one_solve_fails():
+    """(c) The infeasible solve is recorded FAILED with an empty objective (the OPTIMAL output an earlier solve left
+    is not read), the feasible one OPTIMAL, and main exits 1."""
+    _need('glpsol')
+    _need('cplex')
+    with tempfile.TemporaryDirectory() as d:
+        rc, log = stage4_with_one_failed_solve(d)
+        got = {r['scenario']: (r['status'], r['objective']) for r in log}
+        assert rc == 1, (rc, log)
+        assert got['BAD'] == ('FAILED', '') and got['OK'][0] == 'OPTIMAL', got
+
+
+def test_run_stops_when_stage4_run_exits_1():
+    """(d) The Stage 4 step of run.py stops the run when stage4_run.py exits 1: run.py calls, in place of
+    stage4_run.py, a file that runs stage4_run.py's main on the solves of test (c) and exits with its code."""
+    _need('glpsol')
+    _need('cplex')
+    import importlib.util
+    from types import SimpleNamespace
+    spec = importlib.util.spec_from_file_location('lac_run_command', HERE / 'run.py')
+    RUN = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(RUN)
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / 'stage4_run.py').write_text(
+            'import sys\n'
+            f'sys.path.insert(0, {str(HERE / "tests")!r})\n'
+            'import test_solve as T\n'
+            f'sys.exit(T.stage4_with_one_failed_solve({str(Path(d) / "solves")!r})[0])\n', encoding='utf-8')
+        RUN.PIPE, RUN.PY = Path(d), sys.executable
+        r = RUN.Run.__new__(RUN.Run)
+        ws = RUN.LT.folder('workspace') / 'test_run_stops_when_stage4_run_exits_1'  # run.py names logs under the root
+        r.a, r.ws, r.env, r.jobs, r.ref_rows = SimpleNamespace(reference=''), ws, dict(os.environ), 1, []
+        ws.mkdir(parents=True, exist_ok=True)
+        r.stage4_files = lambda steps: [str(Path(d) / 'any.txt')]
+        try:
+            r.stage4_solve('stage4_solves', ['opt'])
+        except RUN.Stop as e:
+            assert 'stage4_solves exit 1' in str(e), e
+        else:
+            raise AssertionError('the run went on after stage4_run.py exit 1')
+        finally:
+            shutil.rmtree(ws, ignore_errors=True)
 
 
 def test_cplex_infeasible_status_and_conflict():
@@ -154,6 +239,7 @@ def test_cplex_infeasible_status_and_conflict():
         out, r = _solve('cplex', INFEASIBLE, d)
         out_g, _ = _solve('glpk', INFEASIBLE, d)
         assert SV.header_of(out) == SV.header_of(out_g) == ('UNDEFINED', '0')
+        assert r.returncode == 1, (r.returncode, r.stderr)  # (b) an infeasible model does not count
         conflict = Path(str(out) + '.conflict.txt')
         assert conflict.exists()
         text = conflict.read_text(encoding='utf-8')

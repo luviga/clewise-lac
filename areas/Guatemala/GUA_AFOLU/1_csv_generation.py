@@ -449,7 +449,7 @@ for ite in range(len(sce)):
                             header_name = S_DICT_sets_structure['initial'].index(header_indices[i])
                             header_index =S_DICT_sets_structure['set'][header_name]
                             this_set_element = df_param[header_index]
-                    this_set_element_unique_all.append( list( set( this_set_element ) ) )
+                    this_set_element_unique_all.append( sorted( set( this_set_element ) ) )
                 #
                 this_set_element_unique_1 = deepcopy( this_set_element_unique_all[0] )
                 #
@@ -509,7 +509,7 @@ for ite in range(len(sce)):
                             header_name = S_DICT_sets_structure['initial'].index(header_indices[i])
                             header_index =S_DICT_sets_structure['set'][header_name]
                             this_set_element = df_param[header_index]
-                            this_set_element_unique_all.append( list( set( this_set_element ) ) )
+                            this_set_element_unique_all.append( sorted( set( this_set_element ) ) )
                 #
                 this_set_element_unique_1 = deepcopy( this_set_element_unique_all[0] )
                 this_set_element_unique_2 = deepcopy( this_set_element_unique_all[1] )
