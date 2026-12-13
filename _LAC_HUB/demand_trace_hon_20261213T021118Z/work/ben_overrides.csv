@@ -1,0 +1,6 @@
+year,row_key,fuel_key,kbep,value_printed,pdf_page,note
+2022,AGR,LPG,0.05,0.05,123,AGRO SILVICULTURA Y PESCA row checked on the rendered page (printed p.111)
+2022,AGR,GSL,57.22,57.22,123,AGRO SILVICULTURA Y PESCA row checked on the rendered page (printed p.111)
+2022,AGR,DSL,125.79,125.79,123,AGRO SILVICULTURA Y PESCA row checked on the rendered page (printed p.111)
+2024,IND,GSL,113,113,142,INDUSTRIAL gasoline checked on the rendered page (printed p.131); the reader also caught the 1 of the next row
+2020,EXP,ELE,-284,-284,90,electricity exports checked on the rendered page (printed p.72)
