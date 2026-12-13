@@ -2,10 +2,11 @@
 
 usage: python -I build_tables.py
 
-Reads the clone (RD_ENERGY workbook and BAU compiled files), work/inventory_values.csv (scripts/inventory.py)
-and work/unsd_dr_long.csv (scripts/read_unsd.py). Writes in the job folder demand_basis.csv, loss_basis.csv,
-hydrocarbon_chain.csv, recalculation_candidates.csv, and in work/ history_check_long.csv, road_fuel_model.csv,
-rule_check.csv.
+Reads the clone (RD_ENERGY workbook and BAU compiled files), work/inventory_values.csv (scripts/inventory.py),
+work/cne_balance_long.csv and work/cne_sector_long.csv (scripts/read_cne.py, the national balance of the CNE) and
+work/unsd_dr_long.csv (scripts/read_unsd.py, kept only where the CNE does not publish the value). Writes in the job
+folder demand_basis.csv, history_check.csv, loss_basis.csv, hydrocarbon_chain.csv, recalculation_candidates.csv, and in
+work/ road_fuel_model.csv, rule_check.csv, cne_sector_vs_series.csv.
 """
 import csv
 import math
@@ -13,6 +14,10 @@ import os
 from collections import defaultdict
 
 import pandas as pd
+
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cne_values import CNE, CNE_MAP, CNE_ROW_LABEL, CNE_SERIES_ID, ROAD_FUELS  # noqa: E402
 
 JOB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(JOB))
@@ -83,6 +88,9 @@ UNSD_GROUPS = {
     "other consumers": ([("Other consumers", "Total energy")], ["E5TOTDSL", "E5TOTGSL", "E5TOTELE"]),
 }
 UNSD_PAGE = {2019: "bcf.pdf p.98-99", 2020: "bcf.pdf p.98-99", 2021: "bcf.pdf p.98-99", 2022: "bcf.pdf p.98-99"}
+# UNSD stays only where the CNE balance does not publish the value: the CNE books all jet fuel and aviation gasoline
+# under air transport and leaves its bunker row empty, so it has no domestic aviation line
+UNSD_FALLBACK = {"domestic aviation oil products"}
 
 E4_GROUP = {"PRI": "E6TDPASPRI", "PUB": "E6TDPASPUB", "TUR": "E6TDPASTUR", "HEA": "E6TDFREHEA", "LIG": "E6TDFRELIG"}
 # Operator (OC) Memoria Anual 2024, Tabla 38: transmission losses, percent of injections
@@ -148,6 +156,8 @@ def main():
         v = 0.0 if v == "" or (isinstance(v, float) and math.isnan(v)) else float(v)
         return sign * abs(v) / 1000.0, f"{row}/{col} {p}"
 
+    cne = CNE(WORK)
+
     # ---------------- transport fuel at the vehicle activity floors
     tr = low[low.TECHNOLOGY.str.startswith("TR")]
     road = defaultdict(float)
@@ -177,7 +187,24 @@ def main():
         b = vals[0] * PJ_PER_KTEP
         hist.append([code, 2018, "PEN 2018 base year", f"{tab}, {line}", r4(m), r4(b), r4(m - b),
                      "match" if ok(m, b) else "no match", "DR-PEN2022", f"{vals[0]} ktep x 0.041868 PJ/ktep"])
+    for code, spec in CNE_MAP.items():
+        for y in range(2018, 2025):
+            m = comp[code][y]
+            kind = "CNE balance" if y <= 2022 else "CNE balance, model projection year"
+            if spec is None:
+                hist.append([code, y, kind, "no such line in the CNE balance (nothing booked)", r4(m), 0.0, r4(m),
+                             "match" if ok(m, 0.0) else "no match", CNE_SERIES_ID if y <= 2022 else "", "none"])
+                continue
+            row, cols = spec
+            v, txt, sid, conv = cne.value(y, row, cols)
+            if v is None:
+                hist.append([code, y, kind, txt, r4(m), "", "", "not published", sid, ""])
+                continue
+            b = v / 1000.0
+            hist.append([code, y, kind, txt, r4(m), r4(b), r4(m - b), "match" if ok(m, b) else "no match", sid, conv])
     for gname, (cells, codes) in UNSD_GROUPS.items():
+        if gname not in UNSD_FALLBACK:
+            continue
         for y in range(2018, 2023):
             m = sum(comp[c][y] for c in codes)
             b, txt = 0.0, []
@@ -185,44 +212,57 @@ def main():
                 v, t = unsd(y, row, col)
                 b += v
                 txt.append(t)
-            hist.append(["+".join(codes), y, f"UNSD sum: {gname}", "; ".join(txt), r4(m), r4(b), r4(m - b),
-                         "match" if ok(m, b) else "no match", f"UNSD-EB{UNSD_ED[y]}", "TJ / 1000"])
-    # road fuel (E6 rows): oil products and natural gas at the vehicle floors against UNSD road and PEN carretero
-    for y in range(2018, 2023):
-        m = sum(v for (f, mo, yy), v in road.items() if yy == y and mo == "road" and f in ("DSL", "GSL", "LPG", "NGS"))
-        b1, t1 = unsd(y, "Road", "Oil Products")
-        b2, t2 = unsd(y, "Road", "Natural Gas")
-        hist.append(["E6 road rows", y, "UNSD sum: road oil products and natural gas", f"{t1}; {t2}", r4(m),
-                     r4(b1 + b2), r4(m - b1 - b2), "match" if ok(m, b1 + b2) else "no match", f"UNSD-EB{UNSD_ED[y]}",
-                     "model fuel at the vehicle activity lower limits"])
-    m18 = sum(v for (f, mo, yy), v in road.items() if yy == 2018 and mo == "road" and f in ("DSL", "GSL", "LPG", "NGS"))
+            hist.append(["+".join(codes), y, f"UNSD sum (international fallback): {gname}", "; ".join(txt), r4(m), r4(b),
+                         r4(m - b), "match" if ok(m, b) else "no match", f"UNSD-EB{UNSD_ED[y]}", "TJ / 1000"])
+    # road fuel (E6 rows): oil products and natural gas at the vehicle floors against the CNE road transport row
+    for y in range(2018, 2025):
+        m = sum(v for (f, mo, yy), v in road.items() if yy == y and mo == "road" and f in ROAD_FUELS)
+        v, txt, sid, conv = cne.value(y, "transporte carretero", list(ROAD_FUELS.values()))
+        hist.append(["E6 road rows", y, "CNE balance: road transport, diesel, gasoline, LPG and natural gas", txt, r4(m),
+                     r4(v / 1000), r4(m - v / 1000), "match" if ok(m, v / 1000) else "no match", sid,
+                     "model fuel at the vehicle activity lower limits; CNE " + conv])
+    m18 = sum(v for (f, mo, yy), v in road.items() if yy == 2018 and mo == "road" and f in ROAD_FUELS)
     b = PEN_ROAD[0] * PJ_PER_KTEP
     hist.append(["E6 road rows", 2018, "PEN 2018 base year", "Tabla 159, Carretero", r4(m18), r4(b), r4(m18 - b),
                  "match" if ok(m18, b) else "no match", "DR-PEN2022", f"{PEN_ROAD[0]} ktep x 0.041868"])
-    w(os.path.join(WORK, "history_check_long.csv"),
+    w(os.path.join(JOB, "history_check.csv"),
       ["rows", "year", "check", "balance_cell", "model_pj", "balance_pj", "difference_pj", "result", "source_id", "conversion"], hist)
 
     def hist_summary(code):
         parts, srcs = [], set()
+        mine = [h for h in hist if h[0] == code and h[2].startswith("CNE")]
+        if mine:
+            obs = [h for h in mine if h[1] <= 2022]
+            good = [h for h in obs if h[7] == "match"]
+            spec = CNE_MAP[code]
+            cell = (f"{CNE_ROW_LABEL[spec[0]]} / {' + '.join(spec[1])}" if spec else "no such line, nothing booked")
+            bad = "; ".join(f"{h[1]} {h[4]} vs {h[5]}" for h in obs if h[7] != "match")
+            parts.append(f"2018-2022 vs CNE balance ({cell}): {len(good)} of {len(obs)} years match"
+                         + (f"; no match (model vs CNE PJ): {bad}" if bad else ""))
+            pro = [h for h in mine if h[1] > 2022]
+            txt = []
+            for h in pro:
+                txt.append(f"{h[1]} {h[4]} vs not published" if h[7] == "not published" else f"{h[1]} {h[4]} vs {h[5]} ({h[7]})")
+            parts.append("2023-2024 model projection vs CNE observed: " + "; ".join(txt))
+            srcs.update(x for h in mine for x in h[8].split(";") if x)
         for h in hist:
             if h[2] == "PEN 2018 base year" and h[0] == code:
                 parts.append(f"2018 vs PEN {h[3]}: {h[7]} (model {h[4]} PJ, PEN {h[5]} PJ)")
                 srcs.add(h[8])
-        mine = [h for h in hist if h[2].startswith("UNSD") and code in h[0].split("+")]
-        if mine:
-            good = [h for h in mine if h[7] == "match"]
-            grp = mine[0][2].replace("UNSD sum: ", "")
-            many = len(mine[0][0].split("+")) > 1
-            bad = "; ".join(f"{h[1]} {h[4]} vs {h[5]}" for h in mine if h[7] != "match")
-            parts.append(f"2018-2022 vs UNSD {grp}{' (sum of ' + mine[0][0].replace('+', ', ') + ')' if many else ''}: "
-                         f"{len(good)} of {len(mine)} years match" + (f"; no match (model vs UNSD PJ): {bad}" if bad else ""))
-            srcs.update(h[8] for h in mine)
+        fb = [h for h in hist if h[2].startswith("UNSD") and code in h[0].split("+")]
+        if fb:
+            good = [h for h in fb if h[7] == "match"]
+            bad = "; ".join(f"{h[1]} {h[4]} vs {h[5]}" for h in fb if h[7] != "match")
+            parts.append(f"no CNE line (the CNE books all aviation fuel under air transport, bunker row empty); 2018-2022 vs UNSD "
+                         f"domestic aviation (sum of {fb[0][0].replace('+', ', ')}): {len(good)} of {len(fb)} years match"
+                         + (f"; no match (model vs UNSD PJ): {bad}" if bad else ""))
+            srcs.update(h[8] for h in fb)
         if code.startswith("E6") and code != "E6TRNOMOT":
-            road_h = [h for h in hist if h[0] == "E6 road rows"]
+            road_h = [h for h in hist if h[0] == "E6 road rows" and h[2].startswith("CNE")]
             good = [h for h in road_h if h[7] == "match"]
-            parts.append(f"road fuel at the vehicle floors (all road rows together): {len(good)} of {len(road_h)} checks match; "
-                         + "; ".join(f"{h[1]} {h[2].split(':')[0]} {h[4]} vs {h[5]}" for h in road_h))
-            srcs.update(h[8] for h in road_h)
+            parts.append(f"road fuel at the vehicle floors (all road rows together) vs CNE road transport: {len(good)} of "
+                         f"{len(road_h)} years match; " + "; ".join(f"{h[1]} {h[4]} vs {h[5]}" for h in road_h))
+            srcs.update(x for h in road_h for x in h[8].split(";") if x)
         return " | ".join(parts) if parts else "no balance line", ";".join(sorted(srcs))
 
     # ---------------- transport path and sector factors
@@ -325,7 +365,8 @@ def main():
                 cls = "method recoverable"
                 rule = "zero in every year"
                 if code.startswith("E5AGR"):
-                    note = "the UNSD balances show agriculture use of oil products and electricity in every year 2018-2022 (see history)"
+                    note = ("matches the CNE balance, which books no agriculture and fishing use (row Agro y pesca empty 2018-2022, "
+                            "no such sector in the 2023-2024 exports); the UN balances show some, the CNE is the source used")
             elif code in ("E5RESELE", "E5COMELE", "E5INDELE"):
                 v0 = vals[LAST_OBS]
                 good, worst = check_rule(code, lambda y: v0 * (1 + PEN_ELE_TOTAL_RATE / 100) ** (y - LAST_OBS), "PEN 3.41")
@@ -362,7 +403,7 @@ def main():
                     note += f"; PEN {tab[0]} {tab[1]} grows {pr:.2f} percent a year 2024-2036, the model {mr:.2f}"
                 psrc = "DR-BCRD-PIB"
         if hres == "no balance line" and code in ("E5INDHYD", "E5EXPKER"):
-            hres = "zero in the model; no balance line holds hydrogen use or kerosene exports in PEN or UNSD"
+            hres = "zero in the model; no balance line holds hydrogen use or kerosene exports in PEN or the CNE balance"
         row = ["RD_ENERGY", code, name, unit, mode, last, rate_txt, const, avg35, avg50, hres, hsrc, cls, rule, psrc,
                r4(val[2024]), r4(val[2035]), r4(val[2050]), r4(pj[2024]), r4(pj[2035]), r4(pj[2050]),
                r4(kt[2024]), r4(kt[2035]), r4(kt[2050]), note]
@@ -386,22 +427,25 @@ def main():
         tot = (1 - 1 / (rt * rd)) * 100
         oc = OC_TRANS.get(y)
         pen = PEN_BILLED.get(y)
-        un_l = ""
-        if y in UNSD_ED:
-            loss, _ = unsd(y, "Losses", "Electricity")
-            fin, _ = unsd(y, "Final consumption", "Electricity")
-            own, _ = unsd(y, "Energy industries own use", "Electricity")
-            un_l = round(abs(loss) / (abs(loss) + abs(fin) + abs(own)) * 100, 2)
+        cne_l, cne_gwh = "", ""
+        if y in cne.loss_gwh:
+            lo_tj = cne.loss_gwh[y] * cne.fac["electricidad"]
+            fin = cne.elec_final_tj(y)
+            cne_l = round(lo_tj / (lo_tj + fin) * 100, 2)
+            cne_gwh = round(cne.loss_gwh[y], 1)
         lrows.append([y, rt, rd, round(lt, 2), round(ld, 2), round(tot, 2), oc if oc is not None else "",
                       round(lt - oc, 2) if oc is not None else "",
                       100 - pen if pen else ("27 (2019, text)" if y == 2019 else ""),
-                      round(ld - (100 - pen), 2) if pen else "", un_l,
+                      round(ld - (100 - pen), 2) if pen else "", cne_gwh, cne_l,
+                      round(tot - cne_l, 2) if cne_l != "" else "",
                       "observed" if y <= 2024 else "held after the last observed year, no source",
-                      "DR-OC2024" + (";DR-PEN2022" if pen else "") + (f";UNSD-EB{UNSD_ED[y]}" if y in UNSD_ED else "") if y <= 2024 else ""])
+                      "DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE" + (";DR-CNE-SIEDO-SERIES" if y <= 2022 else "")
+                      + (";DR-PEN2022" if pen else "") if y <= 2024 else ""])
     w(os.path.join(JOB, "loss_basis.csv"),
       ["year", "ele_trans_ratio", "ele_dist_ratio", "model_trans_loss_pct_of_input", "model_dist_loss_pct_of_input",
        "model_total_loss_pct_of_input", "oc_transmission_loss_pct_of_injections", "diff_trans_pts",
-       "edes_unbilled_pct_of_energy_bought", "diff_dist_vs_unbilled_pts", "unsd_electricity_losses_pct_of_available",
+       "edes_unbilled_pct_of_energy_bought", "diff_dist_vs_unbilled_pts", "cne_technical_losses_gwh",
+       "cne_technical_losses_pct_of_final_use_plus_losses", "diff_total_vs_cne_technical_pts",
        "status", "source_ids"], lrows)
 
     # ---------------- hydrocarbon chain
@@ -419,18 +463,47 @@ def main():
             hrows.append([y, "model", f"{t} upper limit (PJ output)", r4(ref[t][1].get(y)), "", "B1 BAU TotalTechnologyAnnualActivityUpperLimit", ""])
         hrows.append([y, "model", "refinery output at lower limits, four products (PJ)", r4(tot_lo), "", "sum", ""])
         hrows.append([y, "model", "crude input at lower limits (PJ, 1.276 crude per unit of product)", r4(tot_lo * crude_ratio), "", "InputActivityRatio REF_*", ""])
-        if y in UNSD_ED:
-            cr, tc = unsd(y, "Oil refineries", "Primary Oil")
-            pr_, tp = unsd(y, "Oil refineries", "Oil Products")
-            hrows.append([y, "UNSD", "oil refineries crude input (PJ)", r4(abs(cr)), tc, f"UNSD-EB{UNSD_ED[y]}", r4(tot_lo * crude_ratio - abs(cr))])
-            hrows.append([y, "UNSD", "oil refineries oil products output (PJ)", r4(pr_), tp, f"UNSD-EB{UNSD_ED[y]}", r4(tot_lo - pr_)])
-            for lab, codes, (row, col) in (("exports natural gas", ["E5EXPNGS"], ("Exports", "Natural Gas")),
-                                           ("exports oil products", ["E5EXPKER"], ("Exports", "Oil Products")),
-                                           ("international aviation bunkers (oil products)", [], ("International aviation bunkers", "Oil Products"))):
-                b, tb = unsd(y, row, col)
+        if y <= 2022:
+            sv = cne.sv
+            cr = abs(sv.get((y, "refineria", "petroleo crudo"), 0.0)) / 1000
+            hrows.append([y, "CNE", "refinery crude input (PJ)", r4(cr), f"Refineria / Petroleo crudo {cr * 1000:.1f} TJ",
+                          CNE_SERIES_ID, r4(tot_lo * crude_ratio - cr)])
+            out_all = sum(v for (yy, rr, cc), v in sv.items() if yy == y and rr == "refineria" and cc not in
+                          ("petroleo crudo", "energia primaria", "energia secundaria", "total") and v > 0) / 1000
+            hrows.append([y, "CNE", "refinery output, all products incl. refinery gas (PJ)", r4(out_all),
+                          "Refineria / sum of product columns", CNE_SERIES_ID, r4(tot_lo - out_all)])
+            for t, col in (("REF_DSL", "diesel"), ("REF_GSL", "gasolinas"), ("REF_LPG", "gas licuado de petroleo"),
+                           ("REF_FOI", "fuel oil"), ("no model process", "avtur"), ("no model process", "querosene"),
+                           ("no model process", "gases de refineria")):
+                v = sv.get((y, "refineria", col), 0.0) / 1000
+                lo_t = ref[t][0].get(y) if t in ref else None
+                hrows.append([y, "CNE", f"refinery output of {col} (PJ), model {t}", r4(v), f"Refineria / {col} {v * 1000:.1f} TJ",
+                              CNE_SERIES_ID, r4(lo_t - v) if lo_t is not None else "the model has no refinery output of this product"])
+            for lab, codes, col in (("exports natural gas", ["E5EXPNGS"], "gas natural"),
+                                    ("exports of oil products (querosene, avtur, diesel, fuel oil, gasolinas, LPG)", ["E5EXPKER"], None)):
+                if col:
+                    b = sv.get((y, "exportacion", col), 0.0) / 1000
+                    txt = f"Exportacion / {col} {b * 1000:.1f} TJ"
+                else:
+                    b = sum(sv.get((y, "exportacion", c), 0.0) for c in ("querosene", "avtur", "diesel", "fuel oil", "gasolinas",
+                                                                       "gas licuado de petroleo")) / 1000
+                    txt = "Exportacion / oil product columns: nothing booked" if not b else f"Exportacion / oil products {b * 1000:.1f} TJ"
                 m = sum(comp[c][y] for c in codes)
-                hrows.append([y, "UNSD", f"{lab} (PJ)", r4(abs(b)), tb, f"UNSD-EB{UNSD_ED[y]}",
-                              r4(m - abs(b)) if codes else "no export demand in the model"])
+                hrows.append([y, "CNE", f"{lab} (PJ)", r4(b), txt, CNE_SERIES_ID, r4(m - b)])
+            av = sv.get((y, "transporte aereo", "avtur"), 0.0) / 1000
+            hrows.append([y, "CNE", "air transport avtur, domestic and international together (PJ)", r4(av),
+                          f"Transporte aereo / avtur {av * 1000:.1f} TJ; Bunker row empty", CNE_SERIES_ID,
+                          "the CNE has no domestic or bunker split"])
+            b, tb = unsd(y, "International aviation bunkers", "Oil Products")
+            hrows.append([y, "UNSD (international fallback)", "international aviation bunkers (oil products, PJ)", r4(abs(b)), tb,
+                          f"UNSD-EB{UNSD_ED[y]}", "no export or bunker demand in the model; the CNE has no bunker value"])
+        else:
+            v, txt, sid, conv = cne.value(y, "exportacion", ["gas natural"])
+            hrows.append([y, "CNE", "exports natural gas (PJ)", r4(v / 1000), txt + f"; {conv}", sid,
+                          r4(comp["E5EXPNGS"][y] - v / 1000)])
+            hrows.append([y, "CNE", "refinery crude input and output (PJ)", "", "not in the exports read: the series export "
+                          "ends in 2022 and the copy of the hydrocarbon centre balance found was edited after export",
+                          "", "not checked"])
     # domestic use of each forced product, 2021 (final demand rows plus road and rail fuel at the vehicle floors)
     for prod, t in (("DSL", "REF_DSL"), ("GSL", "REF_GSL"), ("LPG", "REF_LPG"), ("FOI", "REF_FOI")):
         rows_ = [c for c in comp if c.startswith("E5") and c.endswith(prod)]
@@ -451,6 +524,16 @@ def main():
 
     # ---------------- candidates
     crows = []
+
+    def base_obs(code, vals):
+        """last observed value: CNE 2024 where the sector exports publish it, else the 2022 balance value"""
+        spec = CNE_MAP.get(code)
+        if spec:
+            v = cne.value(2024, spec[0], spec[1])[0]
+            if v is not None:
+                return v / 1000, 2024, "the CNE 2024 value"
+        return vals[2022], 2022, "the 2022 balance value"
+
     for code, vals, kt, row in cand:
         k50 = kt[2050] or 0.0
         k35 = kt[2035] or 0.0
@@ -462,17 +545,18 @@ def main():
         if code in PEN and vals:
             tab = PEN[code]
             pr = cagr(tab[2][0], tab[2][3], 18)
-            method = (f"grow the 2022 balance value at the PEN tendential rate of its own line ({tab[0]} {tab[1]}, {pr:.2f} percent a year "
+            b0, y0, lab = base_obs(code, vals)
+            method = (f"grow {lab} ({b0:.4f} PJ) at the PEN tendential rate of its own line ({tab[0]} {tab[1]}, {pr:.2f} percent a year "
                       "2018-2036), held after 2036")
-            p35 = vals[2022] * (1 + pr / 100) ** 13
-            p50 = vals[2022] * (1 + pr / 100) ** 28
-            srcs = "DR-PEN2022"
+            p35 = b0 * (1 + pr / 100) ** min(2035 - y0, 2036 - y0)
+            p50 = b0 * (1 + pr / 100) ** (2036 - y0)
+            srcs = "DR-PEN2022;" + ("DR-CNE-SIEDO-SERIES" if y0 == 2022 else row[11])
         elif code in ("E5TACKER", "E5TACGSL") and vals:
             pr = cagr(PEN_AVTUR[0], PEN_AVTUR[3], 18)
-            method = (f"grow the 2022 balance value at the PEN tendential rate of AvTur ({pr:.2f} percent a year 2018-2036, Tabla 157; "
-                      "the PEN line includes international aviation)")
+            method = (f"grow the 2022 model value (the CNE has no domestic aviation line) at the PEN tendential rate of AvTur "
+                      f"({pr:.2f} percent a year 2018-2036, Tabla 157; the PEN line includes international aviation), held after 2036")
             p35 = vals[2022] * (1 + pr / 100) ** 13
-            p50 = vals[2022] * (1 + pr / 100) ** 28
+            p50 = vals[2022] * (1 + pr / 100) ** 14
             srcs = "DR-PEN2022"
         elif code.startswith("E6") and vals:
             pr = cagr(PEN_ROAD[0], PEN_ROAD[3], 18)
@@ -481,23 +565,83 @@ def main():
                 g *= 1 + BCRD_TRANSPORT[y] / 100
             v25 = vals[2018] * g
             p35 = v25 * (1 + pr / 100) ** 10
-            p50 = v25 * (1 + pr / 100) ** 25
+            p50 = v25 * (1 + pr / 100) ** 11
             method = ("grow the 2018 base with BCRD real transport and storage value added 2019-2025 (elasticity 1), then at the PEN "
                       f"tendential rate of road transport energy ({pr:.2f} percent a year 2018-2036, Tabla 159), held after 2036; "
                       "the 2018 base itself still needs a published pkm or tkm figure")
             srcs = "DR-BCRD-PIB;DR-PEN2022"
         elif code == "E5EXPNGS":
-            method = "no official projection of natural gas re-exports found; hold at the 2022 balance value until one is published"
-            p35, p50 = vals[2022], vals[2022]
+            b0, y0, lab = base_obs(code, vals)
+            method = (f"no official projection of natural gas re-exports found; set 2023 and 2024 to the CNE values and hold {lab} "
+                      f"({b0:.4f} PJ) until one is published")
+            p35, p50 = b0, b0
+            srcs = "DR-CNE-SIEDO-HCEXP"
         elif not vals:
             method = "check the base-year fleet, occupancy and distance against DGII vehicle statistics and the transport survey"
         crows.append([code, round(k50, 1) if vals else "", round(k35, 1) if vals else "", cur, row[24] or row[13], method, r4(p35) if p35 != "" else "",
                       r4(p50) if p50 != "" else "", srcs, row[13]])
+    # rows whose observed years 2018-2022 differ from the CNE balance (whatever their projection class)
+    CNE_EXTRA = {
+        "E5INDCOA": ("; the CNE books 137.82 thousand t of coal in cement and ceramics in 2022 (143.26 in 2023, 154.72 in 2024) and "
+                     "0.66 thousand t in sugar mills; the model's 2022 value equals the sugar mills alone"),
+        "E5INDBIM": ("; the CNE 2022 value is firewood 89.64 thousand t plus bagasse 709.38 thousand bep (sugar mills); the model's "
+                     "2022 value is 1.22 PJ higher"),
+        "E5EXPBIM": "; the CNE books charcoal exports in 2018 only (the renewables export report ends in 2018 with 2.53 thousand t)",
+    }
+    done = {c[0] for c in crows}
+    for code, spec in CNE_MAP.items():
+        if not spec:
+            continue
+        bad = [h for h in hist if h[0] == code and h[2] == "CNE balance" and h[7] == "no match"]
+        if not bad:
+            continue
+        if code in done:
+            i = [c[0] for c in crows].index(code)
+            r_ = crows[i]
+            r_[4] = ("observed years differ from the CNE balance: " + "; ".join(f"{h[1]} model {h[4]} vs CNE {h[5]} PJ" for h in bad)
+                     + (CNE_EXTRA.get(code, "")) + "; " + r_[4])
+            r_[5] = "set " + ", ".join(str(h[1]) for h in bad) + " to the CNE values; " + r_[5]
+            t = tech_of.get(code)
+            e50 = ef.get(t, {}).get(2050, 0.0)
+            if e50 and r_[7] != "":
+                r_[9] = (f"at the model's emission factor the proposal gives {float(r_[7]) * e50 * 1000:.1f} kt CO2e in 2050 against "
+                         f"{r_[1]} now; " + r_[9])
+            continue
+        vals = comp[code]
+        t = tech_of.get(code)
+        efy = {y: ef.get(t, {}).get(y, 0.0) for y in (2035, 2050)}
+        obs = {y: cne.value(y, spec[0], spec[1])[0] for y in range(2018, 2025)}
+        b24 = obs[2024] / 1000 if obs[2024] is not None else obs[2022] / 1000
+        if code in PEN and b24 > 0:
+            tab = PEN[code]
+            pr = cagr(tab[2][0], tab[2][3], 18)
+            p35, p50 = b24 * (1 + pr / 100) ** 11, b24 * (1 + pr / 100) ** 12
+            meth = (f"set 2018-2024 to the CNE values ({', '.join(f'{y} {obs[y] / 1000:.4f}' for y in range(2018, 2025) if obs[y] is not None)} PJ), "
+                    f"then grow the 2024 value at the PEN tendential rate of its own line ({tab[0]} {tab[1]}, {pr:.2f} percent a year "
+                    "2018-2036), held after 2036")
+            srcs = "DR-CNE-SIEDO-SERIES;" + ";".join(sorted({x for h in hist if h[0] == code and h[1] > 2022 for x in h[8].split(";") if x})) + ";DR-PEN2022"
+        else:
+            p35 = p50 = b24
+            meth = (f"set 2018-2024 to the CNE values ({', '.join(f'{y} {obs[y] / 1000:.4f}' for y in range(2018, 2025) if obs[y] is not None)} PJ) "
+                    "and hold the 2024 value until an official projection is published")
+            srcs = "DR-CNE-SIEDO-SERIES;" + ";".join(sorted({x for h in hist if h[0] == code and h[1] > 2022 for x in h[8].split(";") if x}))
+        k50 = vals[2050] * efy[2050] * 1000
+        k35 = vals[2035] * efy[2035] * 1000
+        cur = f"2022 {vals[2022]:.4f}, 2024 {vals[2024]:.4f}, 2030 {vals[2030]:.4f}, 2035 {vals[2035]:.4f}, 2050 {vals[2050]:.4f} (PJ)"
+        known = "observed years differ from the CNE balance: " + "; ".join(f"{h[1]} model {h[4]} vs CNE {h[5]} PJ" for h in bad)
+        known += CNE_EXTRA.get(code, "")
+        note = (f"at the model's emission factor the proposal gives {p50 * efy[2050] * 1000:.1f} kt CO2e in 2050 against {k50:.1f} now"
+                if efy[2050] else "no emission factor on this row in the model")
+        crows.append([code, round(k50, 1), round(k35, 1), cur, known, meth, r4(p35), r4(p50), srcs, note])
+
     # loss steps
     crows.append(["ELE_DIST (distribution loss step)", "", "", "ratio 1.1483 in 2018, 1.1313 in 2019, 1.1337 in 2020, 1.1189 from 2021 to 2050 (10.6 percent of input from 2021)",
-                  "the CNE balance books only technical losses of the SENI as losses and adds non-technical losses (unbilled energy) to residential, commercial and industrial consumption, so the step should hold technical losses only; the model's transmission and distribution steps together lose 12.1 percent of generation from 2021, the UNSD balances 9.7 to 13.0 percent (2018-2022); no published technical distribution loss by year was read (the distributors' total losses, 27 percent in 2019, include non-technical losses); the held ratio after 2024 has no source",
-                  "set the two steps so that their combined loss equals the balance's technical losses row of each observed year (CNE matrix), less the operator's transmission share, and hold the last observed year",
-                  "", "", "DR-SIEN-MET;DR-OC2024;UNSD-EB2022;DR-PEN2022", "not sized in kt: the losses are met by generation, whose emissions sit in the power sector"])
+                  "the CNE balance books only technical losses of the SENI as losses and adds non-technical losses (unbilled energy) to residential, commercial and industrial consumption, so the step should hold technical losses only; "
+                  "the model's transmission and distribution steps together lose " + ", ".join(f"{l[5]}" for l in lrows if l[0] <= 2024)
+                  + " percent of grid input 2018-2024; the CNE technical losses are " + ", ".join(f"{l[11]}" for l in lrows if l[0] <= 2024)
+                  + " percent of final use plus losses (2023 and 2024 drop to about 2,100 GWh from about 3,000 GWh in 2022); the distributors' total losses (27 percent in 2019) include non-technical losses; the held ratio after 2024 has no source",
+                  "set the two steps so that their combined loss equals the CNE technical losses of each observed year 2018-2024 (sieDO Perdidas de electricidad), less the operator's transmission share, and hold the 2024 value",
+                  "", "", "DR-SIEN-MET;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE;DR-CNE-SIEDO-SERIES;DR-OC2024;DR-PEN2022", "not sized in kt: the losses are met by generation, whose emissions sit in the power sector"])
     crows.append(["ELE_TRANS (transmission loss step)", "", "", "ratio 1.0165 in every year (1.62 percent of input)",
                   "operator (OC) Tabla 38: 1.82, 1.90, 1.75, 1.82, 1.60, 1.71, 1.73 percent of injections 2018-2024; the model sits 0.0 to 0.3 points below; the held ratio after 2024 has no source",
                   "set the ratio from the operator's 2018-2024 mean (1.76 percent, ratio 1.0179) and hold it",
@@ -509,7 +653,7 @@ def main():
     w(os.path.join(JOB, "recalculation_candidates.csv"),
       ["rank", "row_or_step", "kt_co2e_2050_model_factor", "kt_co2e_2035_model_factor", "current_path", "what_is_known",
        "plain_method_from_official_sources", "proposed_2035", "proposed_2050", "source_ids", "note"],
-      [[i + 1] + r[:9] + [("proposed values in the row's own unit; " + r[9]) if r[7] != "" else r[9]] for i, r in enumerate(crows)])
+      [[i + 1] + r[:8] + [";".join(dict.fromkeys(x for x in str(r[8]).split(";") if x))] + [("proposed values in the row's own unit; " + r[9]) if r[7] != "" else r[9]] for i, r in enumerate(crows)])
 
     print("rows", len(out), "classes", pd.Series([o[12] for o in out]).value_counts().to_dict(),
           "modes", pd.Series([o[4] for o in out]).value_counts().to_dict())

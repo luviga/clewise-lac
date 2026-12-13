@@ -37,27 +37,68 @@ SOURCES = [
      "hacienda/MFMP-2026-2030-Abril-2026-vf.pdf",
      "PDF p.46 Cuadro 5 Panorama macroeconomico 2026-2030, row Crecimiento del PIB real (2.12, 3.75, 5.00, 5.00, 5.00, 5.00)"],
 ]
+SIEDO = "https://sien.cne.gob.do/WebForms/Reportes/"
+CNE_I = "Comision Nacional de Energia (CNE), Sistema de Informacion Energetica Nacional (sieDO)"
+SOURCES += [
+    ["DR-CNE-SIEDO-SERIES", "Series de oferta y demanda, Republica Dominicana 2000-2022 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteOD.aspx?subsectorId=0&or=720&ss=2&v=1",
+     "cne/siedo/Series de oferta y demanda 20260310190057525.xlsx",
+     "one block per year 2018-2022, terajoules: rows Residencial, Comercial servicios y publico, Industrial, Construccion y otros, "
+     "Transporte carretero, Transporte aereo, Exportacion, Refineria, Perdidas tecnicas, Consumo final; columns by energy source"],
+    ["DR-CNE-SIEDO-MATRIX", "Matriz de balance energetico, Republica Dominicana 2000-2022 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteBalanceEnergetico.aspx?or=600&ss=2&v=1",
+     "cne/siedo/Matriz de balance energetico 20260310185723394.xlsx",
+     "sheets 2018-2022, terajoules; read to check the series: equal in all 2,199 values 2018-2022"],
+    ["DR-CNE-SIEDO-ELE", "Electrico, Consumo por sectores, Republica Dominicana 2000-2024 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteDato6.aspx?escenarioid=1&subsectorid=2&areaid=1&oc=44&or=596&ss=2&v=1",
+     "cne/siedo/Electrico - Consumo por sectores 2026031019161745.xlsx",
+     "one block per year and sector, Consumo final neto, GWh; years 2023 and 2024; CNE factor 3.598240 TJ per GWh"],
+    ["DR-CNE-SIEDO-HC", "Hidrocarburos, Consumo por sectores, Republica Dominicana 2000-2024 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteDato6.aspx?escenarioid=1&subsectorid=1&areaid=1&oc=32&or=558&ss=2&v=1",
+     "cne/siedo/Hidrocarburos - Consumo por sectores 20260310194327716.xlsx",
+     "one block per year and sector, Consumo final neto, thousand barrels (natural gas million m3); years 2023 and 2024; "
+     "CNE factors in TJ per thousand barrels: diesel 5.815202, gasolinas 5.187575, LPG 3.890699, querosene and avtur 5.564536, "
+     "fuel oil 5.983144; natural gas 34.727201 TJ per million m3"],
+    ["DR-CNE-SIEDO-COAL", "Carbon mineral, Consumo por sectores, Republica Dominicana 2000-2024 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteDato6.aspx?escenarioid=1&subsectorid=3&areaid=1&oc=72&or=566&ss=2&v=1",
+     "cne/siedo/Coke - Consumo por sectores 20260310190840203.xlsx",
+     "one block per year and sector, thousand t of coal and petroleum coke; years 2023 and 2024; CNE factors 29.287765 (coal) "
+     "and 28.451517 (petroleum coke) TJ per thousand t"],
+    ["DR-CNE-SIEDO-REN", "Renovables, Consumo por sectores, Republica Dominicana 2000-2024 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "SistemaNumerico.aspx?ss=2",
+     "cne/siedo/Renovables - Consumo por sectores 20260310194649329.xlsx",
+     "menu Oferta y demanda, Renovables, Consumo por sectores (the item was no longer in the menu read for this job); one block per "
+     "year and sector; years 2023 and 2024; CNE factors 15.062151 (firewood) and 28.867579 (charcoal) TJ per thousand t, "
+     "5.806556 TJ per thousand bep (bagasse)"],
+    ["DR-CNE-SIEDO-LOSS", "Electrico, Perdidas de electricidad, Republica Dominicana 2000-2024 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteDato3.aspx?oc=45&or=595&ss=2&v=1",
+     "cne/siedo/Electrico - Perdidas de electricidad 20260310191708741.xlsx",
+     "row Perdidas tecnicas de electricidad, GWh, columns 2018-2024"],
+    ["DR-CNE-SIEDO-HCEXP", "Hidrocarburos, Exportacion, Republica Dominicana 2016-2024 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteDato3.aspx?oc=743&or=748&ss=2&v=1",
+     "cne/siedo/Hidrocarburos - Exportacion 20260310194448407.xlsx",
+     "row Gas Natural, annual columns 2018-2024, million m3 (2023: 1.621, 2024: 0.720)"],
+    ["DR-CNE-SIEDO-RENEXP", "Renovables, Exportacion, Republica Dominicana 2012-2018 (sieDO export of 10 March 2026)", CNE_I,
+     "national official", 2026, SIEDO + "ReporteDato3.aspx?oc=746&or=750&ss=2&v=1",
+     "cne/siedo/Renovables - Exportacion 20260310194705107.xlsx",
+     "Carbon Vegetal, Volumen total, thousand t; the report ends in 2018 (2.53 thousand t); no charcoal exports after 2018"],
+]
 for ed, yrs in ((2019, "2018 and 2019"), (2020, "2019 and 2020"), (2021, "2020 and 2021"), (2022, "2021 and 2022")):
     SOURCES.append([f"UNSD-EB{ed}", f"{ed} Energy Balances (countries C to F)", "United Nations Statistics Division",
                     "international official", ed, UNSD_URL.format(ed=ed),
                     f"unsd/UNSD_EB{ed}_bcf.pdf",
-                    f"Dominican Republic, printed p.98-99 (PDF p.43-44), terajoules, data years {yrs}"])
+                    f"Dominican Republic, printed p.98-99 (PDF p.43-44), terajoules, data years {yrs}; used only for domestic "
+                    "aviation and aviation bunkers, which the CNE balance does not separate"])
 
 MANUAL = [
     ["https://sien.cne.gob.do/WebForms/Reportes/ReporteBalanceEnergetico.aspx?or=600&ss=2&v=1",
-     "Matriz de balance energetico 2018 to 2024 (CNE, sieDO), export to Excel in 10^3 bep or J",
-     "the row-by-row history check of every E5 row against the national balance for 2018-2022 (the source the model documentation names "
-     "through SieLAC) and the observed 2023-2024 values; the report server answered HTTP 473 to every request from this machine and "
-     "the site asks for sign-in for updated data"],
-    ["https://sien.cne.gob.do/WebForms/Reportes/ReporteOD.aspx?subsectorId=0&or=720&ss=2&v=1",
-     "Series de oferta y demanda (CNE, sieDO), rows Actividad, columns Energetico, one year at a time",
-     "same values as the matrix, by sector and fuel; same HTTP 473 failure"],
-    ["https://sielac.olade.org/WebForms/Reportes/ReporteBalanceEnergetico.aspx?or=600&ss=2&v=1",
-     "OLADE SieLAC Matriz de balance energetico, Republica Dominicana 2018-2022",
-     "the international copy of the CNE balance that the model documentation cites; years after 2010 need sign-in"],
-    ["https://cne.gob.do/documentos/tecnicos/estudio-energetico/",
-     "Balance Nacional de Energia Neta publications of the CNE, if listed in this document library",
-     "a downloadable national balance per year; the document list did not load for scripts or the browser pane"],
+     "Matriz de balance energetico 2023 and 2024 (CNE, sieDO), export to Excel in TJ",
+     "industrial fuel oil 2023-2024 (no fuel oil block in the hydrocarbon sector export after 2022) and the refinery rows 2023-2024; "
+     "the exports read end in 2022; the report server answered HTTP 473 to every request from this machine"],
+    ["https://sien.cne.gob.do/WebForms/Reportes/ReporteBalanceCentros.aspx?oc=33&or=556&ss=2&v=1",
+     "Hidrocarburos, Balance por centros 2018-2024 (CNE, sieDO), as exported",
+     "refinery crude input and product output 2023-2024 against the model REF_* limits; the copy found was edited after export, "
+     "so it was not used"],
 ]
 
 

@@ -13,6 +13,7 @@ import openpyxl
 JOB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_tables as bt  # noqa: E402
+from cne_values import CNE, CNE_AGG, CNE_MAP, ROAD_FUELS  # noqa: E402
 
 DL = os.path.join(JOB, "downloads")
 FORBIDDEN = ("readthedocs", "github.com", "_LAC_HUB", "xlsx'", "A-O_", "B1_", "A2_")
@@ -43,7 +44,7 @@ def main():
 
     src = {r["source_id"]: r for r in csv.DictReader(open(os.path.join(JOB, "sources.csv"), encoding="utf-8"))}
     used = set()
-    for fn in ("demand_basis.csv", "loss_basis.csv", "gdp_basis.csv", "recalculation_candidates.csv", "hydrocarbon_chain.csv"):
+    for fn in ("demand_basis.csv", "history_check.csv", "loss_basis.csv", "gdp_basis.csv", "recalculation_candidates.csv", "hydrocarbon_chain.csv"):
         for r in csv.DictReader(open(os.path.join(JOB, fn), encoding="utf-8")):
             for k in ("history_source_ids", "projection_source_ids", "source_ids", "source_id", "source"):
                 for s in (r.get(k) or "").split(";"):
@@ -109,6 +110,91 @@ def main():
     if "No Técnicas corresponden a la energía no facturada" not in met or "Residencial, Comercial e Industria" not in met:
         fails.append("SIEN methodology statement")
     print("value page check:", checks, "values,", len(fails), "not found", fails)
+
+    # ---- CNE values: second reading of the raw exports, independent of read_cne.py
+    cfails, cchecks = [], 0
+    sie = os.path.join(DL, "cne", "siedo")
+    mat = openpyxl.load_workbook(os.path.join(sie, "Matriz de balance energetico 20260310185723394.xlsx"), read_only=True, data_only=True)
+
+    def plain(x):
+        x = str(x).strip().lower()
+        for a, b in (("á", "a"), ("é", "e"), ("í", "i"), ("ó", "o"), ("ú", "u"), ("ñ", "n")):
+            x = x.replace(a, b)
+        return " ".join(x.split())
+    mv = {}
+    for name in mat.sheetnames:
+        y = int(name[:4])
+        if y < 2018:
+            continue
+        rows = list(mat[name].iter_rows(values_only=True))
+        hdr = next(r for r in rows if r and r[0] is None and isinstance(r[1], str))
+        for r in rows:
+            if r and isinstance(r[0], str):
+                for h, v in zip(hdr[1:], r[1:]):
+                    if h and isinstance(v, (int, float)):
+                        mv[(y, plain(r[0]), plain(h))] = v
+    cne = CNE(os.path.join(JOB, "work"))
+    raw = {}
+    for fn in os.listdir(sie):
+        if " - Consumo por sectores " not in fn:
+            continue
+        rows = list(openpyxl.load_workbook(os.path.join(sie, fn), read_only=True).worksheets[0].iter_rows(values_only=True))
+        for i, r in enumerate(rows):
+            if r and isinstance(r[0], str) and r[0].startswith("República Dominicana - "):
+                parts = [x.strip() for x in r[0].split(" - ")]
+                y, sec = int(parts[1]), plain(parts[2])
+                if y < 2023:
+                    continue
+                vals = rows[i + 2]
+                for h, v in zip(rows[i + 1][2:], vals[2:]):
+                    if h and isinstance(v, (int, float)):
+                        raw[(y, sec, plain(h))] = raw.get((y, sec, plain(h)), 0.0) + v
+    hist = list(csv.DictReader(open(os.path.join(JOB, "history_check.csv"), encoding="utf-8")))
+    for h in hist:
+        code, y = h["rows"], int(h["year"])
+        if not h["check"].startswith("CNE") or h["result"] == "not published":
+            continue
+        if code == "E6 road rows":
+            spec = ("transporte carretero", list(ROAD_FUELS.values()))
+        else:
+            spec = CNE_MAP.get(code)
+            if spec is None:
+                continue
+        row, cols = spec
+        if y <= 2022:
+            v = sum(mv.get((y, row, c), 0.0) for c in cols) / 1000
+        elif row == "exportacion":
+            v = sum(cne.phys.get((y, "exportacion", c), 0.0) * cne.fac[c] for c in cols) / 1000
+        else:
+            v = sum(raw.get((y, s_, c), 0.0) * cne.fac[c] for s_ in CNE_AGG[row] for c in cols) / 1000
+        cchecks += 1
+        if abs(v - float(h["balance_pj"])) > 1e-4:
+            cfails.append(f"{code} {y} {v:.4f} vs {h['balance_pj']}")
+    src = {r["source_id"]: r for r in csv.DictReader(open(os.path.join(JOB, "sources.csv"), encoding="utf-8"))}
+    printed = {"diesel": 5.815202, "gasolinas": 5.187575, "gas licuado de petroleo": 3.890699, "querosene": 5.564536,
+               "avtur": 5.564536, "fuel oil": 5.983144, "gas natural": 34.727201, "electricidad": 3.598240,
+               "carbon mineral": 29.287765, "coque de petroleo": 28.451517, "lena": 15.062151, "carbon vegetal": 28.867579,
+               "bagazo de cana": 5.806556}
+    alltxt = " ".join(r["pages_or_tables_used"] for r in src.values())
+    for f, v in printed.items():
+        cchecks += 1
+        if abs(cne.fac[f] - v) > 1e-6 or f"{v:.6f}" not in alltxt:
+            cfails.append(f"factor {f}")
+    print("CNE value check (matrix and raw sector exports, second reading):", cchecks, "values,", len(cfails), "differ", cfails[:10],
+          "; sector sums equal to series aggregates 2018-2022:", cne.n_checked)
+
+    # ---- tracked files: no machine paths, no OneDrive, no em dashes
+    bad_txt = []
+    for dp, _, fns in os.walk(JOB):
+        if "downloads" in dp or "__pycache__" in dp:
+            continue
+        for fn in fns:
+            if fn.endswith((".md", ".csv", ".py")) and not fn.startswith("BRIEF_") and fn != "gates.py":
+                t = open(os.path.join(dp, fn), encoding="utf-8").read()
+                for pat in ("OneDrive", ":\\", "C:/", "Climate Lead Group", "clw_", "\u2014"):
+                    if pat in t:
+                        bad_txt.append(f"{fn}: {pat}")
+    print("text check (paths, OneDrive, em dashes; the verbatim brief and this script excluded):", "PASS" if not bad_txt else "FAIL", bad_txt)
 
 
 if __name__ == "__main__":
