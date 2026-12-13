@@ -1,6 +1,6 @@
 # REPORT LAC_DEMAND_TRACE ECU (stamp 20261213T021107Z)
 
-Pull request: #PRNUM (draft). Branch job/demand-ecu, started from main as named in the brief (#34); the tree check passed and main had not moved.
+Pull request: #35 (draft). Branch job/demand-ecu, started from main as named in the brief (#34); the tree check passed and main had not moved.
 
 No model file, workbook, input table or configuration row was changed. Everything below is in this job folder.
 
