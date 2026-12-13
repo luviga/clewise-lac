@@ -3,13 +3,11 @@
 usage: python -I build_candidates.py
 
 Reads demand_basis.csv, loss_basis.csv, work/ben_canon.csv, work/ben_overrides.csv,
-work/road_fuel_model.csv, work/inventory_values.csv and the downloaded World Bank and
-UN files. Writes recalculation_candidates.csv, work/road_fuel_check.csv and
+work/road_fuel_model.csv, work/inventory_values.csv, work/bch_cuadro105_read_by_eye.csv
+and work/ine_population.csv (national sources only). Writes recalculation_candidates.csv, work/road_fuel_check.csv and
 work/electricity_sum_check.csv. Proposals only; no model value changes.
 """
 import csv
-import json
-import math
 import os
 from collections import defaultdict
 
@@ -38,12 +36,12 @@ def main():
     g = lambda y, rk, fk: cells.get((y, rk, fk), 0.0) or 0.0
 
     # official series
-    wbj = json.load(open(os.path.join(JOB, "downloads", "wb_NY.GDP.MKTP.KD.ZG_HND.json")))
-    wbg = {int(r["date"]): r["value"] for r in wbj[1] if r["value"] is not None}
-    gm = math.prod(1 + wbg[y] / 100 for y in range(2015, 2025)) ** (1 / 10) - 1
-    wpp = pd.read_excel(os.path.join(JOB, "downloads", "WPP2022_compact_wayback.xlsx"), "Medium variant", header=16)
-    wpp = wpp[wpp["ISO3 Alpha-code"] == "HND"].set_index("Year")["Total Population, as of 1 July (thousands)"].astype(float)
-    p35, p50 = wpp[2035] / wpp[2024], wpp[2050] / wpp[2024]
+    gdp = pd.read_csv(os.path.join(JOB, "work", "bch_cuadro105_read_by_eye.csv")).set_index("row").loc["Producto Interno Bruto a p.m."]
+    g25 = gdp["2025"] / gdp["2024"] - 1  # central bank, observed
+    gp = 0.035  # midpoint of the central bank range 3.0 to 4.0 for 2026 and 2027, held to 2050 until the finance ministry path is read
+    f35, f50 = (1 + g25) * (1 + gp) ** 10, (1 + g25) * (1 + gp) ** 25
+    ine = pd.read_csv(os.path.join(JOB, "work", "ine_population.csv")).set_index("year")["population_1_july"].astype(float)
+    p35, p50 = ine[2035] / ine[2024], ine[2050] / ine[2024]
 
     # road fuel check
     mod = defaultdict(float)
@@ -97,23 +95,26 @@ def main():
             src = ";".join(f"HON-BEN{y}" for y in range(2018, 2025))
         elif code.startswith(("E5IND", "E5COM", "E5AGR", "E5TAC", "E5TOT")):
             b24 = comp[code][2024]
-            method = (f"2024 balance value grown at real GDP growth with elasticity 1; until the finance ministry path "
-                      f"(manual download) is read, the 2015-2024 World Bank average of {gm*100:.2f} percent a year gives the values")
-            v35, v50 = round(b24 * (1 + gm) ** 11, 4), round(b24 * (1 + gm) ** 26, 4)
-            src = "HON-BEN2024;WB-GDP"
+            method = (f"2024 balance value grown at real GDP growth with elasticity 1: {g25*100:.2f} percent in 2025 (central bank, observed), "
+                      "then 3.5 percent a year, the midpoint of the central bank's 3.0 to 4.0 percent projection for 2026 and 2027, "
+                      "held to 2050 until the finance ministry path (manual download) is read")
+            v35, v50 = round(b24 * f35, 4), round(b24 * f50, 4)
+            src = "HON-BEN2024;HON-BCH-BE2025;HON-BCH-PM2026"
         elif code.startswith("E5RES"):
             b24 = comp[code][2024]
-            method = "2024 balance value grown with the UN medium variant population of Honduras (1.50 percent in 2025 falling to 0.68 percent in 2050)"
+            method = ("2024 balance value grown with the population projected by the statistics institute "
+                      "(1.49 percent in 2025 falling to 0.87 percent a year 2045-2050)")
             v35, v50 = round(b24 * p35, 4), round(b24 * p50, 4)
-            src = "HON-BEN2024;UN-WPP2022"
+            src = "HON-BEN2024;HON-INE-PROY2013-2050"
             if code == "E5RESFIR":
                 known += "; the balance shows residential firewood falling from 10,116 kBEP in 2018 to 8,198 in 2024 and 7,925 in 2025"
         elif code.startswith("E6"):
             method = (f"scale the 2024 demand so that road fuel equals the 2024 balance (factor {road_factor:.3f} on all four rows), "
-                      f"replace the GDP column by Honduras growth, and grow with elasticity 1 at the {gm*100:.2f} percent World Bank average until the finance ministry path is read")
-            v35 = round(r.value_2024 * road_factor * (1 + gm) ** 11, 4)
-            v50 = round(r.value_2024 * road_factor * (1 + gm) ** 26, 4)
-            src = "HON-BEN2024;WB-GDP"
+                      f"replace the GDP column by central bank growth and grow with elasticity 1 ({g25*100:.2f} percent in 2025, then the 3.5 percent "
+                      "midpoint of the central bank's 2026-2027 range held to 2050 until the finance ministry path is read)")
+            v35 = round(r.value_2024 * road_factor * f35, 4)
+            v50 = round(r.value_2024 * road_factor * f50, 4)
+            src = "HON-BEN2024;HON-BCH-BE2025;HON-BCH-PM2026"
         elif code.startswith("Techs_"):
             method = ("take the base fleet by type from the statistics institute table (2020 and 2021 by type, Cuadro 1) and "
                       "occupancy and km from a national transport survey; no value until those are matched to the model's nine groups")
@@ -146,7 +147,7 @@ def main():
             note = "proposed values in PJ"
         out.append([i] + [round(x, 1) if isinstance(x, float) and j in (1, 2) else x for j, x in enumerate(c)] + [note])
     w("recalculation_candidates.csv", hdr, out)
-    print("candidates", len(out), "gm", round(gm * 100, 3), "road factor", round(road_factor, 3), "pop", round(p35, 4), round(p50, 4))
+    print("candidates", len(out), "g25", round(g25 * 100, 3), "f35", round(f35, 4), "f50", round(f50, 4), "road factor", round(road_factor, 3), "pop", round(p35, 4), round(p50, 4))
 
 
 if __name__ == "__main__":

@@ -13,21 +13,29 @@
 9. Share rows. Flat rows whose base value cannot be matched to a published value are `unexplained`; the rule (held flat) is the mode itself.
 10. Sizing of the transport rows. Their fuel and emissions depend on the solved vehicle mix. I sized them with the 2024 fuel and emissions per unit of demand at the vehicle activity floors of the compiled BAU, held for 2035 and 2050, because the floors fall to zero for some vehicles in 2050 and would understate a demand row. These figures only rank rows.
 11. Emission factors. The model's own CO2e factors: label CO2e_DE of each T5 supply technology for E5 rows, label CO2e of the T4 fuel technologies for transport.
-12. Proposals. GDP-driven proposals use elasticity 1 and the 2015-2024 World Bank average real growth (3.27 percent) as a stand-in until the finance ministry path is read; residential rows use the UN medium variant population; exports use the 2018-2024 balance mean, the rule the model already applies to LPG exports. The transport proposal roughly doubles 2050 passenger demand against the model, because the model's elasticity falls to 0.30; the elasticity is the open question for the hub.
+12. Proposals. GDP-driven proposals use elasticity 1, the central bank's observed growth for 2025 (3.75 percent) and then 3.5 percent a year, the midpoint of the central bank's projection range for 2026 and 2027, held to 2050 as a stand-in until the finance ministry path is read; residential rows use the statistics institute's population projection, which prints 2035, 2040, 2045 and 2050 directly, so no interpolation is needed for the proposed years; exports use the 2018-2024 balance mean, the rule the model already applies to LPG exports. The transport proposal roughly doubles 2050 passenger demand against the model, because the model's elasticity falls to 0.30; the elasticity is the open question for the hub.
 13. Loss percentages. Two published measures are reported: the PERDIDAS cell of the matrix over electricity available, and the secretariat's national grid percentage against billed consumption printed in the text. The model is compared with both.
-14. GDP source. The brief names the central bank first and the IMF as fallback. The central bank series could not be located as a file and the IMF datamapper refuses scripts, so observed growth comes from the World Bank series (from the national accounts of the central bank) and no projection is cited.
+14. GDP source. Observed real GDP growth 2019 to 2025 comes from the central bank's Boletin Estadistico Edicion Especial 2025 (Cuadro 105). That table is a picture in the PDF; it was rendered at 300 dpi and read by eye into `work/bch_cuadro105_read_by_eye.csv`. The growth recomputed from the printed levels equals the printed one-decimal growth in every year for every row read except mining, whose small levels (about 450 million lempiras) are rounded so that the recomputed growth differs by 0.1 to 0.2 points; mining is not used. 2019 growth is the printed 2.6 because the 2018 level is not in this edition. For 2026 and 2027 the central bank prints a range (3.0 to 4.0); the tables show its midpoint and say so. No international GDP source is used.
+15. Population source. The statistics institute's projection 2013-2050 (Tomo 9) is based on the 2013 census and prints totals 0.6 to 0.8 million below the UN World Population Prospects 2022 estimates that the model's side sheet copies. Its tables are by year to 2030 and then every five years. The 2030 five-year page has no total in its text layer, so 2030 is taken from the annual table; on the 2019 page the text layer splits the total, so every total is read as men plus women and checked against the printed total where it is whole. The UN file is kept in `sources.csv` only to name the origin of the side-sheet population; it is never a comparison value.
+16. Source order for the remaining international candidates. National sources tried and the result:
+    - GDP observed 2019-2025: central bank (Cuadro 105 of the 2025 statistical bulletin) publishes it; used. The World Bank series is dropped; its 2015-2018 values served only the 2015-2024 average of the first commit, which the central bank projection range replaces.
+    - GDP projected: central bank Programa Monetario 2026-2027 publishes 2026 and 2027 as a range; used. Finance ministry medium-term framework 2027-2030 (connection refused on 2026-12-13, as on the first run) and the gazette copy of the 2026-2029 framework (HTTP 403): not yet sourced, in `manual_downloads.csv`. The IMF fallback is dropped from `manual_downloads.csv`, because a national source exists.
+    - Population observed and projected: statistics institute Tomo 9 publishes it; used. The World Bank population series is dropped.
+    - Energy balance conversion (0.6196 kBEP per GWh): printed in the national balance 2025, which cites OLADE; the national print is the source.
+    No international source remains as the source of any value.
 
 ## Documents that could not be opened
 
-- Finance ministry medium-term framework 2027-2030 (connection refused) and the gazette copy of the 2026-2029 framework (HTTP 403). A fetch agent was refused in the same way.
-- IMF World Economic Outlook datamapper (Access Denied to scripts).
-- Central bank value added by activity at constant prices: no file found.
+- Finance ministry medium-term framework 2027-2030 (connection refused, again on 2026-12-13) and the gazette copy of the 2026-2029 framework (HTTP 403). A fetch agent was refused in the same way.
+- Central bank: the file listing of its document library could not be queried (the request was refused before it reached the server); the two central bank documents used were found by web search and open directly. The central bank's spreadsheet edition of Honduras en Cifras was therefore not opened; the PDF bulletin gives the same table.
 - Transmission and distribution losses by year from ENEE or the regulator: not found; the 2018 to 2021 utility statistical bulletins in the archive have no loss table.
-All five are in `manual_downloads.csv`.
+Three documents are in `manual_downloads.csv`: the two finance ministry frameworks and the ENEE or regulator loss statistics.
 
-Read from copies: BEN 2024, the operator's plan 2026-2035 and its annexes, the statistics institute fleet report and the UN population file came from the read-only source archive; their original URLs are cited. The UN file in the archive is a web archive copy of the URL cited.
+Read from copies: BEN 2024, the operator's plan 2026-2035 and its annexes, the statistics institute fleet report and the UN population file came from the read-only source archive; their original URLs are cited. The UN file in the archive is a web archive copy of the URL cited. The central bank bulletin, the central bank monetary programme and the statistics institute population projection were downloaded from the URLs cited.
 
 ## Known-limitation candidates
+
+- `A-O_Demand.xlsx`, sheet growth_formula: the population row copies the UN World Population Prospects 2022 (0.6 to 0.8 million above the statistics institute's projection); unused by the compiler today, but any rule that reads it would start from a non-national population.
 
 - `A2_Extra_Inputs/A-Xtra_Projections.xlsx` and `_GDP_Ref.xlsx`: the GDP growth column (3.87, -1.52, 3.5) is the same table found in the CR, DR and GUA energy folders and is not Honduras data; it drives the four transport demands.
 - `B1_Scenario_Config.xlsx`, sheet Efficiency: the BAU row for E5EXPLPG is labelled Demand Commecial Electricity, and it overrides the workbook row silently (the workbook still shows 4.1 percent growth).
@@ -41,7 +49,7 @@ Read from copies: BEN 2024, the operator's plan 2026-2035 and its annexes, the s
 
 - The occupancy rates and km per vehicle of the nine share rows (no national survey found).
 - 2018 to 2020 industrial electricity and 2018 to 2019 industrial coke: the source of the model's values was not found.
-- The CLG documentation (a lead) says the trend scenario follows historical growth by consuming subsector; whether 4.1, 3.4 and 3.0 percent are such averages needs the central bank series by activity.
+- The CLG documentation (a lead) says the trend scenario follows historical growth by consuming subsector. The central bank's value added by activity 2019-2025 does not give 4.1, 3.4 or 3.0 percent for manufacturing, commerce or agriculture (REPORT section 4); averages over earlier years (before 2019) were not checked, because the 2025 bulletin starts in 2019.
 
 ## Incidents
 

@@ -4,6 +4,8 @@ Pull request: #37 (draft). Branch `job/demand-hon`, started from `main` after #3
 
 Model: `areas/Honduras/HON_ENERGY`. Every number below is read from the compiled BAU files of that folder, from the job's tables, or from a downloaded official document named in `sources.csv`.
 
+Source order (follow-up commit on the same branch): every comparison value is now national. GDP comes from the central bank (BCH), population from the statistics institute (INE), and the balances and plans from the energy secretariat and the system operator. The World Bank GDP and population series and the UN population series of the first commit are no longer cited for any value; the UN file stays in `sources.csv` only to show where the model's side-sheet population comes from (section 7). The counts by class do not change.
+
 ## 1. Counts
 
 57 rows in `Demand_Projection` of `A1_Outputs/A-O_Demand.xlsx`: 43 User defined, 10 Flat (nine vehicle share rows and E6TRNOMOT), 4 GDP coupling. This equals the brief's table.
@@ -60,7 +62,7 @@ Last observed year: 2024 for every E5 row (each row equals the 2024 balance; gro
 - Electricity (E5INDELE, E5RESELE, E5COMELE): method recoverable. Rule: the 2024 balance value grown at the operator's electricity demand growth rates of Table C-2 of the annexes to the generation expansion plan 2026-2035 (HON-ODS-PIEG2026-ANX, PDF p.37: 3.90, 3.65, 3.27, 3.68, 3.61, 3.25, 3.21, 3.48, 3.27, 2.99, 3.15, 3.24, 2.98, 2.88, 3.06, 3.05 percent for 2025 to 2040) and at the 2040 rate, 3.05 percent, from 2041 to 2050. The rule reproduces all 78 row-years (`work/ele_rule_check.csv`). Table C-2 is system demand including electromobility and self-generation; the model applies it to each sector. The approved plan 2024-2033 (HON-ODS-PIEG2024, Table 17) has other rates (3.60 for 2025, 3.54, 3.73) and does not match.
 - LPG exports (E5EXPLPG): method recoverable. Held from 2025 at 11.4114 PJ, the mean of the 2018-2024 balance values (all seven match), set by the B1 Exact row of section 2.
 - Nine rows held at zero and E6TRNOMOT: method recoverable (zero in the 2024 balance cell or no cell printed, held at zero).
-- Other typed rows (27): unexplained. One constant rate per sector from 2025: exports of diesel, gasoline, kerosene, fuel oil and every industry row 4.1 percent; aviation and other transport 3.5; commercial 3.4; agriculture 3.0; residential 1.6. No document read holds these rates. What they are close to: 3.5 equals the flat GDP growth of the model's own transport coupling table, and World Bank real GDP growth was 3.58, 3.63 and 3.75 percent in 2023 to 2025; 1.6 is close to population growth 2021 to 2025 (World Bank 1.65 to 1.72 percent), while the UN medium variant projects 1.50 percent in 2025 falling to 0.68 percent in 2050; nothing found for 4.1, 3.4 and 3.0.
+- Other typed rows (27): unexplained. One constant rate per sector from 2025: exports of diesel, gasoline, kerosene, fuel oil and every industry row 4.1 percent; aviation and other transport 3.5; commercial 3.4; agriculture 3.0; residential 1.6. No document read holds these rates. What they are close to: 3.5 equals the flat GDP growth of the model's own transport coupling table and the midpoint of the central bank's projection of 3.0 to 4.0 percent for 2026 and 2027 (HON-BCH-PM2026, PDF p.7); real GDP grew 3.58, 3.63 and 3.75 percent in 2023 to 2025 (HON-BCH-BE2025, Cuadro 105). 1.6 is close to the population growth projected by the statistics institute: 1.57 percent in 2021, 1.49 in 2025, 1.35 in 2030 and 0.87 a year from 2045 to 2050 (HON-INE-PROY2013-2050). For 4.1, 3.4 and 3.0 the central bank's value added at constant prices gives no match: manufacturing grew 0.22 percent a year from 2019 to 2025 (-0.29 from 2021), commerce 3.06 (3.49 from 2021), agriculture 0.00 (1.79 from 2021), total GDP 2.92 (3.78 from 2021); 4.1 equals only the printed GDP growth of the single year 2022.
 - E5EXPELE: unexplained. Held at 0.0233 PJ from 2025, which is the mean of the model's own 2018-2024 values, two of which differ from the balance.
 - GDP-coupled transport rows (E6TDPASPRI, E6TDPASPUB, E6TDFREHEA, E6TDFRELIG): unexplained. The compiler rule (demand of the year before times one plus elasticity times GDP growth) reproduces the compiled values exactly (`work/gdp_coupling_check.csv`), but the GDP column is not Honduras and the elasticities have no source (section 7), and road fuel departs from the balance (section 3).
 - Vehicle share rows (nine, Flat): unexplained. Shares come from fleet, occupancy and km typed in the row. The statistics institute prints a 2018 fleet of 1,899,232 vehicles (HON-INE-PV2017-2021, PDF p.5) and no 2018 split by type; the nine rows add to 2,009,188 (heavy and light trucks both 71,800). Occupancy and km have no source.
@@ -89,38 +91,40 @@ Step 5 has no item for Honduras. The balances show Honduras exports LPG (2,378 k
 
 ## 7. GDP basis
 
-- `A2_Extra_Inputs/A-Xtra_Projections.xlsx` drives the transport demands: GDP growth 3.87 (2019), -1.52 (2020), then 3.5 percent every year to 2050. World Bank real GDP growth of Honduras: 2.56 (2019), -8.97 (2020), 12.57 (2021), 4.14, 3.58, 3.63 (2024), 3.75 (2025). The 2019 to 2021 values differ by 1.3, 7.5 and 9.1 points. Passenger and freight elasticities are equal: 0.82 (2019), 16.06 (2020), 5.25 (2021), 1.80, 0.63, then a straight line from 0.62 (2024) to 0.30 (2050); no source. The km variation columns (-25 percent in 2020, +15.47 in 2021 and 2022) change km per vehicle for costs and capacity, not demand.
+- `A2_Extra_Inputs/A-Xtra_Projections.xlsx` drives the transport demands: GDP growth 3.87 (2019), -1.52 (2020), then 3.5 percent every year to 2050. Central bank real GDP growth (HON-BCH-BE2025, PDF p.130, printed p.115, Cuadro 105, a picture read by eye into `work/bch_cuadro105_read_by_eye.csv`; growth computed from the printed levels in millions of lempiras of 2000, 2019 as printed): 2.6 (2019), -8.97 (2020), 12.57 (2021), 4.14, 3.58, 3.63 (2024), 3.75 (2025). The 2019 to 2021 values differ by 1.3, 7.4 and 9.1 points. For 2026 and 2027 the central bank projects 3.0 to 4.0 percent (HON-BCH-PM2026, PDF p.7), so the model's 3.5 sits at the midpoint; no national document read prints a path beyond 2027 (the finance ministry framework to 2030 could not be opened). Passenger and freight elasticities are equal: 0.82 (2019), 16.06 (2020), 5.25 (2021), 1.80, 0.63, then a straight line from 0.62 (2024) to 0.30 (2050); no source. The km variation columns (-25 percent in 2020, +15.47 in 2021 and 2022) change km per vehicle for costs and capacity, not demand.
 - `_GDP_Ref.xlsx`: the GDP sheet (68,004 in 2018, unit not recorded, 3.5 percent from 2021) is the same table found in the CR, DR and GUA energy folders and gives the same growth as above. The B1 runner reads it only to divide cost results by GDP. The Elasticities and Intensities sheets are not read by any Honduras energy script.
-- `A-O_Demand.xlsx`, sheet growth_formula (not read by the compiler): GDP change close to Honduras for 2019 and 2020 (2.65 and -8.96) but 8.15 for 2021 (World Bank 12.57), then 3.76 percent; population linear to 14.0 million in 2050 (UN medium variant 14.26 million).
-- No official GDP projection could be downloaded (finance ministry and IMF refused scripts; `manual_downloads.csv`).
+- `A-O_Demand.xlsx`, sheet growth_formula (not read by the compiler): GDP change close to Honduras for 2019 and 2020 (2.65 and -8.96) but 8.15 for 2021 (central bank 12.57), then 3.76 percent. Population: 9.79 million in 2018 rising linearly to 14.0 million in 2050, against 9.01 million (2018) and 13.30 million (2050) projected by the statistics institute (HON-INE-PROY2013-2050, `work/ine_population.csv`); the model is 0.60 to 0.84 million higher in every year compared (17 years). Its 2018 to 2022 values equal the UN World Population Prospects 2022 estimates to the person, which shows where the sheet comes from; the UN figure is not used as a comparison value.
+- The national GDP projection beyond 2027 is the finance ministry's medium-term framework, which refused the connection again; it is in `manual_downloads.csv`. No international projection is used in its place.
 
 Table: `gdp_basis.csv` (274 lines).
 
 ## 8. Recalculation candidates (step 6)
 
-Ranked by 2050 emissions at the model's factors (`recalculation_candidates.csv`, 44 lines). Proposed values are a proposal for the hub; GDP-driven proposals use the 2015-2024 World Bank average real growth, 3.27 percent a year, until the finance ministry path is read.
+Ranked by 2050 emissions at the model's factors (`recalculation_candidates.csv`, 44 lines). Proposed values are a proposal for the hub; GDP-driven proposals use the central bank's observed growth for 2025 (3.75 percent) and then 3.5 percent a year, the midpoint of its 2026-2027 projection range, held to 2050 until the finance ministry path is read (ASSUMPTION: the hold after 2027). Residential proposals use the statistics institute's population projection.
 
 | Rank | Row | kt CO2 eq 2050 | Current 2035 / 2050 | Plain method | Proposed 2035 / 2050 |
 |---|---|---|---|---|---|
-| 1 | E6TDPASPRI (Gpkm) | 3,504 | 24.63 / 30.11 | 2024 demand scaled so road fuel equals the 2024 balance (factor 1.294), Honduras GDP growth, elasticity 1 | 36.85 / 59.73 |
-| 2 | E6TDPASPUB (Gpkm) | 2,482 | 17.95 / 21.95 | same | 26.86 / 43.53 |
-| 3 | E5INDDSL (PJ) | 1,106 | 8.14 / 14.88 | 2024 balance value grown with GDP, elasticity 1 | 7.46 / 12.09 |
-| 4 | E5INDFOI | 882 | 6.22 / 11.37 | same | 5.70 / 9.24 |
-| 5 | E5RESFIR | 680 | 56.68 / 71.92 | 2024 balance value grown with UN population | 55.15 / 63.08 |
-| 6 | E6TDFREHEA (Gtkm) | 655 | 9.11 / 11.13 | as rank 1 | 13.63 / 22.09 |
-| 7 | E5RESLPG | 549 | 6.84 / 8.67 | UN population | 6.65 / 7.61 |
-| 8 | E5TACKER | 457 | 3.79 / 6.34 | GDP, elasticity 1 | 3.70 / 5.99 |
+| 1 | E6TDPASPRI (Gpkm) | 3,504 | 24.63 / 30.11 | 2024 demand scaled so road fuel equals the 2024 balance (factor 1.294), central bank GDP growth, elasticity 1 | 37.84 / 63.40 |
+| 2 | E6TDPASPUB (Gpkm) | 2,482 | 17.95 / 21.95 | same | 27.58 / 46.21 |
+| 3 | E5INDDSL (PJ) | 1,106 | 8.14 / 14.88 | 2024 balance value grown with GDP, elasticity 1 | 7.66 / 12.83 |
+| 4 | E5INDFOI | 882 | 6.22 / 11.37 | same | 5.85 / 9.80 |
+| 5 | E5RESFIR | 680 | 56.68 / 71.92 | 2024 balance value grown with the statistics institute's population | 55.16 / 64.00 |
+| 6 | E6TDFREHEA (Gtkm) | 655 | 9.11 / 11.13 | as rank 1 | 13.99 / 23.44 |
+| 7 | E5RESLPG | 549 | 6.84 / 8.67 | population, as rank 5 | 6.65 / 7.72 |
+| 8 | E5TACKER | 457 | 3.79 / 6.34 | GDP, elasticity 1 | 3.80 / 6.36 |
 | 9 | E5EXPDSL | 400 | 2.94 / 5.38 | hold the 2018-2024 balance mean, as for LPG exports | 0.69 / 0.69 |
-| 10 | E5COMLPG | 350 | 3.35 / 5.53 | GDP, elasticity 1 | 3.31 / 5.36 |
-| 11 | E5AGRDSL | 298 | 2.57 / 4.00 | GDP, elasticity 1 | 2.64 / 4.29 |
-| 12 | E6TDFRELIG (Gtkm) | 277 | 1.52 / 1.86 | as rank 1 | 2.27 / 3.68 |
+| 10 | E5COMLPG | 350 | 3.35 / 5.53 | GDP, elasticity 1 | 3.39 / 5.69 |
+| 11 | E5AGRDSL | 298 | 2.57 / 4.00 | GDP, elasticity 1 | 2.72 / 4.55 |
+| 12 | E6TDFRELIG (Gtkm) | 277 | 1.52 / 1.86 | as rank 1 | 2.33 / 3.91 |
 
 Ranks 13 to 34 are the remaining typed rows (each below 131 kt in 2050), ranks 35 to 43 the nine share rows (no own emissions; proposal: base fleet by type from the statistics institute table for 2020 or 2021, occupancy and km from a national survey). Rank 44 is the loss step: hold the 2024 balance matrix loss share (31.17 percent, ratio 1.4528), split 3 percent transmission and the rest distribution. Residential firewood: the balance shows it falling from 10,116 kBEP (2018) to 8,198 (2024) and 7,925 (2025); a population rule still raises it.
 
 ## 9. Gates
 
-1. `git status --short` before the commit shows only the job folder (`?? _LAC_HUB/demand_trace_hon_20261213T021118Z/`); no file outside it changed.
+Run again for the follow-up commit (national sources); results below are those of the follow-up.
+
+1. `git status --short` before the commit shows only files inside the job folder; no file outside it changed.
 2. 57 inventory rows, 57 rows in `demand_basis.csv`, each with exactly one class: 14 method recoverable + 43 unexplained + 0 sourced = 57.
-3. 12 source ids used in the tables, all in `sources.csv` (14 entries) with URL and page or table; every one has its document in `downloads/`. Documents that could not be fetched are in `manual_downloads.csv` (5).
+3. 13 source ids used in the tables, all national official and all in `sources.csv` (15 entries: the 13 plus the operator's plan 2024-2033, checked and not matching, and the UN population file, kept only to show the origin of the side-sheet population) with URL and page or table; every one has its document in `downloads/`. No table cites an international source for a value. Documents that could not be fetched are in `manual_downloads.csv` (3).
 4. No internal file, CLG documentation page or CLG repository in `sources.csv` (search for readthedocs, github.com and repository paths: 0 hits).
 5. `git diff --check` on the commit: clean.

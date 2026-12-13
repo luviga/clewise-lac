@@ -219,17 +219,23 @@ def main():
             else:
                 cls = "unexplained"
                 rule = f"one constant rate of {rate_txt} percent a year from 2025, applied to the 2024 value"
-                near = {"4.10": "no official rate of 4.1 percent found; Honduras real GDP grew 4.14 percent in 2022 (World Bank)",
-                        "3.50": "equals the flat 3.5 percent GDP growth of the model's transport coupling table (itself not Honduras data); World Bank real GDP growth 2023 to 2025: 3.58, 3.63, 3.75",
-                        "3.40": "no official rate of 3.4 percent found in the documents read",
-                        "3.00": "no official rate of 3.0 percent found in the documents read",
-                        "1.60": "close to population growth 2021 to 2025 (World Bank 1.65 to 1.72 percent); the UN medium variant projects 1.50 percent in 2025 falling to 0.68 percent in 2050"}
+                near = {"4.10": ("no official rate of 4.1 percent found; the central bank prints 4.1 percent real GDP growth for 2022 only, "
+                                 "and manufacturing value added grew 0.22 percent a year 2019-2025 (HON-BCH-BE2025)"),
+                        "3.50": ("equals the flat 3.5 percent GDP growth of the model's transport coupling table and the midpoint of the central "
+                                 "bank's 3.0 to 4.0 percent projection for 2026 and 2027 (HON-BCH-PM2026); real GDP growth 2023 to 2025: "
+                                 "3.58, 3.63, 3.75 (HON-BCH-BE2025)"),
+                        "3.40": ("no official rate of 3.4 percent found; commerce value added grew 3.06 percent a year 2019-2025 and 3.49 "
+                                 "percent 2021-2025 (HON-BCH-BE2025)"),
+                        "3.00": ("no official rate of 3.0 percent found; agriculture value added grew 0.00 percent a year 2019-2025 and 1.79 "
+                                 "percent 2021-2025 (HON-BCH-BE2025)"),
+                        "1.60": ("close to the population growth projected by the statistics institute: 1.57 percent in 2021, 1.49 in 2025, "
+                                 "1.35 in 2030, 0.87 a year 2045-2050 (HON-INE-PROY2013-2050)")}
                 note = near.get(rate_txt, "")
         elif code.startswith("E6") and "GDP" in str(mode):
             cls = "unexplained"
             rule = ("2018 base (vehicles x occupancy x km of the share rows) grown each year by elasticity x GDP growth "
                     "of A-Xtra_Projections.xlsx")
-            note = ("GDP growth used (3.87, -1.52, then 3.5 percent) is not Honduras (World Bank: 2.56, -8.97, 12.57, 4.14, 3.58, 3.63); "
+            note = ("GDP growth used (3.87, -1.52, then 3.5 percent) is not Honduras (central bank: 2.6, -8.97, 12.57, 4.14, 3.58, 3.63; HON-BCH-BE2025); "
                     "elasticities (16.06 in 2020, 5.25 in 2021, falling to 0.30 in 2050) have no source; "
                     "model road fuel at the vehicle activity floors is 18 percent (diesel) and 27 percent (gasoline) below the 2024 balance; "
                     f"values in {unit}; fuel and kt sized at the 2024 fuel and emissions per unit of demand of the vehicle activity floors")
