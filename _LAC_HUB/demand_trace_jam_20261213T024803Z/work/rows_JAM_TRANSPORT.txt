@@ -1,0 +1,84 @@
+E5OTHDSL | Demand Other Diesel | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHGSL | Demand Other Gasoline | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHLPG | Demand Other LPG | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHELE | Demand Other Electric | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHHYD | Demand Other Hydrogen | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHKER | Demand Other Kerosen | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHBIM | Demand Other Biomass | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHBGS | Demand Other Biofuel/Biogas | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E5OTHFOI | Demand Other Fuel Oil | User defined | nan | PJ
+   vals: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+   g%:   na na na na na na na na na na na na na na na na na na na na na na na na na na na na na na
+E6TDPASPRI | Transport Demand - Passsenger Private | GDP coupling joint with E6TDPASPRI | Use passenger file | Gpkm
+   vals: 12.8498 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Auto | Automobiles | Flat | nan | Percentage
+   vals: 0.9028 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Motos | Motorcycle | Flat | nan | Percentage
+   vals: 0.029 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_SUV | Pick Up and Jeep | Flat | nan | Percentage
+   vals: 0.0682 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TDPASPUB | Transport Demand - Passenger Public | GDP coupling joint with E6TDPASPUB | Use passenger file | Gpkm
+   vals: 0.7437 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Taxi | Taxi | Flat | nan | Percentage
+   vals: 0.2707 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Buses_Micro | Minibus | Flat | nan | Percentage
+   vals: 0.6254 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Buses_Pub | Bus Public | Flat | nan | Percentage
+   vals: 0.1038 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TDFREHEA | Transport Demand - Heavy Freight | GDP coupling joint with E6TDFREHEA | Use freight file | Gtkm
+   vals: 12.3526 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_He_Freight | Heavy Truck | Flat | nan | Percentage
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TDFRELIG | Transport Demand - Light Freight | GDP coupling joint with E6TDFRELIG | Use freight file | Gtkm
+   vals: 0.7625 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Li_Freight | Light Truck | Flat | nan | Percentage
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TDPASMAR | Transport Demand - Passsenger Maritime | GDP coupling joint with E6TDPASMAR | Use passenger file | Gpkm
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Maritime | Maritime | Flat | nan | Percentage
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TDFREMAM | Transport Demand - Maritime Freight | GDP coupling joint with E6TDFREMAM | Use freight file | Gtkm
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Maritime_Freight | Maritime Freight | Flat | nan | Percentage
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TDPASAVI | Transport Demand - Passsenger Aviation | GDP coupling joint with E6TDPASAVI | Use passenger file | Gpkm
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+Techs_Aviation | Aviation | Flat | nan | Percentage
+   vals: 1.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+E6TRNOMOT | Transport Demand non motorized reductions | Flat | nan | nan
+   vals: 0.0 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+   g%:   na nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan

@@ -1,0 +1,242 @@
+year,y,row_label,column,value,printed
+2020,66.3,SOURCE,Firewood,2020.0,2020
+2020,130.9,FLOW,Electricity,-2.0,(2)
+2020,140.4,FLOW,Firewood,-3.0,(3)
+2020,140.4,FLOW,Charcoal,-3.0,(3)
+2020,185.9,1.1 Local production,Firewood,500.0,500.0
+2020,185.9,1.1 Local production,Charcoal,820.0,820.0
+2020,185.9,1.1 Local production,Bagasse,266.0,266.0
+2020,185.9,1.1 Local production,Biogas,0.0,0.0
+2020,185.9,1.1 Local production,Hydro,84.0,84.0
+2020,185.9,1.1 Local production,Wind,174.0,174.0
+2020,185.9,1.1 Local production,Solar,23.0,23.0
+2020,185.9,1.1 Local production,Geothermal,0.0,0.0
+2020,185.9,1.1 Local production,Total RE,1867.0,"1,867.0"
+2020,185.9,1.1 Local production,Electricity,281.0,281.0
+2020,186.0,1.1 Local production,Total,1867.0,"1,867.0"
+2020,186.0,1.1 Local production,Share,10.5,10.5%
+2020,197.8,1.2 Imports,Coal,427.0,427
+2020,197.8,1.2 Imports,Natural Gas,4163.0,"4,163"
+2020,197.8,1.2 Imports,Crude Oil,7989.0,"7,989"
+2020,197.8,1.2 Imports,Gasoline,2280.0,"2,280.0"
+2020,197.8,1.2 Imports,Diesel Oil,2018.0,"2,018.0"
+2020,197.8,1.2 Imports,Jet Kerosene,281.0,281.0
+2020,197.8,1.2 Imports,Fuel Oil,3228.0,"3,228.0"
+2020,197.8,1.2 Imports,LPG,660.0,660.0
+2020,197.8,1.2 Imports,Other Non-Energy,14.0,14
+2020,197.8,1.2 Imports,Total Petroleum Products,8481.0,"8,481.0"
+2020,197.9,1.2 Imports,Total,21060.0,"21,060.0"
+2020,209.6,1.3 Re-exports and bunkering,Gasoline,0.0,0
+2020,209.6,1.3 Re-exports and bunkering,Diesel Oil,-520.0,(520)
+2020,209.6,1.3 Re-exports and bunkering,Jet Kerosene,-544.0,(544)
+2020,209.6,1.3 Re-exports and bunkering,Fuel Oil,-4160.0,"(4,160)"
+2020,209.6,1.3 Re-exports and bunkering,LPG,0.0,0
+2020,209.6,1.3 Re-exports and bunkering,Other Non-Energy,10.0,10.00
+2020,209.6,1.3 Re-exports and bunkering,Total Petroleum Products,-5214.0,"(5,214.0)"
+2020,209.8,1.3 Re-exports and bunkering,Total,-5214.0,"(5,214.0)"
+2020,215.3,1.3 Re-exports and bunkering,Share,89.5,89.5%
+2020,221.6,1.4 International Bunkering,Total,0.0,0.0
+2020,232.8,1.5 Stock change / Statistical,Coal,70.1,70.1
+2020,232.8,1.5 Stock change / Statistical,Natural Gas,-24.5,(24.5)
+2020,232.8,1.5 Stock change / Statistical,Gasoline,-23.8,(23.8)
+2020,232.8,1.5 Stock change / Statistical,Diesel Oil,18.0,18.0
+2020,232.8,1.5 Stock change / Statistical,Fuel Oil,0.6,0.6
+2020,232.8,1.5 Stock change / Statistical,LPG,-5.0,(5.0)
+2020,232.8,1.5 Stock change / Statistical,Other Non-Energy,10.7,10.7
+2020,232.8,1.5 Stock change / Statistical,Total Petroleum Products,0.5,0.5
+2020,233.5,1.5 Stock change / Statistical,Total,46.1,46.1
+2020,251.6,TOTAL PRIMARY ENERGY,Coal,497.1,497.1
+2020,251.6,TOTAL PRIMARY ENERGY,Natural Gas,4138.5,"4,138.5"
+2020,251.6,TOTAL PRIMARY ENERGY,Crude Oil,7989.0,"7,989.0"
+2020,251.6,TOTAL PRIMARY ENERGY,Gasoline,2256.2,"2,256.2"
+2020,251.6,TOTAL PRIMARY ENERGY,Diesel Oil,1516.0,"1,516.0"
+2020,251.6,TOTAL PRIMARY ENERGY,Jet Kerosene,-263.0,(263.0)
+2020,251.6,TOTAL PRIMARY ENERGY,Fuel Oil,-931.4,(931.4)
+2020,251.6,TOTAL PRIMARY ENERGY,LPG,655.0,655.0
+2020,251.6,TOTAL PRIMARY ENERGY,Other Non-Energy,34.7,34.7
+2020,251.6,TOTAL PRIMARY ENERGY,Total Petroleum Products,3267.5,"3,267.5"
+2020,251.6,TOTAL PRIMARY ENERGY,Firewood,500.0,500.0
+2020,251.6,TOTAL PRIMARY ENERGY,Charcoal,820.0,820.0
+2020,251.6,TOTAL PRIMARY ENERGY,Bagasse,266.0,266.0
+2020,251.6,TOTAL PRIMARY ENERGY,Biogas,0.0,0.0
+2020,251.6,TOTAL PRIMARY ENERGY,Hydro,84.0,84.0
+2020,251.6,TOTAL PRIMARY ENERGY,Wind,174.0,174.0
+2020,251.6,TOTAL PRIMARY ENERGY,Solar,23.0,23.0
+2020,251.6,TOTAL PRIMARY ENERGY,Geothermal,0.0,0.0
+2020,251.6,TOTAL PRIMARY ENERGY,Total RE,1867.0,"1,867.0"
+2020,251.6,TOTAL PRIMARY ENERGY,Electricity,281.0,281.0
+2020,251.6,TOTAL PRIMARY ENERGY,Total,17759.1,"17,759.1"
+2020,251.6,TOTAL PRIMARY ENERGY,Share,100.0,100%
+2020,270.3,SHARE (%),Coal,2.8,2.8%
+2020,270.3,SHARE (%),Natural Gas,23.3,23.3%
+2020,270.3,SHARE (%),Crude Oil,45.0,45.0%
+2020,270.3,SHARE (%),Total Petroleum Products,18.4,18.4%
+2020,270.3,SHARE (%),Total RE,10.5,10.5%
+2020,270.3,SHARE (%),Total,100.0,100%
+2020,306.5,2.1.1 Public Utility (JPS),Natural Gas,-1144.8,"(1,144.8)"
+2020,306.5,2.1.1 Public Utility (JPS),Diesel Oil,-282.6,(282.6)
+2020,306.5,2.1.1 Public Utility (JPS),Fuel Oil,-775.0,(775.0)
+2020,306.5,2.1.1 Public Utility (JPS),Total Petroleum Products,-1057.6,"(1,057.6)"
+2020,306.6,2.1.1 Public Utility (JPS),Electricity,1517.0,"1,517.0"
+2020,306.6,2.1.1 Public Utility (JPS),Total,-685.4,(685.4)
+2020,318.4,2.1.2 IPP's,Natural Gas,-2543.4,"(2,543.4)"
+2020,318.4,2.1.2 IPP's,Diesel Oil,-3.0,(3.0)
+2020,318.4,2.1.2 IPP's,Fuel Oil,-955.0,(955.0)
+2020,318.4,2.1.2 IPP's,Total Petroleum Products,-958.0,(958.0)
+2020,318.4,2.1.2 IPP's,Total RE,-281.0,(281.0)
+2020,318.5,2.1.2 IPP's,Electricity,1230.0,"1,230.0"
+2020,318.5,2.1.2 IPP's,Total,-2271.4,"(2,271.4)"
+2020,330.3,2.1.3 Other Self Generation,Total Petroleum Products,0.0,0.0
+2020,330.4,2.1.3 Other Self Generation,Total,0.0,0.0
+2020,342.2,2.2 Oil Refinery,Crude Oil,-7480.0,"(7,480.0)"
+2020,342.2,2.2 Oil Refinery,Gasoline,1001.0,"1,001.0"
+2020,342.2,2.2 Oil Refinery,Diesel Oil,1382.0,"1,382.0"
+2020,342.2,2.2 Oil Refinery,Jet Kerosene,295.0,295.0
+2020,342.2,2.2 Oil Refinery,Fuel Oil,5182.0,"5,182.0"
+2020,342.2,2.2 Oil Refinery,LPG,72.0,72.0
+2020,342.2,2.2 Oil Refinery,Other Non-Energy,72.0,72.0
+2020,342.2,2.2 Oil Refinery,Total Petroleum Products,8004.0,"8,004.0"
+2020,342.3,2.2 Oil Refinery,Total,0.0,0.0
+2020,354.0,2.3 Conversion Losses,Natural Gas,-59.6,(59.6)
+2020,354.0,2.3 Conversion Losses,Crude Oil,-183.0,(183.0)
+2020,354.0,2.3 Conversion Losses,Total Petroleum Products,0.0,0.0
+2020,354.0,2.3 Conversion Losses,Charcoal,-697.0,(697.0)
+2020,354.0,2.3 Conversion Losses,Geothermal,0.0,0.0
+2020,354.0,2.3 Conversion Losses,Total RE,-697.0,(697.0)
+2020,354.2,2.3 Conversion Losses,Electricity,0.0,0.0
+2020,354.2,2.3 Conversion Losses,Total,-939.6,(939.6)
+2020,365.9,2.4 Power plant's own use,Crude Oil,-326.0,(326.0)
+2020,365.9,2.4 Power plant's own use,Total Petroleum Products,0.0,0.0
+2020,366.0,2.4 Power plant's own use,Electricity,-36.8,(36.8)
+2020,366.0,2.4 Power plant's own use,Total,-36.8,(36.8)
+2020,377.2,2.5 T&D Losses - JPS,Total Petroleum Products,0.0,0.0
+2020,377.9,2.5 T&D Losses - JPS,Electricity,-712.2,(712.2)
+2020,377.9,2.5 T&D Losses - JPS,Total,-712.2,(712.2)
+2020,394.4,NET AVAILABLE FOR FINAL,Coal,497.2,497.2
+2020,394.4,NET AVAILABLE FOR FINAL,Natural Gas,390.7,390.7
+2020,394.4,NET AVAILABLE FOR FINAL,Crude Oil,0.0,0.0
+2020,394.4,NET AVAILABLE FOR FINAL,Gasoline,3257.2,"3,257.2"
+2020,394.4,NET AVAILABLE FOR FINAL,Diesel Oil,2612.4,"2,612.4"
+2020,394.4,NET AVAILABLE FOR FINAL,Jet Kerosene,32.0,32.0
+2020,394.4,NET AVAILABLE FOR FINAL,Fuel Oil,2520.6,"2,520.6"
+2020,394.4,NET AVAILABLE FOR FINAL,LPG,727.0,727.0
+2020,394.4,NET AVAILABLE FOR FINAL,Other Non-Energy,106.7,106.7
+2020,394.4,NET AVAILABLE FOR FINAL,Total Petroleum Products,9255.9,"9,255.9"
+2020,394.4,NET AVAILABLE FOR FINAL,Firewood,500.0,500.0
+2020,394.4,NET AVAILABLE FOR FINAL,Charcoal,123.0,123.0
+2020,394.4,NET AVAILABLE FOR FINAL,Bagasse,266.0,266.0
+2020,394.4,NET AVAILABLE FOR FINAL,Biogas,0.0,0.0
+2020,394.4,NET AVAILABLE FOR FINAL,Hydro,0.0,0.0
+2020,394.4,NET AVAILABLE FOR FINAL,Wind,0.0,0.0
+2020,394.4,NET AVAILABLE FOR FINAL,Solar,0.0,0.0
+2020,394.4,NET AVAILABLE FOR FINAL,Geothermal,0.0,0.0
+2020,394.4,NET AVAILABLE FOR FINAL,Total RE,889.0,889.0
+2020,394.4,NET AVAILABLE FOR FINAL,Electricity,2279.0,"2,279.0"
+2020,394.4,NET AVAILABLE FOR FINAL,Total,13311.8,"13,311.8"
+2020,440.9,3.1.1 Road & Rail,Gasoline,3158.0,"3,158.0"
+2020,440.9,3.1.1 Road & Rail,Diesel Oil,2024.0,"2,024.0"
+2020,440.9,3.1.1 Road & Rail,Fuel Oil,90.0,90.0
+2020,440.9,3.1.1 Road & Rail,Other Non-Energy,106.7,106.7
+2020,440.9,3.1.1 Road & Rail,Total Petroleum Products,5378.7,"5,378.7"
+2020,440.9,3.1.1 Road & Rail,Total,5378.7,"5,378.7"
+2020,440.9,3.1.1 Road & Rail,Share,40.4,40.4%
+2020,452.8,3.1.2 Shipping (local),Diesel Oil,113.0,113.0
+2020,452.8,3.1.2 Shipping (local),Fuel Oil,922.8,922.8
+2020,452.8,3.1.2 Shipping (local),Total Petroleum Products,1035.8,"1,035.8"
+2020,452.8,3.1.2 Shipping (local),Total,1035.8,"1,035.8"
+2020,452.8,3.1.2 Shipping (local),Share,7.8,7.8%
+2020,464.7,3.1.3 Aviation (local),Jet Kerosene,4.0,4.0
+2020,464.7,3.1.3 Aviation (local),Total Petroleum Products,4.0,4.0
+2020,464.7,3.1.3 Aviation (local),Total,4.0,4.0
+2020,464.7,3.1.3 Aviation (local),Share,0.0,0.0%
+2020,476.6,3.2 Manufacturing Sector,Total Petroleum Products,0.0,0.0
+2020,476.6,3.2 Manufacturing Sector,Total,0.0,0.0
+2020,476.6,3.2 Manufacturing Sector,Share,0.0,0.0%
+2020,488.5,3.2.1 Cement Production,Coal,497.2,497.2
+2020,488.5,3.2.1 Cement Production,Diesel Oil,1.0,1.0
+2020,488.5,3.2.1 Cement Production,Fuel Oil,15.0,15.0
+2020,488.5,3.2.1 Cement Production,Total Petroleum Products,16.0,16.0
+2020,488.5,3.2.1 Cement Production,Electricity,435.0,435.0
+2020,488.5,3.2.1 Cement Production,Total,948.2,948.2
+2020,488.5,3.2.1 Cement Production,Share,7.1,7.1%
+2020,503.1,3.2.2 Bauxite/Alumina,Natural Gas,178.0,178.0
+2020,503.1,3.2.2 Bauxite/Alumina,Diesel Oil,109.7,109.7
+2020,503.1,3.2.2 Bauxite/Alumina,Fuel Oil,1362.0,"1,362.0"
+2020,503.1,3.2.2 Bauxite/Alumina,Total Petroleum Products,1471.7,"1,471.7"
+2020,503.1,3.2.2 Bauxite/Alumina,Electricity,302.0,302.0
+2020,503.1,3.2.2 Bauxite/Alumina,Total,1951.7,"1,951.7"
+2020,503.1,3.2.2 Bauxite/Alumina,Share,14.7,14.7%
+2020,517.7,3.2.3 Sugar Manufacturing,Natural Gas,0.0,0.0
+2020,517.7,3.2.3 Sugar Manufacturing,Gasoline,1.2,1.2
+2020,517.7,3.2.3 Sugar Manufacturing,Diesel Oil,10.0,10.0
+2020,517.7,3.2.3 Sugar Manufacturing,Fuel Oil,3.5,3.5
+2020,517.7,3.2.3 Sugar Manufacturing,Total Petroleum Products,14.7,14.7
+2020,517.7,3.2.3 Sugar Manufacturing,Bagasse,266.0,266.0
+2020,517.7,3.2.3 Sugar Manufacturing,Total RE,266.0,266.0
+2020,517.7,3.2.3 Sugar Manufacturing,Electricity,113.0,113.0
+2020,517.7,3.2.3 Sugar Manufacturing,Total,393.7,393.7
+2020,517.7,3.2.3 Sugar Manufacturing,Share,3.0,3.0%
+2020,529.6,3.2.4 Other Manufacturing,Natural Gas,212.7,212.7
+2020,529.6,3.2.4 Other Manufacturing,Gasoline,30.7,30.7
+2020,529.6,3.2.4 Other Manufacturing,Diesel Oil,240.0,240.0
+2020,529.6,3.2.4 Other Manufacturing,Fuel Oil,70.0,70.0
+2020,529.6,3.2.4 Other Manufacturing,Total Petroleum Products,340.7,340.7
+2020,529.6,3.2.4 Other Manufacturing,Total RE,0.0,0.0
+2020,529.6,3.2.4 Other Manufacturing,Electricity,48.4,48.4
+2020,529.6,3.2.4 Other Manufacturing,Total,601.8,601.8
+2020,529.6,3.2.4 Other Manufacturing,Share,4.5,4.5%
+2020,541.5,3.3 Residential,Gasoline,10.2,10.2
+2020,541.5,3.3 Residential,Diesel Oil,33.0,33.0
+2020,541.5,3.3 Residential,Jet Kerosene,28.0,28.0
+2020,541.5,3.3 Residential,Fuel Oil,0.0,0.0
+2020,541.5,3.3 Residential,LPG,604.0,604.0
+2020,541.5,3.3 Residential,Total Petroleum Products,675.2,675.2
+2020,541.5,3.3 Residential,Firewood,290.0,290.0
+2020,541.5,3.3 Residential,Charcoal,97.3,97.3
+2020,541.5,3.3 Residential,Total RE,387.3,387.3
+2020,541.5,3.3 Residential,Electricity,705.0,705.0
+2020,541.5,3.3 Residential,Total,1767.5,"1,767.5"
+2020,541.5,3.3 Residential,Share,13.3,13.3%
+2020,553.4,3.4 Commercial,Natural Gas,0.0,0.0
+2020,553.4,3.4 Commercial,Gasoline,42.2,42.2
+2020,553.4,3.4 Commercial,Diesel Oil,27.7,27.7
+2020,553.4,3.4 Commercial,LPG,123.0,123.0
+2020,553.4,3.4 Commercial,Total Petroleum Products,192.9,192.9
+2020,553.4,3.4 Commercial,Firewood,210.0,210.0
+2020,553.4,3.4 Commercial,Charcoal,25.7,25.7
+2020,553.4,3.4 Commercial,Total RE,235.7,235.7
+2020,553.4,3.4 Commercial,Electricity,658.1,658.1
+2020,553.4,3.4 Commercial,Total,1086.7,"1,086.7"
+2020,553.4,3.4 Commercial,Share,8.2,8.2%
+2020,565.3,3.5 Other,Gasoline,14.9,14.9
+2020,565.3,3.5 Other,Diesel Oil,54.0,54.0
+2020,565.3,3.5 Other,Fuel Oil,57.3,57.3
+2020,565.3,3.5 Other,Total Petroleum Products,126.2,126.2
+2020,565.3,3.5 Other,Total RE,0.0,0.0
+2020,565.3,3.5 Other,Electricity,17.5,17.5
+2020,565.3,3.5 Other,Total,143.7,143.7
+2020,565.3,3.5 Other,Share,1.1,1.1%
+2020,577.1,TOTAL FINAL,Coal,497.2,497.2
+2020,577.1,TOTAL FINAL,Natural Gas,390.7,390.7
+2020,577.1,TOTAL FINAL,Crude Oil,0.0,0.0
+2020,577.1,TOTAL FINAL,Gasoline,3257.2,"3,257.2"
+2020,577.1,TOTAL FINAL,Diesel Oil,2612.4,"2,612.4"
+2020,577.1,TOTAL FINAL,Jet Kerosene,32.0,32.0
+2020,577.1,TOTAL FINAL,Fuel Oil,2520.6,"2,520.6"
+2020,577.1,TOTAL FINAL,LPG,727.0,727.0
+2020,577.1,TOTAL FINAL,Other Non-Energy,106.7,106.7
+2020,577.1,TOTAL FINAL,Total Petroleum Products,9255.9,"9,255.9"
+2020,577.1,TOTAL FINAL,Firewood,500.0,500.0
+2020,577.1,TOTAL FINAL,Charcoal,123.0,123.0
+2020,577.1,TOTAL FINAL,Bagasse,266.0,266.0
+2020,577.1,TOTAL FINAL,Biogas,0.0,0.0
+2020,577.1,TOTAL FINAL,Hydro,0.0,0.0
+2020,577.1,TOTAL FINAL,Wind,0.0,0.0
+2020,577.1,TOTAL FINAL,Solar,0.0,0.0
+2020,577.1,TOTAL FINAL,Geothermal,0.0,0.0
+2020,577.1,TOTAL FINAL,Total RE,889.0,889.0
+2020,577.1,TOTAL FINAL,Electricity,2279.0,"2,279.0"
+2020,577.1,TOTAL FINAL,Total,13311.8,"13,311.8"
+2020,577.1,TOTAL FINAL,Share,100.0,100%
+2020,624.2,3) Firewood,Other Non-Energy,-2014.0,(2014)
+2020,650.2,"Date: May 1, 2021.",Coal,2023.0,2023

@@ -1,0 +1,227 @@
+year,y,row_label,column,value,printed
+2021,61.5,Source,Total Petroleum Products,2021.0,2021
+2021,151.0,1.1 Local production,Total,1917.0,"1,917.0"
+2021,152.0,1.1 Local production,Firewood,500.0,500.0
+2021,152.0,1.1 Local production,Charcoal,820.0,820.0
+2021,152.0,1.1 Local production,Bagasse,266.0,266.0
+2021,152.0,1.1 Local production,Biogas,0.0,0.0
+2021,152.0,1.1 Local production,Hydro,86.0,86.0
+2021,152.0,1.1 Local production,Wind,163.0,163.0
+2021,152.0,1.1 Local production,Solar,82.0,82.0
+2021,152.0,1.1 Local production,Geothermal,0.0,0.0
+2021,152.0,1.1 Local production,Total RE,1917.0,"1,917.0"
+2021,152.0,1.1 Local production,Electricity,331.0,331.0
+2021,160.6,1.2 Imports,Total,21569.0,"21,569.0"
+2021,161.6,1.2 Imports,Coal,427.0,427
+2021,161.6,1.2 Imports,Natural Gas,4284.0,"4,284"
+2021,161.6,1.2 Imports,Crude Oil,8186.0,"8,186"
+2021,161.6,1.2 Imports,Gasoline,2901.0,2901.0
+2021,161.6,1.2 Imports,Diesel Oil,2132.0,2132.0
+2021,161.6,1.2 Imports,Jet Kerosene,571.0,571.0
+2021,161.6,1.2 Imports,Fuel Oil,2336.0,2336.0
+2021,161.6,1.2 Imports,LPG,732.0,732.0
+2021,161.6,1.2 Imports,Feed stock,0.0,0.0
+2021,161.6,1.2 Imports,Other Non-Energy,0.0,0.0
+2021,161.6,1.2 Imports,Total Petroleum Products,8672.0,"8,672.0"
+2021,171.2,1.3 Re-exports and bunkering,Gasoline,0.0,0.0
+2021,171.2,1.3 Re-exports and bunkering,Diesel Oil,-439.6,(439.6)
+2021,171.2,1.3 Re-exports and bunkering,Jet Kerosene,-755.0,(755.0)
+2021,171.2,1.3 Re-exports and bunkering,Fuel Oil,-3315.0,"(3,315.0)"
+2021,171.2,1.3 Re-exports and bunkering,LPG,0.0,0.0
+2021,171.2,1.3 Re-exports and bunkering,Feed stock,0.0,0.0
+2021,171.2,1.3 Re-exports and bunkering,Other Non-Energy,6.0,6.0
+2021,171.2,1.3 Re-exports and bunkering,Total Petroleum Products,-4503.6,"(4,503.6)"
+2021,170.2,1.3 Re-exports and bunkering,Total,-4503.6,"(4,503.6)"
+2021,179.8,1.4 International Bunkering,Total,0.0,0.0
+2021,192.4,1.5 Stock change / Statistical error,Total,-233.3,(233.3)
+2021,195.9,1.5 Stock change / Statistical error,Coal,70.0,70
+2021,195.9,1.5 Stock change / Statistical error,Natural Gas,-15.8,(15.8)
+2021,195.9,1.5 Stock change / Statistical error,Crude Oil,1.0,1
+2021,195.9,1.5 Stock change / Statistical error,Gasoline,138.0,138.0
+2021,195.9,1.5 Stock change / Statistical error,Diesel Oil,-32.0,(32.0)
+2021,195.9,1.5 Stock change / Statistical error,Jet Kerosene,-27.0,(27.0)
+2021,195.9,1.5 Stock change / Statistical error,Fuel Oil,-324.0,(324.0)
+2021,195.9,1.5 Stock change / Statistical error,LPG,1.0,1.0
+2021,195.9,1.5 Stock change / Statistical error,Other Non-Energy,10.7,10.7
+2021,195.9,1.5 Stock change / Statistical error,Total Petroleum Products,-233.3,(233.3)
+2021,211.0,Total Primary Energy Supply,Coal,497.0,497.0
+2021,211.0,Total Primary Energy Supply,Natural Gas,4268.2,"4,268.2"
+2021,211.0,Total Primary Energy Supply,Crude Oil,8186.5,"8,186.5"
+2021,211.0,Total Primary Energy Supply,Gasoline,3039.0,"3,039.0"
+2021,211.0,Total Primary Energy Supply,Diesel Oil,1660.4,"1,660.4"
+2021,211.0,Total Primary Energy Supply,Jet Kerosene,-211.0,(211.0)
+2021,211.0,Total Primary Energy Supply,Fuel Oil,-1303.0,"(1,303.0)"
+2021,211.0,Total Primary Energy Supply,LPG,733.0,733.0
+2021,211.0,Total Primary Energy Supply,Feed stock,0.0,0.0
+2021,211.0,Total Primary Energy Supply,Other Non-Energy,16.7,16.7
+2021,211.0,Total Primary Energy Supply,Total Petroleum Products,3935.1,"3,935.1"
+2021,211.0,Total Primary Energy Supply,Firewood,500.0,500.0
+2021,211.0,Total Primary Energy Supply,Charcoal,820.0,820.0
+2021,211.0,Total Primary Energy Supply,Bagasse,266.0,266.0
+2021,211.0,Total Primary Energy Supply,Biogas,0.0,0.0
+2021,211.0,Total Primary Energy Supply,Hydro,0.0,0.0
+2021,211.0,Total Primary Energy Supply,Wind,0.0,0.0
+2021,211.0,Total Primary Energy Supply,Solar,0.0,0.0
+2021,211.0,Total Primary Energy Supply,Geothermal,0.0,0.0
+2021,211.0,Total Primary Energy Supply,Total RE,1586.0,"1,586.0"
+2021,211.0,Total Primary Energy Supply,Electricity,331.0,331.0
+2021,211.0,Total Primary Energy Supply,Total,18803.8,"18,803.8"
+2021,226.2,SHARE (%),Coal,2.6,2.6%
+2021,226.2,SHARE (%),Natural Gas,22.7,22.7%
+2021,226.2,SHARE (%),Crude Oil,43.5,43.5%
+2021,226.2,SHARE (%),Total Petroleum Products,20.9,20.9%
+2021,226.2,SHARE (%),Total RE,8.4,8.4%
+2021,226.2,SHARE (%),Electricity,1.8,1.8%
+2021,226.2,SHARE (%),Total,100.0,100%
+2021,255.4,2.1.1 Public Utility (JPS),Natural Gas,-929.7,(929.7)
+2021,255.4,2.1.1 Public Utility (JPS),Diesel Oil,-131.0,(131.0)
+2021,255.4,2.1.1 Public Utility (JPS),Fuel Oil,-466.0,(466.0)
+2021,255.4,2.1.1 Public Utility (JPS),Total Petroleum Products,-597.0,(597.0)
+2021,254.5,2.1.1 Public Utility (JPS),Electricity,688.0,688.0
+2021,254.5,2.1.1 Public Utility (JPS),Total,-838.7,(838.7)
+2021,265.0,2.1.2 IPP's,Natural Gas,-2798.7,"(2,798.7)"
+2021,265.0,2.1.2 IPP's,Diesel Oil,-95.0,(95.0)
+2021,265.0,2.1.2 IPP's,Fuel Oil,-1074.0,"(1,074.0)"
+2021,265.0,2.1.2 IPP's,Total Petroleum Products,-1169.0,"(1,169.0)"
+2021,264.1,2.1.2 IPP's,Electricity,1894.0,"1,894.0"
+2021,264.1,2.1.2 IPP's,Total,-2073.7,"(2,073.7)"
+2021,274.6,2.1.3 Other Self Generation,Total Petroleum Products,0.0,0.0
+2021,284.2,2.2 Oil Refinery,Crude Oil,-7762.0,"(7,762.0)"
+2021,284.2,2.2 Oil Refinery,Gasoline,866.0,866.0
+2021,284.2,2.2 Oil Refinery,Diesel Oil,1142.0,"1,142.0"
+2021,284.2,2.2 Oil Refinery,Jet Kerosene,241.0,241.0
+2021,284.2,2.2 Oil Refinery,Fuel Oil,4491.0,"4,491.0"
+2021,284.2,2.2 Oil Refinery,LPG,32.0,32.0
+2021,284.2,2.2 Oil Refinery,Feed stock,0.0,0.0
+2021,284.2,2.2 Oil Refinery,Other Non-Energy,71.0,71.0
+2021,284.2,2.2 Oil Refinery,Total Petroleum Products,6843.0,"6,843.0"
+2021,292.9,2.3 Conversion Losses,Electricity,0.0,0.0
+2021,292.9,2.3 Conversion Losses,Total,-183.0,(183.0)
+2021,293.8,2.3 Conversion Losses,Natural Gas,-21.8,(21.8)
+2021,293.8,2.3 Conversion Losses,Crude Oil,-183.0,(183.0)
+2021,293.8,2.3 Conversion Losses,Total Petroleum Products,0.0,0.0
+2021,293.8,2.3 Conversion Losses,Charcoal,-697.0,(697.0)
+2021,293.8,2.3 Conversion Losses,Geothermal,0.0,0.0
+2021,293.8,2.3 Conversion Losses,Total RE,0.0,0.0
+2021,303.4,2.4 Power plant's own use,Crude Oil,-241.5,(241.5)
+2021,303.4,2.4 Power plant's own use,Total Petroleum Products,0.0,0.0
+2021,302.5,2.4 Power plant's own use,Electricity,-35.8,(35.8)
+2021,302.5,2.4 Power plant's own use,Total,-277.3,(277.3)
+2021,312.6,2.5 T&D Losses,Total Petroleum Products,0.0,0.0
+2021,312.1,2.5 T&D Losses,Electricity,-732.0,(732.0)
+2021,312.1,2.5 T&D Losses,Total,-732.0,(732.0)
+2021,325.4,Net Available for Final Consumption,Coal,497.0,497.0
+2021,325.4,Net Available for Final Consumption,Natural Gas,518.0,518.0
+2021,325.4,Net Available for Final Consumption,Crude Oil,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Gasoline,3905.0,"3,905.0"
+2021,325.4,Net Available for Final Consumption,Diesel Oil,2576.4,"2,576.4"
+2021,325.4,Net Available for Final Consumption,Jet Kerosene,30.0,30.0
+2021,325.4,Net Available for Final Consumption,Fuel Oil,1648.0,"1,648.0"
+2021,325.4,Net Available for Final Consumption,LPG,765.0,765.0
+2021,325.4,Net Available for Final Consumption,Feed stock,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Other Non-Energy,87.7,87.7
+2021,325.4,Net Available for Final Consumption,Total Petroleum Products,9012.1,"9,012.1"
+2021,325.4,Net Available for Final Consumption,Firewood,500.0,500.0
+2021,325.4,Net Available for Final Consumption,Charcoal,123.0,123.0
+2021,325.4,Net Available for Final Consumption,Bagasse,266.0,266.0
+2021,325.4,Net Available for Final Consumption,Biogas,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Hydro,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Wind,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Solar,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Geothermal,0.0,0.0
+2021,325.4,Net Available for Final Consumption,Total RE,1255.0,"1,255.0"
+2021,325.4,Net Available for Final Consumption,Electricity,2145.3,"2,145.3"
+2021,325.4,Net Available for Final Consumption,Total,13427.4,"13,427.4"
+2021,363.1,3.1.1 Road & Rail,Gasoline,3872.0,"3,872.0"
+2021,363.1,3.1.1 Road & Rail,Diesel Oil,2234.6,"2,234.6"
+2021,363.1,3.1.1 Road & Rail,Fuel Oil,70.0,70.0
+2021,363.1,3.1.1 Road & Rail,Other Non-Energy,87.7,87.7
+2021,363.1,3.1.1 Road & Rail,Total Petroleum Products,6264.3,"6,264.3"
+2021,363.1,3.1.1 Road & Rail,Total,6264.3,"6,264.3"
+2021,372.7,3.1.2 Shipping (local),Diesel Oil,113.0,113.0
+2021,372.7,3.1.2 Shipping (local),Fuel Oil,295.1,295.1
+2021,372.7,3.1.2 Shipping (local),Total Petroleum Products,408.1,408.1
+2021,372.7,3.1.2 Shipping (local),Total,408.1,408.1
+2021,382.3,3.1.3 Aviation (local),Jet Kerosene,4.0,4.0
+2021,382.3,3.1.3 Aviation (local),Total Petroleum Products,4.0,4.0
+2021,382.3,3.1.3 Aviation (local),Total,4.0,4.0
+2021,391.9,3.2 Manufacturing Sector,Total Petroleum Products,0.0,0.0
+2021,391.9,3.2 Manufacturing Sector,Total,0.0,0.0
+2021,401.5,3.2.1 Cement Production,Coal,497.0,497.0
+2021,401.5,3.2.1 Cement Production,Diesel Oil,1.0,1.0
+2021,401.5,3.2.1 Cement Production,Fuel Oil,12.9,12.9
+2021,401.5,3.2.1 Cement Production,Total Petroleum Products,13.9,13.9
+2021,401.5,3.2.1 Cement Production,Electricity,64.0,64.0
+2021,401.5,3.2.1 Cement Production,Total,574.9,574.9
+2021,413.3,3.2.2 Bauxite/Alumina,Natural Gas,226.7,226.7
+2021,413.3,3.2.2 Bauxite/Alumina,Gasoline,0.1,0.1
+2021,413.3,3.2.2 Bauxite/Alumina,Diesel Oil,116.0,116.0
+2021,413.3,3.2.2 Bauxite/Alumina,Fuel Oil,1199.0,"1,199.0"
+2021,413.3,3.2.2 Bauxite/Alumina,Total Petroleum Products,1315.1,"1,315.1"
+2021,413.3,3.2.2 Bauxite/Alumina,Electricity,456.0,456.0
+2021,413.3,3.2.2 Bauxite/Alumina,Total,1997.8,"1,997.8"
+2021,425.1,3.2.3 Sugar Manufacturing,Gasoline,0.9,0.9
+2021,425.1,3.2.3 Sugar Manufacturing,Diesel Oil,12.0,12.0
+2021,425.1,3.2.3 Sugar Manufacturing,Fuel Oil,5.0,5.0
+2021,425.1,3.2.3 Sugar Manufacturing,Total Petroleum Products,17.9,17.9
+2021,425.1,3.2.3 Sugar Manufacturing,Bagasse,266.0,266.0
+2021,425.1,3.2.3 Sugar Manufacturing,Total RE,266.0,266.0
+2021,425.1,3.2.3 Sugar Manufacturing,Electricity,111.9,111.9
+2021,425.1,3.2.3 Sugar Manufacturing,Total,395.8,395.8
+2021,434.7,3.2.4 Other Manufacturing,Natural Gas,291.3,291.3
+2021,434.7,3.2.4 Other Manufacturing,Gasoline,20.0,20.0
+2021,434.7,3.2.4 Other Manufacturing,Diesel Oil,22.1,22.1
+2021,434.7,3.2.4 Other Manufacturing,Fuel Oil,16.0,16.0
+2021,434.7,3.2.4 Other Manufacturing,Total Petroleum Products,58.1,58.1
+2021,434.7,3.2.4 Other Manufacturing,Total RE,0.0,0.0
+2021,434.7,3.2.4 Other Manufacturing,Electricity,54.0,54.0
+2021,434.7,3.2.4 Other Manufacturing,Total,403.4,403.4
+2021,444.3,3.3 Residential,Gasoline,8.0,8.0
+2021,444.3,3.3 Residential,Diesel Oil,33.0,33.0
+2021,444.3,3.3 Residential,Jet Kerosene,26.0,26.0
+2021,444.3,3.3 Residential,Fuel Oil,0.0,0.0
+2021,444.3,3.3 Residential,LPG,451.0,451.0
+2021,444.3,3.3 Residential,Total Petroleum Products,518.0,518.0
+2021,444.3,3.3 Residential,Firewood,290.0,290.0
+2021,444.3,3.3 Residential,Charcoal,97.3,97.3
+2021,444.3,3.3 Residential,Total RE,387.3,387.3
+2021,444.3,3.3 Residential,Electricity,674.0,674.0
+2021,444.3,3.3 Residential,Total,1579.3,"1,579.3"
+2021,453.9,3.4 Commercial,Gasoline,4.0,4.0
+2021,453.9,3.4 Commercial,Diesel Oil,27.7,27.7
+2021,453.9,3.4 Commercial,LPG,314.0,314.0
+2021,453.9,3.4 Commercial,Total Petroleum Products,345.7,345.7
+2021,453.9,3.4 Commercial,Firewood,210.0,210.0
+2021,453.9,3.4 Commercial,Charcoal,25.8,25.8
+2021,453.9,3.4 Commercial,Total RE,235.8,235.8
+2021,453.9,3.4 Commercial,Electricity,773.0,773.0
+2021,453.9,3.4 Commercial,Total,1354.5,"1,354.5"
+2021,463.6,3.5 Other,Diesel Oil,17.0,17.0
+2021,463.6,3.5 Other,Fuel Oil,50.0,50.0
+2021,463.6,3.5 Other,Total Petroleum Products,67.0,67.0
+2021,463.6,3.5 Other,Total RE,366.0,366.0
+2021,463.6,3.5 Other,Electricity,12.4,12.4
+2021,463.6,3.5 Other,Total,445.4,445.4
+2021,473.2,Total Final Consumption,Coal,497.0,497.0
+2021,473.2,Total Final Consumption,Natural Gas,518.0,518.0
+2021,473.2,Total Final Consumption,Crude Oil,0.0,0.0
+2021,473.2,Total Final Consumption,Gasoline,3905.0,"3,905.0"
+2021,473.2,Total Final Consumption,Diesel Oil,2576.4,"2,576.4"
+2021,473.2,Total Final Consumption,Jet Kerosene,30.0,30.0
+2021,473.2,Total Final Consumption,Fuel Oil,1648.0,"1,648.0"
+2021,473.2,Total Final Consumption,LPG,765.0,765.0
+2021,473.2,Total Final Consumption,Feed stock,0.0,0.0
+2021,473.2,Total Final Consumption,Other Non-Energy,87.7,87.7
+2021,473.2,Total Final Consumption,Total Petroleum Products,9012.1,"9,012.1"
+2021,473.2,Total Final Consumption,Firewood,500.0,500.0
+2021,473.2,Total Final Consumption,Charcoal,123.1,123.1
+2021,473.2,Total Final Consumption,Bagasse,266.0,266.0
+2021,473.2,Total Final Consumption,Biogas,0.0,0.0
+2021,473.2,Total Final Consumption,Hydro,0.0,0.0
+2021,473.2,Total Final Consumption,Wind,0.0,0.0
+2021,473.2,Total Final Consumption,Solar,0.0,0.0
+2021,473.2,Total Final Consumption,Geothermal,0.0,0.0
+2021,473.2,Total Final Consumption,Total RE,1255.1,"1,255.1"
+2021,473.2,Total Final Consumption,Electricity,2145.3,"2,145.3"
+2021,473.2,Total Final Consumption,Total,13427.5,"13,427.5"
+2021,512.4,3) Firewood and Charcoal,LPG,-2014.0,(2014)
