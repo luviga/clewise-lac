@@ -9,4 +9,4 @@ Branch job/demand-gua from main at the #34 merge; start tree checked equal to th
 - [x] Step 2 to 6 tables: scripts/build_tables.py and scripts/sources_tables.py (balance values transcribed in work/balance_values.csv); value check 163 of 163 found.
 - [x] REPORT, GAPS, CHANGES.
 - [x] Gates 2 to 4 and text checks pass (scripts/gates.py).
-- [ ] Commit, push, draft pull request; then the PR number into REPORT (second commit).
+- [x] Commit, push, draft pull request #36; PR number written into REPORT in a second commit (recorded in GAPS).
