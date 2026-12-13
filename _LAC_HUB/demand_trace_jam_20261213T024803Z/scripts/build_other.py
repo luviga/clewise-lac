@@ -83,8 +83,18 @@ loss_rows.append(dict(year="2025-2055", ele_trans_ratio=1.0, ele_dist_ratio=1.27
 w("loss_basis.csv", loss_rows, list(loss_rows[0].keys()))
 
 # ------------------------------------------------------------------ GDP
-wb = json.load(open(JOB / "downloads/gdp/WB_NY.GDP.MKTP.KD.ZG_JAM.json", encoding="utf-8"))[1]
-WBG = {int(r["date"]): r["value"] for r in wb}
+# calendar-year growth from the statistics institute (STATIN): annual table 50 to 2023 (GDP, 2015 prices);
+# 2024 and 2025 only as preliminary total value added in the fourth-quarter news releases
+st = pd.read_csv(WORK / "statin_gdp.csv")
+CAL = {int(r.year): (r.growth_pct, "JAM-STATIN-A50 (GDP, 2015 prices)") for r in st[st.table == "annual 50"].itertuples()}
+CAL[2024] = (-0.7, "JAM-STATIN-Q4-2024 p.2 (total value added, preliminary, 2007 prices)")
+CAL[2025] = (0.1, "JAM-STATIN-Q4-2025 p.2 (total value added, preliminary, 2015 prices)")
+SFY = {int(r.year): r.recomputed_from_levels for r in st[st.table == "quarterly 56"].itertuples()}
+
+
+def statin_src(y):
+    parts = (["calendar: " + CAL[y][1]] if y in CAL else []) + (["fiscal year: JAM-STATIN-Q56 (total value added, 2015 prices)"] if (y - 1) in SFY else [])
+    return "; ".join(parts)
 # fiscal-year real GDP growth, percent (FY ending in March of calendar year y+1 is labelled FY y/y+1)
 FY = {2020: (-11.1, "JAM-FPP2023 p.20 Table 2F (actual)"), 2021: (8.2, "JAM-FPP2023 p.20 Table 2F (actual)"),
       2022: (4.7, "JAM-FPP2024 p.23 Table 2G (actual)"), 2023: (1.9, "JAM-FPP2025 p.21 Table 2G (actual)"),
@@ -105,10 +115,11 @@ for _, r in pr.iterrows():
                          official_value=off, official_basis=("fiscal year %d/%02d real GDP growth" % (y - 1, y % 100)) if fy else "none published",
                          source_id=fy[1] if fy else "",
                          difference=("%+.2f" % (gv - off)) if fy else "",
-                         world_bank_calendar_growth=round(WBG[y], 2) if y in WBG and WBG[y] is not None else "",
+                         statin_calendar_growth=CAL[y][0] if y in CAL else "", statin_fiscal_year_value_added_growth=SFY.get(y - 1, ""),
+                         statin_source=statin_src(y),
                          use_in_model="drives the seven E6 transport activity demands: demand(y) = demand(y-1) x (1 + elasticity x growth / 100), 2021 included",
                          note=("equals the official fiscal-year figure to one decimal" if fy and abs(round(gv, 1) - off) < 0.05 else
-                               ("2021 repeats the FY2021/22 value" if y == 2021 else ("no official figure for this year; the government's projections end in FY2029/30" if not fy else "differs from the official figure")))))
+                               ("2021 repeats the FY2021/22 value" if y == 2021 else ("differs from the official figure; the FY2025/26 figure is the Ministry's estimate in the 2026 Fiscal Policy Paper; STATIN's later fiscal-year figure for total value added is -1.23" if y == 2026 else ("no official figure for this year; the government's projections end in FY2029/30" if not fy else "differs from the official figure"))))))
 for col in ("e_Passenger", "e_Freight"):
     for _, r in pr.iterrows():
         y = int(r["Year"])
@@ -116,7 +127,7 @@ for col in ("e_Passenger", "e_Freight"):
             continue
         gdp_rows.append(dict(item="elasticity %s" % col, file="JAM_TRANSPORT/A2_Extra_Inputs/A-Xtra_Projections.xlsx",
                              sheet="Projections", year=y, model_value=round(r[col], 6), official_value="", official_basis="none published",
-                             source_id="", difference="", world_bank_calendar_growth="",
+                             source_id="", difference="", statin_calendar_growth="", statin_fiscal_year_value_added_growth="", statin_source="",
                              use_in_model="multiplies the GDP growth for passenger (e_Passenger) and freight (e_Freight) rows",
                              note="1.0 to 2025, then a value that makes elasticity x growth fall in a straight line within each five-year block (product 1.93 in 2026 to 1.79 in 2030, 1.96 to 1.82, 2.18 to 2.01, 2.32 to 2.12, 2.31 to 2.11); no source"))
 gr = pd.read_excel(JAM / "JAM_TRANSPORT/_GDP_Ref.xlsx", sheet_name="GDP")
@@ -127,12 +138,14 @@ for _, r in gr.iterrows():
                              sheet="GDP", year=y, model_value="%.3f (growth %s)" % (r["GDP"], "" if pd.isna(r["GDP_Growth"]) else r["GDP_Growth"]),
                              official_value=FY[y - 1][0] if (y - 1) in FY else "", official_basis="fiscal-year real GDP growth" if (y - 1) in FY else "",
                              source_id=FY[y - 1][1] if (y - 1) in FY else "", difference="",
-                             world_bank_calendar_growth=round(WBG[y], 2) if y in WBG and WBG[y] is not None else "",
+                             statin_calendar_growth=CAL[y][0] if y in CAL else "", statin_fiscal_year_value_added_growth=SFY.get(y - 1, ""),
+                             statin_source=statin_src(y),
                              use_in_model="read by the B1 runners only to divide results by GDP; drives no demand",
                              note="the same table (68004 in 2018, 70634 in 2019, 69561 in 2020, then 3.5 percent a year) sits in the Costa Rica, Guatemala and Honduras folders; it is not Jamaican data; sheets Elasticities and Intensities are read by no Jamaica script"))
 gdp_rows.append(dict(item="GDP growth (percent), JAM_ENERGY", file="JAM_ENERGY/A2_Extra_Inputs/A-Xtra_Projections.xlsx", sheet="Projections",
                      year="2019-2055", model_value="3.87, -1.52, then 3.5", official_value="", official_basis="", source_id="", difference="",
-                     world_bank_calendar_growth="", use_in_model="none: JAM_ENERGY has no GDP coupling row",
+                     statin_calendar_growth="", statin_fiscal_year_value_added_growth="", statin_source="",
+                     use_in_model="none: JAM_ENERGY has no GDP coupling row",
                      note="the same column as the Honduras model; elasticities 0.82, 16.06, 5.25 falling to 0.30; not Jamaican data"))
 w("gdp_basis.csv", gdp_rows, list(gdp_rows[0].keys()))
 

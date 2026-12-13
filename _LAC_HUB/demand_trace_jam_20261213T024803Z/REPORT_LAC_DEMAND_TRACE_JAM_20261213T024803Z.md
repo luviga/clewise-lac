@@ -91,7 +91,8 @@ JPS figures: Jamaica Energy Statistics 2021 and 2025, Table 8 (p.15). The regula
 - Elasticities are 1.0 to 2025 and then take values (0.76 to 1.14) that make the yearly growth of each row fall in a straight line within each five-year block; no source.
 - `_GDP_Ref.xlsx` (both models): 68,004 in 2018, then 3.5 percent a year; the same table sits in the Costa Rica, Guatemala and Honduras folders. Read by the B1 runners only to divide results by GDP. Its sheets Elasticities and Intensities are read by no Jamaica script.
 - `JAM_ENERGY/A2_Extra_Inputs/A-Xtra_Projections.xlsx` holds 3.87, -1.52, then 3.5 percent (the Honduras column) and drives nothing, since JAM_ENERGY has no GDP coupling row.
-- World Bank calendar growth (2021 5.70, 2022 6.44, 2023 2.75, 2024 -0.54) is in gdp_basis.csv for comparison.
+- Calendar-year growth from the Statistical Institute of Jamaica (STATIN) is in gdp_basis.csv for comparison: GDP at constant 2015 prices 6.1 percent in 2021, 7.6 in 2022 and 2.8 in 2023 (annual table 50, checked against the levels of table 48); total value added -0.7 in 2024 (preliminary, 2007 prices, news release of 31 March 2025) and +0.1 in 2025 (preliminary, news release of 31 March 2026). STATIN's annual tables stop at 2023.
+- STATIN's fiscal-year total value added at 2015 prices (quarterly table 56) grows 9.6, 5.5, 1.9, -0.5 and -1.2 percent in FY2021/22 to FY2025/26. The model's 8.19 and 4.67 for FY2021/22 and FY2022/23 follow the Fiscal Policy Paper figures published before STATIN moved its accounts to 2015 prices in July 2025; for FY2023/24 and FY2024/25 the two series agree. For FY2025/26 STATIN's -1.2 is later than the -4.5 estimate of the 2026 Fiscal Policy Paper; the model holds 2.35.
 
 ## 6. Country note: refinery output and exports
 
@@ -137,6 +138,16 @@ The E5TRO rows and the E6 rows hold the same road fuel; recalculating the E6 row
 
 1. `git status --short` before the commit shows only the job folder (checked; see PROGRESS.md).
 2. 120 inventory rows, 120 classed: 45 method recoverable, 75 unexplained, 0 sourced; no duplicates (scripts/gates.py).
-3. 13 source ids used in the tables, all in sources.csv with URL and page or table; all 14 sources are in downloads/ (none needed manual_downloads.csv); 3 further documents that would settle open points are in manual_downloads.csv.
-4. No internal file, CLG documentation page or CLG repository in sources.csv (0 hits).
+3. 17 source ids used in the tables, all in sources.csv with URL and page or table; all 17 sources are in downloads/ (none needed manual_downloads.csv); 2 further documents that would settle open points are in manual_downloads.csv.
+4. No internal file, CLG documentation page or CLG repository in sources.csv (0 hits); all 17 sources are national official (0 international).
 5. `git diff --check` clean on the commits.
+
+## 9. Follow-up: national sources first
+
+Luis's source order puts the national official source first. Of the 14 sources of the first pass, one was international: World Bank calendar-year GDP growth, used only as the comparison column of gdp_basis.csv. No demand, loss or hydrocarbon check used it.
+
+- Replaced by STATIN, the national statistics institute: annual GDP table 50 for 2016 to 2023, and the fourth-quarter news releases for the preliminary calendar years 2024 and 2025. The annual tables, which in the first pass were listed as not opened, open through the page's postback; the table itself is a frame served for STATIN by its data host and names STATIN as publisher.
+- Added: STATIN quarterly table 56 (fiscal-year value added), as a second national check on the fiscal-year growth of the Fiscal Policy Papers.
+- Kept international: none.
+- No file had been placed in downloads/ by hand.
+- Counts by class are unchanged (0 sourced, 45 method recoverable, 75 unexplained), since the replaced source fed only a comparison column. sources.csv holds 17 national official sources; manual_downloads.csv holds 2 documents.

@@ -164,8 +164,18 @@ S = [
      "https://www.mset.gov.jm/wp-content/uploads/2020/03/2018-Jamaica-Integrated-Resource-Feb-21-2020.pdf", "plans/JAM_IRP_2018_mset_Feb2020.pdf", "printed p.76 Figure 22 GDP growth (reference case 2.7 percent 2030-2035), p.77 Figure 24 population, p.84 Figure 31 electricity demand by customer class"),
     ("JAM-OUR-2023", "Jamaica Public Service Company Limited Annual Review 2023: Determination Notice (Document 2023/ELE/012/DET.001)", "Office of Utilities Regulation", "national official", 2023,
      "https://our.org.jm/wp-content/uploads/2023/08/JPS-2023-Annual-Tariff-Review-Determination-Notice.pdf", "our/JPS-2023-Annual-Tariff-Review-Determination-Notice.pdf", "printed p.117 section 8.7.4 (2022 losses 28.35 percent of net generation, technical 7.77, non-technical 20.59; 2021 28.29), p.118 section 8.7.7 (26.05 percent at the end of 2019)"),
-    ("WB-GDP", "World Development Indicators: GDP growth (annual %), Jamaica (NY.GDP.MKTP.KD.ZG)", "World Bank", "international official", 2026,
-     "https://api.worldbank.org/v2/country/JAM/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2015:2025&per_page=50", "gdp/WB_NY.GDP.MKTP.KD.ZG_JAM.json", "calendar years 2015-2025"),
+    ("JAM-STATIN-A50", "Rate of growth of gross value added by industry at constant (2015) prices, 2016 - 2023 (annual GDP table 50)", "Statistical Institute of Jamaica", "national official", 2025,
+     "https://statinja.gov.jm/NationalAccounting/Annual/NewAnnualGDP.aspx", "statin/t50_frame.html",
+     "row Gross Domestic Product at constant prices: 2016 2.6, 2017 3.3, 2018 2.8, 2019 2.0, 2020 -10.9, 2021 6.1, 2022 7.6, 2023 2.8; checked against the levels of table 48 Main aggregates and per capita indicators"),
+    ("JAM-STATIN-Q56", "Fiscal year value added by industry at constant (2015) prices (quarterly GDP table 56)", "Statistical Institute of Jamaica", "national official", 2026,
+     "https://statinja.gov.jm/NationalAccounting/Quarterly/NewQuarterlyGDP.aspx", "statin/q56_frame.html",
+     "row Total Value Added at Basic Prices, fiscal years 2020/21 to 2025/26 (column 2026 equals the sum of the quarters April 2025 to March 2026 in table 60)"),
+    ("JAM-STATIN-Q4-2024", "News release: Fourth Quarter 2024 (October-December) Quarterly Gross Domestic Product, 31 March 2025", "Statistical Institute of Jamaica", "national official", 2025,
+     "https://wups.statinja.gov.jm/WUP/20250331_GDPQ_0e40d8ed-be77-428e-9e1c-c35b5403ae93.pdf", "statin/20250331_GDPQ_0e40d8ed-be77-428e-9e1c-c35b5403ae93.pdf",
+     "p.2: preliminary estimates for the calendar year 2024, total value added at constant prices fell by 0.7 percent"),
+    ("JAM-STATIN-Q4-2025", "News release: Fourth Quarter (October-December) 2025 Quarterly Gross Domestic Product, 31 March 2026", "Statistical Institute of Jamaica", "national official", 2026,
+     "https://wups.statinja.gov.jm/WUP/20260401_GDPA_f90ea660-e507-42de-bbbb-a12203b4fe18.pdf", "statin/20260401_GDPA_f90ea660-e507-42de-bbbb-a12203b4fe18.pdf",
+     "p.2: preliminary estimates, total value added at constant prices increased by 0.1 percent for the calendar year 2025"),
 ]
 with open(JOB / "sources.csv", "w", newline="\n", encoding="utf-8") as fh:
     wr = csv.writer(fh, lineterminator="\n")
@@ -173,8 +183,6 @@ with open(JOB / "sources.csv", "w", newline="\n", encoding="utf-8") as fh:
     for s in S:
         wr.writerow(s)
 M = [
-    ("https://statinja.gov.jm/NationalAccounting/Annual/NewAnnualGDP.aspx", "STATIN annual GDP tables (value added by industry at constant 2015 prices, 2015-2023)",
-     "calendar-year and industry growth from the statistics institute itself; the tables open only through page postbacks, not as files"),
     ("https://www.pioj.gov.jm/product/economic-and-social-survey-jamaica-2025-selected-indicators-overview/", "Economic and Social Survey Jamaica 2025 (Planning Institute of Jamaica)",
      "cement production (E5INDCEMCEM_PROD), the motor vehicle fleet by type (transport share rows) and fiscal-year growth; the download link did not come through"),
     ("https://unfccc.int/first-biennial-transparency-reports", "Jamaica's First Biennial Transparency Report and National Inventory Document",

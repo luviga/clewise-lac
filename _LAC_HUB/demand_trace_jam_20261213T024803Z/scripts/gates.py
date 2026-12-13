@@ -37,4 +37,7 @@ for _, r in src.iterrows():
 bad = src[src.url.str.contains("readthedocs|github|clewise|file:|[A-Za-z]:\\\\", regex=True)]
 print("gate 4: internal or CLG sources:", len(bad))
 ok &= len(bad) == 0
+intl = src[src.national_or_international_official != "national official"]
+print("gate 4: international sources:", len(intl), list(intl.source_id))
+ok &= len(intl) == 0
 print("GATES 2-4", "PASS" if ok else "FAIL")
