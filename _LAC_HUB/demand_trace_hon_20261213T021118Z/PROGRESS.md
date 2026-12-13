@@ -11,4 +11,4 @@
 - Next: projection basis (PIEG demand forecast for electricity; sector rates 4.1/3.5/3.4/3.0/1.6), GDP inputs, losses.
 - Projection basis done: ELE rows = ODS PIEG 2026-2035 annex Table C-2 (2025-2040) then 3.05 held (method recoverable, rule reproduces all years); E5EXPLPG compiled from B1_Scenario_Config Efficiency BAU Exact (2018-2024 balance mean held), workbook does not reach compiled for that row; zero rows method recoverable; other typed rows unexplained; E6 GDP rows unexplained (GDP column not Honduras, elasticities unsourced, rule reproduced exactly); share rows unexplained.
 - Losses, GDP, candidates done: loss_basis.csv, gdp_basis.csv, recalculation_candidates.csv (44 lines), sources.csv (14), manual_downloads.csv (5). Source gates pass (work/gates.py).
-- REPORT, GAPS, CHANGES written; gates 1 to 5 pass; job folder committed. Next: push, draft PR, PR number in a second commit.
+- REPORT, GAPS, CHANGES written; gates 1 to 5 pass; job folder committed and pushed; draft PR #37 opened; PR number added in a second commit. Done.

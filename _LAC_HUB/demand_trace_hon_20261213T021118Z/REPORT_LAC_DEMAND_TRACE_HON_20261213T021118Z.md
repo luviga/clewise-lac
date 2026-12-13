@@ -1,6 +1,6 @@
 # REPORT LAC_DEMAND_TRACE Honduras (HON), stamp 20261213T021118Z
 
-Pull request: PR_NUMBER_PENDING (draft). Branch `job/demand-hon`, started from `main` after #34; the start tree matched the brief. No model file, workbook, input table or config row changed.
+Pull request: #37 (draft). Branch `job/demand-hon`, started from `main` after #34; the start tree matched the brief. No model file, workbook, input table or config row changed.
 
 Model: `areas/Honduras/HON_ENERGY`. Every number below is read from the compiled BAU files of that folder, from the job's tables, or from a downloaded official document named in `sources.csv`.
 
