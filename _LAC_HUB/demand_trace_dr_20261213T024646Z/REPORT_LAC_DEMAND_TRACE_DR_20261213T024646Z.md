@@ -1,6 +1,6 @@
 # REPORT LAC_DEMAND_TRACE Dominican Republic (DR), stamp 20261213T024646Z
 
-Pull request: number added in a second commit once the draft is open (see GAPS, incidents).
+Pull request: #40 (draft; the number was added in a second, report-only commit, see GAPS, incidents).
 
 Start state: `main` at the commit of #34, tree as the brief states; `main` had not moved. No model file, workbook, input table or configuration row was changed.
 

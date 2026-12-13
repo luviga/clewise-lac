@@ -7,4 +7,4 @@
 - Next: history check script, projection basis, losses, hydrocarbon chain, candidates, outputs.
 - Steps 2 to 6 done: scripts/build_tables.py, build_gdp.py, write_sources.py; history checks 129 (PEN 2018 16 of 24 match, UNSD 24 of 105); classes 16 method recoverable, 38 unexplained; losses, GDP, refinery and candidate tables written. CNE methodology read: non-technical losses are booked as consumption.
 - Step 7: gates 2 to 4 pass, 139 cited values found on their pages (scripts/gates.py). REPORT, GAPS, CHANGES written.
-- Next: gate 1 and 5, commit, push, draft pull request, then a report-only commit with its number.
+- Gates 1 and 5 pass; job folder committed and pushed; draft pull request #40 opened; its number added in a second commit. Done.

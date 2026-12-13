@@ -53,6 +53,6 @@
 
 ## Incidents
 
-- The draft pull request number is not known before the commit. It is added in a second, report-only commit after the draft is opened.
+- The draft pull request number (#40) was not known before the commit; it was added in a second, report-only commit after the draft was opened.
 - One navigation in the browser pane (a CNE media index query) was refused by the session's permission check. It was not retried by another route.
 - `downloads/` holds everything cited and is ignored by Git. Two pages read only for context (CNE home page, bulletins of CNE 6 to 9) are also there and are not cited.
