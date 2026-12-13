@@ -1,0 +1,105 @@
+year,side,item,value,balance_or_reference,source,difference_or_note
+2018,model,REF_DSL lower limit (PJ output),14.8203,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2018,model,REF_DSL upper limit (PJ output),14.97,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2018,model,REF_GSL lower limit (PJ output),11.1771,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2018,model,REF_GSL upper limit (PJ output),11.29,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2018,model,REF_LPG lower limit (PJ output),0.6237,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2018,model,REF_LPG upper limit (PJ output),0.63,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2018,model,REF_FOI lower limit (PJ output),14.5728,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2018,model,REF_FOI upper limit (PJ output),14.72,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2018,model,"refinery output at lower limits, four products (PJ)",41.1939,,sum,
+2018,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",52.5634,,InputActivityRatio REF_*,
+2018,UNSD,oil refineries crude input (PJ),54.108,Oil refineries/Primary Oil -54108,UNSD-EB2019,-1.5446
+2018,UNSD,oil refineries oil products output (PJ),51.684,Oil refineries/Oil Products 51684,UNSD-EB2019,-10.4901
+2018,UNSD,exports natural gas (PJ),0.0,Exports/Natural Gas ..,UNSD-EB2019,1.2034
+2018,UNSD,exports oil products (PJ),0.0,Exports/Oil Products ..,UNSD-EB2019,0.0
+2018,UNSD,international aviation bunkers (oil products) (PJ),23.971,International aviation bunkers/Oil Products -23971,UNSD-EB2019,no export demand in the model
+2019,model,REF_DSL lower limit (PJ output),14.0877,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2019,model,REF_DSL upper limit (PJ output),14.23,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2019,model,REF_GSL lower limit (PJ output),10.5435,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2019,model,REF_GSL upper limit (PJ output),10.65,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2019,model,REF_LPG lower limit (PJ output),1.2078,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2019,model,REF_LPG upper limit (PJ output),1.22,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2019,model,REF_FOI lower limit (PJ output),12.9888,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2019,model,REF_FOI upper limit (PJ output),13.12,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2019,model,"refinery output at lower limits, four products (PJ)",38.8278,,sum,
+2019,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",49.5443,,InputActivityRatio REF_*,
+2019,UNSD,oil refineries crude input (PJ),54.29,Oil refineries/Primary Oil -54290,UNSD-EB2020,-4.7457
+2019,UNSD,oil refineries oil products output (PJ),49.578,Oil refineries/Oil Products 49578,UNSD-EB2020,-10.7502
+2019,UNSD,exports natural gas (PJ),0.0,Exports/Natural Gas ..,UNSD-EB2020,1.516
+2019,UNSD,exports oil products (PJ),0.0,Exports/Oil Products ..,UNSD-EB2020,0.0
+2019,UNSD,international aviation bunkers (oil products) (PJ),20.142,International aviation bunkers/Oil Products -20142,UNSD-EB2020,no export demand in the model
+2020,model,REF_DSL lower limit (PJ output),5.5539,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2020,model,REF_DSL upper limit (PJ output),5.61,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2020,model,REF_GSL lower limit (PJ output),4.158,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2020,model,REF_GSL upper limit (PJ output),4.2,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2020,model,REF_LPG lower limit (PJ output),0.7623,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2020,model,REF_LPG upper limit (PJ output),0.77,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2020,model,REF_FOI lower limit (PJ output),5.3856,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2020,model,REF_FOI upper limit (PJ output),5.44,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2020,model,"refinery output at lower limits, four products (PJ)",15.8598,,sum,
+2020,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",20.2371,,InputActivityRatio REF_*,
+2020,UNSD,oil refineries crude input (PJ),21.055,Oil refineries/Primary Oil -21055,UNSD-EB2021,-0.8179
+2020,UNSD,oil refineries oil products output (PJ),20.401,Oil refineries/Oil Products 20401,UNSD-EB2021,-4.5412
+2020,UNSD,exports natural gas (PJ),0.0,Exports/Natural Gas ..,UNSD-EB2021,2.3153
+2020,UNSD,exports oil products (PJ),0.0,Exports/Oil Products ..,UNSD-EB2021,0.0
+2020,UNSD,international aviation bunkers (oil products) (PJ),8.992,International aviation bunkers/Oil Products -8992,UNSD-EB2021,no export demand in the model
+2021,model,REF_DSL lower limit (PJ output),12.5532,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2021,model,REF_DSL upper limit (PJ output),12.68,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2021,model,REF_GSL lower limit (PJ output),10.6128,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2021,model,REF_GSL upper limit (PJ output),10.72,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2021,model,REF_LPG lower limit (PJ output),1.584,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2021,model,REF_LPG upper limit (PJ output),1.6,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2021,model,REF_FOI lower limit (PJ output),14.4243,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2021,model,REF_FOI upper limit (PJ output),14.57,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2021,model,"refinery output at lower limits, four products (PJ)",39.1743,,sum,
+2021,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",49.9864,,InputActivityRatio REF_*,
+2021,UNSD,oil refineries crude input (PJ),52.773,Oil refineries/Primary Oil -52773,UNSD-EB2022,-2.7866
+2021,UNSD,oil refineries oil products output (PJ),47.864,Oil refineries/Oil Products 47864,UNSD-EB2022,-8.6897
+2021,UNSD,exports natural gas (PJ),2.011,Exports/Natural Gas -2011,UNSD-EB2022,0.1071
+2021,UNSD,exports oil products (PJ),0.0,Exports/Oil Products ..,UNSD-EB2022,0.0
+2021,UNSD,international aviation bunkers (oil products) (PJ),15.647,International aviation bunkers/Oil Products -15647,UNSD-EB2022,no export demand in the model
+2022,model,REF_DSL lower limit (PJ output),12.5532,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2022,model,REF_DSL upper limit (PJ output),12.68,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2022,model,REF_GSL lower limit (PJ output),10.6128,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2022,model,REF_GSL upper limit (PJ output),10.72,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2022,model,REF_LPG lower limit (PJ output),1.584,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2022,model,REF_LPG upper limit (PJ output),1.6,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2022,model,REF_FOI lower limit (PJ output),14.4243,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2022,model,REF_FOI upper limit (PJ output),14.57,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2022,model,"refinery output at lower limits, four products (PJ)",39.1743,,sum,
+2022,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",49.9864,,InputActivityRatio REF_*,
+2022,UNSD,oil refineries crude input (PJ),54.29,Oil refineries/Primary Oil -54290,UNSD-EB2022,-4.3036
+2022,UNSD,oil refineries oil products output (PJ),49.373,Oil refineries/Oil Products 49373,UNSD-EB2022,-10.1987
+2022,UNSD,exports natural gas (PJ),1.44,Exports/Natural Gas -1440,UNSD-EB2022,2.9744
+2022,UNSD,exports oil products (PJ),0.0,Exports/Oil Products ..,UNSD-EB2022,0.0
+2022,UNSD,international aviation bunkers (oil products) (PJ),22.032,International aviation bunkers/Oil Products -22032,UNSD-EB2022,no export demand in the model
+2023,model,REF_DSL lower limit (PJ output),12.5532,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2023,model,REF_DSL upper limit (PJ output),12.68,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2023,model,REF_GSL lower limit (PJ output),10.6128,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2023,model,REF_GSL upper limit (PJ output),10.72,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2023,model,REF_LPG lower limit (PJ output),1.584,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2023,model,REF_LPG upper limit (PJ output),1.6,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2023,model,REF_FOI lower limit (PJ output),14.4243,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2023,model,REF_FOI upper limit (PJ output),14.57,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2023,model,"refinery output at lower limits, four products (PJ)",39.1743,,sum,
+2023,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",49.9864,,InputActivityRatio REF_*,
+2024,model,REF_DSL lower limit (PJ output),12.5532,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2024,model,REF_DSL upper limit (PJ output),12.68,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2024,model,REF_GSL lower limit (PJ output),10.6128,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2024,model,REF_GSL upper limit (PJ output),10.72,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2024,model,REF_LPG lower limit (PJ output),1.584,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2024,model,REF_LPG upper limit (PJ output),1.6,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2024,model,REF_FOI lower limit (PJ output),14.4243,,B1 BAU TotalTechnologyAnnualActivityLowerLimit,
+2024,model,REF_FOI upper limit (PJ output),14.57,,B1 BAU TotalTechnologyAnnualActivityUpperLimit,
+2024,model,"refinery output at lower limits, four products (PJ)",39.1743,,sum,
+2024,model,"crude input at lower limits (PJ, 1.276 crude per unit of product)",49.9864,,InputActivityRatio REF_*,
+2021,model,DSL: forced refinery output vs final demand rows plus vehicle fuel at floors (PJ),12.5532,final rows 3.016 + vehicles 32.351 = 35.367,B1 BAU,no discard: forced output below domestic final use
+2021,model,GSL: forced refinery output vs final demand rows plus vehicle fuel at floors (PJ),10.6128,final rows 1.336 + vehicles 44.707 = 46.043,B1 BAU,no discard: forced output below domestic final use
+2021,model,LPG: forced refinery output vs final demand rows plus vehicle fuel at floors (PJ),1.584,final rows 25.438 + vehicles 15.634 = 41.072,B1 BAU,no discard: forced output below domestic final use
+2021,model,FOI: forced refinery output vs final demand rows plus vehicle fuel at floors (PJ),14.4243,final rows 17.857 + vehicles 0.000 = 17.857,B1 BAU,no discard: forced output below domestic final use
+2021,model vs PEN,DSL share of crude input (percent),25.1132,PEN Grafico 47: 24,DR-PEN2022,1.1132
+2021,model vs PEN,GSL share of crude input (percent),21.2314,PEN Grafico 47: 21,DR-PEN2022,0.2314
+2021,model vs PEN,LPG share of crude input (percent),3.1689,PEN Grafico 47: 6,DR-PEN2022,-2.8311
+2021,model vs PEN,FOI share of crude input (percent),28.8564,PEN Grafico 47: 27,DR-PEN2022,1.8564
+2021,model vs PEN,jet fuel share of crude input (percent),0,PEN Grafico 47: 16,DR-PEN2022,the model has no refinery jet output
