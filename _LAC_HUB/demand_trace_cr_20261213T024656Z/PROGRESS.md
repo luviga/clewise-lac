@@ -9,4 +9,4 @@
 - Next: sources.csv, manual_downloads.csv, recalculation_candidates.csv (scripts/build_candidates.py), then REPORT, GAPS, CHANGES, gates.
 - sources.csv (9), manual_downloads.csv (5), recalculation_candidates.csv (35) written; scripts/check_values.py finds all 101 transcribed values on their cited pages.
 - Next: REPORT, GAPS, CHANGES; gates; commit; draft PR; PR number in a second commit.
-- REPORT, GAPS, CHANGES written; page renders moved to downloads/renders (untracked). Gates 1 to 5 pass; job folder committed; next: push, draft PR, PR number commit.
+- REPORT, GAPS, CHANGES written; page renders moved to downloads/renders (untracked). Gates 1 to 5 pass; job folder committed and pushed; draft PR #38 opened; PR number added in a second commit. Done.

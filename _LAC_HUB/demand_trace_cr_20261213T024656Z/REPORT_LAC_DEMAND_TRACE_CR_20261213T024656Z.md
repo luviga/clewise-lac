@@ -1,6 +1,6 @@
 # REPORT LAC_DEMAND_TRACE CR (stamp 20261213T024656Z)
 
-Pull request: draft, number recorded after opening (see the last line of this report).
+Pull request: #38 (draft).
 
 Model: CostaRica/CR_ENERGY/t1_confection, BAU compiled files at the brief's start commit (main had not moved). No model file, workbook, input table or config row changed.
 
