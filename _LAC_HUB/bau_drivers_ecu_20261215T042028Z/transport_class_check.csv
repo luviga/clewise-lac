@@ -1,0 +1,9 @@
+year,vehicle_class,vehicles,pj_bottom_up,balance_transport_total_kbep,balance_share_pct,pj_balance_class,difference_pj,difference_pct,bottom_up_gallons_per_vehicle,balance_gallons_per_vehicle,km_implied_by_balance_at_chosen_fuel_per_km,source_id,page
+2022,buses,26671,37.25,49045.5,6.0,17.1,20.15,117.8,10080,4627,25472,ECU-B04,"PDF p.33, Figura 1.20"
+2022,taxis,67636,10.51,49045.5,8.4,23.94,-13.43,-56.1,1257,2864,100224,ECU-B04,"PDF p.33, Figura 1.20"
+2023,buses,26917,37.59,52995,6.0,18.47,19.12,103.5,10080,4954,27272,ECU-B03,"PDF p.33, Figura 1.20"
+2023,taxis,71289,11.08,52995,8.0,24.63,-13.56,-55.0,1257,2796,97853,ECU-B03,"PDF p.33, Figura 1.20"
+2024,buses,27517,38.43,54626,5.9,18.73,19.7,105.2,10080,4912,27040,ECU-B02,"PDF p.33, Figura 1.20"
+2024,taxis,73217,11.38,54626,8.1,25.71,-14.33,-55.7,1257,2841,99436,ECU-B02,"PDF p.33, Figura 1.20"
+2025,buses,29538,41.25,56408,5.79,18.98,22.27,117.4,10080,4637,25526,ECU-B01,"PDF p.33, Figura 1.20"
+2025,taxis,72974,11.34,56408,8.56,28.05,-16.72,-59.6,1257,3111,108872,ECU-B01,"PDF p.33, Figura 1.20"

@@ -1,0 +1,17 @@
+year,households_cooking_with_wood,balance_kton,balance_pj,source_id,model_row_E5RESFIR_pj,balance_tonnes_per_census_household,balance_gj_per_census_household,note
+2010,259216,,,,,,,census year; the balance editions read start in 2011
+2011,,738,11.123,ECU-B05,,2.85,42.9,"balance of 2011 divided by the households of the census of 2010: a check, not a source"
+2012,,696,10.49,ECU-B05,,,,
+2013,,662,9.977,ECU-B05,,,,
+2014,,653,9.842,ECU-B05,,,,
+2015,,591,8.907,ECU-B01,,,,
+2016,,573,8.636,ECU-B01,,,,
+2017,,556,8.38,ECU-B01,,,,
+2018,,537,8.093,ECU-B01,,,,
+2019,,513,7.732,ECU-B01,,,,
+2020,,487,7.34,ECU-B01,,,,
+2021,,460,6.933,ECU-B01,6.932,,,
+2022,183512,431,6.496,ECU-B01,6.5,2.35,35.4,"balance divided by census: a check, not a source"
+2023,,402,6.059,ECU-B01,6.056,,,
+2024,,372,5.607,ECU-B01,5.853,,,
+2025,,341,5.139,ECU-B01,5.65,,,
