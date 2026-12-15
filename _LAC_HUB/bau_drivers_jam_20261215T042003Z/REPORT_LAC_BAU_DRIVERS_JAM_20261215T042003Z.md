@@ -1,6 +1,6 @@
 # REPORT LAC_BAU_DRIVERS Jamaica (JAM), stamp 20261215T042003Z
 
-Pull request: PRNUMBER (draft).
+Pull request: #44 (draft).
 Base: `main` with the six demand trace merges (the start tree named in the brief). No model file, workbook, input table or config row changed.
 Tools: Python 3.11.7 (pandas 2.1.4, openpyxl 3.0.10), GitHub CLI 2.107.0, git 2.49.0; a separate virtual environment for reading PDFs.
 
@@ -142,4 +142,4 @@ No national transport or energy plan read prints one.
 3. 201 cited values, 201 read on the page of a document in `downloads/`; 42 source ids, all used, all with address and file. A script looked for the 386 printed numbers in the text of the documents: the only ones missing (14 rows) are read from pictures, that is Figure 45 of the framework, the bars of the fleet chart and the slices of the import chart.
 4. No internal file, trace table, documentation page or repository of the model authors in sources.csv (0 hits).
 5. Both identities hold (section 2); no leg was changed to match a balance.
-6. `git diff --check` clean on the commits.
+6. `git diff --check` from `main` to the branch head is clean. The first commit had one trailing space in a script; the second removes it.

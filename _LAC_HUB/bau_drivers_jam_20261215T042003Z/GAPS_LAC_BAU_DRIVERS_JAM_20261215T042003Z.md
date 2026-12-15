@@ -20,7 +20,7 @@
 16. Electricity. Table 4-1 of the plan ends in 2040. The text gives 5,119 GWh for 2041, which would be a jump of 4.1 percent; the table is used.
 17. Wood shares. The 2022 survey counts household members and the others count households. Both are kept as printed.
 18. Wood use per household is classed "not yet sourced", because a national study exists and could not be obtained.
-19. Two commits instead of one: the pull request number exists only after the draft is opened, and force push is not allowed, so a second commit writes it into the report.
+19. Two commits instead of one: the pull request number exists only after the draft is opened, and force push is not allowed, so a second commit writes it into the report and removes one trailing space in a script.
 
 ## Documents that could not be opened
 

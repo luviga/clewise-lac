@@ -9,4 +9,4 @@
 - Choices made: fleet 2018 printed table; see GAPS.
 - Next: build tables (scripts/build_tables.py), gates, REPORT, GAPS, CHANGES, commit, push, draft pull request.
 - Tables built (128 parameter rows, 87 leg rows, 42 sources), gates passed, REPORT, GAPS and CHANGES written.
-- Next: commit, push, draft pull request, then a second commit with the pull request number.
+- Committed, pushed, draft pull request #44 opened; second commit writes its number. Job complete.

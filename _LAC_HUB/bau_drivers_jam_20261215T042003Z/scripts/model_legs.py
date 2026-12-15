@@ -16,7 +16,7 @@ for d in ['E6TDPASPRI','E6TDPASPUB','E6TDFREHEA','E6TDFRELIG']:
 iar=rd('InputActivityRatio'); iar=iar[iar.TECHNOLOGY.str.startswith('TR')].pivot_table(index=['TECHNOLOGY','FUEL'],columns='YEAR',values='Value')
 rc=rd('ResidualCapacity').set_index(['TECHNOLOGY','YEAR'])['Value']; lo=rd('TotalTechnologyAnnualActivityLowerLimit').set_index(['TECHNOLOGY','YEAR'])['Value']
 C={'Techs_Auto':('TRAUTDSL','TRAUTGSL'),'Techs_Motos':('TRMOTGSL',),'Techs_SUV':('TRSUVDSL','TRSUVGSL'),'Techs_Taxi':('TRTAXGSL',),'Techs_Buses_Micro':('TRMBSDSL','TRMBSGSL'),'Techs_Buses_Pub':('TRBPUDSL','TRBPUGSL'),'Techs_He_Freight':('TRYTKDSL',),'Techs_Li_Freight':('TRYLFDSL','TRYLFGSL')}
-out=[]; 
+out=[];
 for y in (2021,2022,2023,2024):
     for basis in ('typed','compiled'):
         if basis=='typed' and y>2021: continue
