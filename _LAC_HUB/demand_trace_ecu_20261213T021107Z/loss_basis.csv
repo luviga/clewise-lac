@@ -1,0 +1,38 @@
+step,year,model_input_per_output,model_loss_pct_of_input,published_loss_pct,published_measure,difference_pct_points,pme_distribution_target_pct,source_ids
+ELE_TRANS,2018,,,3.22,"transmission losses, percent of energy received (ARCONEL Tabla 89)",,,ECU-S06
+ELE_TRANS,2020,,,3.32,"transmission losses, percent of energy received (ARCONEL Tabla 89)",,,ECU-S06
+ELE_TRANS,2021,1.0484,4.617,3.43,"transmission losses, percent of energy received (ARCONEL Tabla 89)",1.19,,ECU-S06
+ELE_TRANS,2022,1.0398,3.828,3.08,"transmission losses, percent of energy received (ARCONEL Tabla 89)",0.75,,ECU-S06
+ELE_TRANS,2023,1.0398,3.828,3.28,"transmission losses, percent of energy received (ARCONEL Tabla 89)",0.55,,ECU-S06
+ELE_TRANS,2024,1.0398,3.828,3.58,"transmission losses, percent of energy received (ARCONEL Tabla 89)",0.25,,ECU-S06
+ELE_TRANS,2025,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2026,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2027,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2028,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2029,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2030,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2031,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2032,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2035,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2040,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2045,1.0398,3.828,,,,,ECU-S06
+ELE_TRANS,2050,1.0398,3.828,,,,,ECU-S06
+ELE_DIST,2018,,,11.39,"distribution losses, percent of energy available (ARCONEL Tabla 136)",,,ECU-S06
+ELE_DIST,2019,,,11.95,"distribution losses, percent of energy available (ARCONEL Tabla 136)",,,ECU-S06
+ELE_DIST,2020,,,12.78,"distribution losses, percent of energy available (ARCONEL Tabla 136)",,,ECU-S06
+ELE_DIST,2021,1.1393,12.227,13.05,"distribution losses, percent of energy available (ARCONEL Tabla 136)",-0.82,,ECU-S06
+ELE_DIST,2022,1.1393,12.227,13.25,"distribution losses, percent of energy available (ARCONEL Tabla 136)",-1.02,,ECU-S06
+ELE_DIST,2023,1.1393,12.227,15.03,"distribution losses, percent of energy available (ARCONEL Tabla 136)",-2.8,14.72,ECU-S06; ECU-S05
+ELE_DIST,2024,1.1393,12.227,15.58,"distribution losses, percent of energy available (ARCONEL Tabla 136)",-3.35,14.7,ECU-S06; ECU-S05
+ELE_DIST,2025,1.1393,12.227,,,,13.22,ECU-S06; ECU-S05
+ELE_DIST,2026,1.1393,12.227,,,,12.22,ECU-S06; ECU-S05
+ELE_DIST,2027,1.1393,12.227,,,,11.22,ECU-S06; ECU-S05
+ELE_DIST,2028,1.1393,12.227,,,,10.78,ECU-S06; ECU-S05
+ELE_DIST,2029,1.1393,12.227,,,,10.33,ECU-S06; ECU-S05
+ELE_DIST,2030,1.1393,12.227,,,,9.89,ECU-S06; ECU-S05
+ELE_DIST,2031,1.1393,12.227,,,,9.44,ECU-S06; ECU-S05
+ELE_DIST,2032,1.1393,12.227,,,,9.0,ECU-S06; ECU-S05
+ELE_DIST,2035,1.1393,12.227,,,,,ECU-S06
+ELE_DIST,2040,1.1393,12.227,,,,,ECU-S06
+ELE_DIST,2045,1.1393,12.227,,,,,ECU-S06
+ELE_DIST,2050,1.1393,12.227,,,,,ECU-S06

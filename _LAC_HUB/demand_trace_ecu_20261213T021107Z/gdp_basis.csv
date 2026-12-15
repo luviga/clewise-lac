@@ -1,0 +1,39 @@
+sheet,year,model_value,model_growth_pct,official_value,official_unit,official_growth_pct,level_difference_pct,source_ids,use_in_model
+GDP,2021,99658.797,,107297,million USD chained 2018,9.82,-7.12,ECU-S01,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2022,102648.56,3.0,113934,million USD chained 2018,6.19,-9.91,ECU-S01,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2023,105728.017,3.0,116618,million USD chained 2018,2.36,-9.34,ECU-S01,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2024,108899.858,3.0,113123,million USD chained 2018,-3.0,-3.73,ECU-S01,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2025,112166.853,3.0,117228,million USD chained 2018,3.7,-4.32,ECU-S07,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2026,115531.859,3.0,120389,million USD chained 2018,2.7,-4.03,ECU-S07,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2027,118997.815,3.0,123425,million USD chained 2018,2.5,-3.59,ECU-S07,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2028,122567.749,3.0,126926,million USD chained 2018,2.8,-3.43,ECU-S07,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2029,126244.782,3.0,129871,million USD chained 2018,2.3,-2.79,ECU-S07,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2030,130032.125,3.0,132722,million USD chained 2018,2.2,-2.03,ECU-S07,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2031,133933.089,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2032,137951.082,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2033,142089.614,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2034,146352.303,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2035,150742.872,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2036,155265.158,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2037,159923.112,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2038,164720.806,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2039,169662.43,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2040,174752.303,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2041,179994.872,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2042,185394.718,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2043,190956.56,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2044,196685.257,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2045,202585.814,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2046,208663.389,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2047,214923.29,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2048,221370.989,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2049,228012.119,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+GDP,2050,234852.482,3.0,,,,,,denominator of result ratios per GDP in the B1 results writer; drives no demand
+Elasticities,2010,1.6,,,,,,,e_Passenger: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Elasticities,2010,1.1,,,,,,,e_Freight: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Elasticities,2035,0.8,,,,,,,e_Passenger: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Elasticities,2035,1.0,,,,,,,e_Freight: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Intensities,2010,500.0,,,,,,,i_NT_elec: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Intensities,2010,500.0,,,,,,,i_NT_fossil: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Intensities,2035,499.0,,,,,,,i_NT_elec: read by no Ecuador demand (no GDP-coupled row); source not recorded
+Intensities,2035,499.0,,,,,,,i_NT_fossil: read by no Ecuador demand (no GDP-coupled row); source not recorded

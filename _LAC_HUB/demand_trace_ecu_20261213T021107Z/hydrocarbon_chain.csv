@@ -1,0 +1,424 @@
+year,item,product,balance_pj,model_lower_pj,model_upper_pj,agree,note
+2018,crude produced,crude,1098.568,,,,model EXTT_CRU
+2018,crude exported,crude,754.393,,,,model demand E5EXPCRU (fixed)
+2018,crude refined (refinery input),crude,358.481,,,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2018,crude own use,crude,6.08,,,,model holds no crude own use
+2018,crude to autoproducers,crude,15.5,,,,model: PPCRU burns E1CRU (activity endogenous)
+2018,refinery output,DSL,79.323,,,,model REF_DSL
+2018,imports,DSL,117.834,,,,"model DIST_DSL: no lower limit, upper "
+2018,exports,DSL,0.0,,,,model demand E5EXPDSL
+2018,own use,DSL,4.765,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2018,marine bunkers,DSL,2.449,,,,model has no marine bunker demand
+2018,refinery output,GSL,66.047,,,,model REF_GSL
+2018,imports,GSL,91.665,,,,"model DIST_GSL: no lower limit, upper "
+2018,exports,GSL,0.0,,,,model has no export demand for this product
+2018,own use,GSL,0.666,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2018,marine bunkers,GSL,0.019,,,,model has no marine bunker demand
+2018,refinery output,LPG,5.806,,,,model REF_LPG
+2018,imports,LPG,43.417,,,,"model DIST_LPG: no lower limit, upper "
+2018,exports,LPG,0.0,,,,model has no export demand for this product
+2018,own use,LPG,0.783,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2018,refinery output,JET,16.514,,,,model REF_JET
+2018,imports,JET,0.0,,,,"model DIST_JET: no lower limit, upper "
+2018,exports,JET,0.0,,,,model demand E5EXPJET
+2018,own use,JET,0.124,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2018,aviation bunkers,JET,11.346,,,,model demand E5ALLTRNJET
+2018,refinery output,FOI,137.815,,,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2018,imports,FOI,24.094,,,,"model DIST_FOI: no lower limit, upper "
+2018,exports,FOI,92.17,,,,model demand E5EXPFOI
+2018,own use,FOI,8.288,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2018,marine bunkers,FOI,25.826,,,,model has no marine bunker demand
+2018,"refinery output, other petroleum products (reduced crude, residues)",OTHER,35.008,,,,not in the model
+2018,"exports, other petroleum products",OTHER,30.935,,,,not in the model
+2018,"refinery output, refinery gas",GRE,2.399,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2019,crude produced,crude,1127.799,,,,model EXTT_CRU
+2019,crude exported,crude,797.47,,,,model demand E5EXPCRU (fixed)
+2019,crude refined (refinery input),crude,325.944,,,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2019,crude own use,crude,6.604,,,,model holds no crude own use
+2019,crude to autoproducers,crude,16.337,,,,model: PPCRU burns E1CRU (activity endogenous)
+2019,refinery output,DSL,75.882,,,,model REF_DSL
+2019,imports,DSL,124.507,,,,"model DIST_DSL: no lower limit, upper "
+2019,exports,DSL,0.124,,,,model demand E5EXPDSL
+2019,own use,DSL,4.879,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2019,marine bunkers,DSL,2.176,,,,model has no marine bunker demand
+2019,refinery output,GSL,60.853,,,,model REF_GSL
+2019,imports,GSL,105.998,,,,"model DIST_GSL: no lower limit, upper "
+2019,exports,GSL,0.173,,,,model has no export demand for this product
+2019,own use,GSL,0.739,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2019,marine bunkers,GSL,0.031,,,,model has no marine bunker demand
+2019,refinery output,LPG,3.351,,,,model REF_LPG
+2019,imports,LPG,47.304,,,,"model DIST_LPG: no lower limit, upper "
+2019,exports,LPG,0.0,,,,model has no export demand for this product
+2019,own use,LPG,0.645,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2019,refinery output,JET,16.291,,,,model REF_JET
+2019,imports,JET,0.0,,,,"model DIST_JET: no lower limit, upper "
+2019,exports,JET,0.0,,,,model demand E5EXPJET
+2019,own use,JET,0.143,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2019,aviation bunkers,JET,11.681,,,,model demand E5ALLTRNJET
+2019,refinery output,FOI,110.562,,,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2019,imports,FOI,25.539,,,,"model DIST_FOI: no lower limit, upper "
+2019,exports,FOI,85.757,,,,model demand E5EXPFOI
+2019,own use,FOI,7.546,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2019,marine bunkers,FOI,20.197,,,,model has no marine bunker demand
+2019,"refinery output, other petroleum products (reduced crude, residues)",OTHER,34.026,,,,not in the model
+2019,"exports, other petroleum products",OTHER,31.73,,,,not in the model
+2019,"refinery output, refinery gas",GRE,2.31,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2020,crude produced,crude,1020.935,,,,model EXTT_CRU
+2020,crude exported,crude,735.757,,,,model demand E5EXPCRU (fixed)
+2020,crude refined (refinery input),crude,268.044,,,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2020,crude own use,crude,6.186,,,,model holds no crude own use
+2020,crude to autoproducers,crude,16.462,,,,model: PPCRU burns E1CRU (activity endogenous)
+2020,refinery output,DSL,57.096,,,,model REF_DSL
+2020,imports,DSL,108.327,,,,"model DIST_DSL: no lower limit, upper "
+2020,exports,DSL,0.0,,,,model demand E5EXPDSL
+2020,own use,DSL,4.212,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2020,marine bunkers,DSL,0.969,,,,model has no marine bunker demand
+2020,refinery output,GSL,46.655,,,,model REF_GSL
+2020,imports,GSL,79.047,,,,"model DIST_GSL: no lower limit, upper "
+2020,exports,GSL,0.0,,,,model has no export demand for this product
+2020,own use,GSL,0.628,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2020,marine bunkers,GSL,0.031,,,,model has no marine bunker demand
+2020,refinery output,LPG,3.867,,,,model REF_LPG
+2020,imports,LPG,48.343,,,,"model DIST_LPG: no lower limit, upper "
+2020,exports,LPG,0.0,,,,model has no export demand for this product
+2020,own use,LPG,0.661,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2020,refinery output,JET,8.69,,,,model REF_JET
+2020,imports,JET,0.938,,,,"model DIST_JET: no lower limit, upper "
+2020,exports,JET,0.0,,,,model demand E5EXPJET
+2020,own use,JET,0.13,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2020,aviation bunkers,JET,5.936,,,,model demand E5ALLTRNJET
+2020,refinery output,FOI,100.602,,,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2020,imports,FOI,17.844,,,,"model DIST_FOI: no lower limit, upper "
+2020,exports,FOI,85.219,,,,model demand E5EXPFOI
+2020,own use,FOI,6.338,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2020,marine bunkers,FOI,5.091,,,,model has no marine bunker demand
+2020,"refinery output, other petroleum products (reduced crude, residues)",OTHER,31.254,,,,not in the model
+2020,"exports, other petroleum products",OTHER,29.888,,,,not in the model
+2020,"refinery output, refinery gas",GRE,1.852,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2021,crude produced,crude,1004.337,996.414,997.411,yes,model EXTT_CRU
+2021,crude exported,crude,660.095,678.687,678.687,no,model demand E5EXPCRU (fixed)
+2021,crude refined (refinery input),crude,330.921,300.7,308.985,no,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2021,crude own use,crude,5.953,,,,model holds no crude own use
+2021,crude to autoproducers,crude,15.721,,,,model: PPCRU burns E1CRU (activity endogenous)
+2021,refinery output,DSL,73.186,80.309,84.325,no,model REF_DSL
+2021,imports,DSL,136.859,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2021,exports,DSL,3.939,1.0,1.0,no,model demand E5EXPDSL
+2021,own use,DSL,4.406,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2021,marine bunkers,DSL,0.672,,,,model has no marine bunker demand
+2021,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 80.31 PJ against fixed final demand 166.24 PJ on E1DSL (power plants and own use can add use)
+2021,refinery output,GSL,53.882,59.127,60.309,no,model REF_GSL
+2021,imports,GSL,93.104,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2021,exports,GSL,0.0,0.0,0.0,yes,model has no export demand for this product
+2021,own use,GSL,0.706,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2021,marine bunkers,GSL,0.028,,,,model has no marine bunker demand
+2021,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 59.13 PJ against fixed final demand 152.55 PJ on E1GSL (power plants and own use can add use)
+2021,refinery output,LPG,4.013,4.403,4.491,no,model REF_LPG
+2021,imports,LPG,49.91,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2021,exports,LPG,0.0,0.0,0.0,yes,model has no export demand for this product
+2021,own use,LPG,0.629,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2021,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 4.40 PJ against fixed final demand 56.73 PJ on E1LPG (power plants and own use can add use)
+2021,refinery output,JET,12.517,13.736,13.873,no,model REF_JET
+2021,imports,JET,0.0,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2021,exports,JET,0.0,0.0,0.0,yes,model demand E5EXPJET
+2021,own use,JET,0.14,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2021,aviation bunkers,JET,8.16,10.151,10.151,no,model demand E5ALLTRNJET
+2021,forced refinery output above fixed final demand,JET,,0.0,,,forced output 13.74 PJ against fixed final demand 14.35 PJ on E1JET (power plants and own use can add use)
+2021,refinery output,FOI,130.43,143.125,145.987,no,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2021,imports,FOI,13.87,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2021,exports,FOI,89.005,88.957,88.957,yes,model demand E5EXPFOI
+2021,own use,FOI,7.525,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2021,marine bunkers,FOI,34.174,,,,model has no marine bunker demand
+2021,forced refinery output above fixed final demand,FOI,,143.125,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 100.13 PJ, met by imports"
+2021,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,42.993,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2021,"refinery output, other petroleum products (reduced crude, residues)",OTHER,34.223,,,,not in the model
+2021,"exports, other petroleum products",OTHER,32.527,,,,not in the model
+2021,"refinery output, refinery gas",GRE,2.048,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2022,crude produced,crude,1021.484,1013.429,1014.444,yes,model EXTT_CRU
+2022,crude exported,crude,660.549,675.523,675.523,no,model demand E5EXPCRU (fixed)
+2022,crude refined (refinery input),crude,349.995,317.098,325.734,no,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2022,crude own use,crude,5.801,,,,model holds no crude own use
+2022,crude to autoproducers,crude,15.377,,,,model: PPCRU burns E1CRU (activity endogenous)
+2022,refinery output,DSL,75.748,82.538,86.665,no,model REF_DSL
+2022,imports,DSL,164.477,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2022,exports,DSL,0.0,1.0,1.0,no,model demand E5EXPDSL
+2022,own use,DSL,4.726,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2022,marine bunkers,DSL,1.306,,,,model has no marine bunker demand
+2022,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 82.54 PJ against fixed final demand 186.38 PJ on E1DSL (power plants and own use can add use)
+2022,refinery output,GSL,57.519,62.675,63.929,no,model REF_GSL
+2022,imports,GSL,97.363,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2022,exports,GSL,0.0,0.0,0.0,yes,model has no export demand for this product
+2022,own use,GSL,1.021,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2022,marine bunkers,GSL,0.027,,,,model has no marine bunker demand
+2022,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 62.68 PJ against fixed final demand 158.86 PJ on E1GSL (power plants and own use can add use)
+2022,refinery output,LPG,4.631,5.046,5.147,no,model REF_LPG
+2022,imports,LPG,53.55,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2022,exports,LPG,0.0,0.0,0.0,yes,model has no export demand for this product
+2022,own use,LPG,0.572,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2022,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 5.05 PJ against fixed final demand 60.30 PJ on E1LPG (power plants and own use can add use)
+2022,refinery output,JET,16.753,18.255,18.437,no,model REF_JET
+2022,imports,JET,0.0,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2022,exports,JET,0.0,0.0,0.0,yes,model demand E5EXPJET
+2022,own use,JET,0.134,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2022,aviation bunkers,JET,9.86,12.413,12.413,no,model demand E5ALLTRNJET
+2022,forced refinery output above fixed final demand,JET,,0.0,,,forced output 18.25 PJ against fixed final demand 19.24 PJ on E1JET (power plants and own use can add use)
+2022,refinery output,FOI,136.361,148.585,151.556,no,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2022,imports,FOI,0.0,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2022,exports,FOI,83.017,82.97,82.97,yes,model demand E5EXPFOI
+2022,own use,FOI,7.223,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2022,marine bunkers,FOI,36.909,,,,model has no marine bunker demand
+2022,forced refinery output above fixed final demand,FOI,,148.585,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 94.22 PJ, met by imports"
+2022,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,54.369,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2022,"refinery output, other petroleum products (reduced crude, residues)",OTHER,35.249,,,,not in the model
+2022,"exports, other petroleum products",OTHER,33.179,,,,not in the model
+2022,"refinery output, refinery gas",GRE,2.458,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2023,crude produced,crude,1009.415,1001.456,1002.459,yes,model EXTT_CRU
+2023,crude exported,crude,669.664,664.747,664.747,yes,model demand E5EXPCRU (fixed)
+2023,crude refined (refinery input),crude,332.574,300.345,308.441,no,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2023,crude own use,crude,6.022,,,,model holds no crude own use
+2023,crude to autoproducers,crude,14.433,,,,model: PPCRU burns E1CRU (activity endogenous)
+2023,refinery output,DSL,68.475,75.823,79.615,no,model REF_DSL
+2023,imports,DSL,187.416,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2023,exports,DSL,0.0,1.0,1.0,no,model demand E5EXPDSL
+2023,own use,DSL,4.788,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2023,marine bunkers,DSL,1.054,,,,model has no marine bunker demand
+2023,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 75.82 PJ against fixed final demand 188.82 PJ on E1DSL (power plants and own use can add use)
+2023,refinery output,GSL,55.888,61.886,63.124,no,model REF_GSL
+2023,imports,GSL,104.969,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2023,exports,GSL,0.0,0.0,0.0,yes,model has no export demand for this product
+2023,own use,GSL,0.518,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2023,marine bunkers,GSL,0.027,,,,model has no marine bunker demand
+2023,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 61.89 PJ against fixed final demand 162.41 PJ on E1GSL (power plants and own use can add use)
+2023,refinery output,LPG,4.675,5.177,5.281,no,model REF_LPG
+2023,imports,LPG,52.794,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2023,exports,LPG,0.0,0.0,0.0,yes,model has no export demand for this product
+2023,own use,LPG,0.514,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2023,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 5.18 PJ against fixed final demand 61.47 PJ on E1LPG (power plants and own use can add use)
+2023,refinery output,JET,16.714,18.508,18.693,no,model REF_JET
+2023,imports,JET,0.503,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2023,exports,JET,0.0,0.0,0.0,yes,model demand E5EXPJET
+2023,own use,JET,0.145,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2023,aviation bunkers,JET,9.614,11.291,11.291,no,model demand E5ALLTRNJET
+2023,forced refinery output above fixed final demand,JET,,0.29,,,forced output 18.51 PJ against fixed final demand 18.22 PJ on E1JET (power plants and own use can add use)
+2023,refinery output,FOI,125.483,138.95,141.729,no,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2023,imports,FOI,0.0,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2023,exports,FOI,63.647,63.61,63.61,yes,model demand E5EXPFOI
+2023,own use,FOI,6.871,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2023,marine bunkers,FOI,42.982,,,,model has no marine bunker demand
+2023,forced refinery output above fixed final demand,FOI,,138.95,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 74.26 PJ, met by imports"
+2023,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,64.695,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2023,"refinery output, other petroleum products (reduced crude, residues)",OTHER,35.388,,,,not in the model
+2023,"exports, other petroleum products",OTHER,33.08,,,,not in the model
+2023,"refinery output, refinery gas",GRE,2.329,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2024,crude produced,crude,1012.198,1004.22,1005.225,yes,model EXTT_CRU
+2024,crude exported,crude,719.076,729.922,729.922,yes,model demand E5EXPCRU (fixed)
+2024,crude refined (refinery input),crude,287.317,255.78,262.75,no,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2024,crude own use,crude,5.756,,,,model holds no crude own use
+2024,crude to autoproducers,crude,13.993,,,,model: PPCRU burns E1CRU (activity endogenous)
+2024,refinery output,DSL,61.487,66.496,69.82,no,model REF_DSL
+2024,imports,DSL,195.383,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2024,exports,DSL,0.0,1.0,1.0,no,model demand E5EXPDSL
+2024,own use,DSL,4.447,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2024,marine bunkers,DSL,1.705,,,,model has no marine bunker demand
+2024,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 66.50 PJ against fixed final demand 187.42 PJ on E1DSL (power plants and own use can add use)
+2024,refinery output,GSL,40.568,51.167,52.19,no,model REF_GSL
+2024,imports,GSL,112.482,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2024,exports,GSL,0.0,0.0,0.0,yes,model has no export demand for this product
+2024,own use,GSL,0.431,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2024,marine bunkers,GSL,0.026,,,,model has no marine bunker demand
+2024,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 51.17 PJ against fixed final demand 160.84 PJ on E1GSL (power plants and own use can add use)
+2024,refinery output,LPG,1.533,4.074,4.155,no,model REF_LPG
+2024,imports,LPG,59.057,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2024,exports,LPG,0.0,0.0,0.0,yes,model has no export demand for this product
+2024,own use,LPG,0.306,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2024,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 4.07 PJ against fixed final demand 62.59 PJ on E1LPG (power plants and own use can add use)
+2024,refinery output,JET,12.315,14.065,14.205,no,model REF_JET
+2024,imports,JET,2.525,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2024,exports,JET,0.0,0.0,0.0,yes,model demand E5EXPJET
+2024,own use,JET,0.124,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2024,aviation bunkers,JET,6.867,11.352,11.352,no,model demand E5ALLTRNJET
+2024,forced refinery output above fixed final demand,JET,,0.0,,,forced output 14.06 PJ against fixed final demand 18.27 PJ on E1JET (power plants and own use can add use)
+2024,refinery output,FOI,112.89,119.98,122.379,no,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2024,imports,FOI,0.0,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2024,exports,FOI,37.437,60.507,60.507,no,model demand E5EXPFOI
+2024,own use,FOI,5.856,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2024,marine bunkers,FOI,43.349,,,,model has no marine bunker demand
+2024,forced refinery output above fixed final demand,FOI,,119.98,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 71.56 PJ, met by imports"
+2024,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,48.416,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2024,"refinery output, other petroleum products (reduced crude, residues)",OTHER,37.955,,,,not in the model
+2024,"exports, other petroleum products",OTHER,35.569,,,,not in the model
+2024,"refinery output, refinery gas",GRE,1.921,,,,"model: E0GRE taken by PROCRU, supplied by no refinery"
+2025,crude produced,crude,,928.482,929.412,,model EXTT_CRU
+2025,crude exported,crude,,688.999,688.999,,model demand E5EXPCRU (fixed)
+2025,crude refined (refinery input),crude,,222.43,228.491,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2025,crude own use,crude,,,,,model holds no crude own use
+2025,crude to autoproducers,crude,,,,,model: PPCRU burns E1CRU (activity endogenous)
+2025,refinery output,DSL,,57.825,60.717,,model REF_DSL
+2025,imports,DSL,,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2025,exports,DSL,,1.0,1.0,,model demand E5EXPDSL
+2025,own use,DSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2025,marine bunkers,DSL,,,,,model has no marine bunker demand
+2025,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 57.83 PJ against fixed final demand 198.74 PJ on E1DSL (power plants and own use can add use)
+2025,refinery output,GSL,,44.495,45.385,,model REF_GSL
+2025,imports,GSL,,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2025,exports,GSL,,0.0,0.0,,model has no export demand for this product
+2025,own use,GSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2025,marine bunkers,GSL,,,,,model has no marine bunker demand
+2025,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 44.50 PJ against fixed final demand 171.13 PJ on E1GSL (power plants and own use can add use)
+2025,refinery output,LPG,,3.542,3.613,,model REF_LPG
+2025,imports,LPG,,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2025,exports,LPG,,0.0,0.0,,model has no export demand for this product
+2025,own use,LPG,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2025,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 3.54 PJ against fixed final demand 63.70 PJ on E1LPG (power plants and own use can add use)
+2025,refinery output,JET,,12.231,12.353,,model REF_JET
+2025,imports,JET,,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2025,exports,JET,,0.0,0.0,,model demand E5EXPJET
+2025,own use,JET,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2025,aviation bunkers,JET,,10.984,10.984,,model demand E5ALLTRNJET
+2025,forced refinery output above fixed final demand,JET,,0.0,,,forced output 12.23 PJ against fixed final demand 18.32 PJ on E1JET (power plants and own use can add use)
+2025,refinery output,FOI,,104.336,106.422,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2025,imports,FOI,,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2025,exports,FOI,,57.727,57.727,,model demand E5EXPFOI
+2025,own use,FOI,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2025,marine bunkers,FOI,,,,,model has no marine bunker demand
+2025,forced refinery output above fixed final demand,FOI,,104.336,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 68.98 PJ, met by imports"
+2025,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,35.354,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2030,crude produced,crude,,1008.527,1009.537,,model EXTT_CRU
+2030,crude exported,crude,,655.881,655.881,,model demand E5EXPCRU (fixed)
+2030,crude refined (refinery input),crude,,331.899,340.943,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2030,crude own use,crude,,,,,model holds no crude own use
+2030,crude to autoproducers,crude,,,,,model: PPCRU burns E1CRU (activity endogenous)
+2030,refinery output,DSL,,86.284,90.599,,model REF_DSL
+2030,imports,DSL,,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2030,exports,DSL,,1.0,1.0,,model demand E5EXPDSL
+2030,own use,DSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2030,marine bunkers,DSL,,,,,model has no marine bunker demand
+2030,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 86.28 PJ against fixed final demand 220.39 PJ on E1DSL (power plants and own use can add use)
+2030,refinery output,GSL,,66.393,67.721,,model REF_GSL
+2030,imports,GSL,,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2030,exports,GSL,,0.0,0.0,,model has no export demand for this product
+2030,own use,GSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2030,marine bunkers,GSL,,,,,model has no marine bunker demand
+2030,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 66.39 PJ against fixed final demand 189.63 PJ on E1GSL (power plants and own use can add use)
+2030,refinery output,LPG,,5.286,5.392,,model REF_LPG
+2030,imports,LPG,,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2030,exports,LPG,,0.0,0.0,,model has no export demand for this product
+2030,own use,LPG,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2030,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 5.29 PJ against fixed final demand 71.52 PJ on E1LPG (power plants and own use can add use)
+2030,refinery output,JET,,18.25,18.433,,model REF_JET
+2030,imports,JET,,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2030,exports,JET,,0.0,0.0,,model demand E5EXPJET
+2030,own use,JET,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2030,aviation bunkers,JET,,10.39,10.39,,model demand E5ALLTRNJET
+2030,forced refinery output above fixed final demand,JET,,0.0,,,forced output 18.25 PJ against fixed final demand 18.57 PJ on E1JET (power plants and own use can add use)
+2030,refinery output,FOI,,155.685,158.798,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2030,imports,FOI,,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2030,exports,FOI,,47.674,47.674,,model demand E5EXPFOI
+2030,own use,FOI,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2030,marine bunkers,FOI,,,,,model has no marine bunker demand
+2030,forced refinery output above fixed final demand,FOI,,155.685,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 60.50 PJ, met by imports"
+2030,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,95.187,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2035,crude produced,crude,,1008.527,1009.537,,model EXTT_CRU
+2035,crude exported,crude,,655.881,655.881,,model demand E5EXPCRU (fixed)
+2035,crude refined (refinery input),crude,,331.899,340.943,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2035,crude own use,crude,,,,,model holds no crude own use
+2035,crude to autoproducers,crude,,,,,model: PPCRU burns E1CRU (activity endogenous)
+2035,refinery output,DSL,,86.284,90.599,,model REF_DSL
+2035,imports,DSL,,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2035,exports,DSL,,1.0,1.0,,model demand E5EXPDSL
+2035,own use,DSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2035,marine bunkers,DSL,,,,,model has no marine bunker demand
+2035,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 86.28 PJ against fixed final demand 255.56 PJ on E1DSL (power plants and own use can add use)
+2035,refinery output,GSL,,66.393,67.721,,model REF_GSL
+2035,imports,GSL,,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2035,exports,GSL,,0.0,0.0,,model has no export demand for this product
+2035,own use,GSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2035,marine bunkers,GSL,,,,,model has no marine bunker demand
+2035,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 66.39 PJ against fixed final demand 220.22 PJ on E1GSL (power plants and own use can add use)
+2035,refinery output,LPG,,5.286,5.392,,model REF_LPG
+2035,imports,LPG,,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2035,exports,LPG,,0.0,0.0,,model has no export demand for this product
+2035,own use,LPG,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2035,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 5.29 PJ against fixed final demand 77.01 PJ on E1LPG (power plants and own use can add use)
+2035,refinery output,JET,,18.25,18.433,,model REF_JET
+2035,imports,JET,,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2035,exports,JET,,0.0,0.0,,model demand E5EXPJET
+2035,own use,JET,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2035,aviation bunkers,JET,,9.339,9.339,,model demand E5ALLTRNJET
+2035,forced refinery output above fixed final demand,JET,,0.0,,,forced output 18.25 PJ against fixed final demand 18.83 PJ on E1JET (power plants and own use can add use)
+2035,refinery output,FOI,,155.685,158.798,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2035,imports,FOI,,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2035,exports,FOI,,39.824,39.824,,model demand E5EXPFOI
+2035,own use,FOI,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2035,marine bunkers,FOI,,,,,model has no marine bunker demand
+2035,forced refinery output above fixed final demand,FOI,,155.685,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 54.28 PJ, met by imports"
+2035,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,101.409,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2040,crude produced,crude,,1008.527,1009.537,,model EXTT_CRU
+2040,crude exported,crude,,655.881,655.881,,model demand E5EXPCRU (fixed)
+2040,crude refined (refinery input),crude,,331.899,340.943,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2040,crude own use,crude,,,,,model holds no crude own use
+2040,crude to autoproducers,crude,,,,,model: PPCRU burns E1CRU (activity endogenous)
+2040,refinery output,DSL,,86.284,90.599,,model REF_DSL
+2040,imports,DSL,,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2040,exports,DSL,,0.312,0.312,,model demand E5EXPDSL
+2040,own use,DSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2040,marine bunkers,DSL,,,,,model has no marine bunker demand
+2040,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 86.28 PJ against fixed final demand 278.61 PJ on E1DSL (power plants and own use can add use)
+2040,refinery output,GSL,,66.393,67.721,,model REF_GSL
+2040,imports,GSL,,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2040,exports,GSL,,0.0,0.0,,model has no export demand for this product
+2040,own use,GSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2040,marine bunkers,GSL,,,,,model has no marine bunker demand
+2040,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 66.39 PJ against fixed final demand 239.46 PJ on E1GSL (power plants and own use can add use)
+2040,refinery output,LPG,,5.286,5.392,,model REF_LPG
+2040,imports,LPG,,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2040,exports,LPG,,0.0,0.0,,model has no export demand for this product
+2040,own use,LPG,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2040,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 5.29 PJ against fixed final demand 82.42 PJ on E1LPG (power plants and own use can add use)
+2040,refinery output,JET,,18.25,18.433,,model REF_JET
+2040,imports,JET,,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2040,exports,JET,,0.0,0.0,,model demand E5EXPJET
+2040,own use,JET,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2040,aviation bunkers,JET,,10.122,10.122,,model demand E5ALLTRNJET
+2040,forced refinery output above fixed final demand,JET,,0.0,,,forced output 18.25 PJ against fixed final demand 20.50 PJ on E1JET (power plants and own use can add use)
+2040,refinery output,FOI,,155.685,158.798,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2040,imports,FOI,,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2040,exports,FOI,,40.048,40.048,,model demand E5EXPFOI
+2040,own use,FOI,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2040,marine bunkers,FOI,,,,,model has no marine bunker demand
+2040,forced refinery output above fixed final demand,FOI,,155.685,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 56.30 PJ, met by imports"
+2040,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,99.386,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU
+2050,crude produced,crude,,1008.527,1009.537,,model EXTT_CRU
+2050,crude exported,crude,,655.881,655.881,,model demand E5EXPCRU (fixed)
+2050,crude refined (refinery input),crude,,331.899,340.943,,"model: sum of REF_* output (one unit of crude per unit of product, no refinery loss)"
+2050,crude own use,crude,,,,,model holds no crude own use
+2050,crude to autoproducers,crude,,,,,model: PPCRU burns E1CRU (activity endogenous)
+2050,refinery output,DSL,,86.284,90.599,,model REF_DSL
+2050,imports,DSL,,0.0,9999.0,,"model DIST_DSL: no lower limit, upper 9999.0"
+2050,exports,DSL,,0.313,0.313,,model demand E5EXPDSL
+2050,own use,DSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2050,marine bunkers,DSL,,,,,model has no marine bunker demand
+2050,forced refinery output above fixed final demand,DSL,,0.0,,,forced output 86.28 PJ against fixed final demand 323.50 PJ on E1DSL (power plants and own use can add use)
+2050,refinery output,GSL,,66.393,67.721,,model REF_GSL
+2050,imports,GSL,,0.0,9999.0,,"model DIST_GSL: no lower limit, upper 9999.0"
+2050,exports,GSL,,0.0,0.0,,model has no export demand for this product
+2050,own use,GSL,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2050,marine bunkers,GSL,,,,,model has no marine bunker demand
+2050,forced refinery output above fixed final demand,GSL,,0.0,,,forced output 66.39 PJ against fixed final demand 276.81 PJ on E1GSL (power plants and own use can add use)
+2050,refinery output,LPG,,5.286,5.392,,model REF_LPG
+2050,imports,LPG,,0.0,9999.0,,"model DIST_LPG: no lower limit, upper 9999.0"
+2050,exports,LPG,,0.0,0.0,,model has no export demand for this product
+2050,own use,LPG,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2050,forced refinery output above fixed final demand,LPG,,0.0,,,forced output 5.29 PJ against fixed final demand 92.21 PJ on E1LPG (power plants and own use can add use)
+2050,refinery output,JET,,18.25,18.433,,model REF_JET
+2050,imports,JET,,0.0,9999.0,,"model DIST_JET: no lower limit, upper 9999.0"
+2050,exports,JET,,0.0,0.0,,model demand E5EXPJET
+2050,own use,JET,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2050,aviation bunkers,JET,,11.608,11.608,,model demand E5ALLTRNJET
+2050,forced refinery output above fixed final demand,JET,,0.0,,,forced output 18.25 PJ against fixed final demand 23.65 PJ on E1JET (power plants and own use can add use)
+2050,refinery output,FOI,,155.685,158.798,,"model REF_FOI (output fuel E1FOI, used by no technology)"
+2050,imports,FOI,,0.0,9999.0,,"model DIST_FOI: no lower limit, upper 9999.0"
+2050,exports,FOI,,40.092,40.092,,model demand E5EXPFOI
+2050,own use,FOI,,,,,"model: PROCRU takes E0 fuels per unit of refined crude, supplied only by DIST_* imports"
+2050,marine bunkers,FOI,,,,,model has no marine bunker demand
+2050,forced refinery output above fixed final demand,FOI,,155.685,,,"forced refinery output lands on E1FOI, which no technology takes: all of it is discarded; fixed final demand on E1FO1 (domestic plus exports) is 59.65 PJ, met by imports"
+2050,"forced refinery output above fixed final demand, if REF_FOI fed E1FO1",FOI,,96.033,,,the model has no marine bunker demand and no fuel oil own use outside PROCRU

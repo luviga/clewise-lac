@@ -1,0 +1,96 @@
+source_id,file,pdf_pages,value,printed_value,result
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,32,crude exports Mbbl 2025,119.2,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,32,crude exports Mbbl 2026,120.8,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,32,crude exports Mbbl 2027,114.3,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,32,crude exports Mbbl 2028,111.4,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,32,crude exports Mbbl 2029,113.0,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,32,crude exports Mbbl 2030,113.5,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2024,113017,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2025,117228,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2026,120389,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2027,123425,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2028,126926,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2029,129871,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46,real GDP 2030,132722,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46;47,GDP growth 2025,3.7,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46;47,GDP growth 2026,2.7,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46;47,GDP growth 2027,2.5,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46;47,GDP growth 2028,2.8,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46;47,GDP growth 2029,2.3,found
+ECU-S07,arch/BCE_IPM_Ecuador.pdf,46;47,GDP growth 2030,2.2,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2018,107479,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2019,107657,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2020,97704,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2021,107297,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2022,113934,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2023,116618,found
+ECU-S01,arch/BEN_2024_a.pdf,119,GDP 2024,113123,found
+ECU-S01,arch/BEN_2024_a.pdf,158,factor crude kBEP per kBBL,1.0015,found
+ECU-S01,arch/BEN_2024_a.pdf,158,factor electricity BEP per MWh,0.6196,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,90,transmission loss pct 2018,3.22,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,90,transmission loss pct 2020,3.32,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,90,transmission loss pct 2021,3.43,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,90,transmission loss pct 2022,3.08,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,90,transmission loss pct 2023,3.28,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,90,transmission loss pct 2024,3.58,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2018,11.39,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2019,11.95,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2020,12.78,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2021,13.05,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2022,13.25,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2023,15.03,found
+ECU-S06,arch/ARCONEL_Estadistica_2024.pdf,132,distribution loss pct 2024,15.58,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2023,14.72,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2024,14.7,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2025,13.22,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2026,12.22,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2027,11.22,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2028,10.78,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2029,10.33,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2030,9.89,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2031,9.44,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,52,distribution loss target 2032,9.0,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,114;115;116,electricity growth residential,3.02,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,114;115;116,electricity growth commercial,3.9,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,114;115;116,electricity growth industrial,5.8,found
+ECU-S05,arch/ECU_PME_2023-2032.pdf,114;115;116,electricity growth others,4.8,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions PRODUCCION 2021,183,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions PRODUCCION 2022,187,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions PRODUCCION 2023,185,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CENTRALES ELECTRICAS 2021,1505,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CENTRALES ELECTRICAS 2022,2557,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CENTRALES ELECTRICAS 2023,3785,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions AUTOPRODUCTORES 2021,3161,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions AUTOPRODUCTORES 2022,3281,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions AUTOPRODUCTORES 2023,3225,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CENTRO DE GAS 2021,734,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CENTRO DE GAS 2022,601,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CENTRO DE GAS 2023,554,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CONSUMO PROPIO 2021,1664,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CONSUMO PROPIO 2022,1675,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions CONSUMO PROPIO 2023,1622,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions TRANSPORTE 2021,19338,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions TRANSPORTE 2022,20381,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions TRANSPORTE 2023,22319,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions INDUSTRIA 2021,4978,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions INDUSTRIA 2022,5102,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions INDUSTRIA 2023,4552,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions RESIDENCIAL 2021,3368,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions RESIDENCIAL 2022,3402,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions RESIDENCIAL 2023,3461,found
+ECU-S01,arch/BEN_2024_a.pdf,142,"emissions COMERCIAL, SERV. PUB. 2021",518,found
+ECU-S01,arch/BEN_2024_a.pdf,142,"emissions COMERCIAL, SERV. PUB. 2022",645,found
+ECU-S01,arch/BEN_2024_a.pdf,142,"emissions COMERCIAL, SERV. PUB. 2023",529,found
+ECU-S01,arch/BEN_2024_a.pdf,142,"emissions AGRO, PESCA, MINER. 2021",489,found
+ECU-S01,arch/BEN_2024_a.pdf,142,"emissions AGRO, PESCA, MINER. 2022",471,found
+ECU-S01,arch/BEN_2024_a.pdf,142,"emissions AGRO, PESCA, MINER. 2023",461,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions OTROS SECTORES 2021,2793,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions OTROS SECTORES 2022,3452,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions OTROS SECTORES 2023,2551,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions TOTAL 2021,38730,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions TOTAL 2022,41754,found
+ECU-S01,arch/BEN_2024_a.pdf,142,emissions TOTAL 2023,43243,found
+ECU-S03,web/BEN_2023-cap_8.pdf,3,emissions total 2021,38731,found
+ECU-S09,web/INEC_Tabulados_Estimacion_Proyeccion_v2.xlsx,sheet 1.1 row Total Nacional,population 2024,17966573,found
+ECU-S09,web/INEC_Tabulados_Estimacion_Proyeccion_v2.xlsx,sheet 1.1 row Total Nacional,population 2035,19515303,found
+ECU-S09,web/INEC_Tabulados_Estimacion_Proyeccion_v2.xlsx,sheet 1.1 row Total Nacional,population 2050,21141923,found
