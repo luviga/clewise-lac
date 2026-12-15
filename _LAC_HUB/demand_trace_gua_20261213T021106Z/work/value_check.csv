@@ -1,0 +1,167 @@
+source_id,pdf_page,item,value,found
+BE2018,6,Residencial x LENA,48375.61,True
+BE2018,6,Comercio y Servicios x LENA,1496.15,True
+BE2018,6,Industria x BCAN,0.0,True
+BE2018,6,Industria x BIOGAS,0.0,True
+BE2018,6,Exportacion x PETR,2243.6,True
+BE2018,7,Comercio y Servicios x ELEC,1768.16,True
+BE2018,7,Comercio y Servicios x GLP,64.24,True
+BE2018,7,Comercio y Servicios x GAS,60.53,True
+BE2018,7,Comercio y Servicios x KER,0.17,True
+BE2018,7,Industria x ELEC,2289.7,True
+BE2018,7,Industria x GLP,642.37,True
+BE2018,7,Industria x GAS,242.14,True
+BE2018,7,Industria x KER,0.51,True
+BE2018,7,Industria x DOIL,992.65,True
+BE2018,7,Industria x FOIL,1194.24,True
+BE2018,7,Industria x COQE,1140.5,True
+BE2018,7,Residencial x ELEC,2274.64,True
+BE2018,7,Residencial x GLP,2473.13,True
+BE2018,7,Residencial x KER,3.56,True
+BE2018,7,Exportacion x ELEC,1549.24,True
+BE2018,7,Exportacion x GLP,1198.69,True
+BE2018,7,Transporte x ELEC,0.0,True
+BE2018,7,Transporte x GLP,32.12,True
+BE2018,7,Transporte x GAS,11814.16,True
+BE2018,7,Transporte x KER,761.0,True
+BE2018,7,Transporte x DOIL,11415.44,True
+BE2018,7,Perdidas x ELEC,903.27,True
+BE2018,7,Consumo Propio x ELEC,480.02,True
+BE2018,7,Consumo Propio x COQE,947.08,True
+BE2018,7,Importacion x ELEC,511.62,True
+BE2021,9,Residencial x LENA,52322.96,True
+BE2021,9,Comercio y Servicios x LENA,1618.24,True
+BE2021,9,Industria x BCAN,0.0,True
+BE2021,9,Industria x BIOGAS,0.0,True
+BE2021,9,Exportacion x PETR,1113.78,True
+BE2021,12,Comercio y Servicios x ELEC,1862.04,True
+BE2021,12,Comercio y Servicios x GLP,78.54,True
+BE2021,12,Comercio y Servicios x GAS,72.66,True
+BE2021,12,Comercio y Servicios x KER,0.0,True
+BE2021,12,Industria x ELEC,2784.9,True
+BE2021,12,Industria x GLP,785.36,True
+BE2021,12,Industria x GAS,290.64,True
+BE2021,12,Industria x KER,0.0,True
+BE2021,12,Industria x DOIL,1175.38,True
+BE2021,12,Industria x FOIL,1237.67,True
+BE2021,12,Industria x COQE,2683.8,True
+BE2021,12,Residencial x ELEC,2639.72,True
+BE2021,12,Residencial x GLP,3023.62,True
+BE2021,12,Residencial x KER,0.0,True
+BE2021,12,Exportacion x ELEC,691.32,True
+BE2021,12,Exportacion x GLP,1003.28,True
+BE2021,12,Transporte x ELEC,0.0,True
+BE2021,12,Transporte x GLP,39.27,True
+BE2021,12,Transporte x GAS,14179.93,True
+BE2021,12,Transporte x KER,594.91,True
+BE2021,12,Transporte x DOIL,13516.91,True
+BE2021,12,Perdidas x ELEC,1060.3,True
+BE2021,12,Consumo Propio x ELEC,583.4,True
+BE2021,12,Consumo Propio x COQE,0.0,True
+BE2021,12,Importacion x ELEC,706.93,True
+BE2023,9,Residencial x LENA,55525.11,True
+BE2023,9,Comercio y Servicios x LENA,1717.27,True
+BE2023,9,Industria x BCAN,0.0,True
+BE2023,9,Industria x BIOGAS,0.0,True
+BE2023,9,Exportacion x PETR,556.92,True
+BE2023,12,Comercio y Servicios x ELEC,1972.29,True
+BE2023,12,Comercio y Servicios x GLP,86.02,True
+BE2023,12,Comercio y Servicios x GAS,76.36,True
+BE2023,12,Comercio y Servicios x KER,0.0,True
+BE2023,12,Industria x ELEC,2921.45,True
+BE2023,12,Industria x GLP,860.22,True
+BE2023,12,Industria x GAS,305.45,True
+BE2023,12,Industria x KER,0.0,True
+BE2023,12,Industria x DOIL,1185.5,True
+BE2023,12,Industria x FOIL,1404.97,True
+BE2023,12,Industria x COQE,4309.59,True
+BE2023,12,Residencial x ELEC,2680.76,True
+BE2023,12,Residencial x GLP,3311.83,True
+BE2023,12,Residencial x KER,0.0,True
+BE2023,12,Exportacion x ELEC,659.41,True
+BE2023,12,Exportacion x GLP,876.79,True
+BE2023,12,Transporte x ELEC,1.99,True
+BE2023,12,Transporte x GLP,43.01,True
+BE2023,12,Transporte x GAS,14906.74,True
+BE2023,12,Transporte x KER,905.81,True
+BE2023,12,Transporte x DOIL,13633.2,True
+BE2023,12,Perdidas x ELEC,1092.72,True
+BE2023,12,Consumo Propio x ELEC,315.75,True
+BE2023,12,Consumo Propio x COQE,0.0,True
+BE2023,12,Importacion x ELEC,1204.66,True
+BE2024,9,Residencial x LENA,57198.94,True
+BE2024,9,Comercio y Servicios x LENA,1769.04,True
+BE2024,9,Industria x BCAN,0.0,True
+BE2024,9,Industria x BIOGAS,0.0,True
+BE2024,9,Exportacion x PETR,1119.66,True
+BE2024,12,Comercio y Servicios x ELEC,2075.59,True
+BE2024,12,Comercio y Servicios x GLP,88.7,True
+BE2024,12,Comercio y Servicios x GAS,82.69,True
+BE2024,12,Comercio y Servicios x KER,0.0,True
+BE2024,12,Industria x ELEC,2995.39,True
+BE2024,12,Industria x GLP,886.96,True
+BE2024,12,Industria x GAS,330.76,True
+BE2024,12,Industria x KER,0.0,True
+BE2024,12,Industria x DOIL,1264.28,True
+BE2024,12,Industria x FOIL,1249.44,True
+BE2024,12,Industria x COQE,5170.16,True
+BE2024,12,Residencial x ELEC,2888.46,True
+BE2024,12,Residencial x GLP,3414.8,True
+BE2024,12,Residencial x KER,0.0,True
+BE2024,12,Exportacion x ELEC,635.94,True
+BE2024,12,Exportacion x GLP,1354.5,True
+BE2024,12,Transporte x ELEC,5.03,True
+BE2024,12,Transporte x GLP,44.35,True
+BE2024,12,Transporte x GAS,16177.34,True
+BE2024,12,Transporte x KER,965.77,True
+BE2024,12,Transporte x DOIL,14539.18,True
+BE2024,12,Perdidas x ELEC,1208.01,True
+BE2024,12,Consumo Propio x ELEC,504.06,True
+BE2024,12,Consumo Propio x COQE,0.0,True
+BE2024,12,Importacion x ELEC,1154.24,True
+BE2010,8,printed value,0.6196,True
+AMM2018,2,printed value,396.93,True
+AMM2018,2,printed value,2.97%,True
+AMM2018,2,printed value,"13,348.12",True
+AMM2019,2,printed value,415.89,True
+AMM2019,2,printed value,3.11%,True
+AMM2020,2,printed value,377.47,True
+AMM2020,2,printed value,3.09%,True
+AMM2021,2,printed value,434.37,True
+AMM2021,2,printed value,3.30%,True
+AMM2022,6,printed value,477.6,True
+AMM2022,6,printed value,3.5%,True
+AMM2023,6,printed value,467.2,True
+AMM2023,6,printed value,3.3%,True
+AMM2024,6,printed value,457.6,True
+AMM2024,6,printed value,3.1%,True
+AMM2025,6,printed value,458.08,True
+AMM2025,6,printed value,2.91%,True
+CNEE2022,18,printed value,826,True
+CNEE2022,18,printed value,"2,500",True
+CNEE2024,12,printed value,"1,141",True
+CNEE2024,12,printed value,"1,900",True
+CNEE2024,12,printed value,"1,116",True
+CNEE2024,12,printed value,"1,053",True
+CNEE2024,12,printed value,408.8,True
+CNEE2024,12,printed value,455.5,True
+PEG2022,41,printed value,7.5 %,True
+PEG2022,114,printed value,2.85%,True
+PEG2022,114,printed value,1.63%,True
+PEG2024,82,printed value,3.02%,True
+PEG2024,82,printed value,4.38%,True
+PEG2024,82,printed value,3.47%,True
+PEGT2020,29,printed value,3.8%,True
+PEGT2020,29,printed value,3.0%,True
+BANGUAT,,real GDP variation,4.017898,True
+BANGUAT,,real GDP variation,-1.785552,True
+BANGUAT,,real GDP variation,8.041704,True
+BANGUAT,,real GDP variation,4.154925,True
+BANGUAT,,real GDP variation,3.524303,True
+BANGUAT,,real GDP variation,3.715586,True
+BANGUATPC,,"population 2015, thousand",15567.419,True
+BANGUATPC,,"GDP per capita 2015, US dollars",3994.198612,True
+BANGUAT,,real GDP 2015,452683.52492,True
+BANGUAT,,real GDP 2018,495443.854637,True
+BANGUAT,,real GDP 2019,515350.283003,True
+BANGUAT,,real GDP 2020,506148.435994,True
