@@ -1,6 +1,6 @@
 # REPORT LAC_BAU_DRIVERS ECU (stamp 20261215T042028Z)
 
-Pull request: PRNUMBER (draft). Branch job/drivers-ecu from `main` with the six trace merges; the tree check passed. No model file, workbook, input table or configuration row was changed.
+Pull request: #45 (draft). Branch job/drivers-ecu from `main` with the six trace merges; the tree check passed. No model file, workbook, input table or configuration row was changed.
 
 Tools: Python 3.11.7 (own virtual environment for the PDF reader), GitHub CLI 2.107.0, Git 2.49.0.
 

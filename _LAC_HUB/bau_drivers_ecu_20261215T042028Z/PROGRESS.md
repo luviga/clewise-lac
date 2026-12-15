@@ -11,3 +11,4 @@
 - Next: scripts/fleet.py, build tables, bottom-up, outputs, gates, pull request.
 - fleet_registered.csv and balance_road.csv built. PME sector figures read from the page image (p.118). Next: scripts/build.py writes the tables; then gates.py, REPORT, GAPS, CHANGES, commit, draft pull request.
 - Tables, gates and the three output files written; gates pass. Next: commit, push, draft pull request, then the pull request number in REPORT (second commit).
+- Done: draft pull request #45 open; its number is in REPORT. Left for Luis: the decision at the top of GAPS and the files in manual_downloads.csv.
