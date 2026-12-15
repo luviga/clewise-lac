@@ -1,0 +1,286 @@
+year,y,row_label,column,value,printed
+2023,166.1,Flow,Electricity,-2.0,(2)
+2023,170.8,Flow,Firewood,-3.0,(3)
+2023,170.8,Flow,Charcoal,-3.0,(3)
+2023,175.6,Flow,Solar,-4.0,(4)
+2023,215.0,1.1 Local production,Firewood,504.0,504.0
+2023,215.0,1.1 Local production,Charcoal,826.0,826.0
+2023,215.0,1.1 Local production,Bagasse,178.0,178.0
+2023,215.0,1.1 Local production,Biogas,18.0,18.0
+2023,215.0,1.1 Local production,Hydro,68.0,68.0
+2023,215.0,1.1 Local production,Wind,144.0,144.0
+2023,215.0,1.1 Local production,Solar,116.4,116.4
+2023,215.0,1.1 Local production,Total RE,1854.4,"1,854.4"
+2023,215.0,1.1 Local production,Electricity,328.4,328.4
+2023,214.3,1.1 Local production,Total,1854.4,"1,854.4"
+2023,224.5,1.2 Imports,Coal,0.0,0.0
+2023,224.5,1.2 Imports,Natural Gas,4991.0,"4,991"
+2023,224.5,1.2 Imports,Crude Oil,5742.0,"5,742.0"
+2023,224.5,1.2 Imports,Gasoline,4001.9,"4,001.9"
+2023,224.5,1.2 Imports,Diesel Oil,2728.5,"2,728.5"
+2023,224.5,1.2 Imports,Jet Kerosene,1320.6,"1,320.6"
+2023,224.5,1.2 Imports,Fuel Oil,2829.6,"2,829.6"
+2023,224.5,1.2 Imports,LPG,902.0,902.0
+2023,224.5,1.2 Imports,Petcoke,490.0,490.0
+2023,224.5,1.2 Imports,Waste Oil,0.0,0.0
+2023,224.5,1.2 Imports,Other Non-Energy,67.0,67.0
+2023,224.5,1.2 Imports,Total Petroleum Products,12339.6,"12,339.6"
+2023,223.8,1.2 Imports,Total,23072.6,"23,072.6"
+2023,233.3,1.3 Re-exports and bunkering,Total,-4986.5,"(4,986.5)"
+2023,234.0,1.3 Re-exports and bunkering,Gasoline,-85.3,(85.3)
+2023,234.0,1.3 Re-exports and bunkering,Diesel Oil,-632.5,(632.5)
+2023,234.0,1.3 Re-exports and bunkering,Jet Kerosene,-1574.0,"(1,574.0)"
+2023,234.0,1.3 Re-exports and bunkering,Fuel Oil,-2691.7,"(2,691.7)"
+2023,234.0,1.3 Re-exports and bunkering,LPG,0.0,0.0
+2023,234.0,1.3 Re-exports and bunkering,Petcoke,0.0,0.0
+2023,234.0,1.3 Re-exports and bunkering,Waste Oil,0.0,0.0
+2023,234.0,1.3 Re-exports and bunkering,Other Non-Energy,-3.0,(3.0)
+2023,234.0,1.3 Re-exports and bunkering,Total Petroleum Products,-4986.5,"(4,986.5)"
+2023,242.8,1.4 International Bunkering,Total,0.0,0.0
+2023,255.1,1.5 Stock change,Total,1286.8,"1,286.8"
+2023,258.7,1.5 Stock change,Coal,14.4,14.4
+2023,258.7,1.5 Stock change,Natural Gas,41.7,41.7
+2023,258.7,1.5 Stock change,Crude Oil,1226.7,"1,226.7"
+2023,258.7,1.5 Stock change,Gasoline,-11.2,(11.2)
+2023,258.7,1.5 Stock change,Diesel Oil,-32.7,(32.7)
+2023,258.7,1.5 Stock change,Jet Kerosene,40.3,40.3
+2023,258.7,1.5 Stock change,Fuel Oil,-26.0,(26.0)
+2023,258.7,1.5 Stock change,LPG,1.3,1.3
+2023,258.7,1.5 Stock change,Petcoke,34.5,34.5
+2023,258.7,1.5 Stock change,Waste Oil,0.0,0.0
+2023,258.7,1.5 Stock change,Other Non-Energy,-2.2,(2.2)
+2023,258.7,1.5 Stock change,Total Petroleum Products,4.0,4.0
+2023,270.4,1.6 Statistical differences,Electricity,0.0,0.0
+2023,270.4,1.6 Statistical differences,Total,0.0,0.0
+2023,273.5,1.6 Statistical differences,Coal,0.0,0.0
+2023,273.5,1.6 Statistical differences,Natural Gas,0.0,0.0
+2023,273.5,1.6 Statistical differences,Crude Oil,0.0,0.0
+2023,273.5,1.6 Statistical differences,Gasoline,0.0,0.0
+2023,273.5,1.6 Statistical differences,Diesel Oil,0.0,0.0
+2023,273.5,1.6 Statistical differences,Jet Kerosene,0.0,0.0
+2023,273.5,1.6 Statistical differences,Fuel Oil,0.0,0.0
+2023,273.5,1.6 Statistical differences,LPG,0.0,0.0
+2023,273.5,1.6 Statistical differences,Petcoke,0.0,0.0
+2023,273.5,1.6 Statistical differences,Waste Oil,0.0,0.0
+2023,273.5,1.6 Statistical differences,Other Non-Energy,0.0,0.0
+2023,273.5,1.6 Statistical differences,Total Petroleum Products,0.0,0.0
+2023,273.5,1.6 Statistical differences,Firewood,0.0,0.0
+2023,273.5,1.6 Statistical differences,Charcoal,0.0,0.0
+2023,273.5,1.6 Statistical differences,Bagasse,0.0,0.0
+2023,273.5,1.6 Statistical differences,Biogas,0.0,0.0
+2023,273.5,1.6 Statistical differences,Hydro,0.0,0.0
+2023,273.5,1.6 Statistical differences,Wind,0.0,0.0
+2023,273.5,1.6 Statistical differences,Solar,0.0,0.0
+2023,273.5,1.6 Statistical differences,Total RE,0.0,0.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Coal,14.4,14.4
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Natural Gas,5032.7,"5,032.7"
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Crude Oil,6968.7,"6,968.7"
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Gasoline,3905.4,"3,905.4"
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Diesel Oil,2063.3,"2,063.3"
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Jet Kerosene,-213.1,(213.1)
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Fuel Oil,111.9,111.9
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,LPG,903.3,903.3
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Petcoke,524.5,524.5
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Waste Oil,0.0,0.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Other Non-Energy,61.8,61.8
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Total Petroleum Products,7357.1,"7,357.1"
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Firewood,504.0,504.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Charcoal,826.0,826.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Bagasse,178.0,178.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Biogas,18.0,18.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Hydro,68.0,68.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Wind,144.0,144.0
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Solar,116.4,116.4
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Total RE,1854.4,"1,854.4"
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Electricity,328.4,328.4
+2023,288.4,TOTAL PRIMARY ENERGY SUPPLY,Total,21227.3,"21,227.3"
+2023,303.3,SHARE (%),Coal,0.1,0.1%
+2023,303.3,SHARE (%),Natural Gas,23.7,23.7%
+2023,303.3,SHARE (%),Crude Oil,32.8,32.8%
+2023,303.3,SHARE (%),Total Petroleum Products,34.7,34.7%
+2023,303.3,SHARE (%),Total RE,8.7,8.7%
+2023,303.3,SHARE (%),Total,100.0,100%
+2023,332.2,2.1.1 Public Utility (JPS),Natural Gas,-1117.0,"(1,117.0)"
+2023,332.2,2.1.1 Public Utility (JPS),Diesel Oil,-132.3,(132.3)
+2023,332.2,2.1.1 Public Utility (JPS),Fuel Oil,-317.0,(317.0)
+2023,332.2,2.1.1 Public Utility (JPS),Total Petroleum Products,-449.3,(449.3)
+2023,332.2,2.1.1 Public Utility (JPS),Hydro,-68.0,(68.0)
+2023,332.2,2.1.1 Public Utility (JPS),Total RE,-68.0,(68.0)
+2023,331.5,2.1.1 Public Utility (JPS),Electricity,691.2,691.2
+2023,331.5,2.1.1 Public Utility (JPS),Total,-943.1,(943.1)
+2023,341.0,2.1.2 IPP's,Electricity,2107.7,"2,107.7"
+2023,341.0,2.1.2 IPP's,Total,-3322.4,"(3,322.4)"
+2023,341.7,2.1.2 IPP's,Natural Gas,-3087.0,"(3,087.0)"
+2023,341.7,2.1.2 IPP's,Diesel Oil,-37.8,(37.8)
+2023,341.7,2.1.2 IPP's,Fuel Oil,-2149.3,"(2,149.3)"
+2023,341.7,2.1.2 IPP's,Total Petroleum Products,-2187.1,"(2,187.1)"
+2023,341.7,2.1.2 IPP's,Wind,-144.0,(144.0)
+2023,341.7,2.1.2 IPP's,Solar,-83.0,(83.0)
+2023,341.7,2.1.2 IPP's,Total RE,-227.0,(227.0)
+2023,341.7,2.1.2 IPP's,Heat,71.0,71.0
+2023,351.2,2.1.3 Other Self Generation,Natural Gas,0.0,0.0
+2023,351.2,2.1.3 Other Self Generation,Diesel Oil,-78.9,(78.9)
+2023,351.2,2.1.3 Other Self Generation,Fuel Oil,-770.5,(770.5)
+2023,351.2,2.1.3 Other Self Generation,Total Petroleum Products,-849.4,(849.4)
+2023,351.2,2.1.3 Other Self Generation,Total RE,0.0,0.0
+2023,350.4,2.1.3 Other Self Generation,Electricity,86.4,86.4
+2023,350.4,2.1.3 Other Self Generation,Total,-763.0,(763.0)
+2023,360.6,2.2 OIL REFINERY,Crude Oil,-6631.0,"(6,631.0)"
+2023,360.6,2.2 OIL REFINERY,Gasoline,757.4,757.4
+2023,360.6,2.2 OIL REFINERY,Diesel Oil,1033.3,"1,033.3"
+2023,360.6,2.2 OIL REFINERY,Jet Kerosene,252.0,252.0
+2023,360.6,2.2 OIL REFINERY,Fuel Oil,3917.0,"3,917.0"
+2023,360.6,2.2 OIL REFINERY,LPG,40.0,40.0
+2023,360.6,2.2 OIL REFINERY,Other Non-Energy,90.2,90.2
+2023,360.6,2.2 OIL REFINERY,Total Petroleum Products,6089.9,"6,089.9"
+2023,360.6,2.2 OIL REFINERY,Total RE,0.0,0.0
+2023,359.9,2.2 OIL REFINERY,Electricity,0.0,0.0
+2023,359.9,2.2 OIL REFINERY,Total,-541.1,(541.1)
+2023,370.1,2.3 CONVERSION LOSSES,Natural Gas,-24.0,(24.0)
+2023,370.1,2.3 CONVERSION LOSSES,Crude Oil,-61.7,(61.7)
+2023,370.1,2.3 CONVERSION LOSSES,Total Petroleum Products,0.0,0.0
+2023,370.1,2.3 CONVERSION LOSSES,Charcoal,-702.0,(702.0)
+2023,370.1,2.3 CONVERSION LOSSES,Biogas,-1.3,(1.3)
+2023,370.1,2.3 CONVERSION LOSSES,Total RE,-703.3,(703.3)
+2023,369.4,2.3 CONVERSION LOSSES,Electricity,0.0,0.0
+2023,369.4,2.3 CONVERSION LOSSES,Total,-789.0,(789.0)
+2023,379.6,2.4 ENERGY INDUSTRY'S OWN USE,Crude Oil,-276.0,(276.0)
+2023,379.6,2.4 ENERGY INDUSTRY'S OWN USE,Total Petroleum Products,0.0,0.0
+2023,379.6,2.4 ENERGY INDUSTRY'S OWN USE,Total RE,0.0,0.0
+2023,378.9,2.4 ENERGY INDUSTRY'S OWN USE,Electricity,-4.6,(4.6)
+2023,378.9,2.4 ENERGY INDUSTRY'S OWN USE,Total,-280.6,(280.6)
+2023,388.4,2.5 T&D LOSSES,Electricity,-779.7,(779.7)
+2023,388.4,2.5 T&D LOSSES,Total,-779.7,(779.7)
+2023,389.1,2.5 T&D LOSSES,Total Petroleum Products,0.0,0.0
+2023,389.1,2.5 T&D LOSSES,Total RE,0.0,0.0
+2023,398.1,2.6 WASTE OIL RECOVERY,Waste Oil,39.2,39.2
+2023,398.1,2.6 WASTE OIL RECOVERY,Total Petroleum Products,39.2,39.2
+2023,397.8,2.6 WASTE OIL RECOVERY,Total,39.2,39.2
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Coal,14.4,14.4
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Natural Gas,804.7,804.7
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Crude Oil,0.0,0.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Gasoline,4662.8,"4,662.8"
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Diesel Oil,2847.6,"2,847.6"
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Jet Kerosene,38.9,38.9
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Fuel Oil,792.1,792.1
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,LPG,943.3,943.3
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Petcoke,524.5,524.5
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Waste Oil,39.2,39.2
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Other Non-Energy,152.0,152.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Total Petroleum Products,10000.4,"10,000.4"
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Firewood,504.0,504.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Charcoal,124.0,124.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Bagasse,178.0,178.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Biogas,16.7,16.7
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Hydro,0.0,0.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Wind,0.0,0.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Solar,33.4,33.4
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Total RE,856.1,856.1
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Electricity,2429.4,"2,429.4"
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Heat,71.0,71.0
+2023,410.9,NET AVAILABLE FOR FINAL CONSUMPTION,Total,14176.0,"14,176.0"
+2023,448.0,3.1.1 Road & Rail,Gasoline,4469.0,"4,469.0"
+2023,448.0,3.1.1 Road & Rail,Diesel Oil,2536.4,"2,536.4"
+2023,448.0,3.1.1 Road & Rail,Fuel Oil,19.2,19.2
+2023,448.0,3.1.1 Road & Rail,Other Non-Energy,152.0,152.0
+2023,448.0,3.1.1 Road & Rail,Total Petroleum Products,7176.6,"7,176.6"
+2023,448.0,3.1.1 Road & Rail,Electricity,0.0,0.0
+2023,448.0,3.1.1 Road & Rail,Total,7176.6,"7,176.6"
+2023,457.5,3.1.2 Shipping (local),Diesel Oil,130.6,130.6
+2023,457.5,3.1.2 Shipping (local),Fuel Oil,81.0,81.0
+2023,457.5,3.1.2 Shipping (local),Total Petroleum Products,211.6,211.6
+2023,457.5,3.1.2 Shipping (local),Electricity,0.0,0.0
+2023,457.5,3.1.2 Shipping (local),Total,211.6,211.6
+2023,467.0,3.1.3 Aviation (local),Jet Kerosene,25.1,25.1
+2023,467.0,3.1.3 Aviation (local),Total Petroleum Products,25.1,25.1
+2023,467.0,3.1.3 Aviation (local),Electricity,0.0,0.0
+2023,467.0,3.1.3 Aviation (local),Total,25.1,25.1
+2023,485.9,3.2.1 Cement Production,Coal,14.4,14.4
+2023,485.9,3.2.1 Cement Production,Diesel Oil,0.4,0.4
+2023,485.9,3.2.1 Cement Production,Fuel Oil,11.8,11.8
+2023,485.9,3.2.1 Cement Production,Petcoke,524.5,524.5
+2023,485.9,3.2.1 Cement Production,Waste Oil,39.2,39.2
+2023,485.9,3.2.1 Cement Production,Total Petroleum Products,575.8,575.8
+2023,485.9,3.2.1 Cement Production,Electricity,61.2,61.2
+2023,485.9,3.2.1 Cement Production,Total,651.4,651.4
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Natural Gas,0.0,0.0
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Gasoline,2.3,2.3
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Diesel Oil,49.0,49.0
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Fuel Oil,661.7,661.7
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Total Petroleum Products,713.0,713.0
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Electricity,349.3,349.3
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Heat,71.0,71.0
+2023,497.6,3.2.2 Bauxite/Alumina Processing,Total,1133.3,"1,133.3"
+2023,509.2,3.2.3 Sugar Manufacturing,Gasoline,5.3,5.3
+2023,509.2,3.2.3 Sugar Manufacturing,Diesel Oil,13.8,13.8
+2023,509.2,3.2.3 Sugar Manufacturing,Fuel Oil,2.0,2.0
+2023,509.2,3.2.3 Sugar Manufacturing,Total Petroleum Products,21.1,21.1
+2023,509.2,3.2.3 Sugar Manufacturing,Bagasse,178.0,178.0
+2023,509.2,3.2.3 Sugar Manufacturing,Total RE,178.0,178.0
+2023,509.2,3.2.3 Sugar Manufacturing,Electricity,0.0,0.0
+2023,509.2,3.2.3 Sugar Manufacturing,Total,199.1,199.1
+2023,518.7,3.2.4 Other Manufacturing,Natural Gas,26.3,26.3
+2023,518.7,3.2.4 Other Manufacturing,Gasoline,115.5,115.5
+2023,518.7,3.2.4 Other Manufacturing,Diesel Oil,25.5,25.5
+2023,518.7,3.2.4 Other Manufacturing,Fuel Oil,4.4,4.4
+2023,518.7,3.2.4 Other Manufacturing,Total Petroleum Products,145.4,145.4
+2023,518.7,3.2.4 Other Manufacturing,Total RE,0.0,0.0
+2023,518.7,3.2.4 Other Manufacturing,Electricity,439.5,439.5
+2023,518.7,3.2.4 Other Manufacturing,Total,611.2,611.2
+2023,528.2,3.3 RESIDENTIAL (4),Natural Gas,0.0,0.0
+2023,528.2,3.3 RESIDENTIAL (4),Gasoline,47.2,47.2
+2023,528.2,3.3 RESIDENTIAL (4),Diesel Oil,42.6,42.6
+2023,528.2,3.3 RESIDENTIAL (4),Jet Kerosene,13.8,13.8
+2023,528.2,3.3 RESIDENTIAL (4),Fuel Oil,0.0,0.0
+2023,528.2,3.3 RESIDENTIAL (4),LPG,556.3,556.3
+2023,528.2,3.3 RESIDENTIAL (4),Total Petroleum Products,659.9,659.9
+2023,528.2,3.3 RESIDENTIAL (4),Firewood,352.8,352.8
+2023,528.2,3.3 RESIDENTIAL (4),Charcoal,98.0,98.0
+2023,528.2,3.3 RESIDENTIAL (4),Solar,20.0,20.0
+2023,528.2,3.3 RESIDENTIAL (4),Total RE,487.5,487.5
+2023,528.2,3.3 RESIDENTIAL (4),Electricity,688.6,688.6
+2023,528.2,3.3 RESIDENTIAL (4),Total,1836.0,"1,836.0"
+2023,528.9,3.3 RESIDENTIAL (4),Biogas,16.7,16.7
+2023,537.7,3.4 COMMERCIAL (4),Natural Gas,778.4,778.4
+2023,537.7,3.4 COMMERCIAL (4),Gasoline,23.5,23.5
+2023,537.7,3.4 COMMERCIAL (4),Diesel Oil,30.3,30.3
+2023,537.7,3.4 COMMERCIAL (4),Fuel Oil,0.0,0.0
+2023,537.7,3.4 COMMERCIAL (4),LPG,387.0,387.0
+2023,537.7,3.4 COMMERCIAL (4),Total Petroleum Products,440.8,440.8
+2023,537.7,3.4 COMMERCIAL (4),Firewood,151.2,151.2
+2023,537.7,3.4 COMMERCIAL (4),Charcoal,26.0,26.0
+2023,537.7,3.4 COMMERCIAL (4),Solar,13.4,13.4
+2023,537.7,3.4 COMMERCIAL (4),Total RE,190.6,190.6
+2023,537.7,3.4 COMMERCIAL (4),Electricity,866.9,866.9
+2023,537.7,3.4 COMMERCIAL (4),Total,2276.7,"2,276.7"
+2023,547.2,3.5 OTHER,Natural Gas,0.0,0.0
+2023,547.2,3.5 OTHER,Diesel Oil,19.0,19.0
+2023,547.2,3.5 OTHER,Fuel Oil,12.0,12.0
+2023,547.2,3.5 OTHER,Total Petroleum Products,31.0,31.0
+2023,547.2,3.5 OTHER,Total RE,0.0,0.0
+2023,547.2,3.5 OTHER,Electricity,23.9,23.9
+2023,547.2,3.5 OTHER,Total,54.9,54.9
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Coal,14.4,14.4
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Natural Gas,804.7,804.7
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Crude Oil,0.0,0.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Gasoline,4662.8,"4,662.8"
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Diesel Oil,2847.6,"2,847.6"
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Jet Kerosene,38.9,38.9
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Fuel Oil,792.1,792.1
+2023,556.6,TOTAL FINAL CONSUMPTION (1),LPG,943.3,943.3
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Petcoke,524.5,524.5
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Waste Oil,39.2,39.2
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Other Non-Energy,152.0,152.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Total Petroleum Products,10000.4,"10,000.4"
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Firewood,504.0,504.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Charcoal,124.0,124.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Bagasse,178.0,178.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Biogas,16.7,16.7
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Hydro,0.0,0.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Wind,0.0,0.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Solar,33.4,33.4
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Total RE,856.1,856.1
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Electricity,2429.4,"2,429.4"
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Heat,71.0,71.0
+2023,556.6,TOTAL FINAL CONSUMPTION (1),Total,14176.0,"14,176.0"
+2023,576.5,Notes: 1) Total Final Consumption does not include,Coal,1.3,1.3

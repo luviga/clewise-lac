@@ -1,0 +1,14 @@
+table,measure,year,growth_pct,recomputed_from_levels,level_million_jmd
+annual 50,"GDP at constant (2015) prices, calendar year",2016,2.6,2.58,1795384.0
+annual 50,"GDP at constant (2015) prices, calendar year",2017,3.3,3.31,1854785.0
+annual 50,"GDP at constant (2015) prices, calendar year",2018,2.8,2.77,1906122.0
+annual 50,"GDP at constant (2015) prices, calendar year",2019,2.0,1.98,1943829.0
+annual 50,"GDP at constant (2015) prices, calendar year",2020,-10.9,-10.92,1731576.0
+annual 50,"GDP at constant (2015) prices, calendar year",2021,6.1,6.07,1836675.0
+annual 50,"GDP at constant (2015) prices, calendar year",2022,7.6,7.65,1977176.0
+annual 50,"GDP at constant (2015) prices, calendar year",2023,2.8,2.82,2032868.0
+quarterly 56,"total value added at constant (2015) prices, fiscal year 2021/22",2021,,9.56,1609735.0
+quarterly 56,"total value added at constant (2015) prices, fiscal year 2022/23",2022,,5.54,1698878.0
+quarterly 56,"total value added at constant (2015) prices, fiscal year 2023/24",2023,,1.9,1731088.0
+quarterly 56,"total value added at constant (2015) prices, fiscal year 2024/25",2024,,-0.53,1721943.0
+quarterly 56,"total value added at constant (2015) prices, fiscal year 2025/26",2025,,-1.23,1700741.0

@@ -1,0 +1,254 @@
+year,y,row_label,column,value,printed
+2022,126.8,FLOW,Electricity,-2.0,(2)
+2022,132.8,FLOW,Firewood,-3.0,(3)
+2022,137.1,FLOW,Solar,-4.0,(4)
+2022,185.4,1.1 Local production,Total,1902.5,"1,902.5"
+2022,185.4,1.1 Local production,Share,9.2,9.2%
+2022,188.5,1.1 Local production,Firewood,500.0,500.0
+2022,188.5,1.1 Local production,Charcoal,820.0,820.0
+2022,188.5,1.1 Local production,Bagasse,202.0,202.0
+2022,188.5,1.1 Local production,Biogas,18.0,18.0
+2022,188.5,1.1 Local production,Hydro,71.0,71.0
+2022,188.5,1.1 Local production,Wind,163.0,163.0
+2022,188.5,1.1 Local production,Solar,128.5,128.5
+2022,188.5,1.1 Local production,Geothermal,0.0,0.0
+2022,188.5,1.1 Local production,Total RE,1902.5,"1,902.5"
+2022,188.5,1.1 Local production,Electricity,362.5,362.5
+2022,200.4,1.2 Imports,Coal,444.0,444
+2022,200.4,1.2 Imports,Natural Gas,4034.0,"4,034"
+2022,200.4,1.2 Imports,Crude Oil,7118.0,"7,118"
+2022,200.4,1.2 Imports,Gasoline,3693.0,"3,693.0"
+2022,200.4,1.2 Imports,Diesel Oil,2559.0,"2,559.0"
+2022,200.4,1.2 Imports,Jet Kerosene,1426.0,"1,426.0"
+2022,200.4,1.2 Imports,Fuel Oil,2676.0,"2,676.0"
+2022,200.4,1.2 Imports,LPG,870.0,870.0
+2022,200.4,1.2 Imports,Other Non-Energy,22.0,22.0
+2022,200.4,1.2 Imports,Total Petroleum Products,11246.0,"11,246.0"
+2022,199.6,1.2 Imports,Total,22842.0,"22,842.0"
+2022,215.4,1.3 Re-exports and bunkering,Total,-4449.0,"(4,449.0)"
+2022,220.0,1.3 Re-exports and bunkering,Gasoline,0.0,0.0
+2022,220.0,1.3 Re-exports and bunkering,Diesel Oil,-444.0,(444.0)
+2022,220.0,1.3 Re-exports and bunkering,Jet Kerosene,-1431.0,"(1,431.0)"
+2022,220.0,1.3 Re-exports and bunkering,Fuel Oil,-2580.0,"(2,580.0)"
+2022,220.0,1.3 Re-exports and bunkering,LPG,0.0,0.0
+2022,220.0,1.3 Re-exports and bunkering,Other Non-Energy,6.0,6.0
+2022,220.0,1.3 Re-exports and bunkering,Total Petroleum Products,-4449.0,"(4,449.0)"
+2022,228.9,1.4 International Bunkering,Share,90.8,90.8%
+2022,235.0,1.4 International Bunkering,Total,0.0,0.0
+2022,255.1,1.5 Stock change / Statistical,Total,302.0,302.0
+2022,259.7,1.5 Stock change / Statistical,Coal,-28.0,(28)
+2022,259.7,1.5 Stock change / Statistical,Natural Gas,11.0,11.0
+2022,259.7,1.5 Stock change / Statistical,Crude Oil,0.5,0.5
+2022,259.7,1.5 Stock change / Statistical,Gasoline,138.0,138.0
+2022,259.7,1.5 Stock change / Statistical,Diesel Oil,-49.0,(49.0)
+2022,259.7,1.5 Stock change / Statistical,Jet Kerosene,45.5,45.5
+2022,259.7,1.5 Stock change / Statistical,Fuel Oil,174.0,174.0
+2022,259.7,1.5 Stock change / Statistical,LPG,-1.0,(1.0)
+2022,259.7,1.5 Stock change / Statistical,Other Non-Energy,11.0,11.0
+2022,259.7,1.5 Stock change / Statistical,Total Petroleum Products,318.5,318.5
+2022,280.8,TOTAL PRIMARY ENERGY,Coal,416.0,416.0
+2022,280.8,TOTAL PRIMARY ENERGY,Natural Gas,4045.0,"4,045.0"
+2022,280.8,TOTAL PRIMARY ENERGY,Crude Oil,7118.5,"7,118.5"
+2022,280.8,TOTAL PRIMARY ENERGY,Gasoline,3831.0,"3,831.0"
+2022,280.8,TOTAL PRIMARY ENERGY,Diesel Oil,2066.0,"2,066.0"
+2022,280.8,TOTAL PRIMARY ENERGY,Jet Kerosene,40.5,40.5
+2022,280.8,TOTAL PRIMARY ENERGY,Fuel Oil,270.0,270.0
+2022,280.8,TOTAL PRIMARY ENERGY,LPG,869.0,869.0
+2022,280.8,TOTAL PRIMARY ENERGY,Other Non-Energy,39.0,39.0
+2022,280.8,TOTAL PRIMARY ENERGY,Total Petroleum Products,7115.5,"7,115.5"
+2022,280.8,TOTAL PRIMARY ENERGY,Firewood,500.0,500.0
+2022,280.8,TOTAL PRIMARY ENERGY,Charcoal,820.0,820.0
+2022,280.8,TOTAL PRIMARY ENERGY,Bagasse,202.0,202.0
+2022,280.8,TOTAL PRIMARY ENERGY,Biogas,18.0,18.0
+2022,280.8,TOTAL PRIMARY ENERGY,Hydro,71.0,71.0
+2022,280.8,TOTAL PRIMARY ENERGY,Wind,163.0,163.0
+2022,280.8,TOTAL PRIMARY ENERGY,Solar,128.5,128.5
+2022,280.8,TOTAL PRIMARY ENERGY,Geothermal,0.0,0.0
+2022,280.8,TOTAL PRIMARY ENERGY,Total RE,1902.5,"1,902.5"
+2022,280.8,TOTAL PRIMARY ENERGY,Electricity,362.5,362.5
+2022,280.8,TOTAL PRIMARY ENERGY,Total,20597.5,"20,597.5"
+2022,280.8,TOTAL PRIMARY ENERGY,Share,100.0,100%
+2022,293.0,SHARE (%),Coal,2.0,2.0%
+2022,293.0,SHARE (%),Natural Gas,19.6,19.6%
+2022,293.0,SHARE (%),Crude Oil,34.6,34.6%
+2022,293.0,SHARE (%),Total Petroleum Products,34.5,34.5%
+2022,293.0,SHARE (%),Total RE,9.2,9.2%
+2022,293.0,SHARE (%),Total,100.0,100%
+2022,328.0,2.1.1 Public Utility (JPS),Total,-954.4,(954.4)
+2022,330.2,2.1.1 Public Utility (JPS),Natural Gas,-711.9,(711.9)
+2022,330.2,2.1.1 Public Utility (JPS),Diesel Oil,-478.0,(478.0)
+2022,330.2,2.1.1 Public Utility (JPS),Fuel Oil,-380.0,(380.0)
+2022,330.2,2.1.1 Public Utility (JPS),Total Petroleum Products,-858.0,(858.0)
+2022,330.2,2.1.1 Public Utility (JPS),Total RE,0.0,0.0
+2022,330.2,2.1.1 Public Utility (JPS),Electricity,615.5,615.5
+2022,340.3,2.1.2 IPP's,Natural Gas,-2640.3,"(2,640.3)"
+2022,340.3,2.1.2 IPP's,Diesel Oil,-2.0,(2.0)
+2022,340.3,2.1.2 IPP's,Fuel Oil,-1417.0,"(1,417.0)"
+2022,340.3,2.1.2 IPP's,Total Petroleum Products,-1419.0,"(1,419.0)"
+2022,340.3,2.1.2 IPP's,Total RE,-362.5,(362.5)
+2022,340.3,2.1.2 IPP's,Electricity,1879.4,"1,879.4"
+2022,340.4,2.1.2 IPP's,Total,97.9,97.9
+2022,351.1,2.1.3 Other Self Generation,Total,0.0,0.0
+2022,351.6,2.1.3 Other Self Generation,Total Petroleum Products,0.0,0.0
+2022,351.6,2.1.3 Other Self Generation,Total RE,0.0,0.0
+2022,351.6,2.1.3 Other Self Generation,Electricity,0.0,0.0
+2022,363.6,2.2 Oil Refinery,Total,0.0,0.0
+2022,365.3,2.2 Oil Refinery,Crude Oil,-7118.0,"(7,118.0)"
+2022,365.3,2.2 Oil Refinery,Gasoline,792.0,792.0
+2022,365.3,2.2 Oil Refinery,Diesel Oil,1049.0,"1,049.0"
+2022,365.3,2.2 Oil Refinery,Jet Kerosene,235.0,235.0
+2022,365.3,2.2 Oil Refinery,Fuel Oil,4501.0,"4,501.0"
+2022,365.3,2.2 Oil Refinery,LPG,33.0,33.0
+2022,365.3,2.2 Oil Refinery,Other Non-Energy,71.0,71.0
+2022,365.3,2.2 Oil Refinery,Total Petroleum Products,6681.0,"6,681.0"
+2022,365.3,2.2 Oil Refinery,Total RE,0.0,0.0
+2022,365.3,2.2 Oil Refinery,Electricity,0.0,0.0
+2022,377.8,2.3 Conversion Losses,Natural Gas,-10.8,(10.8)
+2022,377.8,2.3 Conversion Losses,Crude Oil,-159.0,(159.0)
+2022,377.8,2.3 Conversion Losses,Total Petroleum Products,0.0,0.0
+2022,377.8,2.3 Conversion Losses,Charcoal,-697.0,(697.0)
+2022,377.8,2.3 Conversion Losses,Biogas,-1.3,(1.3)
+2022,377.8,2.3 Conversion Losses,Total RE,-698.3,(698.3)
+2022,377.8,2.3 Conversion Losses,Electricity,0.0,0.0
+2022,376.7,2.3 Conversion Losses,Total,-857.3,(857.3)
+2022,390.8,2.4 Power plant's own use,Crude Oil,-209.6,(209.6)
+2022,390.8,2.4 Power plant's own use,Total Petroleum Products,0.0,0.0
+2022,390.8,2.4 Power plant's own use,Total RE,0.0,0.0
+2022,390.8,2.4 Power plant's own use,Electricity,-4.5,(4.5)
+2022,389.5,2.4 Power plant's own use,Total,-4.5,(4.5)
+2022,403.0,2.5 T&D Losses,Total RE,0.0,0.0
+2022,403.0,2.5 T&D Losses,Electricity,-777.3,(777.3)
+2022,402.2,2.5 T&D Losses,Total,-777.3,(777.3)
+2022,419.5,NET AVAILABLE FOR FINAL,Coal,416.0,416.0
+2022,419.5,NET AVAILABLE FOR FINAL,Natural Gas,682.0,682.0
+2022,419.5,NET AVAILABLE FOR FINAL,Crude Oil,0.0,0.0
+2022,419.5,NET AVAILABLE FOR FINAL,Gasoline,4623.0,"4,623.0"
+2022,419.5,NET AVAILABLE FOR FINAL,Diesel Oil,2635.0,"2,635.0"
+2022,419.5,NET AVAILABLE FOR FINAL,Jet Kerosene,275.5,275.5
+2022,419.5,NET AVAILABLE FOR FINAL,Fuel Oil,2974.0,"2,974.0"
+2022,419.5,NET AVAILABLE FOR FINAL,LPG,902.0,902.0
+2022,419.5,NET AVAILABLE FOR FINAL,Other Non-Energy,110.0,110.0
+2022,419.5,NET AVAILABLE FOR FINAL,Total Petroleum Products,11519.5,"11,519.5"
+2022,419.5,NET AVAILABLE FOR FINAL,Firewood,500.0,500.0
+2022,419.5,NET AVAILABLE FOR FINAL,Charcoal,123.0,123.0
+2022,419.5,NET AVAILABLE FOR FINAL,Bagasse,202.0,202.0
+2022,419.5,NET AVAILABLE FOR FINAL,Biogas,16.7,16.7
+2022,419.5,NET AVAILABLE FOR FINAL,Hydro,0.0,0.0
+2022,419.5,NET AVAILABLE FOR FINAL,Wind,0.0,0.0
+2022,419.5,NET AVAILABLE FOR FINAL,Solar,0.0,0.0
+2022,419.5,NET AVAILABLE FOR FINAL,Geothermal,0.0,0.0
+2022,419.5,NET AVAILABLE FOR FINAL,Total RE,841.7,841.7
+2022,419.5,NET AVAILABLE FOR FINAL,Electricity,2075.7,"2,075.7"
+2022,419.5,NET AVAILABLE FOR FINAL,Total,15534.9,"15,534.9"
+2022,465.9,3.1.1 Road & Rail,Gasoline,4419.0,"4,419.0"
+2022,465.9,3.1.1 Road & Rail,Diesel Oil,2285.0,"2,285.0"
+2022,465.9,3.1.1 Road & Rail,Fuel Oil,105.2,105.2
+2022,465.9,3.1.1 Road & Rail,Other Non-Energy,110.0,110.0
+2022,465.9,3.1.1 Road & Rail,Total Petroleum Products,6919.2,"6,919.2"
+2022,465.9,3.1.1 Road & Rail,Electricity,0.0,0.0
+2022,465.9,3.1.1 Road & Rail,Total,6919.2,"6,919.2"
+2022,465.9,3.1.1 Road & Rail,Share,44.5,44.5%
+2022,475.9,3.1.2 Shipping (local),Diesel Oil,116.4,116.4
+2022,475.9,3.1.2 Shipping (local),Fuel Oil,443.4,443.4
+2022,475.9,3.1.2 Shipping (local),Total Petroleum Products,559.7,559.7
+2022,475.9,3.1.2 Shipping (local),Electricity,0.0,0.0
+2022,475.9,3.1.2 Shipping (local),Total,559.7,559.7
+2022,475.9,3.1.2 Shipping (local),Share,3.6,3.6%
+2022,488.2,3.1.3 Aviation (local),Jet Kerosene,78.5,78.5
+2022,488.2,3.1.3 Aviation (local),Total Petroleum Products,78.5,78.5
+2022,488.2,3.1.3 Aviation (local),Electricity,0.0,0.0
+2022,488.2,3.1.3 Aviation (local),Total,78.5,78.5
+2022,488.2,3.1.3 Aviation (local),Share,0.5,0.5%
+2022,500.3,3.2 Manufacturing Sector,Total Petroleum Products,0.0,0.0
+2022,500.3,3.2 Manufacturing Sector,Electricity,0.0,0.0
+2022,500.3,3.2 Manufacturing Sector,Total,0.0,0.0
+2022,500.3,3.2 Manufacturing Sector,Share,0.0,0.0%
+2022,509.8,3.2.1 Cement Production,Coal,416.0,416.0
+2022,509.8,3.2.1 Cement Production,Diesel Oil,1.0,1.0
+2022,509.8,3.2.1 Cement Production,Fuel Oil,19.8,19.8
+2022,509.8,3.2.1 Cement Production,Total Petroleum Products,20.8,20.8
+2022,509.8,3.2.1 Cement Production,Electricity,55.6,55.6
+2022,509.8,3.2.1 Cement Production,Total,492.5,492.5
+2022,509.8,3.2.1 Cement Production,Share,3.2,3.2%
+2022,520.5,3.2.2 Bauxite/Alumina,Natural Gas,0.0,0.0
+2022,520.5,3.2.2 Bauxite/Alumina,Gasoline,0.4,0.4
+2022,520.5,3.2.2 Bauxite/Alumina,Diesel Oil,119.4,119.4
+2022,520.5,3.2.2 Bauxite/Alumina,Fuel Oil,2299.0,"2,299.0"
+2022,520.5,3.2.2 Bauxite/Alumina,Total Petroleum Products,2418.8,"2,418.8"
+2022,520.5,3.2.2 Bauxite/Alumina,Electricity,396.5,396.5
+2022,520.5,3.2.2 Bauxite/Alumina,Total,2815.3,"2,815.3"
+2022,520.5,3.2.2 Bauxite/Alumina,Share,18.1,18.1%
+2022,532.3,3.2.3 Sugar Manufacturing,Gasoline,5.6,5.6
+2022,532.3,3.2.3 Sugar Manufacturing,Diesel Oil,12.4,12.4
+2022,532.3,3.2.3 Sugar Manufacturing,Fuel Oil,7.5,7.5
+2022,532.3,3.2.3 Sugar Manufacturing,Total Petroleum Products,25.4,25.4
+2022,532.3,3.2.3 Sugar Manufacturing,Bagasse,202.0,202.0
+2022,532.3,3.2.3 Sugar Manufacturing,Total RE,202.0,202.0
+2022,532.3,3.2.3 Sugar Manufacturing,Electricity,0.0,0.0
+2022,532.3,3.2.3 Sugar Manufacturing,Total,227.4,227.4
+2022,532.3,3.2.3 Sugar Manufacturing,Share,1.5,1.5%
+2022,542.8,3.2.4 Other Manufacturing,Natural Gas,7.2,7.2
+2022,542.8,3.2.4 Other Manufacturing,Gasoline,123.8,123.8
+2022,542.8,3.2.4 Other Manufacturing,Diesel Oil,22.8,22.8
+2022,542.8,3.2.4 Other Manufacturing,Fuel Oil,24.0,24.0
+2022,542.8,3.2.4 Other Manufacturing,Total Petroleum Products,170.6,170.6
+2022,542.8,3.2.4 Other Manufacturing,Total RE,0.0,0.0
+2022,542.8,3.2.4 Other Manufacturing,Electricity,268.9,268.9
+2022,542.8,3.2.4 Other Manufacturing,Total,446.7,446.7
+2022,542.8,3.2.4 Other Manufacturing,Share,2.9,2.9%
+2022,553.5,3.3 Residential,Natural Gas,0.0,0.0
+2022,553.5,3.3 Residential,Gasoline,49.5,49.5
+2022,553.5,3.3 Residential,Diesel Oil,34.0,34.0
+2022,553.5,3.3 Residential,Jet Kerosene,197.0,197.0
+2022,553.5,3.3 Residential,Fuel Oil,0.0,0.0
+2022,553.5,3.3 Residential,LPG,531.0,531.0
+2022,553.5,3.3 Residential,Total Petroleum Products,811.5,811.5
+2022,553.5,3.3 Residential,Firewood,290.0,290.0
+2022,553.5,3.3 Residential,Charcoal,97.3,97.3
+2022,553.6,3.3 Residential,Biogas,16.7,16.7
+2022,553.5,3.3 Residential,Total RE,404.0,404.0
+2022,553.5,3.3 Residential,Electricity,586.0,586.0
+2022,553.5,3.3 Residential,Total,1801.5,"1,801.5"
+2022,553.5,3.3 Residential,Share,11.6,11.6%
+2022,563.2,3.4 Commercial (4),Natural Gas,674.8,674.8
+2022,563.2,3.4 Commercial (4),Gasoline,24.8,24.8
+2022,563.2,3.4 Commercial (4),Diesel Oil,27.0,27.0
+2022,563.2,3.4 Commercial (4),Fuel Oil,0.0,0.0
+2022,563.2,3.4 Commercial (4),LPG,371.0,371.0
+2022,563.2,3.4 Commercial (4),Total Petroleum Products,422.8,422.8
+2022,563.2,3.4 Commercial (4),Firewood,210.0,210.0
+2022,563.2,3.4 Commercial (4),Charcoal,25.7,25.7
+2022,563.2,3.4 Commercial (4),Total RE,235.7,235.7
+2022,563.2,3.4 Commercial (4),Electricity,768.7,768.7
+2022,563.2,3.4 Commercial (4),Total,2101.9,"2,101.9"
+2022,563.2,3.4 Commercial (4),Share,13.5,13.5%
+2022,572.7,3.5 Other,Natural Gas,0.0,0.0
+2022,572.7,3.5 Other,Diesel Oil,17.0,17.0
+2022,572.7,3.5 Other,Fuel Oil,75.1,75.1
+2022,572.7,3.5 Other,Total Petroleum Products,92.1,92.1
+2022,572.7,3.5 Other,Total RE,0.0,0.0
+2022,572.7,3.5 Other,Electricity,0.0,0.0
+2022,572.7,3.5 Other,Total,92.1,92.1
+2022,572.7,3.5 Other,Share,0.6,0.6%
+2022,584.9,TOTAL FINAL,Coal,416.0,416.0
+2022,584.9,TOTAL FINAL,Natural Gas,682.0,682.0
+2022,584.9,TOTAL FINAL,Crude Oil,0.0,0.0
+2022,584.9,TOTAL FINAL,Gasoline,4623.0,"4,623.0"
+2022,584.9,TOTAL FINAL,Diesel Oil,2635.0,"2,635.0"
+2022,584.9,TOTAL FINAL,Jet Kerosene,275.5,275.5
+2022,584.9,TOTAL FINAL,Fuel Oil,2974.0,"2,974.0"
+2022,584.9,TOTAL FINAL,LPG,902.0,902.0
+2022,584.9,TOTAL FINAL,Other Non-Energy,110.0,110.0
+2022,584.9,TOTAL FINAL,Total Petroleum Products,11519.5,"11,519.5"
+2022,584.9,TOTAL FINAL,Firewood,500.0,500.0
+2022,584.9,TOTAL FINAL,Charcoal,123.0,123.0
+2022,584.9,TOTAL FINAL,Bagasse,202.0,202.0
+2022,584.9,TOTAL FINAL,Biogas,16.7,16.7
+2022,584.9,TOTAL FINAL,Hydro,0.0,0.0
+2022,584.9,TOTAL FINAL,Wind,0.0,0.0
+2022,584.9,TOTAL FINAL,Solar,0.0,0.0
+2022,584.9,TOTAL FINAL,Geothermal,0.0,0.0
+2022,584.9,TOTAL FINAL,Total RE,841.7,841.7
+2022,584.9,TOTAL FINAL,Electricity,2075.7,"2,075.7"
+2022,584.9,TOTAL FINAL,Total,15534.9,"15,534.9"
+2022,584.9,TOTAL FINAL,Share,100.0,100%
