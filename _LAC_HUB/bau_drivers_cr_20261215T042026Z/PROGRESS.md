@@ -7,4 +7,4 @@
 - [done] B1 to B5 (parameters.csv, gdp_cells.csv, gdp_model_against_sourced.csv, firewood_check.csv)
 - [done] Page check of every printed value (scripts/check_values.py, value_check.csv)
 - [done] REPORT, GAPS, CHANGES
-- [last] gates, commit, push, draft pull request, pull request number into REPORT
+- [done] gates, commit, push, draft pull request #46, number added to REPORT

@@ -1,6 +1,6 @@
 # REPORT LAC_BAU_DRIVERS CR (stamp 20261215T042026Z)
 
-Pull request: PRNUM (draft).
+Pull request: #46 (draft).
 
 Model: CR_ENERGY, base year 2021, BAU compiled files on `main` after the six LAC_DEMAND_TRACE merges. The start tree is the one the brief expects. No model file, workbook, input table or config row changed. Tools: Python 3.11.7, pandas 2.1.4, openpyxl 3.0.10, git 2.49.0, GitHub CLI 2.107.0.
 
