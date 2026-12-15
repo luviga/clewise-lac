@@ -1,0 +1,166 @@
+fuel,year,PJ_at_activity_floors
+diesel,2018,29.7325
+diesel,2019,30.9966
+diesel,2020,28.6558
+diesel,2021,32.3506
+diesel,2022,34.4165
+diesel,2023,34.9238
+diesel,2024,36.0504
+diesel,2025,37.1783
+diesel,2026,38.3126
+diesel,2027,39.4646
+diesel,2028,40.683
+diesel,2029,41.8635
+diesel,2030,43.0401
+diesel,2031,44.0334
+diesel,2032,45.0452
+diesel,2033,46.0731
+diesel,2034,47.1194
+diesel,2035,48.1832
+diesel,2036,49.0801
+diesel,2037,49.9884
+diesel,2038,50.9124
+diesel,2039,51.8476
+diesel,2040,52.7949
+diesel,2041,53.5636
+diesel,2042,54.343
+diesel,2043,55.1283
+diesel,2044,55.9238
+diesel,2045,56.7276
+diesel,2046,57.3509
+diesel,2047,57.9801
+diesel,2048,58.6129
+diesel,2049,59.253
+diesel,2050,59.8988
+electricity,2018,0.2137
+electricity,2019,0.2157
+electricity,2020,0.1787
+electricity,2021,0.2006
+electricity,2022,0.2176
+electricity,2023,0.2162
+electricity,2024,0.2172
+electricity,2025,0.2182
+electricity,2026,0.2097
+electricity,2027,0.2007
+electricity,2028,0.1914
+electricity,2029,0.1812
+electricity,2030,0.1705
+electricity,2031,0.1699
+electricity,2032,0.1693
+electricity,2033,0.169
+electricity,2034,0.1689
+electricity,2035,0.1689
+electricity,2036,0.1687
+electricity,2037,0.1685
+electricity,2038,0.1682
+electricity,2039,0.1669
+electricity,2040,0.1647
+electricity,2041,0.1612
+electricity,2042,0.1586
+electricity,2043,0.1566
+electricity,2044,0.1552
+electricity,2045,0.1538
+electricity,2046,0.1523
+electricity,2047,0.1499
+electricity,2048,0.147
+electricity,2049,0.1444
+electricity,2050,0.143
+gasoline,2018,41.1547
+gasoline,2019,42.8339
+gasoline,2020,39.5995
+gasoline,2021,44.7066
+gasoline,2022,47.5618
+gasoline,2023,48.2645
+gasoline,2024,49.8202
+gasoline,2025,51.3765
+gasoline,2026,53.1945
+gasoline,2027,55.0516
+gasoline,2028,57.0171
+gasoline,2029,58.9408
+gasoline,2030,60.8742
+gasoline,2031,62.2804
+gasoline,2032,63.7102
+gasoline,2033,65.1655
+gasoline,2034,66.6451
+gasoline,2035,68.1504
+gasoline,2036,69.4182
+gasoline,2037,70.7047
+gasoline,2038,72.0086
+gasoline,2039,73.3315
+gasoline,2040,74.6715
+gasoline,2041,75.7606
+gasoline,2042,76.8611
+gasoline,2043,77.9731
+gasoline,2044,79.098
+gasoline,2045,80.2351
+gasoline,2046,81.1178
+gasoline,2047,82.0073
+gasoline,2048,82.9046
+gasoline,2049,83.8093
+gasoline,2050,84.7211
+LPG,2018,14.3225
+LPG,2019,14.9799
+LPG,2020,13.8482
+LPG,2021,15.6344
+LPG,2022,16.6338
+LPG,2023,16.8797
+LPG,2024,17.4229
+LPG,2025,17.9674
+LPG,2026,18.495
+LPG,2027,19.0283
+LPG,2028,19.5935
+LPG,2029,20.1387
+LPG,2030,20.6809
+LPG,2031,21.1581
+LPG,2032,21.6442
+LPG,2033,22.1389
+LPG,2034,22.6415
+LPG,2035,23.1526
+LPG,2036,23.583
+LPG,2037,24.0207
+LPG,2038,24.4639
+LPG,2039,24.913
+LPG,2040,25.3682
+LPG,2041,25.7383
+LPG,2042,26.1104
+LPG,2043,26.4898
+LPG,2044,26.8712
+LPG,2045,27.2568
+LPG,2046,27.5576
+LPG,2047,27.8595
+LPG,2048,28.1651
+LPG,2049,28.4712
+LPG,2050,28.7807
+natural gas,2018,0.6738
+natural gas,2019,0.65
+natural gas,2020,0.5735
+natural gas,2021,0.6475
+natural gas,2022,0.6888
+natural gas,2023,0.699
+natural gas,2024,0.7215
+natural gas,2025,0.744
+natural gas,2026,0.8115
+natural gas,2027,0.882
+natural gas,2028,0.9568
+natural gas,2029,1.033
+natural gas,2030,1.1118
+natural gas,2031,1.1373
+natural gas,2032,1.1635
+natural gas,2033,1.19
+natural gas,2034,1.217
+natural gas,2035,1.2445
+natural gas,2036,1.2678
+natural gas,2037,1.2912
+natural gas,2038,1.315
+natural gas,2039,1.3392
+natural gas,2040,1.3635
+natural gas,2041,1.3835
+natural gas,2042,1.4035
+natural gas,2043,1.424
+natural gas,2044,1.4445
+natural gas,2045,1.4652
+natural gas,2046,1.4813
+natural gas,2047,1.4975
+natural gas,2048,1.514
+natural gas,2049,1.5305
+natural gas,2050,1.547

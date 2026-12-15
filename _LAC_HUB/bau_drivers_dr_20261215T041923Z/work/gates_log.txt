@@ -1,0 +1,6 @@
+cited values 367 values found on their page 367
+transport_legs.csv 198 {'national official': 171, 'international official': 17, 'no source': 10} chosen 126
+parameters.csv 166 {'national official': 129, 'international official': 33, 'not yet sourced': 3, 'no source': 1} chosen 118
+sources used 32 listed 34 listed but used only in text ['DR-BNEU-T1', 'DR-CNE-SIEN-MET']
+gate 4 hits []
+PROBLEMS 0

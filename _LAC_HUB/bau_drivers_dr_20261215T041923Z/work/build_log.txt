@@ -1,0 +1,88 @@
+identity
+['E6TDPASPRI', 43.214218, 43.214218, 0.0, 43.136585, 1.004191]
+['E6TDPASPUB', 22.58881, 22.589423, 0.000613, 22.58881, 1.088209]
+['E6TDPASTUR', 0.710996, 0.710996, 0.0, 0.710996, 1.0]
+['E6TDFREHEA', 2.311426, 2.311426, 0.0, 2.311426, 1.0]
+['E6TDFRELIG', 7.600278, 7.600278, 0.0, 7.600278, 1.0]
+{'diesel': 30.1, 'electricity': 0.11, 'gasoline': 41.61, 'LPG': 13.12, 'natural gas': 0.68}
+energy content {'GSL': 32.66781367186847, 'DSL': 36.628591916367355, 'LPG': 24.501072419142094, 'NGS': 34.781048799398995, 'ELE': 3.6}
+                      fuel  year  PJ_model_compiled_activity  PJ_model_legs_2018_fleet_x_km  PJ_chosen_legs  PJ_balance  diff_model_PJ  diff_model_pct  diff_chosen_PJ  diff_chosen_pct
+0                   diesel  2018                       29.73                          30.10           31.82     42.1100         -12.38           -29.4          -10.29            -24.4
+1                 gasoline  2018                       41.15                          41.61           56.82     44.5300          -3.37            -7.6           12.29             27.6
+2                      LPG  2018                       14.32                          13.12           13.20     20.6400          -6.32           -30.6           -7.44            -36.0
+3              natural gas  2018                        0.67                           0.68            0.39      0.7300          -0.05            -7.5           -0.34            -46.4
+4              electricity  2018                        0.21                           0.11            0.00      0.0004            NaN             NaN             NaN              NaN
+5   oil products, all road  2018                       85.21                          84.83          101.84    101.5800         -16.37           -16.1            0.26              0.3
+6   natural gas, road (UN)  2018                        0.67                           0.68            0.39      0.6520           0.02             3.3           -0.26            -40.1
+7                   diesel  2019                       31.00                            NaN           33.40         NaN            NaN             NaN             NaN              NaN
+8                 gasoline  2019                       42.83                            NaN           60.45         NaN            NaN             NaN             NaN              NaN
+9                      LPG  2019                       14.98                            NaN           13.82         NaN            NaN             NaN             NaN              NaN
+10             natural gas  2019                        0.65                            NaN            0.41         NaN            NaN             NaN             NaN              NaN
+11             electricity  2019                        0.22                            NaN            0.00         NaN            NaN             NaN             NaN              NaN
+12  oil products, all road  2019                       88.81                            NaN          107.67    106.5140         -17.70           -16.6            1.15              1.1
+13  natural gas, road (UN)  2019                        0.65                            NaN            0.41      0.6430           0.01             1.1           -0.23            -35.9
+14                  diesel  2020                       28.66                            NaN           34.64         NaN            NaN             NaN             NaN              NaN
+15                gasoline  2020                       39.60                            NaN           63.17         NaN            NaN             NaN             NaN              NaN
+16                     LPG  2020                       13.85                            NaN           14.31         NaN            NaN             NaN             NaN              NaN
+17             natural gas  2020                        0.57                            NaN            0.43         NaN            NaN             NaN             NaN              NaN
+18             electricity  2020                        0.18                            NaN            0.00         NaN            NaN             NaN             NaN              NaN
+19  oil products, all road  2020                       82.10                            NaN          112.12     96.0420         -13.94           -14.5           16.08             16.7
+20  natural gas, road (UN)  2020                        0.57                            NaN            0.43      0.7430          -0.17           -22.8           -0.31            -42.3
+21                  diesel  2021                       32.35                            NaN           36.35         NaN            NaN             NaN             NaN              NaN
+22                gasoline  2021                       44.71                            NaN           67.16         NaN            NaN             NaN             NaN              NaN
+23                     LPG  2021                       15.63                            NaN           15.04         NaN            NaN             NaN             NaN              NaN
+24             natural gas  2021                        0.65                            NaN            0.45         NaN            NaN             NaN             NaN              NaN
+25             electricity  2021                        0.20                            NaN            0.00         NaN            NaN             NaN             NaN              NaN
+26  oil products, all road  2021                       92.69                            NaN          118.56    112.3210         -19.63           -17.5            6.24              5.6
+27  natural gas, road (UN)  2021                        0.65                            NaN            0.45      0.5880           0.06            10.1           -0.14            -23.1
+28                  diesel  2022                       34.42                            NaN           38.08         NaN            NaN             NaN             NaN              NaN
+29                gasoline  2022                       47.56                            NaN           71.05         NaN            NaN             NaN             NaN              NaN
+30                     LPG  2022                       16.63                            NaN           15.71         NaN            NaN             NaN             NaN              NaN
+31             natural gas  2022                        0.69                            NaN            0.47         NaN            NaN             NaN             NaN              NaN
+32             electricity  2022                        0.22                            NaN            0.00         NaN            NaN             NaN             NaN              NaN
+33  oil products, all road  2022                       98.61                            NaN          124.84    114.3710         -15.76           -13.8           10.47              9.2
+34  natural gas, road (UN)  2022                        0.69                            NaN            0.47      0.7750          -0.09           -11.1           -0.30            -39.2
+35                  diesel  2023                       34.92                            NaN           40.21         NaN            NaN             NaN             NaN              NaN
+36                gasoline  2023                       48.26                            NaN           75.38         NaN            NaN             NaN             NaN              NaN
+37                     LPG  2023                       16.88                            NaN           16.43         NaN            NaN             NaN             NaN              NaN
+38             natural gas  2023                        0.70                            NaN            0.49         NaN            NaN             NaN             NaN              NaN
+39             electricity  2023                        0.22                            NaN            0.00         NaN            NaN             NaN             NaN              NaN
+40  oil products, all road  2023                      100.07                            NaN          132.03    115.6360         -15.57           -13.5           16.39             14.2
+41  natural gas, road (UN)  2023                        0.70                            NaN            0.49      0.9910          -0.29           -29.5           -0.50            -50.7
+42                  diesel  2024                       36.05                            NaN           42.62         NaN            NaN             NaN             NaN              NaN
+43                gasoline  2024                       49.82                            NaN           80.17         NaN            NaN             NaN             NaN              NaN
+44                     LPG  2024                       17.42                            NaN           17.20         NaN            NaN             NaN             NaN              NaN
+45             natural gas  2024                        0.72                            NaN            0.51         NaN            NaN             NaN             NaN              NaN
+46             electricity  2024                        0.22                            NaN            0.00         NaN            NaN             NaN             NaN              NaN
+47  oil products, all road  2024                      103.29                            NaN          140.00         NaN            NaN             NaN             NaN              NaN
+      0    1    2        3     4      5      6       7      8
+0  2013  5.7  3.5  2795623  18.2  13.71
+1  2014  7.2  3.4  2906908  23.0  18.01
+2  2018       3.2  3214540  14.4  12.45  12.23   9.807  12.23
+3  2019  4.5  3.0  3452773  14.4  13.37         18.831  12.92
+use per household 26.892151614290068 86.05488516572822 454856.544 pop growth 0.5433589031969888
+    year  class         fuel  PJ_chosen_legs
+0   2018   auto       diesel           0.874
+1   2018   auto  electricity           0.000
+2   2018   auto     gasoline          14.689
+3   2018   auto          LPG           4.613
+4   2018   auto  natural gas           0.373
+5   2018    bus       diesel          15.685
+6   2018    bus     gasoline           9.193
+7   2018    bus          LPG           1.985
+8   2018   dump       diesel           1.433
+9   2018   dump     gasoline           0.053
+10  2018   jeep       diesel           1.333
+11  2018   jeep     gasoline           7.555
+12  2018   jeep          LPG           2.077
+13  2018   jeep  natural gas           0.018
+14  2018  light       diesel           9.842
+15  2018  light     gasoline           4.700
+16  2018  light          LPG           2.391
+17  2018   moto     gasoline          20.568
+18  2018   taxi     gasoline           0.045
+19  2018   taxi          LPG           2.126
+20  2018  truck       diesel           2.654
+21  2018  truck     gasoline           0.016
+22  2018  truck          LPG           0.010
+legs 198 params 166
