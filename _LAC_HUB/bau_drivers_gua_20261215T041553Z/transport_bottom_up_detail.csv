@@ -1,0 +1,85 @@
+year,vehicle_class,technology,fuel,fleet_used,fleet_origin,km_used,km_origin,MJ_per_km_used,fuel_per_km_origin,fuel_share_used,PJ_model_legs,PJ_chosen_legs
+2018,Automobiles,TRAUTDSL,diesel,1211171,model value kept,14900,sourced,8.5957,model value kept,0.049,9.995,7.599
+2018,Automobiles,TRAUTGSL,gasoline,1211171,model value kept,14900,sourced,4.4522,sourced,0.951,48.644,76.411
+2018,Bus private,TRBPRDSL,diesel,14141,model value kept,50400,model value kept,3.28,model value kept,1.0,2.335,2.338
+2018,Bus public,TRBPUDSL,diesel,16401,model value kept,50400,model value kept,3.28,model value kept,1.0,2.709,2.711
+2018,Minibus,TRMBSDSL,diesel,80300,model value kept,50400,model value kept,3.28,model value kept,0.4188,5.554,5.559
+2018,Minibus,TRMBSGSL,gasoline,80300,model value kept,50400,model value kept,3.28,model value kept,0.5812,7.708,7.715
+2018,Motorcycle,TRMOTGSL,gasoline,1326784,model value kept,9390,model value kept,1.155,model value kept,1.0,14.375,14.39
+2018,Light truck,TRYLFDSL,diesel,619136,model value kept,14900,sourced,3.278,model value kept,0.2395,10.442,7.243
+2018,Light truck,TRYLFGSL,gasoline,619136,model value kept,14900,sourced,4.4522,sourced,0.7605,4.456,31.236
+2018,Heavy truck,TRYTKDSL,diesel,172889,model value kept,51000,sourced,3.28,model value kept,1.0,5.099,28.921
+2019,Automobiles,TRAUTDSL,diesel,1271270,model value kept,14900,sourced,8.5957,model value kept,0.0493,10.491,8.024
+2019,Automobiles,TRAUTGSL,gasoline,1271270,model value kept,14900,sourced,4.4522,sourced,0.9507,50.744,80.178
+2019,Bus private,TRBPRDSL,diesel,15194,model value kept,50400,model value kept,3.28,model value kept,1.0,2.384,2.512
+2019,Bus public,TRBPUDSL,diesel,17659,model value kept,50400,model value kept,3.28,model value kept,1.0,2.808,2.919
+2019,Minibus,TRMBSDSL,diesel,86032,model value kept,50400,model value kept,3.28,model value kept,0.4141,5.825,5.89
+2019,Minibus,TRMBSGSL,gasoline,86032,model value kept,50400,model value kept,3.28,model value kept,0.5859,8.241,8.332
+2019,Motorcycle,TRMOTGSL,gasoline,1536070,model value kept,9390,model value kept,1.155,model value kept,1.0,15.811,16.659
+2019,Light truck,TRYLFDSL,diesel,650835,model value kept,14900,sourced,3.278,model value kept,0.2368,10.976,7.527
+2019,Light truck,TRYLFGSL,gasoline,650835,model value kept,14900,sourced,4.4522,sourced,0.7632,4.754,32.952
+2019,Heavy truck,TRYTKDSL,diesel,181733,model value kept,51000,sourced,3.28,model value kept,1.0,5.306,30.4
+2020,Automobiles,TRAUTDSL,diesel,1279558,model value kept,14900,sourced,8.5957,model value kept,0.0484,10.56,7.928
+2020,Automobiles,TRAUTGSL,gasoline,1279558,model value kept,14900,sourced,4.4522,sourced,0.9516,46.874,80.778
+2020,Bus private,TRBPRDSL,diesel,15974,model value kept,50400,model value kept,3.28,model value kept,1.0,2.506,2.641
+2020,Bus public,TRBPUDSL,diesel,18621,model value kept,50400,model value kept,3.28,model value kept,1.0,2.922,3.078
+2020,Minibus,TRMBSDSL,diesel,90093,model value kept,50400,model value kept,3.28,model value kept,0.4141,6.1,6.168
+2020,Minibus,TRMBSGSL,gasoline,90093,model value kept,50400,model value kept,2.952,model value kept,0.5859,7.767,7.853
+2020,Motorcycle,TRMOTGSL,gasoline,1811523,model value kept,9390,model value kept,1.0395,model value kept,1.0,16.781,17.682
+2020,Light truck,TRYLFDSL,diesel,684160,model value kept,14900,sourced,3.278,model value kept,0.2368,11.538,7.914
+2020,Light truck,TRYLFGSL,gasoline,684160,model value kept,14900,sourced,4.4522,sourced,0.7632,4.996,34.637
+2020,Heavy truck,TRYTKDSL,diesel,191044,model value kept,51000,sourced,3.28,model value kept,1.0,5.578,31.958
+2021,Automobiles,TRAUTDSL,diesel,1462446,registry,14900,sourced,8.5957,model value kept,0.0478,10.712,8.954
+2021,Automobiles,TRAUTGSL,gasoline,1462446,registry,14900,sourced,4.4522,sourced,0.9522,54.609,92.379
+2021,Bus private,TRBPRDSL,diesel,14975,registry,50400,model value kept,3.28,model value kept,1.0,2.633,2.475
+2021,Bus public,TRBPUDSL,diesel,17368,registry,50400,model value kept,3.28,model value kept,1.0,3.08,2.871
+2021,Minibus,TRMBSDSL,diesel,85039,registry,50400,model value kept,3.28,model value kept,0.4141,6.389,5.822
+2021,Minibus,TRMBSGSL,gasoline,85039,registry,50400,model value kept,3.31,model value kept,0.5859,9.12,8.311
+2021,Motorcycle,TRMOTGSL,gasoline,1961880,registry,9390,model value kept,1.2,model value kept,1.0,22.212,22.106
+2021,Light truck,TRYLFDSL,diesel,683435,registry,14900,sourced,3.278,model value kept,0.2327,12.129,7.767
+2021,Light truck,TRYLFGSL,gasoline,683435,registry,14900,sourced,4.4522,sourced,0.7673,5.375,34.789
+2021,Heavy truck,TRYTKDSL,diesel,188864,registry,51000,sourced,3.5,model value kept,1.0,6.256,33.712
+2022,Automobiles,TRAUTDSL,diesel,1542937,registry,14900,sourced,8.5957,model value kept,0.0478,10.919,9.451
+2022,Automobiles,TRAUTGSL,gasoline,1542937,registry,14900,sourced,4.4522,sourced,0.9522,55.637,97.461
+2022,Bus private,TRBPRDSL,diesel,15079,registry,50400,model value kept,3.28,model value kept,1.0,2.768,2.493
+2022,Bus public,TRBPUDSL,diesel,17489,registry,50400,model value kept,3.28,model value kept,1.0,3.248,2.891
+2022,Minibus,TRMBSDSL,diesel,85634,registry,50400,model value kept,3.28,model value kept,0.4141,6.696,5.863
+2022,Minibus,TRMBSGSL,gasoline,85634,registry,50400,model value kept,3.31,model value kept,0.5859,9.559,8.369
+2022,Motorcycle,TRMOTGSL,gasoline,2190578,registry,9390,model value kept,1.2,model value kept,1.0,25.008,24.683
+2022,Light truck,TRYLFDSL,diesel,714230,registry,14900,sourced,3.278,model value kept,0.2299,12.75,8.019
+2022,Light truck,TRYLFGSL,gasoline,714230,registry,14900,sourced,4.4522,sourced,0.7701,5.74,36.489
+2022,Heavy truck,TRYTKDSL,diesel,201880,registry,51000,sourced,3.35,model value kept,1.0,6.295,34.491
+2023,Automobiles,TRAUTDSL,diesel,1637571,registry,14900,sourced,8.5957,model value kept,0.0477,11.15,10.007
+2023,Automobiles,TRAUTGSL,gasoline,1637571,registry,14900,sourced,4.4522,sourced,0.9475,51.005,102.93
+2023,Automobiles,TRAUTHG,gasoline,1637571,registry,14900,sourced,0.96,model value kept,0.0024,0.062,0.056
+2023,Automobiles,TRAUTLPG,LPG,1637571,registry,14900,sourced,1.98,model value kept,0.0,0.001,0.001
+2023,Automobiles,TRAUTPHG,electricity,1637571,registry,14900,sourced,0.1118,model value kept,0.0024,0.007,0.007
+2023,Automobiles,TRAUTPHG,gasoline,1637571,registry,14900,sourced,1.8878,model value kept,0.0024,0.122,0.11
+2023,Bus private,TRBPRDSL,diesel,15439,registry,50400,model value kept,3.5,model value kept,1.0,3.109,2.723
+2023,Bus public,TRBPUDSL,diesel,17906,registry,50400,model value kept,3.5,model value kept,1.0,3.654,3.159
+2023,Minibus,TRMBSDSL,diesel,87674,registry,50400,model value kept,3.5,model value kept,0.4141,7.493,6.405
+2023,Minibus,TRMBSGSL,gasoline,87674,registry,50400,model value kept,3.1445,model value kept,0.5859,9.524,8.14
+2023,Motorcycle,TRMOTGSL,gasoline,2441095,registry,9390,model value kept,1.14,model value kept,1.0,26.494,26.131
+2023,Light truck,TRYLFDSL,diesel,749271,registry,14900,sourced,3.5,model value kept,0.2271,14.31,8.874
+2023,Light truck,TRYLFGSL,gasoline,749271,registry,14900,sourced,4.4522,sourced,0.7729,6.13,38.417
+2023,Heavy truck,TRYTKDSL,diesel,218113,registry,51000,sourced,3.7,model value kept,1.0,7.308,41.158
+2024,Automobiles,TRAUTDSL,diesel,1754189,registry,14900,sourced,8.5957,model value kept,0.0476,11.425,10.701
+2024,Automobiles,TRAUTELE,electricity,1754189,registry,14900,sourced,0.5262,model value kept,0.0021,0.031,0.029
+2024,Automobiles,TRAUTGSL,gasoline,1754189,registry,14900,sourced,4.4522,sourced,0.9407,51.977,109.471
+2024,Automobiles,TRAUTHG,gasoline,1754189,registry,14900,sourced,0.96,model value kept,0.0048,0.128,0.119
+2024,Automobiles,TRAUTLPG,LPG,1754189,registry,14900,sourced,1.98,model value kept,0.0,0.002,0.002
+2024,Automobiles,TRAUTPHG,electricity,1754189,registry,14900,sourced,0.1118,model value kept,0.0048,0.015,0.014
+2024,Automobiles,TRAUTPHG,gasoline,1754189,registry,14900,sourced,1.8656,model value kept,0.0048,0.248,0.232
+2024,Bus private,TRBPRDSL,diesel,15801,registry,50400,model value kept,3.28,model value kept,1.0,3.097,2.612
+2024,Bus public,TRBPUDSL,diesel,18327,registry,50400,model value kept,3.28,model value kept,0.9992,3.646,3.027
+2024,Bus public,TRBPUELE,electricity,18327,registry,50400,model value kept,4.79,model value kept,0.0008,0.004,0.004
+2024,Minibus,TRMBSDSL,diesel,89735,registry,50400,model value kept,3.5,model value kept,0.414,7.933,6.553
+2024,Minibus,TRMBSELE,electricity,89735,registry,50400,model value kept,4.79,model value kept,0.0002,0.005,0.004
+2024,Minibus,TRMBSGSL,gasoline,89735,registry,50400,model value kept,3.1445,model value kept,0.5856,10.082,8.329
+2024,Minibus,TRMBSPHD,diesel,89735,registry,50400,model value kept,2.91,model value kept,0.0002,0.003,0.002
+2024,Minibus,TRMBSPHD,electricity,89735,registry,50400,model value kept,2.91,model value kept,0.0002,0.003,0.002
+2024,Motorcycle,TRMOTELE,electricity,2791574,registry,9390,model value kept,0.17,model value kept,0.0019,0.009,0.009
+2024,Motorcycle,TRMOTGSL,gasoline,2791574,registry,9390,model value kept,1.14,model value kept,0.9981,29.953,29.825
+2024,Light truck,TRYLFDSL,diesel,791091,registry,14900,sourced,3.278,model value kept,0.2259,14.218,8.73
+2024,Light truck,TRYLFGSL,gasoline,791091,registry,14900,sourced,4.4522,sourced,0.7741,6.546,40.623
+2024,Heavy truck,TRYTKDSL,diesel,238120,registry,51000,sourced,3.5,model value kept,1.0,7.334,42.504

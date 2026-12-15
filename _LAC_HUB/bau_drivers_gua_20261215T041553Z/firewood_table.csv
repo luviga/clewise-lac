@@ -1,0 +1,8 @@
+year,survey,definition,wood_share_pct,households_with_wood,households_times_INAB_use_thousand_m3,UNSD_household_wood_thousand_m3,UNSD_PJ,model_E5RESFIR_PJ,UNSD_m3_per_household,model_GJ_per_household
+2011,ENCOVI,any use,71.41,2130601,27420,20416.98,186.5,,9.6,
+2014,ENCOVI,any use,69.83,2341592,30136,21485.903,196.3,,9.2,
+2018,Census,main fuel,54.42,1782861,22945,25337.134,272.8,296.0,14.2,166
+2018,ENEI,main fuel,54.47,2131262,27429,25337.134,272.8,296.0,11.9,139
+2019,ENEI,main fuel,47.45,1962416,25256,25809.258,277.9,301.6,13.2,154
+2021,ENEI,main fuel,52.35,2064765,26573,27821.74,299.6,320.1,13.5,155
+2022,ENIGH,main fuel,52.45,2056521,26467,28660.44,308.6,329.8,13.9,160
