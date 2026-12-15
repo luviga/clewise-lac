@@ -1,6 +1,6 @@
 # REPORT LAC_BAU_DRIVERS REG: the parameters all six countries share
 
-Pull request: PENDING. Branch `job/drivers-reg`, started from `main` after #38; the start tree matched the brief, so the six trace merges are in. No model file, workbook, input table or config row changed.
+Pull request: #47 (draft). Branch `job/drivers-reg`, started from `main` after #38; the start tree matched the brief, so the six trace merges are in. No model file, workbook, input table or config row changed.
 
 ## 1. Result
 

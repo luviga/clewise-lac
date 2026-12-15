@@ -10,3 +10,4 @@
 - Tables built, 172 of 172 citations checked on their page. REPORT, GAPS and CHANGES written.
 - Next: gates, commit, push, draft pull request, pull request number in REPORT.
 - Gates passed; first commit made, push and draft pull request follow.
+- Draft pull request #47 open. Job finished; nothing left to do.
