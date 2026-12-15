@@ -1,0 +1,35 @@
+block,item,value,unit,note
+A,"sum of departments, urban",2084325.58,t dry,"printed total 2,084,325.59"
+A,"sum of departments, rural",13333907.99,t dry,"printed total 13,333,907.99"
+A,"implied households, urban",669054,households,demand / (m3 per person x density x persons per household)
+A,"implied households, rural",1323471,households,same
+A,"implied households, total",1992525,households,"printed 1,992,430"
+A,national average,7.738,t dry per wood-using household a year,"15,418,233.58 / 1,992,430"
+A,"national average, energy",20.07,BEP per wood-using household a year,x 2.594 BEP per t dry (footnote 17)
+A,urban average,3.115,t dry per wood-using household a year,urban demand / implied urban households
+A,rural average,10.075,t dry per wood-using household a year,rural demand / implied rural households
+B,GJ per boe,5.8065,GJ/boe,172.22 boe per TJ
+A,"national average, energy in GJ",116.6,GJ per wood-using household a year,
+A,"urban average, energy in GJ",46.9,GJ per wood-using household a year,
+A,"rural average, energy in GJ",151.8,GJ per wood-using household a year,
+B,"Guatemala rural 2006, income groups 0-2, 2-5, >5","[87.3, 86.6, 69.0]",GJ per wood-using household a year,user-weighted
+B,"Guatemala rural 2006, average",79.4,GJ per wood-using household a year,households as weights
+B,"Guatemala rural 2006, average per person",39.6,MJ per wood-using person a day,persons as weights
+B,"Guatemala urban 2006, income groups 0-2, 2-5, >5","[71.3, 61.9, 43.6]",GJ per wood-using household a year,user-weighted
+B,"Guatemala urban 2006, average",50.0,GJ per wood-using household a year,households as weights
+B,"Guatemala urban 2006, average per person",30.0,MJ per wood-using person a day,persons as weights
+B,"Honduras rural 2011, income groups 0-2, 2-5, >5","[111.9, 103.3, 76.7]",GJ per wood-using household a year,user-weighted
+B,"Honduras rural 2011, average",102.1,GJ per wood-using household a year,households as weights
+B,"Honduras rural 2011, average per person",54.1,MJ per wood-using person a day,persons as weights
+B,"Honduras urban 2011, income groups 0-2, 2-5, >5","[102.1, 89.4, 97.4]",GJ per wood-using household a year,user-weighted
+B,"Honduras urban 2011, average",94.8,GJ per wood-using household a year,households as weights
+B,"Honduras urban 2011, average per person",56.0,MJ per wood-using person a day,persons as weights
+C,"Ecuador 3,532 kg in GJ",53.1,GJ per wood-using household a year,2.59 boe/t
+C,Ecuador 4 to 6 persons,2791,kg per household a year,"5.12 m3 x 3,532/6.48"
+C,Ecuador 7 to 9 persons,5925,kg per household a year,"10.87 m3 x 3,532/6.48"
+C,"Dominican Republic, traditional",40.4,GJ per household a year,2.689 t x 2.59 boe/t
+C,"Dominican Republic, improved stove",22.2,GJ per household a year,1.476 t x 2.59 boe/t
+C,"Dominican Republic, dry forest zone, traditional",48.3,GJ per household a year,3.212 t x 2.59 boe/t
+C,UNFCCC 0.4 t per person a year,6.02,GJ per person a year,2.59 boe/t
+C,UNFCCC 0.5 t per person a year,7.52,GJ per person a year,2.59 boe/t
+C,UNFCCC 0.74 t per person a year,11.13,GJ per person a year,2.59 boe/t
