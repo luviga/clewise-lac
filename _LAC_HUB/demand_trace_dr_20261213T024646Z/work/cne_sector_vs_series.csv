@@ -1,0 +1,176 @@
+cne_row,fuel,year,sector_exports_tj,series_tj,difference_tj,result
+residencial,carbon vegetal,2018,2881.7472,2881.7472,0.0,equal
+residencial,electricidad,2018,21230.9514,21230.9514,0.0,equal
+residencial,gas licuado de petroleo,2018,21634.6959,21634.6959,0.0,equal
+residencial,lena,2018,12223.8674,12223.8674,0.0,equal
+residencial,otras primarias,2018,89.0837,89.0837,0.0,equal
+residencial,querosene,2018,342.9909,342.9909,0.0,equal
+residencial,solar,2018,7.5417,7.5417,0.0,equal
+residencial,carbon vegetal,2019,2875.1917,2875.1917,0.0,equal
+residencial,electricidad,2019,22497.4648,22497.4648,0.0,equal
+residencial,gas licuado de petroleo,2019,22362.2656,22362.2656,0.0,equal
+residencial,lena,2019,12907.0933,12907.0933,0.0,equal
+residencial,otras primarias,2019,88.9032,88.9032,0.0,equal
+residencial,querosene,2019,348.2689,348.2689,-0.0,equal
+residencial,solar,2019,6.8474,6.8474,-0.0,equal
+residencial,carbon vegetal,2020,3040.1223,3040.1223,0.0,equal
+residencial,electricidad,2020,26131.7577,26131.7577,0.0,equal
+residencial,gas licuado de petroleo,2020,19654.0702,19654.0702,0.0,equal
+residencial,lena,2020,13384.6918,13384.6918,0.0,equal
+residencial,otras primarias,2020,88.7597,88.7597,0.0,equal
+residencial,querosene,2020,164.4645,164.4645,0.0,equal
+residencial,solar,2020,7.0429,7.0429,-0.0,equal
+residencial,carbon vegetal,2021,3043.0294,3043.0294,0.0,equal
+residencial,electricidad,2021,25425.8901,25425.8901,0.0,equal
+residencial,gas licuado de petroleo,2021,21811.2132,21811.2132,0.0,equal
+residencial,lena,2021,13456.8542,13456.8542,-0.0,equal
+residencial,otras primarias,2021,88.6422,88.6422,-0.0,equal
+residencial,querosene,2021,293.5883,293.5883,0.0,equal
+residencial,solar,2021,7.1663,7.1663,0.0,equal
+residencial,carbon vegetal,2022,3458.4602,3458.4602,0.0,equal
+residencial,electricidad,2022,27752.2808,27752.2808,0.0,equal
+residencial,gas licuado de petroleo,2022,21591.0307,21591.0307,0.0,equal
+residencial,lena,2022,14992.6672,14992.6672,0.0,equal
+residencial,otras primarias,2022,88.5706,88.5706,-0.0,equal
+residencial,querosene,2022,326.2835,326.2835,0.0,equal
+residencial,solar,2022,7.3599,7.3599,0.0,equal
+"comercial, servicios y publico",carbon vegetal,2018,33.55,33.55,0.0,equal
+"comercial, servicios y publico",diesel,2018,56.4635,56.4635,0.0,equal
+"comercial, servicios y publico",electricidad,2018,14588.624,14588.624,0.0,equal
+"comercial, servicios y publico",gas licuado de petroleo,2018,2052.1241,2052.1241,0.0,equal
+"comercial, servicios y publico",gas natural,2018,95.104,95.104,-0.0,equal
+"comercial, servicios y publico",gasolinas,2018,31.9776,31.9776,0.0,equal
+"comercial, servicios y publico",lena,2018,24.6856,24.6856,-0.0,equal
+"comercial, servicios y publico",solar,2018,0.2615,0.2615,0.0,equal
+"comercial, servicios y publico",carbon vegetal,2019,37.1111,37.1111,0.0,equal
+"comercial, servicios y publico",diesel,2019,69.6233,69.6233,0.0,equal
+"comercial, servicios y publico",electricidad,2019,15644.2547,15644.2547,-0.0,equal
+"comercial, servicios y publico",gas licuado de petroleo,2019,2121.1365,2121.1365,-0.0,equal
+"comercial, servicios y publico",gas natural,2019,93.5348,93.5348,-0.0,equal
+"comercial, servicios y publico",gasolinas,2019,32.3053,32.3053,0.0,equal
+"comercial, servicios y publico",lena,2019,26.0845,26.0845,0.0,equal
+"comercial, servicios y publico",solar,2019,0.2572,0.2572,0.0,equal
+"comercial, servicios y publico",carbon vegetal,2020,33.2496,33.2496,0.0,equal
+"comercial, servicios y publico",diesel,2020,66.0724,66.0724,-0.0,equal
+"comercial, servicios y publico",electricidad,2020,12119.3671,12119.3671,0.0,equal
+"comercial, servicios y publico",gas licuado de petroleo,2020,1864.255,1864.255,0.0,equal
+"comercial, servicios y publico",gas natural,2020,57.5948,57.5948,0.0,equal
+"comercial, servicios y publico",gasolinas,2020,29.2442,29.2442,0.0,equal
+"comercial, servicios y publico",lena,2020,20.6262,20.6262,-0.0,equal
+"comercial, servicios y publico",solar,2020,0.1584,0.1584,-0.0,equal
+"comercial, servicios y publico",carbon vegetal,2021,53.244,53.244,0.0,equal
+"comercial, servicios y publico",diesel,2021,68.3389,68.3389,0.0,equal
+"comercial, servicios y publico",electricidad,2021,15504.6234,15504.6234,0.0,equal
+"comercial, servicios y publico",gas licuado de petroleo,2021,2068.8673,2068.8673,0.0,equal
+"comercial, servicios y publico",gas natural,2021,76.9515,76.9515,0.0,equal
+"comercial, servicios y publico",gasolinas,2021,37.5916,37.5916,0.0,equal
+"comercial, servicios y publico",lena,2021,31.43,31.43,0.0,equal
+"comercial, servicios y publico",solar,2021,0.2116,0.2116,-0.0,equal
+"comercial, servicios y publico",carbon vegetal,2022,54.4813,54.4813,0.0,equal
+"comercial, servicios y publico",diesel,2022,71.9356,71.9356,0.0,equal
+"comercial, servicios y publico",electricidad,2022,16561.7281,16561.7281,0.0,equal
+"comercial, servicios y publico",gas licuado de petroleo,2022,2047.9823,2047.9823,0.0,equal
+"comercial, servicios y publico",gas natural,2022,95.8341,95.8341,-0.0,equal
+"comercial, servicios y publico",gasolinas,2022,40.7497,40.7497,0.0,equal
+"comercial, servicios y publico",lena,2022,33.9503,33.9503,0.0,equal
+"comercial, servicios y publico",solar,2022,0.2635,0.2635,0.0,equal
+industrial,bagazo de cana,2018,4911.921,4911.921,0.0,equal
+industrial,carbon mineral,2018,4067.9219,4067.9219,0.0,equal
+industrial,coque de petroleo,2018,7962.2425,7962.2425,0.0,equal
+industrial,diesel,2018,2433.9274,2433.9274,0.0,equal
+industrial,electricidad,2018,25841.2966,25841.2966,0.0,equal
+industrial,fuel oil,2018,20394.3559,20394.3559,0.0,equal
+industrial,gas licuado de petroleo,2018,933.0646,933.0646,-0.0,equal
+industrial,gas natural,2018,3927.4765,3927.4765,0.0,equal
+industrial,gasolinas,2018,0.6264,0.6264,0.0,equal
+industrial,lena,2018,1361.1409,1361.1409,0.0,equal
+industrial,otras primarias,2018,6477.7485,6477.7485,0.0,equal
+industrial,solar,2018,0.1947,0.1947,0.0,equal
+industrial,bagazo de cana,2019,5247.5173,5247.5173,0.0,equal
+industrial,carbon mineral,2019,3853.0441,3853.0441,0.0,equal
+industrial,coque de petroleo,2019,7540.0652,7540.0652,0.0,equal
+industrial,diesel,2019,3001.1959,3001.1959,0.0,equal
+industrial,electricidad,2019,29821.0789,29821.0789,0.0,equal
+industrial,fuel oil,2019,27007.1071,27007.1071,-0.0,equal
+industrial,gas licuado de petroleo,2019,964.4433,964.4433,0.0,equal
+industrial,gas natural,2019,3860.5894,3860.5894,-0.0,equal
+industrial,gasolinas,2019,0.6328,0.6328,-0.0,equal
+industrial,lena,2019,1313.4426,1313.4426,0.0,equal
+industrial,otras primarias,2019,2683.0166,2683.0166,0.0,equal
+industrial,solar,2019,0.2752,0.2752,0.0,equal
+industrial,bagazo de cana,2020,4576.8729,4576.8729,0.0,equal
+industrial,carbon mineral,2020,3552.799,3552.799,0.0,equal
+industrial,coque de petroleo,2020,6953.7278,6953.7278,0.0,equal
+industrial,diesel,2020,2848.1323,2848.1323,0.0,equal
+industrial,electricidad,2020,28966.3345,28966.3345,0.0,equal
+industrial,fuel oil,2020,20223.5425,20223.5425,-0.0,equal
+industrial,gas licuado de petroleo,2020,847.6438,847.6438,0.0,equal
+industrial,gas natural,2020,3611.1987,3611.1987,-0.0,equal
+industrial,gasolinas,2020,0.5728,0.5728,0.0,equal
+industrial,lena,2020,1189.4122,1189.4122,0.0,equal
+industrial,otras primarias,2020,2787.4371,2787.4371,0.0,equal
+industrial,solar,2020,0.5612,0.5612,0.0,equal
+industrial,bagazo de cana,2021,4934.514,4934.514,0.0,equal
+industrial,carbon mineral,2021,3778.673,3778.673,0.0,equal
+industrial,coque de petroleo,2021,7394.2944,7394.2944,0.0,equal
+industrial,diesel,2021,2945.8322,2945.8322,0.0,equal
+industrial,electricidad,2021,33464.9171,33464.9171,0.0,equal
+industrial,fuel oil,2021,17845.1762,17845.1762,-0.0,equal
+industrial,gas licuado de petroleo,2021,940.6774,940.6774,0.0,equal
+industrial,gas natural,2021,4204.3598,4204.3598,0.0,equal
+industrial,gasolinas,2021,0.7364,0.7364,-0.0,equal
+industrial,lena,2021,1344.2884,1344.2884,0.0,equal
+industrial,otras primarias,2021,2684.8158,2684.8158,0.0,equal
+industrial,solar,2021,1.1017,1.1017,0.0,equal
+industrial,bagazo de cana,2022,4119.0633,4119.0633,0.0,equal
+industrial,carbon mineral,2022,4055.7929,4055.7929,-0.0,equal
+industrial,coque de petroleo,2022,7933.6738,7933.6738,0.0,equal
+industrial,diesel,2022,3100.8705,3100.8705,0.0,equal
+industrial,electricidad,2022,33430.9613,33430.9613,0.0,equal
+industrial,fuel oil,2022,17044.5438,17044.5438,0.0,equal
+industrial,gas licuado de petroleo,2022,931.1814,931.1814,0.0,equal
+industrial,gas natural,2022,5964.0951,5964.0951,-0.0,equal
+industrial,gasolinas,2022,0.7982,0.7982,-0.0,equal
+industrial,lena,2022,1350.2114,1350.2114,-0.0,equal
+industrial,otras primarias,2022,3196.7983,3196.7983,0.0,equal
+industrial,solar,2022,2.4137,2.4137,0.0,equal
+construccion y otros,gas licuado de petroleo,2018,595.3376,595.3376,0.0,equal
+construccion y otros,gasolinas,2018,1102.1575,1102.1575,0.0,equal
+construccion y otros,gas licuado de petroleo,2019,615.3586,615.3586,0.0,equal
+construccion y otros,gasolinas,2019,1113.4546,1113.4546,0.0,equal
+construccion y otros,gas licuado de petroleo,2020,540.8353,540.8353,0.0,equal
+construccion y otros,gasolinas,2020,1007.9468,1007.9468,0.0,equal
+construccion y otros,gas licuado de petroleo,2021,600.1949,600.1949,0.0,equal
+construccion y otros,gasolinas,2021,1295.6561,1295.6561,0.0,equal
+construccion y otros,gas licuado de petroleo,2022,594.136,594.136,0.0,equal
+construccion y otros,gasolinas,2022,1404.5028,1404.5028,0.0,equal
+transporte carretero,diesel,2018,20799.8623,20799.8623,0.0,equal
+transporte carretero,electricidad,2018,0.009,0.009,-0.0,equal
+transporte carretero,gas licuado de petroleo,2018,20205.7794,20205.7794,0.0,equal
+transporte carretero,gas natural,2018,727.8383,727.8383,0.0,equal
+transporte carretero,gasolinas,2018,43969.4458,43969.4458,0.0,equal
+transporte carretero,diesel,2019,25647.6264,25647.6264,0.0,equal
+transporte carretero,electricidad,2019,0.2705,0.2705,-0.0,equal
+transporte carretero,gas licuado de petroleo,2019,20885.2949,20885.2949,0.0,equal
+transporte carretero,gas natural,2019,861.2096,861.2096,0.0,equal
+transporte carretero,gasolinas,2019,44420.1324,44420.1324,0.0,equal
+transporte carretero,diesel,2020,24339.5754,24339.5754,0.0,equal
+transporte carretero,electricidad,2020,1.3052,1.3052,0.0,equal
+transporte carretero,gas licuado de petroleo,2020,18355.969,18355.969,-0.0,equal
+transporte carretero,gas natural,2020,509.8611,509.8611,-0.0,equal
+transporte carretero,gasolinas,2020,40211.007,40211.007,0.0,equal
+transporte carretero,diesel,2021,25174.4991,25174.4991,0.0,equal
+transporte carretero,electricidad,2021,5.1735,5.1735,0.0,equal
+transporte carretero,gas licuado de petroleo,2021,20370.6382,20370.6382,0.0,equal
+transporte carretero,gas natural,2021,618.6117,618.6117,-0.0,equal
+transporte carretero,gasolinas,2021,51688.8757,51688.8757,0.0,equal
+transporte carretero,diesel,2022,26499.4257,26499.4257,0.0,equal
+transporte carretero,electricidad,2022,9.8951,9.8951,0.0,equal
+transporte carretero,gas licuado de petroleo,2022,20164.9982,20164.9982,0.0,equal
+transporte carretero,gas natural,2022,641.4028,641.4028,0.0,equal
+transporte carretero,gasolinas,2022,56031.2001,56031.2001,0.0,equal
+exportacion,gas natural,2018,1202.5913,1202.5913,0.0,equal
+exportacion,gas natural,2019,1514.9799,1514.9799,-0.0,equal
+exportacion,gas natural,2020,2313.8008,2313.8008,-0.0,equal
+exportacion,gas natural,2021,2116.7624,2116.7624,0.0,equal
+exportacion,gas natural,2022,4468.142,4468.142,0.0,equal

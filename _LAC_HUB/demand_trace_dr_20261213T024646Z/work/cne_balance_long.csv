@@ -1,0 +1,2200 @@
+year,row,column,tj
+2018,produccion,hidroenergia,8003.907633444176
+2018,produccion,lena,18940.2276197106
+2018,produccion,bagazo de cana,14659.717501614661
+2018,produccion,solar,7142.091935760358
+2018,produccion,viento,4475.134631987909
+2018,produccion,otras primarias,7031.408370553631
+2018,produccion,energia primaria,60252.48769307133
+2018,produccion,electricidad,70998.31430255958
+2018,produccion,gas licuado de petroleo,627.788491770327
+2018,produccion,gasolinas,11292.77654887329
+2018,produccion,querosene,340.4183565296871
+2018,produccion,diesel,14969.447827726479
+2018,produccion,fuel oil,14724.963201696795
+2018,produccion,avtur,8170.04055671249
+2018,produccion,carbon vegetal,2915.297248570324
+2018,produccion,gases de refineria,1771.899871123235
+2018,produccion,energia secundaria,125810.94640556222
+2018,produccion,total,60252.48769307133
+2018,importacion,petroleo crudo,53086.88679678227
+2018,importacion,gas natural,45195.99146710271
+2018,importacion,carbon mineral,38098.24671617213
+2018,importacion,energia primaria,136381.1249800571
+2018,importacion,gas licuado de petroleo,44933.541085012264
+2018,importacion,gasolinas,39251.58071325153
+2018,importacion,gasolina de aviacion,21.56795869646353
+2018,importacion,diesel,45175.243879428715
+2018,importacion,fuel oil,58165.90739461812
+2018,importacion,avtur,15536.060799165327
+2018,importacion,coque de petroleo,7962.242504536213
+2018,importacion,no energetico,7824.198137479448
+2018,importacion,lubricantes,1797.7152829819045
+2018,importacion,cemento asfaltico (bitumen),3150.9708704038385
+2018,importacion,otros no energetico,2875.5119840937045
+2018,importacion,energia secundaria,218870.34247218815
+2018,importacion,total,355251.46745224524
+2018,exportacion,gas natural,1202.5913104928477
+2018,exportacion,energia primaria,1202.5913104928477
+2018,exportacion,carbon vegetal,103.31334291186668
+2018,exportacion,energia secundaria,103.31334291186668
+2018,exportacion,total,1305.9046534047143
+2018,variacion de inventarios,petroleo crudo,-971.8133079219622
+2018,variacion de inventarios,gas natural,583.1237302454562
+2018,variacion de inventarios,carbon mineral,-716.4659133559065
+2018,variacion de inventarios,bagazo de cana,41.81245361670575
+2018,variacion de inventarios,otras primarias,-5.688399050439224
+2018,variacion de inventarios,energia primaria,-1069.0314364661458
+2018,variacion de inventarios,gas licuado de petroleo,-140.32797060510916
+2018,variacion de inventarios,gasolinas,882.718326674138
+2018,variacion de inventarios,querosene,2.5724986442238453
+2018,variacion de inventarios,diesel,14.549718330198669
+2018,variacion de inventarios,fuel oil,46.16275844529371
+2018,variacion de inventarios,avtur,61.73996746137234
+2018,variacion de inventarios,energia secundaria,867.4152989501173
+2018,variacion de inventarios,total,-201.61613751602863
+2018,oferta,petroleo crudo,52115.07348886031
+2018,oferta,gas natural,44576.523886855306
+2018,oferta,carbon mineral,37381.78080281622
+2018,oferta,hidroenergia,8003.907633444176
+2018,oferta,lena,18940.2276197106
+2018,oferta,bagazo de cana,14701.529955231366
+2018,oferta,solar,7142.091935760358
+2018,oferta,viento,4475.134631987909
+2018,oferta,otras primarias,7025.719971503192
+2018,oferta,energia primaria,194361.98992616945
+2018,oferta,electricidad,70998.31430255958
+2018,oferta,gas licuado de petroleo,45421.00160617748
+2018,oferta,gasolinas,51427.07558879897
+2018,oferta,gasolina de aviacion,21.56795869646353
+2018,oferta,querosene,342.9908551739109
+2018,oferta,diesel,60159.24142548539
+2018,oferta,fuel oil,72937.0333547602
+2018,oferta,avtur,23767.841323339188
+2018,oferta,coque de petroleo,7962.242504536213
+2018,oferta,carbon vegetal,2811.9839056584574
+2018,oferta,gases de refineria,1771.899871123235
+2018,oferta,no energetico,7824.198137479448
+2018,oferta,lubricantes,1797.7152829819045
+2018,oferta,cemento asfaltico (bitumen),3150.9708704038385
+2018,oferta,otros no energetico,2875.5119840937045
+2018,oferta,energia secundaria,345445.3908337886
+2018,oferta,total,413996.4343543958
+2018,refineria,petroleo crudo,-54525.17675336952
+2018,refineria,energia primaria,-54525.17675336952
+2018,refineria,gas licuado de petroleo,627.788491770327
+2018,refineria,gasolinas,11292.77654887329
+2018,refineria,querosene,340.4183565296871
+2018,refineria,diesel,14969.447827726479
+2018,refineria,fuel oil,14724.963201696795
+2018,refineria,avtur,8170.04055671249
+2018,refineria,gases de refineria,1771.899871123235
+2018,refineria,energia secundaria,51897.334854432294
+2018,refineria,total,-2627.8418989372153
+2018,seni,gas natural,-39267.74598694897
+2018,seni,carbon mineral,-28542.50581938308
+2018,seni,hidroenergia,-7973.811386599535
+2018,seni,bagazo de cana,-2171.6624681105013
+2018,seni,solar,-1868.9456111528302
+2018,seni,viento,-4475.134631987909
+2018,seni,otras primarias,-152.75952952323013
+2018,seni,energia primaria,-84452.56543370607
+2018,seni,electricidad,58564.25427065221
+2018,seni,diesel,-8011.024716966482
+2018,seni,fuel oil,-49731.226072795995
+2018,seni,energia secundaria,822.0034808897251
+2018,seni,total,-83630.56195281634
+2018,sistemas aislados,gas natural,-577.3772746250969
+2018,sistemas aislados,solar,0
+2018,sistemas aislados,energia primaria,-577.3772746250969
+2018,sistemas aislados,electricidad,4958.791537784436
+2018,sistemas aislados,diesel,-267.6999649359567
+2018,sistemas aislados,fuel oil,-10884.981820575167
+2018,sistemas aislados,energia secundaria,-6193.890247726688
+2018,sistemas aislados,total,-6771.267522351785
+2018,autoproductores,hidroenergia,-30.096246844640646
+2018,autoproductores,bagazo de cana,-1190.3420252776377
+2018,autoproductores,solar,-4868.17880448992
+2018,autoproductores,otras primarias,-306.12821620133406
+2018,autoproductores,energia primaria,-6394.745292813534
+2018,autoproductores,electricidad,7475.268494122943
+2018,autoproductores,gasolinas,-635.0217678122912
+2018,autoproductores,diesel,-6380.681194083699
+2018,autoproductores,fuel oil,-7653.904326407221
+2018,autoproductores,energia secundaria,-7194.338794180266
+2018,autoproductores,total,-13589.084086993798
+2018,carbonera,lena,-5330.533606267429
+2018,carbonera,energia primaria,-5330.533606267429
+2018,carbonera,carbon vegetal,2915.297248570324
+2018,carbonera,energia secundaria,2915.297248570324
+2018,carbonera,total,-2415.2363576971047
+2018,transformacion,petroleo crudo,-54525.17675336952
+2018,transformacion,gas natural,-39845.12326157407
+2018,transformacion,carbon mineral,-28542.50581938308
+2018,transformacion,hidroenergia,-8003.907633444176
+2018,transformacion,lena,-5330.533606267429
+2018,transformacion,bagazo de cana,-3362.0044933881395
+2018,transformacion,solar,-6737.12441564275
+2018,transformacion,viento,-4475.134631987909
+2018,transformacion,otras primarias,-458.8877457245641
+2018,transformacion,energia primaria,-151280.39836078163
+2018,transformacion,gasolinas,-635.0217678122912
+2018,transformacion,diesel,-14659.405875986138
+2018,transformacion,fuel oil,-68270.11221977837
+2018,transformacion,energia secundaria,42246.4065419854
+2018,transformacion,total,-109033.99181879622
+2018,consumo propio,electricidad,2094.8401177013716
+2018,consumo propio,gasolinas,88.66599804856763
+2018,consumo propio,diesel,634.8096594543695
+2018,consumo propio,fuel oil,1551.856195506996
+2018,consumo propio,gases de refineria,1771.899871123235
+2018,consumo propio,energia secundaria,6142.07184183454
+2018,consumo propio,total,6142.07184183454
+2018,perdidas tecnicas,electricidad,10192.412600003247
+2018,perdidas tecnicas,energia secundaria,10192.412600003247
+2018,perdidas tecnicas,total,10192.412600003247
+2018,ajuste,petroleo crudo,-2410.103264509204
+2018,ajuste,gas natural,-19.01821026362047
+2018,ajuste,carbon mineral,4771.353044045859
+2018,ajuste,hidroenergia,1.3202578728661182e-12
+2018,ajuste,lena,2.6405157457322365e-12
+2018,ajuste,bagazo de cana,6427.604459037592
+2018,ajuste,solar,396.96967988499426
+2018,ajuste,energia primaria,9166.80570819558
+2018,ajuste,electricidad,-3162.6569708286893
+2018,ajuste,gas licuado de petroleo,4.542099003115781e-05
+2018,ajuste,gasolinas,-666.7246343345096
+2018,ajuste,diesel,21565.66212191937
+2018,ajuste,fuel oil,-17279.291003217386
+2018,ajuste,avtur,-5.281031491464473e-12
+2018,ajuste,coque de petroleo,-1.3202578728661182e-12
+2018,ajuste,carbon vegetal,-103.31334291187123
+2018,ajuste,cemento asfaltico (bitumen),6.601289364330591e-13
+2018,ajuste,energia secundaria,126164.62262161018
+2018,ajuste,total,9520.481924243626
+2018,urbano,lena,3814.809629178934
+2018,urbano,solar,7.541653493745849
+2018,urbano,otras primarias,49.51416819406642
+2018,urbano,energia primaria,3871.865450866746
+2018,urbano,electricidad,18683.23611474913
+2018,urbano,gas licuado de petroleo,18367.114184269118
+2018,urbano,querosene,20.175932657288882
+2018,urbano,carbon vegetal,2157.8696490551342
+2018,urbano,energia secundaria,39228.39588073067
+2018,urbano,total,43100.261331597416
+2018,rural,lena,8409.057801197807
+2018,rural,otras primarias,39.56955044707249
+2018,rural,energia primaria,8448.627351644878
+2018,rural,electricidad,2547.7152366963796
+2018,rural,gas licuado de petroleo,3267.581747471016
+2018,rural,querosene,322.8149225166221
+2018,rural,carbon vegetal,723.8775644543756
+2018,rural,energia secundaria,6861.989471138393
+2018,rural,total,15310.616822783271
+2018,residencial,lena,12223.867430376738
+2018,residencial,solar,7.541653493745849
+2018,residencial,otras primarias,89.0837186411389
+2018,residencial,energia primaria,12320.492802511626
+2018,residencial,electricidad,21230.951351445507
+2018,residencial,gas licuado de petroleo,21634.695931740134
+2018,residencial,querosene,342.9908551739109
+2018,residencial,carbon vegetal,2881.74721350951
+2018,residencial,energia secundaria,46090.38535186906
+2018,residencial,total,58410.8781543807
+2018,comercios,electricidad,2426.3635518648243
+2018,comercios,gas licuado de petroleo,251.07758822132053
+2018,comercios,diesel,10.134470102935039
+2018,comercios,energia secundaria,2687.5756101890806
+2018,comercios,total,2687.5756101890806
+2018,hoteles,gas natural,95.10402251290998
+2018,hoteles,lena,10.71105625460436
+2018,hoteles,energia primaria,105.81507876751435
+2018,hoteles,electricidad,4623.0643517674
+2018,hoteles,gas licuado de petroleo,985.2129069556919
+2018,hoteles,gasolinas,5.584696332607248
+2018,hoteles,diesel,38.841907863902044
+2018,hoteles,carbon vegetal,1.7151514183211622
+2018,hoteles,energia secundaria,5654.419014337923
+2018,hoteles,total,5760.234093105437
+2018,bares y restaurantes,lena,13.974581207179128
+2018,bares y restaurantes,energia primaria,13.974581207179128
+2018,bares y restaurantes,electricidad,191.00873701509866
+2018,bares y restaurantes,gas licuado de petroleo,467.97471692511186
+2018,bares y restaurantes,carbon vegetal,31.834883642497672
+2018,bares y restaurantes,energia secundaria,690.8183375827082
+2018,bares y restaurantes,total,704.7929187898873
+2018,hospitales,solar,0.26153657425740007
+2018,hospitales,energia primaria,0.26153657425740007
+2018,hospitales,electricidad,341.75615233513133
+2018,hospitales,gas licuado de petroleo,40.80782192204918
+2018,hospitales,gasolinas,0.08273624196455182
+2018,hospitales,diesel,5.646347628778093
+2018,hospitales,energia secundaria,388.2930581279231
+2018,hospitales,total,388.5545947021805
+2018,administracion publica y defensa,electricidad,1551.4146190211422
+2018,administracion publica y defensa,gas licuado de petroleo,11.645730687545003
+2018,administracion publica y defensa,gasolinas,0.8273624196455183
+2018,administracion publica y defensa,energia secundaria,1563.8877121283324
+2018,administracion publica y defensa,total,1563.8877121283324
+2018,agua y saneamiento,electricidad,1896.351977537095
+2018,agua y saneamiento,energia secundaria,1896.351977537095
+2018,agua y saneamiento,total,1896.351977537095
+2018,alumbrado publico,electricidad,1375.328839678758
+2018,alumbrado publico,energia secundaria,1375.328839678758
+2018,alumbrado publico,total,1375.328839678758
+2018,otros servicios,electricidad,2183.3358160745215
+2018,otros servicios,gas licuado de petroleo,295.4053127464959
+2018,otros servicios,gasolinas,25.482762525081966
+2018,otros servicios,diesel,1.840750692165752
+2018,otros servicios,energia secundaria,2506.0646420382654
+2018,otros servicios,total,2506.0646420382654
+2018,"comercial, servicios y publico",gas natural,95.10402251290998
+2018,"comercial, servicios y publico",lena,24.685637461783486
+2018,"comercial, servicios y publico",solar,0.26153657425740007
+2018,"comercial, servicios y publico",energia primaria,120.05119654895084
+2018,"comercial, servicios y publico",electricidad,14588.624045293973
+2018,"comercial, servicios y publico",gas licuado de petroleo,2052.124077458214
+2018,"comercial, servicios y publico",gasolinas,31.977557519299285
+2018,"comercial, servicios y publico",diesel,56.46347628778093
+2018,"comercial, servicios y publico",carbon vegetal,33.550035060818836
+2018,"comercial, servicios y publico",energia secundaria,16762.739191620083
+2018,"comercial, servicios y publico",total,16882.790388169033
+2018,ingenios azucareros,carbon mineral,17.701749014298027
+2018,ingenios azucareros,bagazo de cana,4911.921002805637
+2018,ingenios azucareros,energia primaria,4929.622751819934
+2018,ingenios azucareros,electricidad,2246.824830996217
+2018,ingenios azucareros,diesel,0.3725842683416969
+2018,ingenios azucareros,fuel oil,1887.1628935998472
+2018,ingenios azucareros,coque de petroleo,3.52798816007865
+2018,ingenios azucareros,energia secundaria,4137.888297024485
+2018,ingenios azucareros,total,9067.51104884442
+2018,resto de industria alimenticia y tabaco,gas natural,746.3706878147566
+2018,resto de industria alimenticia y tabaco,lena,143.5114177863006
+2018,resto de industria alimenticia y tabaco,solar,0.19465016461051554
+2018,resto de industria alimenticia y tabaco,otras primarias,6476.202495134804
+2018,resto de industria alimenticia y tabaco,energia primaria,7366.279250900472
+2018,resto de industria alimenticia y tabaco,electricidad,5751.535284172616
+2018,resto de industria alimenticia y tabaco,gas licuado de petroleo,728.968213381045
+2018,resto de industria alimenticia y tabaco,diesel,162.1362541066951
+2018,resto de industria alimenticia y tabaco,fuel oil,3211.9365905963923
+2018,resto de industria alimenticia y tabaco,energia secundaria,9854.576342256749
+2018,resto de industria alimenticia y tabaco,total,17220.85559315722
+2018,textiles y cueros,lena,40.91958209766822
+2018,textiles y cueros,energia primaria,40.91958209766822
+2018,textiles y cueros,electricidad,354.05079426916313
+2018,textiles y cueros,gas licuado de petroleo,9.794985270032596
+2018,textiles y cueros,gasolinas,0.33407419898442653
+2018,textiles y cueros,diesel,0.7865667887213601
+2018,textiles y cueros,fuel oil,3.123049788911974
+2018,textiles y cueros,energia secundaria,368.0894703158135
+2018,textiles y cueros,total,409.00905241348175
+2018,papel e imprenta,electricidad,372.53701219567483
+2018,papel e imprenta,gas licuado de petroleo,8.237623595299379
+2018,papel e imprenta,fuel oil,185.70134514068894
+2018,papel e imprenta,energia secundaria,566.4759809316631
+2018,papel e imprenta,total,566.4759809316631
+2018,quimicos y plasticos,gas natural,147.66110515337354
+2018,quimicos y plasticos,energia primaria,147.66110515337354
+2018,quimicos y plasticos,electricidad,2286.320189470943
+2018,quimicos y plasticos,gas licuado de petroleo,30.450519061231038
+2018,quimicos y plasticos,diesel,2.7529837605247605
+2018,quimicos y plasticos,fuel oil,110.86826750637509
+2018,quimicos y plasticos,energia secundaria,2430.391959799074
+2018,quimicos y plasticos,total,2578.0530649524476
+2018,mineria no metalica (cemento y ceramica),gas natural,717.7994222621284
+2018,mineria no metalica (cemento y ceramica),carbon mineral,4050.220190372983
+2018,mineria no metalica (cemento y ceramica),energia primaria,4768.019612635111
+2018,mineria no metalica (cemento y ceramica),electricidad,1425.6607430563165
+2018,mineria no metalica (cemento y ceramica),gas licuado de petroleo,14.057238274565606
+2018,mineria no metalica (cemento y ceramica),diesel,179.19233394633727
+2018,mineria no metalica (cemento y ceramica),coque de petroleo,7924.373534850207
+2018,mineria no metalica (cemento y ceramica),energia secundaria,9543.283850127427
+2018,mineria no metalica (cemento y ceramica),total,14311.303462762538
+2018,mineria metalica,electricidad,7058.278604278416
+2018,mineria metalica,diesel,2027.7277830716284
+2018,mineria metalica,fuel oil,14423.445098191234
+2018,mineria metalica,coque de petroleo,28.110099210949244
+2018,mineria metalica,energia secundaria,23537.561584752228
+2018,mineria metalica,total,23537.561584752228
+2018,zonas francas,gas natural,215.01378821287275
+2018,zonas francas,lena,1172.60961949821
+2018,zonas francas,otras primarias,1.5460120026839306
+2018,zonas francas,energia primaria,1389.1694197137667
+2018,zonas francas,electricidad,3864.0975296038087
+2018,zonas francas,gas licuado de petroleo,34.794738469697386
+2018,zonas francas,gasolinas,0.29231492411137316
+2018,zonas francas,diesel,38.27268400909986
+2018,zonas francas,fuel oil,178.9747763645709
+2018,zonas francas,energia secundaria,4116.432043371288
+2018,zonas francas,total,5505.601463085054
+2018,resto de industria,gas natural,2100.631515090089
+2018,resto de industria,lena,4.100326222465731
+2018,resto de industria,energia primaria,2104.731841312555
+2018,resto de industria,electricidad,2481.991598795012
+2018,resto de industria,gas licuado de petroleo,106.76124112315861
+2018,resto de industria,diesel,22.68624211680554
+2018,resto de industria,fuel oil,393.14392150418826
+2018,resto de industria,coque de petroleo,6.230882314977615
+2018,resto de industria,energia secundaria,3010.8138858541424
+2018,resto de industria,total,5115.545727166698
+2018,industrial,gas natural,3927.4765185332203
+2018,industrial,carbon mineral,4067.9219393872804
+2018,industrial,lena,1361.1409456046445
+2018,industrial,bagazo de cana,4911.921002805637
+2018,industrial,solar,0.19465016461051554
+2018,industrial,otras primarias,6477.748507137488
+2018,industrial,energia primaria,20746.403563632884
+2018,industrial,electricidad,25841.296586838165
+2018,industrial,gas licuado de petroleo,933.0645591750299
+2018,industrial,gasolinas,0.6263891230957996
+2018,industrial,diesel,2433.927432068154
+2018,industrial,fuel oil,20394.355942692207
+2018,industrial,coque de petroleo,7962.242504536214
+2018,industrial,energia secundaria,57565.51341443286
+2018,industrial,total,78311.91697806574
+2018,transporte carretero,gas natural,727.8382944987383
+2018,transporte carretero,energia primaria,727.8382944987383
+2018,transporte carretero,electricidad,0.008954357863221032
+2018,transporte carretero,gas licuado de petroleo,20205.77942765179
+2018,transporte carretero,gasolinas,43969.44582156793
+2018,transporte carretero,diesel,20799.862343711597
+2018,transporte carretero,energia secundaria,84975.09654728917
+2018,transporte carretero,total,85702.93484178792
+2018,"lineas ferreas (metro, telefericos)",electricidad,212.83761774814016
+2018,"lineas ferreas (metro, telefericos)",energia secundaria,212.83761774814016
+2018,"lineas ferreas (metro, telefericos)",total,212.83761774814016
+2018,transporte aereo,gasolina de aviacion,21.56795869646353
+2018,transporte aereo,avtur,23767.84132333919
+2018,transporte aereo,energia secundaria,23789.409282035656
+2018,transporte aereo,total,23789.409282035656
+2018,transporte via ductos y gasoductos,diesel,9.110516057978522
+2018,transporte via ductos y gasoductos,energia secundaria,9.110516057978522
+2018,transporte via ductos y gasoductos,total,9.110516057978522
+2018,transporte,gas natural,727.8382944987383
+2018,transporte,energia primaria,727.8382944987383
+2018,transporte,electricidad,212.8465721060034
+2018,transporte,gas licuado de petroleo,20205.77942765179
+2018,transporte,gasolinas,43969.44582156793
+2018,transporte,gasolina de aviacion,21.56795869646353
+2018,transporte,diesel,20808.972859769572
+2018,transporte,avtur,23767.84132333919
+2018,transporte,energia secundaria,108986.45396313095
+2018,transporte,total,109714.29225762968
+2018,otros construccion,gas licuado de petroleo,595.3375647313273
+2018,otros construccion,gasolinas,1102.1575139013146
+2018,otros construccion,energia secundaria,1697.495078632642
+2018,otros construccion,total,1697.495078632642
+2018,construccion y otros,gas licuado de petroleo,595.3375647313273
+2018,construccion y otros,gasolinas,1102.1575139013146
+2018,construccion y otros,energia secundaria,1697.495078632642
+2018,construccion y otros,total,1697.495078632642
+2018,consumo energetico,gas natural,4750.418835544868
+2018,consumo energetico,carbon mineral,4067.9219393872804
+2018,consumo energetico,lena,13609.694013443168
+2018,consumo energetico,bagazo de cana,4911.921002805637
+2018,consumo energetico,solar,7.997840232613764
+2018,consumo energetico,otras primarias,6566.832225778627
+2018,consumo energetico,energia primaria,33914.7858571922
+2018,consumo energetico,electricidad,61873.71855568364
+2018,consumo energetico,gas licuado de petroleo,45421.001560756486
+2018,consumo energetico,gasolinas,45104.207282111645
+2018,consumo energetico,gasolina de aviacion,21.56795869646353
+2018,consumo energetico,querosene,342.9908551739109
+2018,consumo energetico,diesel,23299.363768125502
+2018,consumo energetico,fuel oil,20394.355942692207
+2018,consumo energetico,avtur,23767.84132333919
+2018,consumo energetico,coque de petroleo,7962.242504536214
+2018,consumo energetico,carbon vegetal,2915.2972485703285
+2018,consumo energetico,energia secundaria,231102.58699968556
+2018,consumo energetico,total,265017.3728568778
+2018,otros no energetico,gasolinas,6265.905175160984
+2018,otros no energetico,no energetico,7824.198137479448
+2018,otros no energetico,lubricantes,1797.7152829819045
+2018,otros no energetico,cemento asfaltico (bitumen),3150.970870403838
+2018,otros no energetico,otros no energetico,2875.5119840937045
+2018,otros no energetico,energia secundaria,14090.10331264043
+2018,otros no energetico,total,14090.10331264043
+2018,consumo no energetico,gasolinas,6265.905175160984
+2018,consumo no energetico,no energetico,7824.198137479448
+2018,consumo no energetico,lubricantes,1797.7152829819045
+2018,consumo no energetico,cemento asfaltico (bitumen),3150.970870403838
+2018,consumo no energetico,otros no energetico,2875.5119840937045
+2018,consumo no energetico,energia secundaria,14090.10331264043
+2018,consumo no energetico,total,14090.10331264043
+2018,consumo final,gas natural,4750.418835544868
+2018,consumo final,carbon mineral,4067.9219393872804
+2018,consumo final,lena,13609.694013443168
+2018,consumo final,bagazo de cana,4911.921002805637
+2018,consumo final,solar,7.997840232613764
+2018,consumo final,otras primarias,6566.832225778627
+2018,consumo final,energia primaria,33914.7858571922
+2018,consumo final,electricidad,61873.71855568364
+2018,consumo final,gas licuado de petroleo,45421.001560756486
+2018,consumo final,gasolinas,51370.112457272626
+2018,consumo final,gasolina de aviacion,21.56795869646353
+2018,consumo final,querosene,342.9908551739109
+2018,consumo final,diesel,23299.363768125502
+2018,consumo final,fuel oil,20394.355942692207
+2018,consumo final,avtur,23767.84132333919
+2018,consumo final,coque de petroleo,7962.242504536214
+2018,consumo final,carbon vegetal,2915.2972485703285
+2018,consumo final,no energetico,7824.198137479448
+2018,consumo final,lubricantes,1797.7152829819045
+2018,consumo final,cemento asfaltico (bitumen),3150.970870403838
+2018,consumo final,otros no energetico,2875.5119840937045
+2018,consumo final,energia secundaria,245192.690312326
+2018,consumo final,total,279107.4761695182
+2019,produccion,hidroenergia,4670.541326657429
+2019,produccion,lena,19571.6785951848
+2019,produccion,bagazo de cana,11287.736272240754
+2019,produccion,solar,10374.289032405093
+2019,produccion,viento,7311.40507846927
+2019,produccion,otras primarias,3496.9138738506845
+2019,produccion,energia primaria,56712.56417880804
+2019,produccion,electricidad,75553.33409945341
+2019,produccion,gas licuado de petroleo,1222.124001660563
+2019,produccion,gasolinas,10652.473835277466
+2019,produccion,querosene,354.82339181232055
+2019,produccion,diesel,14229.932490867044
+2019,produccion,fuel oil,13116.982936821883
+2019,produccion,avtur,8515.761403495695
+2019,produccion,carbon vegetal,2912.3027126029283
+2019,produccion,gases de refineria,1767.0286873782347
+2019,produccion,energia secundaria,128324.76355936954
+2019,produccion,total,56712.56417880804
+2019,importacion,petroleo crudo,51832.47443725682
+2019,importacion,gas natural,55318.18486525
+2019,importacion,carbon mineral,55469.03202659416
+2019,importacion,energia primaria,162619.69132910096
+2019,importacion,gas licuado de petroleo,45562.036636631354
+2019,importacion,gasolinas,41564.8007996483
+2019,importacion,gasolina de aviacion,29.341415623050565
+2019,importacion,diesel,52699.26053613038
+2019,importacion,fuel oil,63655.7747226324
+2019,importacion,avtur,13940.639503023209
+2019,importacion,coque de petroleo,7540.065226552503
+2019,importacion,no energetico,10570.88159358918
+2019,importacion,lubricantes,1834.3894296534072
+2019,importacion,cemento asfaltico (bitumen),6098.331591598941
+2019,importacion,otros no energetico,2638.160572336832
+2019,importacion,energia secundaria,235562.80043383033
+2019,importacion,total,398182.49176293134
+2019,exportacion,gas natural,1514.979888448988
+2019,exportacion,energia primaria,1514.979888448988
+2019,exportacion,total,1514.979888448988
+2019,variacion de inventarios,petroleo crudo,-747.7060130110428
+2019,variacion de inventarios,gas natural,-2264.314655808264
+2019,variacion de inventarios,carbon mineral,-2558.3097508839887
+2019,variacion de inventarios,bagazo de cana,29.49798735147328
+2019,variacion de inventarios,otras primarias,-57.70772614263215
+2019,variacion de inventarios,energia primaria,-5598.540158494454
+2019,variacion de inventarios,gas licuado de petroleo,164.33834107513115
+2019,variacion de inventarios,gasolinas,-223.2052702547282
+2019,variacion de inventarios,querosene,-6.554495574569225
+2019,variacion de inventarios,diesel,314.85744668345757
+2019,variacion de inventarios,fuel oil,196.88432453934024
+2019,variacion de inventarios,avtur,-157.30789378966145
+2019,variacion de inventarios,energia secundaria,289.01245267897
+2019,variacion de inventarios,total,-5309.527705815483
+2019,oferta,petroleo crudo,51084.768424245776
+2019,oferta,gas natural,51538.89032099274
+2019,oferta,carbon mineral,52910.72227571017
+2019,oferta,hidroenergia,4670.541326657429
+2019,oferta,lena,19571.6785951848
+2019,oferta,bagazo de cana,11317.234259592227
+2019,oferta,solar,10374.289032405093
+2019,oferta,viento,7311.40507846927
+2019,oferta,otras primarias,3439.206147708052
+2019,oferta,energia primaria,212218.73546096557
+2019,oferta,electricidad,75553.33409945341
+2019,oferta,gas licuado de petroleo,46948.498979367054
+2019,oferta,gasolinas,51994.06936467104
+2019,oferta,gasolina de aviacion,29.341415623050565
+2019,oferta,querosene,348.2688962377514
+2019,oferta,diesel,67244.05047368087
+2019,oferta,fuel oil,76969.64198399363
+2019,oferta,avtur,22299.09301272924
+2019,oferta,coque de petroleo,7540.065226552503
+2019,oferta,carbon vegetal,2912.3027126029283
+2019,oferta,gases de refineria,1767.0286873782347
+2019,oferta,no energetico,10570.88159358918
+2019,oferta,lubricantes,1834.3894296534072
+2019,oferta,cemento asfaltico (bitumen),6098.331591598941
+2019,oferta,otros no energetico,2638.160572336832
+2019,oferta,energia secundaria,364176.57644587883
+2019,oferta,total,448070.54834747495
+2019,refineria,petroleo crudo,-52693.03205475666
+2019,refineria,energia primaria,-52693.03205475666
+2019,refineria,gas licuado de petroleo,1222.124001660563
+2019,refineria,gasolinas,10652.473835277466
+2019,refineria,querosene,354.82339181232055
+2019,refineria,diesel,14229.932490867044
+2019,refineria,fuel oil,13116.982936821883
+2019,refineria,avtur,8515.761403495695
+2019,refineria,gases de refineria,1767.0286873782347
+2019,refineria,energia secundaria,49859.1267473132
+2019,refineria,total,-2833.905307443452
+2019,seni,gas natural,-48640.66248094179
+2019,seni,carbon mineral,-45337.786970378394
+2019,seni,hidroenergia,-4638.624915400434
+2019,seni,bagazo de cana,-1988.6296651868338
+2019,seni,solar,-3659.287386577752
+2019,seni,viento,-7311.40507846927
+2019,seni,otras primarias,-333.6431796505536
+2019,seni,energia primaria,-111910.03967660503
+2019,seni,electricidad,65147.12189408958
+2019,seni,diesel,-10445.659695632447
+2019,seni,fuel oil,-50271.78125869272
+2019,seni,energia secundaria,4429.680939764416
+2019,seni,total,-107480.35873684059
+2019,sistemas aislados,gas natural,-3306.03763872783
+2019,sistemas aislados,solar,-14.721858675876717
+2019,sistemas aislados,energia primaria,-3320.7594974037065
+2019,sistemas aislados,electricidad,5080.844772396403
+2019,sistemas aislados,diesel,-215.09683079915715
+2019,sistemas aislados,fuel oil,-8532.868428423504
+2019,sistemas aislados,energia secundaria,-3667.120486826259
+2019,sistemas aislados,total,-6987.879984229965
+2019,autoproductores,hidroenergia,-31.916411256994103
+2019,autoproductores,solar,-6693.090271017573
+2019,autoproductores,otras primarias,-333.6431796505536
+2019,autoproductores,energia primaria,-7058.649861925122
+2019,autoproductores,electricidad,5325.367432967428
+2019,autoproductores,energia secundaria,5325.367432967428
+2019,autoproductores,total,-1733.2824289576936
+2019,carbonera,lena,-5325.058187039696
+2019,carbonera,energia primaria,-5325.058187039696
+2019,carbonera,carbon vegetal,2912.3027126029283
+2019,carbonera,energia secundaria,2912.3027126029283
+2019,carbonera,total,-2412.7554744367676
+2019,transformacion,petroleo crudo,-52693.03205475666
+2019,transformacion,gas natural,-51946.70011966963
+2019,transformacion,carbon mineral,-45337.786970378394
+2019,transformacion,hidroenergia,-4670.541326657429
+2019,transformacion,lena,-5325.058187039696
+2019,transformacion,bagazo de cana,-1988.6296651868338
+2019,transformacion,solar,-10367.099516271202
+2019,transformacion,viento,-7311.40507846927
+2019,transformacion,otras primarias,-667.2863593011072
+2019,transformacion,energia primaria,-180307.53927773022
+2019,transformacion,diesel,-10660.756526431604
+2019,transformacion,fuel oil,-58804.64968711623
+2019,transformacion,energia secundaria,58859.357345821714
+2019,transformacion,total,-121448.18193190845
+2019,consumo propio,electricidad,3198.8205586304375
+2019,consumo propio,gasolinas,83.63861803192819
+2019,consumo propio,diesel,2210.165362940743
+2019,consumo propio,fuel oil,1553.018887118045
+2019,consumo propio,gases de refineria,1767.0286873782347
+2019,consumo propio,energia secundaria,8812.672114099389
+2019,consumo propio,total,8812.672114099389
+2019,perdidas tecnicas,electricidad,9839.90588872533
+2019,perdidas tecnicas,energia secundaria,9839.90588872533
+2019,perdidas tecnicas,total,9839.90588872533
+2019,ajuste,petroleo crudo,-1608.2636305108824
+2019,ajuste,gas natural,-5223.143598272939
+2019,ajuste,carbon mineral,3719.8912121069684
+2019,ajuste,lena,-5.281031491464473e-12
+2019,ajuste,bagazo de cana,4081.087285917616
+2019,ajuste,solar,-0.19033467975296514
+2019,ajuste,otras primarias,3.3006446821652956e-13
+2019,ajuste,energia primaria,969.3809345610135
+2019,ajuste,electricidad,-5685.258820173257
+2019,ajuste,gas licuado de petroleo,4.694849670387497e-05
+2019,ajuste,gasolinas,78.00046015319718
+2019,ajuste,querosene,-4.1258058527066195e-14
+2019,ajuste,diesel,25644.734059185685
+2019,ajuste,fuel oil,-10395.133679879245
+2019,ajuste,coque de petroleo,-1.3202578728661182e-12
+2019,ajuste,carbon vegetal,2.6405157457322365e-12
+2019,ajuste,lubricantes,3.3006446821652956e-13
+2019,ajuste,energia secundaria,137967.10562560437
+2019,ajuste,total,10611.723000795912
+2019,urbano,lena,3678.501360000345
+2019,urbano,solar,6.847386227598489
+2019,urbano,otras primarias,50.36645766533428
+2019,urbano,energia primaria,3735.715203893277
+2019,urbano,electricidad,19797.736546233184
+2019,urbano,gas licuado de petroleo,18984.79582222155
+2019,urbano,querosene,20.4864056610442
+2019,urbano,carbon vegetal,2080.766069698012
+2019,urbano,energia secundaria,40883.784843813795
+2019,urbano,total,44619.50004770707
+2019,rural,lena,9228.591913630547
+2019,rural,otras primarias,38.53675163633763
+2019,rural,energia primaria,9267.128665266886
+2019,rural,electricidad,2699.728234714602
+2019,rural,gas licuado de petroleo,3377.469736714858
+2019,rural,querosene,327.7824905767072
+2019,rural,carbon vegetal,794.4255819992884
+2019,rural,energia secundaria,7199.406044005456
+2019,rural,total,16466.534709272342
+2019,residencial,lena,12907.093273630893
+2019,residencial,solar,6.847386227598489
+2019,residencial,otras primarias,88.90320930167191
+2019,residencial,energia primaria,13002.843869160162
+2019,residencial,electricidad,22497.464780947783
+2019,residencial,gas licuado de petroleo,22362.265558936404
+2019,residencial,querosene,348.26889623775145
+2019,residencial,carbon vegetal,2875.1916516973
+2019,residencial,energia secundaria,48083.19088781925
+2019,residencial,total,61086.03475697941
+2019,comercios,electricidad,2591.5813427304306
+2019,comercios,gas licuado de petroleo,259.52126720048847
+2019,comercios,diesel,12.496481901952086
+2019,comercios,energia secundaria,2863.599091832871
+2019,comercios,total,2863.599091832871
+2019,hoteles,gas natural,93.53475836525514
+2019,hoteles,lena,10.534318445627
+2019,hoteles,energia primaria,104.06907681088214
+2019,hoteles,electricidad,5018.992956616644
+2019,hoteles,gas licuado de petroleo,1018.3453803532528
+2019,hoteles,gasolinas,5.641939433437231
+2019,hoteles,diesel,47.894679616053104
+2019,hoteles,carbon vegetal,1.6868505583001738
+2019,hoteles,energia secundaria,6092.561806577686
+2019,hoteles,total,6196.63088338857
+2019,bares y restaurantes,lena,15.550190468987852
+2019,bares y restaurantes,energia primaria,15.550190468987852
+2019,bares y restaurantes,electricidad,206.35472727591895
+2019,bares y restaurantes,gas licuado de petroleo,483.71259424054756
+2019,bares y restaurantes,carbon vegetal,35.42421034732617
+2019,bares y restaurantes,energia secundaria,725.4915318637926
+2019,bares y restaurantes,total,741.0417223327805
+2019,hospitales,solar,0.25722108939736793
+2019,hospitales,energia primaria,0.25722108939736793
+2019,hospitales,electricidad,370.99682280591986
+2019,hospitales,gas licuado de petroleo,42.18017917061851
+2019,hospitales,gasolinas,0.08358428790277381
+2019,hospitales,diesel,6.96232563108759
+2019,hospitales,energia secundaria,420.22291189552874
+2019,hospitales,total,420.4801329849261
+2019,administracion publica y defensa,electricidad,1650.0822823108117
+2019,administracion publica y defensa,gas licuado de petroleo,12.037373813082738
+2019,administracion publica y defensa,gasolinas,0.835842879027738
+2019,administracion publica y defensa,energia secundaria,1662.955499002922
+2019,administracion publica y defensa,total,1662.955499002922
+2019,agua y saneamiento,electricidad,2016.9571440117957
+2019,agua y saneamiento,energia secundaria,2016.9571440117957
+2019,agua y saneamiento,total,2016.9571440117957
+2019,alumbrado publico,electricidad,1462.7977091880675
+2019,alumbrado publico,energia secundaria,1462.7977091880675
+2019,alumbrado publico,total,1462.7977091880675
+2019,otros servicios,electricidad,2326.4917365536835
+2019,otros servicios,gas licuado de petroleo,305.3397224532414
+2019,otros servicios,gasolinas,25.743960674054332
+2019,otros servicios,diesel,2.2697691617831337
+2019,otros servicios,energia secundaria,2659.8451888427626
+2019,otros servicios,total,2659.8451888427626
+2019,"comercial, servicios y publico",gas natural,93.53475836525514
+2019,"comercial, servicios y publico",lena,26.08450891461485
+2019,"comercial, servicios y publico",solar,0.25722108939736793
+2019,"comercial, servicios y publico",energia primaria,119.87648836926736
+2019,"comercial, servicios y publico",electricidad,15644.254721493275
+2019,"comercial, servicios y publico",gas licuado de petroleo,2121.1365172312317
+2019,"comercial, servicios y publico",gasolinas,32.305327274422076
+2019,"comercial, servicios y publico",diesel,69.6232563108759
+2019,"comercial, servicios y publico",carbon vegetal,37.111060905626346
+2019,"comercial, servicios y publico",energia secundaria,17904.430883215427
+2019,"comercial, servicios y publico",total,18024.307371584695
+2019,ingenios azucareros,carbon mineral,18.911182466081492
+2019,ingenios azucareros,bagazo de cana,5247.517308487778
+2019,ingenios azucareros,energia primaria,5266.428490953859
+2019,ingenios azucareros,electricidad,2420.2843451620147
+2019,ingenios azucareros,diesel,0.45942141216990273
+2019,ingenios azucareros,fuel oil,2499.0644718695303
+2019,ingenios azucareros,coque de petroleo,3.769030268112646
+2019,ingenios azucareros,energia secundaria,4923.577268711828
+2019,ingenios azucareros,total,10190.005759665686
+2019,resto de industria alimenticia y tabaco,gas natural,733.659586806807
+2019,resto de industria alimenticia y tabaco,lena,59.419746025732344
+2019,resto de industria alimenticia y tabaco,solar,0.27524349664940995
+2019,resto de industria alimenticia y tabaco,otras primarias,2681.4194536433465
+2019,resto de industria alimenticia y tabaco,energia primaria,3474.7740299725356
+2019,resto de industria alimenticia y tabaco,electricidad,6252.721523301738
+2019,resto de industria alimenticia y tabaco,gas licuado de petroleo,753.4832392876245
+2019,resto de industria alimenticia y tabaco,diesel,199.92488452926932
+2019,resto de industria alimenticia y tabaco,fuel oil,4253.388325236537
+2019,resto de industria alimenticia y tabaco,energia secundaria,11459.517972355168
+2019,resto de industria alimenticia y tabaco,total,14934.292002327702
+2019,textiles y cueros,lena,38.42436875763142
+2019,textiles y cueros,energia primaria,38.42436875763142
+2019,textiles y cueros,electricidad,375.38996597204255
+2019,textiles y cueros,gas licuado de petroleo,10.124388271757029
+2019,textiles y cueros,gasolinas,0.3374984573358619
+2019,textiles y cueros,diesel,0.969889647914239
+2019,textiles y cueros,fuel oil,4.135680495742331
+2019,textiles y cueros,energia secundaria,390.95742284479195
+2019,textiles y cueros,total,429.3817916024234
+2019,papel e imprenta,electricidad,401.68699396732325
+2019,papel e imprenta,gas licuado de petroleo,8.514652898004865
+2019,papel e imprenta,fuel oil,245.91392486221716
+2019,papel e imprenta,energia secundaria,656.1155717275452
+2019,papel e imprenta,total,656.1155717275452
+2019,quimicos y plasticos,gas natural,145.14635577589547
+2019,quimicos y plasticos,energia primaria,145.14635577589547
+2019,quimicos y plasticos,electricidad,2458.2442525467513
+2019,quimicos y plasticos,gas licuado de petroleo,31.474562702575195
+2019,quimicos y plasticos,diesel,3.3946137676998362
+2019,quimicos y plasticos,fuel oil,146.8166575988528
+2019,quimicos y plasticos,energia secundaria,2639.930086615879
+2019,quimicos y plasticos,total,2785.0764423917744
+2019,mineria no metalica (cemento y ceramica),gas natural,705.574905532331
+2019,mineria no metalica (cemento y ceramica),carbon mineral,3834.1329107587185
+2019,mineria no metalica (cemento y ceramica),energia primaria,4539.70781629105
+2019,mineria no metalica (cemento y ceramica),electricidad,1526.409479804721
+2019,mineria no metalica (cemento y ceramica),gas licuado de petroleo,14.529979820973479
+2019,mineria no metalica (cemento y ceramica),diesel,220.956175841936
+2019,mineria no metalica (cemento y ceramica),coque de petroleo,7501.592491028646
+2019,mineria no metalica (cemento y ceramica),energia secundaria,9263.488126496277
+2019,mineria no metalica (cemento y ceramica),total,13803.195942787326
+2019,mineria metalica,electricidad,9266.033664079918
+2019,mineria metalica,diesel,2500.324465499334
+2019,mineria metalica,fuel oil,19100.163175682603
+2019,mineria metalica,coque de petroleo,28.289946294832475
+2019,mineria metalica,energia secundaria,30894.811251556694
+2019,mineria metalica,total,30894.811251556694
+2019,zonas francas,gas natural,211.35198580731782
+2019,zonas francas,lena,1211.3778398546333
+2019,zonas francas,otras primarias,1.5971254619265505
+2019,zonas francas,energia primaria,1424.3269511238777
+2019,zonas francas,electricidad,4440.5199287543355
+2019,zonas francas,gas licuado de petroleo,35.964877166199656
+2019,zonas francas,gasolinas,0.2953111501688792
+2019,zonas francas,diesel,47.19278839456389
+2019,zonas francas,fuel oil,237.00630533292602
+2019,zonas francas,energia secundaria,4760.979210798194
+2019,zonas francas,total,6185.306161922072
+2019,resto de industria,gas natural,2064.856611540528
+2019,resto de industria,lena,4.220670961604206
+2019,resto de industria,energia primaria,2069.077282502132
+2019,resto de industria,electricidad,2679.7887218312026
+2019,resto de industria,gas licuado de petroleo,110.3515960164312
+2019,resto de industria,diesel,27.973659318789636
+2019,resto de industria,fuel oil,520.618548560179
+2019,resto de industria,coque de petroleo,6.413758960911314
+2019,resto de industria,energia secundaria,3345.1462846875124
+2019,resto de industria,total,5414.223567189645
+2019,industrial,gas natural,3860.589445462879
+2019,industrial,carbon mineral,3853.0440932248007
+2019,industrial,lena,1313.4426255996016
+2019,industrial,bagazo de cana,5247.517308487778
+2019,industrial,solar,0.27524349664940995
+2019,industrial,otras primarias,2683.016579105273
+2019,industrial,energia primaria,16957.88529537698
+2019,industrial,electricidad,29821.078875420048
+2019,industrial,gas licuado de petroleo,964.4432961635658
+2019,industrial,gasolinas,0.6328096075047411
+2019,industrial,diesel,3001.195898411677
+2019,industrial,fuel oil,27007.107089638594
+2019,industrial,coque de petroleo,7540.065226552503
+2019,industrial,energia secundaria,68334.52319579388
+2019,industrial,total,85292.40849117086
+2019,transporte carretero,gas natural,861.2095957679192
+2019,transporte carretero,energia primaria,861.2095957679192
+2019,transporte carretero,electricidad,0.2705083466642276
+2019,transporte carretero,gas licuado de petroleo,20885.294936063383
+2019,transporte carretero,gasolinas,44420.13235324322
+2019,transporte carretero,diesel,25647.626437420724
+2019,transporte carretero,energia secundaria,90953.324235074
+2019,transporte carretero,total,91814.5338308419
+2019,"lineas ferreas (metro, telefericos)",electricidad,236.79758606313018
+2019,"lineas ferreas (metro, telefericos)",energia secundaria,236.79758606313018
+2019,"lineas ferreas (metro, telefericos)",total,236.79758606313018
+2019,transporte aereo,gasolina de aviacion,29.341415623050565
+2019,transporte aereo,avtur,22299.09301272924
+2019,transporte aereo,energia secundaria,22328.434428352288
+2019,transporte aereo,total,22328.434428352288
+2019,transporte via ductos y gasoductos,diesel,9.948932979576734
+2019,transporte via ductos y gasoductos,energia secundaria,9.948932979576734
+2019,transporte via ductos y gasoductos,total,9.948932979576734
+2019,transporte,gas natural,861.2095957679192
+2019,transporte,energia primaria,861.2095957679192
+2019,transporte,electricidad,237.06809440979444
+2019,transporte,gas licuado de petroleo,20885.294936063383
+2019,transporte,gasolinas,44420.13235324322
+2019,transporte,gasolina de aviacion,29.341415623050565
+2019,transporte,diesel,25657.5753704003
+2019,transporte,avtur,22299.09301272924
+2019,transporte,energia secundaria,113528.505182469
+2019,transporte,total,114389.71477823693
+2019,otros construccion,gas licuado de petroleo,615.3586240239629
+2019,otros construccion,gasolinas,1113.4546211997738
+2019,otros construccion,energia secundaria,1728.813245223737
+2019,otros construccion,total,1728.813245223737
+2019,construccion y otros,gas licuado de petroleo,615.3586240239629
+2019,construccion y otros,gasolinas,1113.4546211997738
+2019,construccion y otros,energia secundaria,1728.813245223737
+2019,construccion y otros,total,1728.813245223737
+2019,consumo energetico,gas natural,4815.333799596053
+2019,consumo energetico,carbon mineral,3853.0440932248007
+2019,consumo energetico,lena,14246.62040814511
+2019,consumo energetico,bagazo de cana,5247.517308487778
+2019,consumo energetico,solar,7.379850813645264
+2019,consumo energetico,otras primarias,2771.919788406945
+2019,consumo energetico,energia primaria,30941.81524867433
+2019,consumo energetico,electricidad,68199.86647227089
+2019,consumo energetico,gas licuado de petroleo,46948.49893241855
+2019,consumo energetico,gasolinas,45566.525111324925
+2019,consumo energetico,gasolina de aviacion,29.341415623050565
+2019,consumo energetico,querosene,348.26889623775145
+2019,consumo energetico,diesel,28728.39452512285
+2019,consumo energetico,fuel oil,27007.107089638594
+2019,consumo energetico,avtur,22299.09301272924
+2019,consumo energetico,coque de petroleo,7540.065226552503
+2019,consumo energetico,carbon vegetal,2912.302712602926
+2019,consumo energetico,energia secundaria,249579.46339452127
+2019,consumo energetico,total,280521.27864319563
+2019,otros no energetico,gasolinas,6265.905175160984
+2019,otros no energetico,no energetico,10570.88159358918
+2019,otros no energetico,lubricantes,1834.3894296534068
+2019,otros no energetico,cemento asfaltico (bitumen),6098.331591598941
+2019,otros no energetico,otros no energetico,2638.160572336832
+2019,otros no energetico,energia secundaria,16836.786768750164
+2019,otros no energetico,total,16836.786768750164
+2019,consumo no energetico,gasolinas,6265.905175160984
+2019,consumo no energetico,no energetico,10570.88159358918
+2019,consumo no energetico,lubricantes,1834.3894296534068
+2019,consumo no energetico,cemento asfaltico (bitumen),6098.331591598941
+2019,consumo no energetico,otros no energetico,2638.160572336832
+2019,consumo no energetico,energia secundaria,16836.786768750164
+2019,consumo no energetico,total,16836.786768750164
+2019,consumo final,gas natural,4815.333799596053
+2019,consumo final,carbon mineral,3853.0440932248007
+2019,consumo final,lena,14246.62040814511
+2019,consumo final,bagazo de cana,5247.517308487778
+2019,consumo final,solar,7.379850813645264
+2019,consumo final,otras primarias,2771.919788406945
+2019,consumo final,energia primaria,30941.81524867433
+2019,consumo final,electricidad,68199.86647227089
+2019,consumo final,gas licuado de petroleo,46948.49893241855
+2019,consumo final,gasolinas,51832.43028648591
+2019,consumo final,gasolina de aviacion,29.341415623050565
+2019,consumo final,querosene,348.26889623775145
+2019,consumo final,diesel,28728.39452512285
+2019,consumo final,fuel oil,27007.107089638594
+2019,consumo final,avtur,22299.09301272924
+2019,consumo final,coque de petroleo,7540.065226552503
+2019,consumo final,carbon vegetal,2912.302712602926
+2019,consumo final,no energetico,10570.88159358918
+2019,consumo final,lubricantes,1834.3894296534068
+2019,consumo final,cemento asfaltico (bitumen),6098.331591598941
+2019,consumo final,otros no energetico,2638.160572336832
+2019,consumo final,energia secundaria,266416.2501632714
+2019,consumo final,total,297358.0654119458
+2020,produccion,hidroenergia,5664.082153840092
+2020,produccion,lena,20250.470942922
+2020,produccion,bagazo de cana,13239.848110892568
+2020,produccion,solar,16372.27953404816
+2020,produccion,viento,10515.380714729035
+2020,produccion,otras primarias,3089.832698202098
+2020,produccion,energia primaria,69131.89415463396
+2020,produccion,electricidad,75431.74294693024
+2020,produccion,gas licuado de petroleo,767.8227603871135
+2020,produccion,gasolinas,4312.655061596552
+2020,produccion,querosene,152.109120907686
+2020,produccion,diesel,5264.43412083635
+2020,produccion,fuel oil,5435.520975272695
+2020,produccion,avtur,3650.618901784463
+2020,produccion,carbon vegetal,3073.3718230425275
+2020,produccion,gases de refineria,797.6787219970771
+2020,produccion,energia secundaria,98885.9544327547
+2020,produccion,total,69131.89415463396
+2020,importacion,petroleo crudo,20435.44715460066
+2020,importacion,gas natural,58943.43078763646
+2020,importacion,carbon mineral,82002.47960290709
+2020,importacion,energia primaria,161381.3575451442
+2020,importacion,gas licuado de petroleo,40616.89437163477
+2020,importacion,gasolinas,43025.73538483959
+2020,importacion,gasolina de aviacion,3.886604949614122
+2020,importacion,diesel,44400.27773910567
+2020,importacion,fuel oil,40204.31929769209
+2020,importacion,avtur,6225.896846201747
+2020,importacion,coque de petroleo,6953.727764917916
+2020,importacion,no energetico,5441.201612079079
+2020,importacion,lubricantes,1543.5218756753764
+2020,importacion,cemento asfaltico (bitumen),1952.5924446429137
+2020,importacion,otros no energetico,1945.0872917607887
+2020,importacion,energia secundaria,186871.93962142046
+2020,importacion,total,348253.2971665646
+2020,exportacion,gas natural,2313.800808071679
+2020,exportacion,energia primaria,2313.800808071679
+2020,exportacion,total,2313.800808071679
+2020,variacion de inventarios,petroleo crudo,-1188.9366841835374
+2020,variacion de inventarios,gas natural,74.12179732146726
+2020,variacion de inventarios,carbon mineral,-1740.6739845077132
+2020,variacion de inventarios,bagazo de cana,-86.15603374256291
+2020,variacion de inventarios,otras primarias,59.072016169530826
+2020,variacion de inventarios,energia primaria,-2882.5728889428156
+2020,variacion de inventarios,gas licuado de petroleo,-121.9437850215889
+2020,variacion de inventarios,gasolinas,-264.4543453820854
+2020,variacion de inventarios,querosene,12.355370782543977
+2020,variacion de inventarios,diesel,695.1727971618387
+2020,variacion de inventarios,fuel oil,-218.52485469653905
+2020,variacion de inventarios,avtur,296.5288987810552
+2020,variacion de inventarios,energia secundaria,399.1340816252246
+2020,variacion de inventarios,total,-2483.438807317591
+2020,oferta,petroleo crudo,19246.51047041712
+2020,oferta,gas natural,56703.751776886245
+2020,oferta,carbon mineral,80261.80561839936
+2020,oferta,hidroenergia,5664.082153840092
+2020,oferta,lena,20250.470942922
+2020,oferta,bagazo de cana,13153.692077150004
+2020,oferta,solar,16372.27953404816
+2020,oferta,viento,10515.380714729035
+2020,oferta,otras primarias,3148.9047143716284
+2020,oferta,energia primaria,225316.87800276373
+2020,oferta,electricidad,75431.74294693024
+2020,oferta,gas licuado de petroleo,41262.773347000286
+2020,oferta,gasolinas,47073.93610105404
+2020,oferta,gasolina de aviacion,3.886604949614122
+2020,oferta,querosene,164.46449169023
+2020,oferta,diesel,50359.88465710387
+2020,oferta,fuel oil,45421.31541826825
+2020,oferta,avtur,10173.044646767266
+2020,oferta,coque de petroleo,6953.727764917916
+2020,oferta,carbon vegetal,3073.3718230425275
+2020,oferta,gases de refineria,797.6787219970771
+2020,oferta,no energetico,5441.201612079079
+2020,oferta,lubricantes,1543.5218756753764
+2020,oferta,cemento asfaltico (bitumen),1952.5924446429137
+2020,oferta,otros no energetico,1945.0872917607887
+2020,oferta,energia secundaria,286157.02813580044
+2020,oferta,total,412587.95170580933
+2020,refineria,petroleo crudo,-21630.4645653045
+2020,refineria,energia primaria,-21630.4645653045
+2020,refineria,gas licuado de petroleo,767.8227603871135
+2020,refineria,gasolinas,4312.655061596552
+2020,refineria,querosene,152.109120907686
+2020,refineria,diesel,5264.43412083635
+2020,refineria,fuel oil,5435.520975272695
+2020,refineria,avtur,3650.618901784463
+2020,refineria,gases de refineria,797.6787219970771
+2020,refineria,energia secundaria,20380.839662781935
+2020,refineria,total,-1249.6249025225623
+2020,seni,gas natural,-50162.122884106
+2020,seni,carbon mineral,-74517.73351050548
+2020,seni,hidroenergia,-5632.165742583097
+2020,seni,bagazo de cana,-2067.6808430918863
+2020,seni,solar,-6963.899469774547
+2020,seni,viento,-10515.380714729035
+2020,seni,otras primarias,-136.3539674732878
+2020,seni,energia primaria,-149995.33713226332
+2020,seni,electricidad,66382.72274383885
+2020,seni,diesel,-1563.83513117578
+2020,seni,fuel oil,-22274.08975324478
+2020,seni,energia secundaria,42544.79785941829
+2020,seni,total,-107450.53927284504
+2020,sistemas aislados,gas natural,-2616.0230787710857
+2020,sistemas aislados,solar,-423.59703515597425
+2020,sistemas aislados,energia primaria,-3039.6201139270597
+2020,sistemas aislados,electricidad,3435.8281497010635
+2020,sistemas aislados,diesel,-186.1561247518719
+2020,sistemas aislados,fuel oil,-5409.196127474427
+2020,sistemas aislados,energia secundaria,-2159.5241025252353
+2020,sistemas aislados,total,-5199.144216452294
+2020,autoproductores,hidroenergia,-31.916411256994103
+2020,autoproductores,solar,-8977.394883278757
+2020,autoproductores,otras primarias,-136.3539674732878
+2020,autoproductores,energia primaria,-9145.665262009037
+2020,autoproductores,electricidad,5613.192053390329
+2020,autoproductores,energia secundaria,5613.192053390329
+2020,autoproductores,total,-3532.473208618709
+2020,carbonera,lena,-5619.568225956288
+2020,carbonera,energia primaria,-5619.568225956288
+2020,carbonera,carbon vegetal,3073.3718230425275
+2020,carbonera,energia secundaria,3073.3718230425275
+2020,carbonera,total,-2546.196402913761
+2020,transformacion,petroleo crudo,-21630.4645653045
+2020,transformacion,gas natural,-52778.14596287709
+2020,transformacion,carbon mineral,-74517.73351050548
+2020,transformacion,hidroenergia,-5664.082153840092
+2020,transformacion,lena,-5619.568225956288
+2020,transformacion,bagazo de cana,-2067.6808430918863
+2020,transformacion,solar,-16364.891388209278
+2020,transformacion,viento,-10515.380714729035
+2020,transformacion,otras primarias,-272.7079349465756
+2020,transformacion,energia primaria,-189430.65529946022
+2020,transformacion,diesel,-1749.9912559276518
+2020,transformacion,fuel oil,-27683.285880719202
+2020,transformacion,energia secundaria,69452.67729610784
+2020,transformacion,total,-119977.97800335236
+2020,consumo propio,electricidad,3548.38799017275
+2020,consumo propio,gasolinas,33.86110259250784
+2020,consumo propio,diesel,1840.4214851275617
+2020,consumo propio,fuel oil,821.0145122468268
+2020,consumo propio,gases de refineria,797.6787219970771
+2020,consumo propio,energia secundaria,7041.363812136724
+2020,consumo propio,total,7041.363812136724
+2020,perdidas tecnicas,electricidad,9923.546700080242
+2020,perdidas tecnicas,energia secundaria,9923.546700080242
+2020,perdidas tecnicas,total,9923.546700080242
+2020,ajuste,petroleo crudo,-2383.954094887376
+2020,ajuste,gas natural,-253.04887446827078
+2020,ajuste,carbon mineral,2191.2730666231614
+2020,ajuste,lena,36.172418260567866
+2020,ajuste,bagazo de cana,6509.138338486543
+2020,ajuste,solar,-0.3743317057633912
+2020,ajuste,otras primarias,3.3006446821652956e-13
+2020,ajuste,energia primaria,6099.206522308904
+2020,ajuste,electricidad,-5450.572426465345
+2020,ajuste,gas licuado de petroleo,4.1262785050251056e-05
+2020,ajuste,gasolinas,119.13833977077063
+2020,ajuste,gasolina de aviacion,6.446571644854093e-16
+2020,ajuste,querosene,2.0629029263533097e-14
+2020,ajuste,diesel,19511.987215574118
+2020,ajuste,fuel oil,-3306.5274368697847
+2020,ajuste,avtur,-1.3202578728661182e-12
+2020,ajuste,carbon vegetal,2.6405157457322365e-12
+2020,ajuste,no energetico,6.601289364330591e-13
+2020,ajuste,lubricantes,-3.3006446821652956e-13
+2020,ajuste,otros no energetico,3.3006446821652956e-13
+2020,ajuste,energia secundaria,109759.98016602724
+2020,ajuste,total,16973.23225558144
+2020,urbano,lena,3936.6841345235666
+2020,urbano,solar,7.042873943813755
+2020,urbano,otras primarias,51.18657673011931
+2020,urbano,energia primaria,3994.9135851975
+2020,urbano,electricidad,22995.814321633403
+2020,urbano,gas licuado de petroleo,16685.63093775755
+2020,urbano,querosene,9.674381864131176
+2020,urbano,carbon vegetal,2226.8086844568556
+2020,urbano,energia secundaria,41917.928325711946
+2020,urbano,total,45912.84191090945
+2020,rural,lena,9448.007706325498
+2020,rural,otras primarias,37.57308449851038
+2020,rural,energia primaria,9485.580790824008
+2020,rural,electricidad,3135.943380206534
+2020,rural,gas licuado de petroleo,2968.4392741430465
+2020,rural,querosene,154.7901098260988
+2020,rural,carbon vegetal,813.313568426998
+2020,rural,energia secundaria,7072.486332602678
+2020,rural,total,16558.067123426685
+2020,residencial,lena,13384.691840849064
+2020,residencial,solar,7.042873943813755
+2020,residencial,otras primarias,88.75966122862971
+2020,residencial,energia primaria,13480.494376021508
+2020,residencial,electricidad,26131.757701839942
+2020,residencial,gas licuado de petroleo,19654.070211900595
+2020,residencial,querosene,164.46449169022998
+2020,residencial,carbon vegetal,3040.1222528838534
+2020,residencial,energia secundaria,48990.41465831462
+2020,residencial,total,62470.90903433613
+2020,comercios,electricidad,2023.5620911061633
+2020,comercios,gas licuado de petroleo,228.09179121842138
+2020,comercios,diesel,11.859150557884494
+2020,comercios,energia secundaria,2263.513032882469
+2020,comercios,total,2263.513032882469
+2020,hoteles,gas natural,57.59481178922202
+2020,hoteles,lena,6.486594917307158
+2020,hoteles,energia primaria,64.0814067065292
+2020,hoteles,electricidad,3189.0148734504537
+2020,hoteles,gas licuado de petroleo,895.0180630257836
+2020,hoteles,gasolinas,5.107325304356773
+2020,hoteles,diesel,45.45200968919811
+2020,hoteles,carbon vegetal,1.0386923761801456
+2020,hoteles,energia secundaria,4135.630963845972
+2020,hoteles,total,4199.712370552502
+2020,bares y restaurantes,lena,14.139631618600898
+2020,bares y restaurantes,energia primaria,14.139631618600898
+2020,bares y restaurantes,electricidad,154.12171511568715
+2020,bares y restaurantes,gas licuado de petroleo,425.13229549700765
+2020,bares y restaurantes,carbon vegetal,32.210877782490876
+2020,bares y restaurantes,energia secundaria,611.4648883951855
+2020,bares y restaurantes,total,625.6045200137866
+2020,hospitales,solar,0.15838604269664913
+2020,hospitales,energia primaria,0.15838604269664913
+2020,hospitales,electricidad,286.5346029216309
+2020,hospitales,gas licuado de petroleo,37.07192371832797
+2020,hospitales,gasolinas,0.07566407858306333
+2020,hospitales,diesel,6.607241025107075
+2020,hospitales,energia secundaria,330.28943174364906
+2020,hospitales,total,330.4478177863457
+2020,administracion publica y defensa,electricidad,1514.035365651391
+2020,administracion publica y defensa,gas licuado de petroleo,10.579580564665928
+2020,administracion publica y defensa,gasolinas,0.7566407858306332
+2020,administracion publica y defensa,energia secundaria,1525.3715870018875
+2020,administracion publica y defensa,total,1525.3715870018875
+2020,agua y saneamiento,electricidad,1850.661921392522
+2020,agua y saneamiento,energia secundaria,1850.661921392522
+2020,agua y saneamiento,total,1850.661921392522
+2020,alumbrado publico,electricidad,1342.19213686909
+2020,alumbrado publico,energia secundaria,1342.19213686909
+2020,alumbrado publico,total,1342.19213686909
+2020,otros servicios,electricidad,1759.2444001171548
+2020,otros servicios,gas licuado de petroleo,268.3613754501748
+2020,otros servicios,gasolinas,23.304536203583503
+2020,otros servicios,diesel,2.1540089788810612
+2020,otros servicios,energia secundaria,2053.064320749794
+2020,otros servicios,total,2053.064320749794
+2020,"comercial, servicios y publico",gas natural,57.59481178922202
+2020,"comercial, servicios y publico",lena,20.62622653590806
+2020,"comercial, servicios y publico",solar,0.15838604269664913
+2020,"comercial, servicios y publico",energia primaria,78.37942436782673
+2020,"comercial, servicios y publico",electricidad,12119.367106624091
+2020,"comercial, servicios y publico",gas licuado de petroleo,1864.2550294743812
+2020,"comercial, servicios y publico",gasolinas,29.244166372353973
+2020,"comercial, servicios y publico",diesel,66.07241025107076
+2020,"comercial, servicios y publico",carbon vegetal,33.24957015867103
+2020,"comercial, servicios y publico",energia secundaria,14112.18828288057
+2020,"comercial, servicios y publico",total,14190.567707248394
+2020,ingenios azucareros,carbon mineral,16.494291178843167
+2020,ingenios azucareros,bagazo de cana,4576.872895571574
+2020,ingenios azucareros,energia primaria,4593.367186750417
+2020,ingenios azucareros,electricidad,2548.5612392779385
+2020,ingenios azucareros,diesel,0.435990524308101
+2020,ingenios azucareros,fuel oil,1871.3569096761485
+2020,ingenios azucareros,coque de petroleo,3.287339795680411
+2020,ingenios azucareros,energia secundaria,4423.641479274075
+2020,ingenios azucareros,total,9017.008666024492
+2020,resto de industria alimenticia y tabaco,gas natural,686.2658170860727
+2020,resto de industria alimenticia y tabaco,lena,61.73626737845876
+2020,resto de industria alimenticia y tabaco,solar,0.561217558133468
+2020,resto de industria alimenticia y tabaco,otras primarias,2785.956511363029
+2020,resto de industria alimenticia y tabaco,energia primaria,3534.519813385694
+2020,resto de industria alimenticia y tabaco,electricidad,6861.230968196996
+2020,resto de industria alimenticia y tabaco,gas licuado de petroleo,662.2322076186639
+2020,resto de industria alimenticia y tabaco,diesel,189.72854316140857
+2020,resto de industria alimenticia y tabaco,fuel oil,3185.0349286958317
+2020,resto de industria alimenticia y tabaco,energia secundaria,10898.2266476729
+2020,resto de industria alimenticia y tabaco,total,14432.746461058594
+2020,textiles y cueros,lena,0.8870733395602617
+2020,textiles y cueros,energia primaria,0.8870733395602617
+2020,textiles y cueros,electricidad,320.01191687577875
+2020,textiles y cueros,gas licuado de petroleo,8.898268264511199
+2020,textiles y cueros,gasolinas,0.30551806372063206
+2020,textiles y cueros,diesel,0.9204244402059908
+2020,textiles y cueros,fuel oil,3.096892600826163
+2020,textiles y cueros,energia secundaria,333.2330202450427
+2020,textiles y cueros,total,334.12009358460296
+2020,papel e imprenta,electricidad,432.7834181714194
+2020,papel e imprenta,gas licuado de petroleo,7.483480841701886
+2020,papel e imprenta,fuel oil,184.1459984952788
+2020,papel e imprenta,energia secundaria,624.4128975084
+2020,papel e imprenta,total,624.4128975084
+2020,quimicos y plasticos,gas natural,135.77002772791485
+2020,quimicos y plasticos,energia primaria,135.77002772791485
+2020,quimicos y plasticos,electricidad,2645.631666104119
+2020,quimicos y plasticos,gas licuado de petroleo,27.66281724071892
+2020,quimicos y plasticos,diesel,3.221485540720968
+2020,quimicos y plasticos,fuel oil,109.93968732932882
+2020,quimicos y plasticos,energia secundaria,2786.455656214888
+2020,quimicos y plasticos,total,2922.225683942803
+2020,mineria no metalica (cemento y ceramica),gas natural,659.9953817383706
+2020,mineria no metalica (cemento y ceramica),carbon mineral,3536.304750091868
+2020,mineria no metalica (cemento y ceramica),energia primaria,4196.300131830238
+2020,mineria no metalica (cemento y ceramica),electricidad,1593.4498388829552
+2020,mineria no metalica (cemento y ceramica),gas licuado de petroleo,12.770318053252472
+2020,mineria no metalica (cemento y ceramica),diesel,209.68722049640166
+2020,mineria no metalica (cemento y ceramica),coque de petroleo,6918.883037371963
+2020,mineria no metalica (cemento y ceramica),energia secundaria,8734.790414804573
+2020,mineria no metalica (cemento y ceramica),total,12931.090546634809
+2020,mineria metalica,electricidad,6959.774248906238
+2020,mineria metalica,diesel,2372.8057634594543
+2020,mineria metalica,fuel oil,14302.641143154002
+2020,mineria metalica,coque de petroleo,25.80206163444776
+2020,mineria metalica,energia secundaria,23661.023217154143
+2020,mineria metalica,total,23661.023217154143
+2020,zonas francas,gas natural,197.69883177580166
+2020,zonas francas,lena,1123.0015113196332
+2020,zonas francas,otras primarias,1.4806068333937945
+2020,zonas francas,energia primaria,1322.1809499288288
+2020,zonas francas,electricidad,4689.977103650109
+2020,zonas francas,gas licuado de petroleo,31.609329525397516
+2020,zonas francas,gasolinas,0.2673283057555531
+2020,zonas francas,diesel,44.78591552475991
+2020,zonas francas,fuel oil,177.47576827811474
+2020,zonas francas,energia secundaria,4944.115445284137
+2020,zonas francas,total,6266.296395212966
+2020,resto de industria,gas natural,1931.4686745279137
+2020,resto de industria,lena,3.787379282518883
+2020,resto de industria,energia primaria,1935.2560538104328
+2020,resto de industria,electricidad,2914.914051142528
+2020,resto de industria,gas licuado de petroleo,96.98740095837519
+2020,resto de industria,diesel,26.546978591204372
+2020,resto de industria,fuel oil,389.8511339424628
+2020,resto de industria,coque de petroleo,5.755326115825104
+2020,resto de industria,energia secundaria,3434.054890750395
+2020,resto de industria,total,5369.310944560828
+2020,industrial,gas natural,3611.1987328560745
+2020,industrial,carbon mineral,3552.799041270711
+2020,industrial,lena,1189.4122313201713
+2020,industrial,bagazo de cana,4576.872895571574
+2020,industrial,solar,0.561217558133468
+2020,industrial,otras primarias,2787.437118196423
+2020,industrial,energia primaria,15718.281236773084
+2020,industrial,electricidad,28966.334451208084
+2020,industrial,gas licuado de petroleo,847.6438225026211
+2020,industrial,gasolinas,0.5728463694761852
+2020,industrial,diesel,2848.132321738464
+2020,industrial,fuel oil,20223.542462171998
+2020,industrial,coque de petroleo,6953.727764917916
+2020,industrial,energia secundaria,59839.953668908565
+2020,industrial,total,75558.23490568163
+2020,transporte carretero,gas natural,509.86114383213715
+2020,transporte carretero,energia primaria,509.86114383213715
+2020,transporte carretero,electricidad,1.3051750934560171
+2020,transporte carretero,gas licuado de petroleo,18355.96898658622
+2020,transporte carretero,gasolinas,40211.00698920152
+2020,transporte carretero,diesel,24339.575390913673
+2020,transporte carretero,energia secundaria,82907.85654179487
+2020,transporte carretero,total,83417.71768562701
+2020,"lineas ferreas (metro, telefericos)",electricidad,191.61624837703346
+2020,"lineas ferreas (metro, telefericos)",energia secundaria,191.61624837703346
+2020,"lineas ferreas (metro, telefericos)",total,191.61624837703346
+2020,transporte aereo,gasolina de aviacion,3.8866049496141213
+2020,transporte aereo,avtur,10173.044646767266
+2020,transporte aereo,energia secundaria,10176.931251716882
+2020,transporte aereo,total,10176.931251716882
+2020,transporte via ductos y gasoductos,diesel,3.7045775713302382
+2020,transporte via ductos y gasoductos,energia secundaria,3.7045775713302382
+2020,transporte via ductos y gasoductos,total,3.7045775713302382
+2020,transporte,gas natural,509.86114383213715
+2020,transporte,energia primaria,509.86114383213715
+2020,transporte,electricidad,192.92142347048946
+2020,transporte,gas licuado de petroleo,18355.96898658622
+2020,transporte,gasolinas,40211.00698920152
+2020,transporte,gasolina de aviacion,3.8866049496141213
+2020,transporte,diesel,24343.279968485003
+2020,transporte,avtur,10173.044646767266
+2020,transporte,energia secundaria,93280.10861946012
+2020,transporte,total,93789.96976329226
+2020,otros construccion,gas licuado de petroleo,540.8352552736941
+2020,otros construccion,gasolinas,1007.9468291353219
+2020,otros construccion,energia secundaria,1548.782084409016
+2020,otros construccion,total,1548.782084409016
+2020,construccion y otros,gas licuado de petroleo,540.8352552736941
+2020,construccion y otros,gasolinas,1007.9468291353219
+2020,construccion y otros,energia secundaria,1548.782084409016
+2020,construccion y otros,total,1548.782084409016
+2020,consumo energetico,gas natural,4178.654688477433
+2020,consumo energetico,carbon mineral,3552.799041270711
+2020,consumo energetico,lena,14594.730298705146
+2020,consumo energetico,bagazo de cana,4576.872895571574
+2020,consumo energetico,solar,7.762477544643871
+2020,consumo energetico,otras primarias,2876.1967794250527
+2020,consumo energetico,energia primaria,29787.016180994557
+2020,consumo energetico,electricidad,67410.3806831426
+2020,consumo energetico,gas licuado de petroleo,41262.7733057375
+2020,consumo energetico,gasolinas,41248.77083107868
+2020,consumo energetico,gasolina de aviacion,3.8866049496141213
+2020,consumo energetico,querosene,164.46449169022998
+2020,consumo energetico,diesel,27257.484700474535
+2020,consumo energetico,fuel oil,20223.542462171998
+2020,consumo energetico,avtur,10173.044646767266
+2020,consumo energetico,coque de petroleo,6953.727764917916
+2020,consumo energetico,carbon vegetal,3073.3718230425243
+2020,consumo energetico,energia secundaria,217771.4473139729
+2020,consumo energetico,total,247558.46349496747
+2020,otros no energetico,gasolinas,5672.165827612087
+2020,otros no energetico,no energetico,5441.201612079078
+2020,otros no energetico,lubricantes,1543.5218756753768
+2020,otros no energetico,cemento asfaltico (bitumen),1952.5924446429137
+2020,otros no energetico,otros no energetico,1945.0872917607883
+2020,otros no energetico,energia secundaria,11113.367439691167
+2020,otros no energetico,total,11113.367439691167
+2020,consumo no energetico,gasolinas,5672.165827612087
+2020,consumo no energetico,no energetico,5441.201612079078
+2020,consumo no energetico,lubricantes,1543.5218756753768
+2020,consumo no energetico,cemento asfaltico (bitumen),1952.5924446429137
+2020,consumo no energetico,otros no energetico,1945.0872917607883
+2020,consumo no energetico,energia secundaria,11113.367439691167
+2020,consumo no energetico,total,11113.367439691167
+2020,consumo final,gas natural,4178.654688477433
+2020,consumo final,carbon mineral,3552.799041270711
+2020,consumo final,lena,14594.730298705146
+2020,consumo final,bagazo de cana,4576.872895571574
+2020,consumo final,solar,7.762477544643871
+2020,consumo final,otras primarias,2876.1967794250527
+2020,consumo final,energia primaria,29787.016180994557
+2020,consumo final,electricidad,67410.3806831426
+2020,consumo final,gas licuado de petroleo,41262.7733057375
+2020,consumo final,gasolinas,46920.93665869077
+2020,consumo final,gasolina de aviacion,3.8866049496141213
+2020,consumo final,querosene,164.46449169022998
+2020,consumo final,diesel,27257.484700474535
+2020,consumo final,fuel oil,20223.542462171998
+2020,consumo final,avtur,10173.044646767266
+2020,consumo final,coque de petroleo,6953.727764917916
+2020,consumo final,carbon vegetal,3073.3718230425243
+2020,consumo final,no energetico,5441.201612079078
+2020,consumo final,lubricantes,1543.5218756753768
+2020,consumo final,cemento asfaltico (bitumen),1952.5924446429137
+2020,consumo final,otros no energetico,1945.0872917607883
+2020,consumo final,energia secundaria,228884.81475366405
+2020,consumo final,total,258671.83093465862
+2021,produccion,hidroenergia,6687.675760468801
+2021,produccion,lena,20494.01560756993
+2021,produccion,bagazo de cana,13774.117769605882
+2021,produccion,solar,22436.42330259373
+2021,produccion,viento,11145.205166121656
+2021,produccion,otras primarias,3080.3232898639203
+2021,produccion,energia primaria,77617.76089622392
+2021,produccion,electricidad,83465.02072343056
+2021,produccion,gas licuado de petroleo,1597.063199652304
+2021,produccion,gasolinas,10717.94318182957
+2021,produccion,querosene,291.1280370714693
+2021,produccion,diesel,12675.733747534754
+2021,produccion,fuel oil,14568.123667007314
+2021,produccion,avtur,6987.072889715263
+2021,produccion,carbon vegetal,3096.273380817736
+2021,produccion,gases de refineria,1900.5071423039435
+2021,produccion,energia secundaria,135298.8659693629
+2021,produccion,total,77617.76089622392
+2021,importacion,petroleo crudo,52408.156321280854
+2021,importacion,gas natural,72212.6612682072
+2021,importacion,carbon mineral,77098.62594708597
+2021,importacion,energia primaria,201719.44353657405
+2021,importacion,gas licuado de petroleo,44126.73843950042
+2021,importacion,gasolinas,49643.72479510637
+2021,importacion,gasolina de aviacion,18.51260080919736
+2021,importacion,diesel,43467.08710207549
+2021,importacion,fuel oil,34279.91966105785
+2021,importacion,avtur,9547.924434726134
+2021,importacion,coque de petroleo,7394.294421544098
+2021,importacion,no energetico,7197.367605830578
+2021,importacion,lubricantes,1797.6040874434761
+2021,importacion,cemento asfaltico (bitumen),2223.475563401375
+2021,importacion,otros no energetico,3176.287954985726
+2021,importacion,energia secundaria,195675.5690606502
+2021,importacion,total,397395.01259722427
+2021,exportacion,gas natural,2116.762354876336
+2021,exportacion,energia primaria,2116.762354876336
+2021,exportacion,total,2116.762354876336
+2021,variacion de inventarios,petroleo crudo,1161.13780473654
+2021,variacion de inventarios,gas natural,-256.4428294880312
+2021,variacion de inventarios,carbon mineral,-2019.2681518241993
+2021,variacion de inventarios,bagazo de cana,6.805422245972727
+2021,variacion de inventarios,otras primarias,-23.452548572904444
+2021,variacion de inventarios,energia primaria,-1131.220302902622
+2021,variacion de inventarios,gas licuado de petroleo,67.78943229545997
+2021,variacion de inventarios,gasolinas,114.64118596223693
+2021,variacion de inventarios,querosene,2.4603108901167614
+2021,variacion de inventarios,diesel,287.31078289213383
+2021,variacion de inventarios,fuel oil,90.81430988815238
+2021,variacion de inventarios,avtur,59.0474613628023
+2021,variacion de inventarios,energia secundaria,622.0634832909021
+2021,variacion de inventarios,total,-509.15681961172015
+2021,oferta,petroleo crudo,53569.2941260174
+2021,oferta,gas natural,69839.45608384284
+2021,oferta,carbon mineral,75079.35779526176
+2021,oferta,hidroenergia,6687.675760468801
+2021,oferta,lena,20494.01560756993
+2021,oferta,bagazo de cana,13780.923191851854
+2021,oferta,solar,22436.42330259373
+2021,oferta,viento,11145.205166121656
+2021,oferta,otras primarias,3056.870741291016
+2021,oferta,energia primaria,276089.22177501896
+2021,oferta,electricidad,83465.02072343056
+2021,oferta,gas licuado de petroleo,45791.59107144817
+2021,oferta,gasolinas,60476.30916289818
+2021,oferta,gasolina de aviacion,18.51260080919736
+2021,oferta,querosene,293.58834796158607
+2021,oferta,diesel,56430.13163250239
+2021,oferta,fuel oil,48938.85763795331
+2021,oferta,avtur,16594.0447858042
+2021,oferta,coque de petroleo,7394.294421544098
+2021,oferta,carbon vegetal,3096.273380817736
+2021,oferta,gases de refineria,1900.5071423039435
+2021,oferta,no energetico,7197.367605830578
+2021,oferta,lubricantes,1797.6040874434761
+2021,oferta,cemento asfaltico (bitumen),2223.475563401375
+2021,oferta,otros no energetico,3176.287954985726
+2021,oferta,energia secundaria,331596.498513304
+2021,oferta,total,472386.85431896005
+2021,refineria,petroleo crudo,-51220.81443838368
+2021,refineria,energia primaria,-51220.81443838368
+2021,refineria,gas licuado de petroleo,1597.063199652304
+2021,refineria,gasolinas,10717.94318182957
+2021,refineria,querosene,291.1280370714693
+2021,refineria,diesel,12675.733747534754
+2021,refineria,fuel oil,14568.123667007314
+2021,refineria,avtur,6987.072889715263
+2021,refineria,gases de refineria,1900.5071423039435
+2021,refineria,energia secundaria,48737.57186511461
+2021,refineria,total,-2483.24257326907
+2021,seni,gas natural,-61461.36625833124
+2021,seni,carbon mineral,-71990.16696536854
+2021,seni,hidroenergia,-6655.759349211808
+2021,seni,bagazo de cana,-2621.925947532306
+2021,seni,solar,-11088.71454242522
+2021,seni,viento,-11145.205166121656
+2021,seni,otras primarias,-141.70633690272086
+2021,seni,energia primaria,-165104.8445658935
+2021,seni,electricidad,72884.97902576001
+2021,seni,diesel,-963.359023941589
+2021,seni,fuel oil,-22335.202442669295
+2021,seni,energia secundaria,49586.41755914912
+2021,seni,total,-115518.42700674436
+2021,sistemas aislados,gas natural,-2981.1597738433975
+2021,sistemas aislados,solar,-513.6043673461616
+2021,sistemas aislados,energia primaria,-3494.7641411895597
+2021,sistemas aislados,electricidad,4573.709646623452
+2021,sistemas aislados,diesel,-172.73015966133676
+2021,sistemas aislados,fuel oil,-7666.813597970734
+2021,sistemas aislados,energia secundaria,-3265.834111008619
+2021,sistemas aislados,total,-6760.598252198179
+2021,autoproductores,hidroenergia,-31.916411256994103
+2021,autoproductores,solar,-10826.595908738578
+2021,autoproductores,otras primarias,-141.70633690272086
+2021,autoproductores,energia primaria,-11000.218656898294
+2021,autoproductores,electricidad,6006.332051047103
+2021,autoproductores,energia secundaria,6006.332051047103
+2021,autoproductores,total,-4993.886605851191
+2021,carbonera,lena,-5661.443037664252
+2021,carbonera,energia primaria,-5661.443037664252
+2021,carbonera,carbon vegetal,3096.273380817736
+2021,carbonera,energia secundaria,3096.273380817736
+2021,carbonera,total,-2565.169656846516
+2021,transformacion,petroleo crudo,-51220.81443838368
+2021,transformacion,gas natural,-64442.52603217465
+2021,transformacion,carbon mineral,-71990.16696536854
+2021,transformacion,hidroenergia,-6687.675760468801
+2021,transformacion,lena,-5661.443037664252
+2021,transformacion,bagazo de cana,-2621.925947532306
+2021,transformacion,solar,-22428.91481850996
+2021,transformacion,viento,-11145.205166121656
+2021,transformacion,otras primarias,-283.4126738054417
+2021,transformacion,energia primaria,-236482.08484002925
+2021,transformacion,diesel,-1136.0891836029257
+2021,transformacion,fuel oil,-30002.016040640032
+2021,transformacion,energia secundaria,104160.76074511997
+2021,transformacion,total,-132321.32409490933
+2021,consumo propio,electricidad,3672.0630653219146
+2021,consumo propio,gasolinas,84.15265502969463
+2021,consumo propio,diesel,2405.890285377812
+2021,consumo propio,fuel oil,1254.6527834233777
+2021,consumo propio,gases de refineria,1900.5071423039435
+2021,consumo propio,energia secundaria,9317.265931456743
+2021,consumo propio,total,9317.265931456743
+2021,perdidas tecnicas,electricidad,10697.10158745988
+2021,perdidas tecnicas,energia secundaria,10697.10158745988
+2021,perdidas tecnicas,total,10697.10158745988
+2021,ajuste,petroleo crudo,2348.479687633711
+2021,ajuste,gas natural,497.0070360302174
+2021,ajuste,carbon mineral,-689.4821844965071
+2021,ajuste,lena,2.6405157457322365e-12
+2021,ajuste,bagazo de cana,6224.483275965217
+2021,ajuste,solar,-0.9711649330730623
+2021,ajuste,otras primarias,3.3006446821652956e-13
+2021,ajuste,energia primaria,8379.516650199586
+2021,ajuste,electricidad,-5531.836383086729
+2021,ajuste,gas licuado de petroleo,4.579158641607133e-05
+2021,ajuste,gasolinas,78.06232123355538
+2021,ajuste,diesel,24691.33040793221
+2021,ajuste,fuel oil,-162.9873588007598
+2021,ajuste,avtur,-5.281031491464473e-12
+2021,ajuste,carbon vegetal,-3.9607736185983555e-12
+2021,ajuste,energia secundaria,154373.4350024329
+2021,ajuste,total,27454.08568326952
+2021,urbano,lena,3929.793035858375
+2021,urbano,solar,7.166301370933123
+2021,urbano,otras primarias,51.969332386856735
+2021,urbano,energia primaria,3988.928669616165
+2021,urbano,electricidad,22374.310728076816
+2021,urbano,gas licuado de petroleo,18516.97127203506
+2021,urbano,querosene,17.269902821269767
+2021,urbano,carbon vegetal,2222.910693704048
+2021,urbano,energia secundaria,43131.46259663719
+2021,urbano,total,47120.39126625336
+2021,rural,lena,9527.061197562452
+2021,rural,otras primarias,36.67289280580741
+2021,rural,energia primaria,9563.734090368258
+2021,rural,electricidad,3051.579418765417
+2021,rural,gas licuado de petroleo,3294.241911925841
+2021,rural,querosene,276.31844514031627
+2021,rural,carbon vegetal,820.1187361462718
+2021,rural,energia secundaria,7442.258511977845
+2021,rural,total,17005.992602346105
+2021,residencial,lena,13456.854233420827
+2021,residencial,solar,7.166301370933123
+2021,residencial,otras primarias,88.64222519266416
+2021,residencial,energia primaria,13552.662759984421
+2021,residencial,electricidad,25425.890146842234
+2021,residencial,gas licuado de petroleo,21811.2131839609
+2021,residencial,querosene,293.58834796158607
+2021,residencial,carbon vegetal,3043.02942985032
+2021,residencial,energia secundaria,50573.72110861504
+2021,residencial,total,64126.38386859946
+2021,comercios,electricidad,2350.560542358618
+2021,comercios,gas licuado de petroleo,253.12612757250335
+2021,comercios,diesel,12.265956571158895
+2021,comercios,energia secundaria,2615.95262650228
+2021,comercios,total,2615.95262650228
+2021,hoteles,gas natural,76.95151967141912
+2021,hoteles,lena,8.66663716527845
+2021,hoteles,energia primaria,85.61815683669757
+2021,hoteles,electricidad,4245.8803487823025
+2021,hoteles,gas licuado de petroleo,993.2512485037747
+2021,hoteles,gasolinas,6.565165177530657
+2021,hoteles,diesel,47.01115600129878
+2021,hoteles,carbon vegetal,1.387780502012805
+2021,hoteles,energia secundaria,5294.09569896692
+2021,hoteles,total,5379.713855803617
+2021,bares y restaurantes,lena,22.76333953031247
+2021,bares y restaurantes,energia primaria,22.76333953031247
+2021,bares y restaurantes,electricidad,179.1333657947079
+2021,bares y restaurantes,gas licuado de petroleo,471.79291762462896
+2021,bares y restaurantes,carbon vegetal,51.8561704654078
+2021,bares y restaurantes,energia secundaria,702.7824538847447
+2021,bares y restaurantes,total,725.545793415057
+2021,hospitales,solar,0.21161709365165826
+2021,hospitales,energia primaria,0.21161709365165826
+2021,hospitales,electricidad,365.9086362463382
+2021,hospitales,gas licuado de petroleo,41.14077250372231
+2021,hospitales,gasolinas,0.09726170633378756
+2021,hospitales,diesel,6.83389008964567
+2021,hospitales,energia secundaria,413.98056054604
+2021,hospitales,total,414.1921776396916
+2021,administracion publica y defensa,electricidad,2029.1659335809588
+2021,administracion publica y defensa,gas licuado de petroleo,11.74074807940271
+2021,administracion publica y defensa,gasolinas,0.9726170633378753
+2021,administracion publica y defensa,energia secundaria,2041.8792987236993
+2021,administracion publica y defensa,total,2041.8792987236993
+2021,agua y saneamiento,electricidad,2480.3252358966697
+2021,agua y saneamiento,energia secundaria,2480.3252358966697
+2021,agua y saneamiento,total,2480.3252358966697
+2021,alumbrado publico,electricidad,1798.8553122622936
+2021,alumbrado publico,energia secundaria,1798.8553122622936
+2021,alumbrado publico,total,1798.8553122622936
+2021,otros servicios,electricidad,2054.7940297327586
+2021,otros servicios,gas licuado de petroleo,297.8155215269635
+2021,otros servicios,gasolinas,29.95660555080656
+2021,otros servicios,diesel,2.22789823435335
+2021,otros servicios,energia secundaria,2384.7940550448825
+2021,otros servicios,total,2384.7940550448825
+2021,"comercial, servicios y publico",gas natural,76.95151967141912
+2021,"comercial, servicios y publico",lena,31.429976695590923
+2021,"comercial, servicios y publico",solar,0.21161709365165826
+2021,"comercial, servicios y publico",energia primaria,108.59311346066168
+2021,"comercial, servicios y publico",electricidad,15504.62340465465
+2021,"comercial, servicios y publico",gas licuado de petroleo,2068.8673358109954
+2021,"comercial, servicios y publico",gasolinas,37.591649498008884
+2021,"comercial, servicios y publico",diesel,68.33890089645669
+2021,"comercial, servicios y publico",carbon vegetal,53.24395096742061
+2021,"comercial, servicios y publico",energia secundaria,17732.665241827533
+2021,"comercial, servicios y publico",total,17841.258355288184
+2021,ingenios azucareros,carbon mineral,17.78317031675856
+2021,ingenios azucareros,bagazo de cana,4934.513968354331
+2021,ingenios azucareros,energia primaria,4952.297138671089
+2021,ingenios azucareros,electricidad,2828.914551212042
+2021,ingenios azucareros,diesel,0.4509463650450476
+2021,ingenios azucareros,fuel oil,1651.278147615206
+2021,ingenios azucareros,coque de petroleo,3.5442155617227993
+2021,ingenios azucareros,energia secundaria,4484.187860754017
+2021,ingenios azucareros,total,9436.484999425105
+2021,resto de industria alimenticia y tabaco,gas natural,798.9890956147061
+2021,resto de industria alimenticia y tabaco,lena,59.45867915771094
+2021,resto de industria alimenticia y tabaco,solar,1.101730552256841
+2021,resto de industria alimenticia y tabaco,otras primarias,2683.1763789831734
+2021,resto de industria alimenticia y tabaco,energia primaria,3542.725884307847
+2021,resto de industria alimenticia y tabaco,electricidad,7815.489289657909
+2021,resto de industria alimenticia y tabaco,gas licuado de petroleo,734.9158572207501
+2021,resto de industria alimenticia y tabaco,diesel,196.23682652210329
+2021,resto de industria alimenticia y tabaco,fuel oil,2810.4625846369177
+2021,resto de industria alimenticia y tabaco,energia secundaria,11557.10455803768
+2021,resto de industria alimenticia y tabaco,total,15099.830442345528
+2021,textiles y cueros,lena,37.2582209423565
+2021,textiles y cueros,energia primaria,37.2582209423565
+2021,textiles y cueros,electricidad,391.05383094511035
+2021,textiles y cueros,gas licuado de petroleo,9.874902449865594
+2021,textiles y cueros,gasolinas,0.3927254352359876
+2021,textiles y cueros,diesel,0.9519978817617675
+2021,textiles y cueros,fuel oil,2.7326861331548185
+2021,textiles y cueros,energia secundaria,405.0061428451285
+2021,textiles y cueros,total,442.2643637874849
+2021,papel e imprenta,electricidad,475.9213117882659
+2021,papel e imprenta,gas licuado de petroleo,8.304834277920435
+2021,papel e imprenta,fuel oil,162.48972160989808
+2021,papel e imprenta,energia secundaria,646.7158676760844
+2021,papel e imprenta,total,646.7158676760844
+2021,quimicos y plasticos,gas natural,158.0710694968283
+2021,quimicos y plasticos,energia primaria,158.0710694968283
+2021,quimicos y plasticos,electricidad,2970.024113516967
+2021,quimicos y plasticos,gas licuado de petroleo,30.698964519875044
+2021,quimicos y plasticos,diesel,3.331992586166186
+2021,quimicos y plasticos,fuel oil,97.01035772699608
+2021,quimicos y plasticos,energia secundaria,3101.065428350005
+2021,quimicos y plasticos,total,3259.136497846833
+2021,mineria no metalica (cemento y ceramica),gas natural,768.4035836202586
+2021,mineria no metalica (cemento y ceramica),carbon mineral,3760.889844072985
+2021,mineria no metalica (cemento y ceramica),energia primaria,4529.293427693244
+2021,mineria no metalica (cemento y ceramica),electricidad,1754.954914545462
+2021,mineria no metalica (cemento y ceramica),gas licuado de petroleo,14.171931130978654
+2021,mineria no metalica (cemento y ceramica),diesel,216.8801490108321
+2021,mineria no metalica (cemento y ceramica),coque de petroleo,7358.290302017967
+2021,mineria no metalica (cemento y ceramica),energia secundaria,9344.29729670524
+2021,mineria no metalica (cemento y ceramica),total,13873.590724398482
+2021,mineria metalica,electricidad,8575.604077696464
+2021,mineria metalica,diesel,2454.2004340301646
+2021,mineria metalica,fuel oil,12620.59559603709
+2021,mineria metalica,coque de petroleo,26.257674246951954
+2021,mineria metalica,energia secundaria,23676.657782010672
+2021,mineria metalica,total,23676.657782010672
+2021,zonas francas,gas natural,230.17205122548037
+2021,zonas francas,lena,1243.4899887413133
+2021,zonas francas,otras primarias,1.6394633097364852
+2021,zonas francas,energia primaria,1475.3015032765302
+2021,zonas francas,electricidad,5431.37332728357
+2021,zonas francas,gas licuado de petroleo,35.07862836793258
+2021,zonas francas,gasolinas,0.3436347558314891
+2021,zonas francas,diesel,46.322212720460726
+2021,zonas francas,fuel oil,156.60393609233387
+2021,zonas francas,energia secundaria,5669.721739220128
+2021,zonas francas,total,7145.023242496659
+2021,resto de industria,gas natural,2248.7239944746348
+2021,resto de industria,lena,4.0814709478793665
+2021,resto de industria,energia primaria,2252.8054654225143
+2021,resto de industria,electricidad,3221.5817127852397
+2021,resto de industria,gas licuado de petroleo,107.63230494518774
+2021,resto de industria,diesel,27.45762311607624
+2021,resto de industria,fuel oil,344.00314283906624
+2021,resto de industria,coque de petroleo,6.202229717454881
+2021,resto de industria,energia secundaria,3706.8770134030246
+2021,resto de industria,total,5959.682478825539
+2021,industrial,gas natural,4204.359794431908
+2021,industrial,carbon mineral,3778.673014389744
+2021,industrial,lena,1344.28835978926
+2021,industrial,bagazo de cana,4934.513968354331
+2021,industrial,solar,1.101730552256841
+2021,industrial,otras primarias,2684.81584229291
+2021,industrial,energia primaria,16947.752709810415
+2021,industrial,electricidad,33464.91712943103
+2021,industrial,gas licuado de petroleo,940.6774229125101
+2021,industrial,gasolinas,0.7363601910674769
+2021,industrial,diesel,2945.83218223261
+2021,industrial,fuel oil,17845.176172690666
+2021,industrial,coque de petroleo,7394.294421544098
+2021,industrial,energia secundaria,62591.633689001974
+2021,industrial,total,79539.3863988124
+2021,transporte carretero,gas natural,618.611701534658
+2021,transporte carretero,energia primaria,618.611701534658
+2021,transporte carretero,electricidad,5.173526680140012
+2021,transporte carretero,gas licuado de petroleo,20370.638165431195
+2021,transporte carretero,gasolinas,51688.87570442224
+2021,transporte carretero,diesel,25174.499071259932
+2021,transporte carretero,energia secundaria,97239.18646779351
+2021,transporte carretero,total,97857.79816932816
+2021,"lineas ferreas (metro, telefericos)",electricidad,227.08824612743302
+2021,"lineas ferreas (metro, telefericos)",energia secundaria,227.08824612743302
+2021,"lineas ferreas (metro, telefericos)",total,227.08824612743302
+2021,transporte aereo,gasolina de aviacion,18.51260080919736
+2021,transporte aereo,avtur,16594.044785804203
+2021,transporte aereo,energia secundaria,16612.557386613404
+2021,transporte aereo,total,16612.557386613404
+2021,transporte via ductos y gasoductos,diesel,8.151601200440103
+2021,transporte via ductos y gasoductos,energia secundaria,8.151601200440103
+2021,transporte via ductos y gasoductos,total,8.151601200440103
+2021,transporte,gas natural,618.611701534658
+2021,transporte,energia primaria,618.611701534658
+2021,transporte,electricidad,232.26177280757304
+2021,transporte,gas licuado de petroleo,20370.638165431195
+2021,transporte,gasolinas,51688.87570442224
+2021,transporte,gasolina de aviacion,18.51260080919736
+2021,transporte,diesel,25182.65067246037
+2021,transporte,avtur,16594.044785804203
+2021,transporte,energia secundaria,114086.98370173479
+2021,transporte,total,114705.59540326946
+2021,otros construccion,gas licuado de petroleo,600.1949175409874
+2021,otros construccion,gasolinas,1295.65614663252
+2021,otros construccion,energia secundaria,1895.8510641735074
+2021,otros construccion,total,1895.8510641735074
+2021,construccion y otros,gas licuado de petroleo,600.1949175409874
+2021,construccion y otros,gasolinas,1295.65614663252
+2021,construccion y otros,energia secundaria,1895.8510641735074
+2021,construccion y otros,total,1895.8510641735074
+2021,consumo energetico,gas natural,4899.923015637985
+2021,consumo energetico,carbon mineral,3778.673014389744
+2021,consumo energetico,lena,14832.572569905675
+2021,consumo energetico,bagazo de cana,4934.513968354331
+2021,consumo energetico,solar,8.479649016841622
+2021,consumo energetico,otras primarias,2773.458067485574
+2021,consumo energetico,energia primaria,31227.62028479015
+2021,consumo energetico,electricidad,74627.69245373551
+2021,consumo energetico,gas licuado de petroleo,45791.59102565659
+2021,consumo energetico,gasolinas,53022.85986074383
+2021,consumo energetico,gasolina de aviacion,18.51260080919736
+2021,consumo energetico,querosene,293.58834796158607
+2021,consumo energetico,diesel,28196.82175558944
+2021,consumo energetico,fuel oil,17845.176172690666
+2021,consumo energetico,avtur,16594.044785804203
+2021,consumo energetico,coque de petroleo,7394.294421544098
+2021,consumo energetico,carbon vegetal,3096.27338081774
+2021,consumo energetico,energia secundaria,246880.8548053528
+2021,consumo energetico,total,278108.475090143
+2021,otros no energetico,gasolinas,7291.234325891085
+2021,otros no energetico,no energetico,7197.367605830578
+2021,otros no energetico,lubricantes,1797.6040874434761
+2021,otros no energetico,cemento asfaltico (bitumen),2223.475563401375
+2021,otros no energetico,otros no energetico,3176.287954985726
+2021,otros no energetico,energia secundaria,14488.601931721661
+2021,otros no energetico,total,14488.601931721661
+2021,consumo no energetico,gasolinas,7291.234325891085
+2021,consumo no energetico,no energetico,7197.367605830578
+2021,consumo no energetico,lubricantes,1797.6040874434761
+2021,consumo no energetico,cemento asfaltico (bitumen),2223.475563401375
+2021,consumo no energetico,otros no energetico,3176.287954985726
+2021,consumo no energetico,energia secundaria,14488.601931721661
+2021,consumo no energetico,total,14488.601931721661
+2021,consumo final,gas natural,4899.923015637985
+2021,consumo final,carbon mineral,3778.673014389744
+2021,consumo final,lena,14832.572569905675
+2021,consumo final,bagazo de cana,4934.513968354331
+2021,consumo final,solar,8.479649016841622
+2021,consumo final,otras primarias,2773.458067485574
+2021,consumo final,energia primaria,31227.62028479015
+2021,consumo final,electricidad,74627.69245373551
+2021,consumo final,gas licuado de petroleo,45791.59102565659
+2021,consumo final,gasolinas,60314.09418663492
+2021,consumo final,gasolina de aviacion,18.51260080919736
+2021,consumo final,querosene,293.58834796158607
+2021,consumo final,diesel,28196.82175558944
+2021,consumo final,fuel oil,17845.176172690666
+2021,consumo final,avtur,16594.044785804203
+2021,consumo final,coque de petroleo,7394.294421544098
+2021,consumo final,carbon vegetal,3096.27338081774
+2021,consumo final,no energetico,7197.367605830578
+2021,consumo final,lubricantes,1797.6040874434761
+2021,consumo final,cemento asfaltico (bitumen),2223.475563401375
+2021,consumo final,otros no energetico,3176.287954985726
+2021,consumo final,energia secundaria,261369.45673707448
+2021,consumo final,total,292597.07702186465
+2022,produccion,hidroenergia,6518.713802774333
+2022,produccion,lena,22800.1370510177
+2022,produccion,bagazo de cana,14637.440596873623
+2022,produccion,solar,30913.881286000127
+2022,produccion,viento,10930.902097518821
+2022,produccion,otras primarias,4081.722308446042
+2022,produccion,energia primaria,89882.79714263066
+2022,produccion,electricidad,87385.91514261444
+2022,produccion,gas licuado de petroleo,1464.3021318495466
+2022,produccion,gasolinas,9746.88464240633
+2022,produccion,querosene,329.3563021299715
+2022,produccion,diesel,10446.983933348121
+2022,produccion,fuel oil,13821.4045812565
+2022,produccion,avtur,7904.551251119316
+2022,produccion,carbon vegetal,3512.941440519129
+2022,produccion,gases de refineria,1791.1230020884282
+2022,produccion,energia secundaria,136403.4624273318
+2022,produccion,total,89882.79714263066
+2022,importacion,petroleo crudo,48918.301179388385
+2022,importacion,gas natural,75499.22510239534
+2022,importacion,carbon mineral,79468.18252793692
+2022,importacion,energia primaria,203885.70880972064
+2022,importacion,gas licuado de petroleo,43939.77886485363
+2022,importacion,gasolinas,54748.94074929392
+2022,importacion,gasolina de aviacion,27.20018247700835
+2022,importacion,diesel,49078.691627027074
+2022,importacion,fuel oil,41617.879768158215
+2022,importacion,avtur,15364.49998459133
+2022,importacion,coque de petroleo,7933.673755849618
+2022,importacion,no energetico,10879.748069117066
+2022,importacion,lubricantes,2177.3256445247625
+2022,importacion,cemento asfaltico (bitumen),4663.329789476364
+2022,importacion,otros no energetico,4039.092635115938
+2022,importacion,energia secundaria,223590.41300136785
+2022,importacion,total,427476.1218110885
+2022,exportacion,gas natural,4468.142037688699
+2022,exportacion,energia primaria,4468.142037688699
+2022,exportacion,total,4468.142037688699
+2022,variacion de inventarios,petroleo crudo,1015.9501329889104
+2022,variacion de inventarios,gas natural,-1159.3118919294795
+2022,variacion de inventarios,carbon mineral,2028.065170825932
+2022,variacion de inventarios,bagazo de cana,55.868916824274464
+2022,variacion de inventarios,otras primarias,-4.715491335574667
+2022,variacion de inventarios,energia primaria,1935.8568373740627
+2022,variacion de inventarios,gas licuado de petroleo,-74.75217840542862
+2022,variacion de inventarios,gasolinas,1050.8852331332178
+2022,variacion de inventarios,querosene,-3.0728499067818054
+2022,variacion de inventarios,diesel,-377.46495841313543
+2022,variacion de inventarios,fuel oil,481.37814495903046
+2022,variacion de inventarios,avtur,-73.74839776276335
+2022,variacion de inventarios,energia secundaria,1003.224993604139
+2022,variacion de inventarios,total,2939.0818309782017
+2022,oferta,petroleo crudo,49934.25131237729
+2022,oferta,gas natural,69871.77117277717
+2022,oferta,carbon mineral,81496.24769876285
+2022,oferta,hidroenergia,6518.713802774333
+2022,oferta,lena,22800.1370510177
+2022,oferta,bagazo de cana,14693.309513697897
+2022,oferta,solar,30913.881286000127
+2022,oferta,viento,10930.902097518821
+2022,oferta,otras primarias,4077.0068171104676
+2022,oferta,energia primaria,291236.2207520366
+2022,oferta,electricidad,87385.91514261444
+2022,oferta,gas licuado de petroleo,45329.32881829774
+2022,oferta,gasolinas,65546.71062483346
+2022,oferta,gasolina de aviacion,27.20018247700835
+2022,oferta,querosene,326.28345222318967
+2022,oferta,diesel,59148.21060196205
+2022,oferta,fuel oil,55920.66249437373
+2022,oferta,avtur,23195.30283794788
+2022,oferta,coque de petroleo,7933.673755849618
+2022,oferta,carbon vegetal,3512.941440519129
+2022,oferta,gases de refineria,1791.1230020884282
+2022,oferta,no energetico,10879.748069117066
+2022,oferta,lubricantes,2177.3256445247625
+2022,oferta,cemento asfaltico (bitumen),4663.329789476364
+2022,oferta,otros no energetico,4039.092635115938
+2022,oferta,energia secundaria,360997.10042230383
+2022,oferta,total,515829.8587470087
+2022,refineria,petroleo crudo,-47965.35856202624
+2022,refineria,energia primaria,-47965.35856202624
+2022,refineria,gas licuado de petroleo,1464.3021318495466
+2022,refineria,gasolinas,9746.88464240633
+2022,refineria,querosene,329.3563021299715
+2022,refineria,diesel,10446.983933348121
+2022,refineria,fuel oil,13821.4045812565
+2022,refineria,avtur,7904.551251119316
+2022,refineria,gases de refineria,1791.1230020884282
+2022,refineria,energia secundaria,45504.60584419822
+2022,refineria,total,-2460.7527178280184
+2022,seni,gas natural,-59569.10394995588
+2022,seni,carbon mineral,-76174.11705773536
+2022,seni,hidroenergia,-6485.938823398303
+2022,seni,bagazo de cana,-2719.5223635944403
+2022,seni,solar,-16835.582256075515
+2022,seni,viento,-10930.902097518821
+2022,seni,otras primarias,-395.8189565330898
+2022,seni,energia primaria,-173110.98550481143
+2022,seni,electricidad,75614.62961621546
+2022,seni,diesel,-284.592218786759
+2022,seni,fuel oil,-26917.49332728402
+2022,seni,energia secundaria,48412.544070144686
+2022,seni,total,-124698.44143466673
+2022,sistemas aislados,gas natural,-2504.558952693033
+2022,sistemas aislados,solar,-522.816327747382
+2022,sistemas aislados,energia primaria,-3027.375280440415
+2022,sistemas aislados,electricidad,5353.662993306649
+2022,sistemas aislados,diesel,-239.8617163790414
+2022,sistemas aislados,fuel oil,-10153.61367312228
+2022,sistemas aislados,energia secundaria,-5039.812396194673
+2022,sistemas aislados,total,-8067.187676635087
+2022,autoproductores,hidroenergia,-32.77497937602875
+2022,autoproductores,solar,-13547.765230800902
+2022,autoproductores,otras primarias,-395.8189565330898
+2022,autoproductores,energia primaria,-13976.35916671002
+2022,autoproductores,electricidad,6417.622533092316
+2022,autoproductores,energia secundaria,6417.622533092316
+2022,autoproductores,total,-7558.736633617704
+2022,carbonera,lena,-6423.308091385871
+2022,carbonera,energia primaria,-6423.308091385871
+2022,carbonera,carbon vegetal,3512.941440519129
+2022,carbonera,energia secundaria,3512.941440519129
+2022,carbonera,total,-2910.3666508667416
+2022,transformacion,petroleo crudo,-47965.35856202624
+2022,transformacion,gas natural,-62073.6629026489
+2022,transformacion,carbon mineral,-76174.11705773536
+2022,transformacion,hidroenergia,-6518.713802774333
+2022,transformacion,lena,-6423.308091385871
+2022,transformacion,bagazo de cana,-2719.5223635944403
+2022,transformacion,solar,-30906.163814623804
+2022,transformacion,viento,-10930.902097518821
+2022,transformacion,otras primarias,-791.6379130661796
+2022,transformacion,energia primaria,-244503.38660537402
+2022,transformacion,diesel,-524.4539351658004
+2022,transformacion,fuel oil,-37071.10700040631
+2022,transformacion,energia secundaria,98807.90149175968
+2022,transformacion,total,-145695.4851136143
+2022,consumo propio,electricidad,3673.1604239441945
+2022,consumo propio,gasolinas,76.52832329967943
+2022,consumo propio,diesel,1416.921624233644
+2022,consumo propio,fuel oil,1199.4970467428238
+2022,consumo propio,gases de refineria,1791.1230020884282
+2022,consumo propio,energia secundaria,8157.230420308771
+2022,consumo propio,total,8157.230420308771
+2022,perdidas tecnicas,electricidad,10867.59251460012
+2022,perdidas tecnicas,energia secundaria,10867.59251460012
+2022,perdidas tecnicas,total,10867.59251460012
+2022,ajuste,petroleo crudo,1968.892750351055
+2022,ajuste,gas natural,1096.7762063568355
+2022,ajuste,carbon mineral,1266.3377319851227
+2022,ajuste,lena,-5.281031491464473e-12
+2022,ajuste,bagazo de cana,7854.723850128515
+2022,ajuste,solar,-2.3196608652934056
+2022,ajuste,energia primaria,12184.41087795616
+2022,ajuste,electricidad,-5139.933009495321
+2022,ajuste,gas licuado de petroleo,0.00025845434132120776
+2022,ajuste,gasolinas,89.16882031367267
+2022,ajuste,querosene,-4.1258058527066195e-14
+2022,ajuste,diesel,27527.145417332853
+2022,ajuste,fuel oil,605.5146324901078
+2022,ajuste,coque de petroleo,-1.3202578728661182e-12
+2022,ajuste,no energetico,1.3202578728661182e-12
+2022,ajuste,lubricantes,3.3006446821652956e-13
+2022,ajuste,cemento asfaltico (bitumen),-6.601289364330591e-13
+2022,ajuste,otros no energetico,6.601289364330591e-13
+2022,ajuste,energia secundaria,159485.3585464274
+2022,ajuste,total,35266.30699705184
+2022,urbano,lena,4520.366997408687
+2022,urbano,solar,7.359900180873871
+2022,urbano,otras primarias,52.72767736307341
+2022,urbano,energia primaria,4580.454574952635
+2022,urbano,electricidad,24421.111490206247
+2022,urbano,gas licuado de petroleo,18330.043921229382
+2022,urbano,querosene,19.193144248422925
+2022,urbano,carbon vegetal,2556.9723510418376
+2022,urbano,energia secundaria,45327.32090672589
+2022,urbano,total,49907.77548167853
+2022,rural,lena,10472.30023931913
+2022,rural,otras primarias,35.8429680862123
+2022,rural,energia primaria,10508.143207405345
+2022,rural,electricidad,3331.169289311162
+2022,rural,gas licuado de petroleo,3260.9868020883423
+2022,rural,querosene,307.0903079747668
+2022,rural,carbon vegetal,901.4878207155978
+2022,rural,energia secundaria,7800.734220089869
+2022,rural,total,18308.877427495212
+2022,residencial,lena,14992.667236727819
+2022,residencial,solar,7.359900180873871
+2022,residencial,otras primarias,88.57064544928573
+2022,residencial,energia primaria,15088.597782357978
+2022,residencial,electricidad,27752.280779517412
+2022,residencial,gas licuado de petroleo,21591.030723317723
+2022,residencial,querosene,326.28345222318967
+2022,residencial,carbon vegetal,3458.4601717574355
+2022,residencial,energia secundaria,53128.05512681575
+2022,residencial,total,68216.65290917373
+2022,comercios,electricidad,2480.547516812045
+2022,comercios,gas licuado de petroleo,250.5708394667058
+2022,comercios,diesel,12.911510341825911
+2022,comercios,energia secundaria,2744.0298666205763
+2022,comercios,total,2744.0298666205763
+2022,hoteles,gas natural,95.83414761489719
+2022,hoteles,lena,10.793284675304402
+2022,hoteles,energia primaria,106.62743229020158
+2022,hoteles,electricidad,4839.939091997928
+2022,hoteles,gas licuado de petroleo,983.2244562255128
+2022,hoteles,gasolinas,7.11669732865994
+2022,hoteles,diesel,49.48533963663074
+2022,hoteles,carbon vegetal,1.728318578406738
+2022,hoteles,energia secundaria,5881.493903767139
+2022,hoteles,total,5988.121336057341
+2022,bares y restaurantes,lena,23.156999552230246
+2022,bares y restaurantes,energia primaria,23.156999552230246
+2022,bares y restaurantes,electricidad,186.10770430649418
+2022,bares y restaurantes,gas licuado de petroleo,467.0302056819022
+2022,bares y restaurantes,carbon vegetal,52.75295018328711
+2022,bares y restaurantes,energia secundaria,705.8908601716835
+2022,bares y restaurantes,total,729.0478597239138
+2022,hospitales,solar,0.26354438179246364
+2022,hospitales,energia primaria,0.26354438179246364
+2022,hospitales,electricidad,399.9436127605802
+2022,hospitales,gas licuado de petroleo,40.72545968062398
+2022,hospitales,gasolinas,0.10543255301718434
+2022,hospitales,diesel,7.193555761874438
+2022,hospitales,energia secundaria,447.9680607560957
+2022,hospitales,total,448.23160513788827
+2022,administracion publica y defensa,electricidad,2078.464949084908
+2022,administracion publica y defensa,gas licuado de petroleo,11.622226162253437
+2022,administracion publica y defensa,gasolinas,1.054325530171843
+2022,administracion publica y defensa,energia secundaria,2091.1415007773335
+2022,administracion publica y defensa,total,2091.1415007773335
+2022,agua y saneamiento,electricidad,2540.585262065903
+2022,agua y saneamiento,energia secundaria,2540.585262065903
+2022,agua y saneamiento,total,2540.585262065903
+2022,alumbrado publico,electricidad,1842.5588825129926
+2022,alumbrado publico,energia secundaria,1842.5588825129926
+2022,alumbrado publico,total,1842.5588825129926
+2022,otros servicios,electricidad,2193.5810610938706
+2022,otros servicios,gas licuado de petroleo,294.80909754703765
+2022,otros servicios,gasolinas,32.473226329292764
+2022,otros servicios,diesel,2.345151878413278
+2022,otros servicios,energia secundaria,2523.208536848614
+2022,otros servicios,total,2523.208536848614
+2022,"comercial, servicios y publico",gas natural,95.83414761489719
+2022,"comercial, servicios y publico",lena,33.950284227534645
+2022,"comercial, servicios y publico",solar,0.26354438179246364
+2022,"comercial, servicios y publico",energia primaria,130.04797622422427
+2022,"comercial, servicios y publico",electricidad,16561.728080634723
+2022,"comercial, servicios y publico",gas licuado de petroleo,2047.9822847640357
+2022,"comercial, servicios y publico",gasolinas,40.749681741141735
+2022,"comercial, servicios y publico",diesel,71.93555761874437
+2022,"comercial, servicios y publico",carbon vegetal,54.48126876169383
+2022,"comercial, servicios y publico",energia secundaria,18776.876873520338
+2022,"comercial, servicios y publico",total,18906.924849744562
+2022,ingenios azucareros,carbon mineral,19.237701091096884
+2022,ingenios azucareros,bagazo de cana,4119.063299974941
+2022,ingenios azucareros,energia primaria,4138.301001066038
+2022,ingenios azucareros,electricidad,2868.7248404471325
+2022,ingenios azucareros,diesel,0.47467954269283974
+2022,ingenios azucareros,fuel oil,1577.1927643064182
+2022,ingenios azucareros,coque de petroleo,3.8341059757260005
+2022,ingenios azucareros,energia secundaria,4450.22639027197
+2022,ingenios azucareros,total,8588.527391338008
+2022,resto de industria alimenticia y tabaco,gas natural,1133.4060881859284
+2022,resto de industria alimenticia y tabaco,lena,70.80427941754887
+2022,resto de industria alimenticia y tabaco,solar,2.413687678952068
+2022,resto de industria alimenticia y tabaco,otras primarias,3195.1663366113294
+2022,resto de industria alimenticia y tabaco,energia primaria,4401.790391893759
+2022,resto de industria alimenticia y tabaco,electricidad,7752.214563230013
+2022,resto de industria alimenticia y tabaco,gas licuado de petroleo,727.4969401507199
+2022,resto de industria alimenticia y tabaco,diesel,206.5647143285008
+2022,resto de industria alimenticia y tabaco,fuel oil,2684.3698375376243
+2022,resto de industria alimenticia y tabaco,energia secundaria,11370.646055246858
+2022,resto de industria alimenticia y tabaco,total,15772.436447140619
+2022,textiles y cueros,lena,37.57619025297579
+2022,textiles y cueros,energia primaria,37.57619025297579
+2022,textiles y cueros,electricidad,386.0470931132083
+2022,textiles y cueros,gas licuado de petroleo,9.775216095801547
+2022,textiles y cueros,gasolinas,0.4257178578547216
+2022,textiles y cueros,diesel,1.0021012567959948
+2022,textiles y cueros,fuel oil,2.610082863723943
+2022,textiles y cueros,energia secundaria,399.86021118738444
+2022,textiles y cueros,total,437.43640144036027
+2022,papel e imprenta,electricidad,475.7703882009992
+2022,papel e imprenta,gas licuado de petroleo,8.220997637054856
+2022,papel e imprenta,fuel oil,155.19954258912372
+2022,papel e imprenta,energia secundaria,639.1909284271777
+2022,papel e imprenta,total,639.1909284271777
+2022,quimicos y plasticos,gas natural,224.23173672467905
+2022,quimicos y plasticos,energia primaria,224.23173672467905
+2022,quimicos y plasticos,electricidad,2973.890323210497
+2022,quimicos y plasticos,gas licuado de petroleo,30.389060917073422
+2022,quimicos y plasticos,diesel,3.5073543987859823
+2022,quimicos y plasticos,fuel oil,92.65794166219999
+2022,quimicos y plasticos,energia secundaria,3100.4446801885565
+2022,quimicos y plasticos,total,3324.676416913236
+2022,mineria no metalica (cemento y ceramica),gas natural,1090.0190060654652
+2022,mineria no metalica (cemento y ceramica),carbon mineral,4036.5552079512727
+2022,mineria no metalica (cemento y ceramica),energia primaria,5126.574214016738
+2022,mineria no metalica (cemento y ceramica),electricidad,1793.0723711503188
+2022,mineria no metalica (cemento y ceramica),gas licuado de petroleo,14.028866614476696
+2022,mineria no metalica (cemento y ceramica),diesel,228.29448894955078
+2022,mineria no metalica (cemento y ceramica),coque de petroleo,7897.637599526447
+2022,mineria no metalica (cemento y ceramica),energia secundaria,9933.033326240795
+2022,mineria no metalica (cemento y ceramica),total,15059.607540257532
+2022,mineria metalica,electricidad,8422.640288239632
+2022,mineria metalica,diesel,2583.364297848665
+2022,mineria metalica,fuel oil,12054.36654270168
+2022,mineria metalica,coque de petroleo,26.031112890173716
+2022,mineria metalica,energia secundaria,23086.402241680153
+2022,mineria metalica,total,23086.402241680153
+2022,zonas francas,gas natural,326.5105939756221
+2022,zonas francas,lena,1237.7700904025455
+2022,zonas francas,otras primarias,1.6319219836729562
+2022,zonas francas,energia primaria,1565.9126063618407
+2022,zonas francas,electricidad,5510.238439415054
+2022,zonas francas,gas licuado de petroleo,34.724512407261564
+2022,zonas francas,gasolinas,0.37250312562288146
+2022,zonas francas,diesel,48.760137468836696
+2022,zonas francas,fuel oil,149.57782565187216
+2022,zonas francas,energia secundaria,5743.673418068647
+2022,zonas francas,total,7309.586024430488
+2022,resto de industria,gas natural,3189.927722388331
+2022,resto de industria,lena,4.060878603408274
+2022,resto de industria,energia primaria,3193.988600991739
+2022,resto de industria,electricidad,3248.362955100701
+2022,resto de industria,gas licuado de petroleo,106.5457653956612
+2022,resto de industria,diesel,28.90270993285291
+2022,resto de industria,fuel oil,328.56927742186406
+2022,resto de industria,coque de petroleo,6.170937457271814
+2022,resto de industria,energia secundaria,3718.5516453083505
+2022,resto de industria,total,6912.54024630009
+2022,industrial,gas natural,5964.095147340026
+2022,industrial,carbon mineral,4055.7929090423695
+2022,industrial,lena,1350.2114386764788
+2022,industrial,bagazo de cana,4119.063299974941
+2022,industrial,solar,2.413687678952068
+2022,industrial,otras primarias,3196.798258595002
+2022,industrial,energia primaria,18688.37474130777
+2022,industrial,electricidad,33430.96126210756
+2022,industrial,gas licuado de petroleo,931.1813592180491
+2022,industrial,gasolinas,0.7982209834776032
+2022,industrial,diesel,3100.870483726681
+2022,industrial,fuel oil,17044.543814734505
+2022,industrial,coque de petroleo,7933.67375584962
+2022,industrial,energia secundaria,62442.028896619886
+2022,industrial,total,81130.40363792767
+2022,transporte carretero,gas natural,641.4027688165044
+2022,transporte carretero,energia primaria,641.4027688165044
+2022,transporte carretero,electricidad,9.895142593509195
+2022,transporte carretero,gas licuado de petroleo,20164.998194912056
+2022,transporte carretero,gasolinas,56031.200084056014
+2022,transporte carretero,diesel,26499.42572543687
+2022,transporte carretero,energia secundaria,102705.51914699847
+2022,transporte carretero,total,103346.92191581498
+2022,"lineas ferreas (metro, telefericos)",electricidad,230.22994871224046
+2022,"lineas ferreas (metro, telefericos)",energia secundaria,230.22994871224046
+2022,"lineas ferreas (metro, telefericos)",total,230.22994871224046
+2022,transporte aereo,gasolina de aviacion,27.20018247700835
+2022,transporte aereo,avtur,23195.30283794788
+2022,transporte aereo,energia secundaria,23222.503020424887
+2022,transporte aereo,total,23222.503020424887
+2022,transporte via ductos y gasoductos,diesel,7.457858447443639
+2022,transporte via ductos y gasoductos,energia secundaria,7.457858447443639
+2022,transporte via ductos y gasoductos,total,7.457858447443639
+2022,transporte,gas natural,641.4027688165044
+2022,transporte,energia primaria,641.4027688165044
+2022,transporte,electricidad,240.12509130574966
+2022,transporte,gas licuado de petroleo,20164.998194912056
+2022,transporte,gasolinas,56031.200084056014
+2022,transporte,gasolina de aviacion,27.20018247700835
+2022,transporte,diesel,26506.883583884315
+2022,transporte,avtur,23195.30283794788
+2022,transporte,energia secundaria,126165.70997458305
+2022,transporte,total,126807.11274339957
+2022,otros construccion,gas licuado de petroleo,594.135997631531
+2022,otros construccion,gasolinas,1404.5027639456414
+2022,otros construccion,energia secundaria,1998.6387615771725
+2022,otros construccion,total,1998.6387615771725
+2022,construccion y otros,gas licuado de petroleo,594.135997631531
+2022,construccion y otros,gasolinas,1404.5027639456414
+2022,construccion y otros,energia secundaria,1998.6387615771725
+2022,construccion y otros,total,1998.6387615771725
+2022,consumo energetico,gas natural,6701.332063771428
+2022,consumo energetico,carbon mineral,4055.7929090423695
+2022,consumo energetico,lena,16376.82895963183
+2022,consumo energetico,bagazo de cana,4119.063299974941
+2022,consumo energetico,solar,10.037132241618403
+2022,consumo energetico,otras primarias,3285.368904044288
+2022,consumo energetico,energia primaria,34548.42326870648
+2022,consumo energetico,electricidad,77985.09521356544
+2022,consumo energetico,gas licuado de petroleo,45329.3285598434
+2022,consumo energetico,gasolinas,57477.25075072627
+2022,consumo energetico,gasolina de aviacion,27.20018247700835
+2022,consumo energetico,querosene,326.28345222318967
+2022,consumo energetico,diesel,29679.689625229745
+2022,consumo energetico,fuel oil,17044.543814734505
+2022,consumo energetico,avtur,23195.30283794788
+2022,consumo energetico,coque de petroleo,7933.67375584962
+2022,consumo energetico,carbon vegetal,3512.941440519129
+2022,consumo energetico,energia secundaria,262511.30963311624
+2022,consumo energetico,total,297059.7329018227
+2022,otros no energetico,gasolinas,7903.762730493832
+2022,otros no energetico,no energetico,10879.748069117064
+2022,otros no energetico,lubricantes,2177.3256445247625
+2022,otros no energetico,cemento asfaltico (bitumen),4663.329789476365
+2022,otros no energetico,otros no energetico,4039.092635115937
+2022,otros no energetico,energia secundaria,18783.510799610896
+2022,otros no energetico,total,18783.510799610896
+2022,consumo no energetico,gasolinas,7903.762730493832
+2022,consumo no energetico,no energetico,10879.748069117064
+2022,consumo no energetico,lubricantes,2177.3256445247625
+2022,consumo no energetico,cemento asfaltico (bitumen),4663.329789476365
+2022,consumo no energetico,otros no energetico,4039.092635115937
+2022,consumo no energetico,energia secundaria,18783.510799610896
+2022,consumo no energetico,total,18783.510799610896
+2022,consumo final,gas natural,6701.332063771428
+2022,consumo final,carbon mineral,4055.7929090423695
+2022,consumo final,lena,16376.82895963183
+2022,consumo final,bagazo de cana,4119.063299974941
+2022,consumo final,solar,10.037132241618403
+2022,consumo final,otras primarias,3285.368904044288
+2022,consumo final,energia primaria,34548.42326870648
+2022,consumo final,electricidad,77985.09521356544
+2022,consumo final,gas licuado de petroleo,45329.3285598434
+2022,consumo final,gasolinas,65381.013481220114
+2022,consumo final,gasolina de aviacion,27.20018247700835
+2022,consumo final,querosene,326.28345222318967
+2022,consumo final,diesel,29679.689625229745
+2022,consumo final,fuel oil,17044.543814734505
+2022,consumo final,avtur,23195.30283794788
+2022,consumo final,coque de petroleo,7933.67375584962
+2022,consumo final,carbon vegetal,3512.941440519129
+2022,consumo final,no energetico,10879.748069117064
+2022,consumo final,lubricantes,2177.3256445247625
+2022,consumo final,cemento asfaltico (bitumen),4663.329789476365
+2022,consumo final,otros no energetico,4039.092635115937
+2022,consumo final,energia secundaria,281294.8204327271
+2022,consumo final,total,315843.2437014336

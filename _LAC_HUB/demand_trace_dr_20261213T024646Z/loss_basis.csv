@@ -1,0 +1,34 @@
+year,ele_trans_ratio,ele_dist_ratio,model_trans_loss_pct_of_input,model_dist_loss_pct_of_input,model_total_loss_pct_of_input,oc_transmission_loss_pct_of_injections,diff_trans_pts,edes_unbilled_pct_of_energy_bought,diff_dist_vs_unbilled_pts,cne_technical_losses_gwh,cne_technical_losses_pct_of_final_use_plus_losses,diff_total_vs_cne_technical_pts,status,source_ids
+2018,1.0165,1.1483,1.62,12.91,14.33,1.82,-0.2,32,-19.09,2832.6,14.14,0.19,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE;DR-CNE-SIEDO-SERIES;DR-PEN2022
+2019,1.0165,1.1313,1.62,11.61,13.04,1.9,-0.28,31,-19.39,2734.6,12.61,0.43,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE;DR-CNE-SIEDO-SERIES;DR-PEN2022
+2020,1.0165,1.1337,1.62,11.79,13.23,1.75,-0.13,33,-21.21,2757.9,12.83,0.4,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE;DR-CNE-SIEDO-SERIES;DR-PEN2022
+2021,1.0165,1.1189,1.62,10.63,12.08,1.82,-0.2,,,2972.9,12.54,-0.46,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE;DR-CNE-SIEDO-SERIES
+2022,1.0165,1.1189,1.62,10.63,12.08,1.6,0.02,,,3020.3,12.23,-0.15,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE;DR-CNE-SIEDO-SERIES
+2023,1.0165,1.1189,1.62,10.63,12.08,1.71,-0.09,,,2096.1,7.88,4.2,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE
+2024,1.0165,1.1189,1.62,10.63,12.08,1.73,-0.11,,,2186.9,7.87,4.21,observed,DR-OC2024;DR-CNE-SIEDO-LOSS;DR-CNE-SIEDO-ELE
+2025,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2026,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2027,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2028,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2029,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2030,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2031,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2032,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2033,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2034,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2035,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2036,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2037,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2038,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2039,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2040,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2041,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2042,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2043,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2044,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2045,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2046,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2047,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2048,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2049,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",
+2050,1.0165,1.1189,1.62,10.63,12.08,,,,,,,,"held after the last observed year, no source",

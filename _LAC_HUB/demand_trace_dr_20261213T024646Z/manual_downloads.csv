@@ -1,0 +1,3 @@
+url,title,what_it_would_settle
+https://sien.cne.gob.do/WebForms/Reportes/ReporteBalanceEnergetico.aspx?or=600&ss=2&v=1,"Matriz de balance energetico 2023 and 2024 (CNE, sieDO), export to Excel in TJ",industrial fuel oil 2023-2024 (no fuel oil block in the hydrocarbon sector export after 2022) and the refinery rows 2023-2024; the exports read end in 2022; the report server answered HTTP 473 to every request from this machine
+https://sien.cne.gob.do/WebForms/Reportes/ReporteBalanceCentros.aspx?oc=33&or=556&ss=2&v=1,"Hidrocarburos, Balance por centros 2018-2024 (CNE, sieDO), as exported","refinery crude input and product output 2023-2024 against the model REF_* limits; the copy found was edited after export, so it was not used"
