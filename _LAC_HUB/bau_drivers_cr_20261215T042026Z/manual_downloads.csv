@@ -1,0 +1,11 @@
+URL,title,what_it_would_settle
+https://www.minae.go.cr/energia/ben/,"Balance Energetico Nacional de Costa Rica, 2021, 2023 and 2024 (MINAE)","road diesel, gasoline and LPG of 2021, 2023 and 2024 beside the bottom-up estimate; residential firewood of those years"
+https://sepse.go.cr/wp-content/uploads/2022/12/Balance_Energetico_Nacional_2021_221110.xlsx,"Balance Energetico Nacional 2021, workbook (SEPSE)",road fuel of the base year; the host name no longer resolves and the web archive holds no copy
+https://repositorio.mopt.go.cr/collections/8f9fcd96-94b8-4399-b3ba-6a9e108095c6,"Anuario Estadistico del Sector Obras Publicas y Transportes 2021, 2022, 2023 (MOPT)","fleet by type and fuel from the ministry itself, bus passengers and freight; the site asks for a browser check"
+https://repositorio.mopt.go.cr/,Plan Nacional de Transportes 2011-2035 (MOPT),"elasticity of passenger and freight activity to GDP, average load of trucks, occupancy of buses"
+http://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/S/2010-2019/2015-2019/2016/13D46/15E3D3.HTML,"RJD-035-2016, ordinary fare method for buses (ARESEP), Cuadro 14 and Cuadro 15",bus diesel use per km by type of route in force since 2016; the page opens but its tables are images that are missing
+https://www.rtv.co.cr/wp-content/uploads/AnuarioRiteve2020.pdf,"Anuario 2020, Revision Tecnica Vehicular (Riteve SyC)",km by vehicle type in 2020
+https://inec.cr/wwwisis/documentos/INEC/CensosBorrar/2011%20-%20Censo%20Nacional%20de%20Poblaci%F3n%20y%20Vivienda/Caracteristicas_Viviendas_TOMO_I.pdf,"Censo 2011, Caracteristicas de las viviendas, tomo I (INEC)",cooking fuel by urban and rural area in 2011; the site refuses scripts
+https://inec.cr/,"Censo 2022 and household survey tables 2010 to 2018, dwellings by cooking fuel and area (INEC)",the wood share before 2019 and its urban and rural split
+https://unfccc.int/sites/default/files/resource/DIN%201990-2021%20(6).pdf,Inventario nacional de emisiones 1990-2021 (Instituto Meteorologico Nacional),a second national value of fuel per km and distance by vehicle class; the site asks for a browser check
+https://gee.bccr.fi.cr/indicadoreseconomicos/Cuadros/frmVerCatCuadro.aspx?idioma=1&CodCuadro=5782,"National accounts database, real GDP (BCCR)",unrounded growth rates 2021 to 2025

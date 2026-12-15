@@ -1,0 +1,9 @@
+survey_year,occupied_dwellings,wood_dwellings,wood_share_pct,gas_share_pct,electricity_share_pct,use_kg_per_dwelling_a_year,heating_value_mj_per_kg,computed_firewood_pj,balance_pj,balance_note,model_row_pj
+2018,,,,,,,,,2.454,"residential firewood, 2,453.82 TJ (source CR-BEN2018, row 33); the household survey of 2018 was not opened",
+2019,1578161,62982,3.99,45.76,49.73,2350.6,18.18,2.691,,balance of this year not opened,0.0
+2020,1581585,65758,4.16,47.11,48.27,2350.6,18.18,2.81,,balance of this year not opened,0.0
+2021,1650361,64455,3.91,48.16,47.38,2350.6,18.18,2.754,,balance of this year not opened,0.0
+2022,1722602,59796,3.47,48.13,48.02,2350.6,18.18,2.555,3.709,"all firewood of the country, printed under other uses not identified; the residential row of the balance is 0.00 (source CR-BEN2022, PDF p.57)",0.0
+2023,1778254,54413,3.06,48.92,47.59,2350.6,18.18,2.325,,balance of this year not opened,0.0
+2024,1808710,45820,2.53,50.08,47.02,2350.6,18.18,1.958,,balance of this year not opened,0.0
+2025,1873372,39884,2.13,51.64,45.82,2350.6,18.18,1.704,,balance of this year not opened,0.0

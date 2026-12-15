@@ -1,0 +1,9 @@
+check,item,left,right,difference_pct
+demand equals sum of fleet x occupancy or load x km,DEMTRNPASPUB,4.442225,4.442225,-0.0
+demand equals sum of fleet x occupancy or load x km,DEMTRNPASPRI,21.651313,21.651313,0.0
+demand equals sum of fleet x occupancy or load x km,DEMTRNFREHEA,19.576949,19.576949,0.0
+demand equals sum of fleet x occupancy or load x km,DEMTRNFRELIG,7.84137,7.84137,0.0
+"road fuel: activity floors x fuel per km against fleet x km x share x fuel per km (PJ, 2021)",diesel,41.6484,41.6597,0.027
+"road fuel: activity floors x fuel per km against fleet x km x share x fuel per km (PJ, 2021)",gasoline,40.6937,40.6342,-0.146
+"road fuel: activity floors x fuel per km against fleet x km x share x fuel per km (PJ, 2021)",LPG,0.8733,0.8719,-0.157
+"road fuel: activity floors x fuel per km against fleet x km x share x fuel per km (PJ, 2021)",electricity,0.0461,0.0461,-0.113
