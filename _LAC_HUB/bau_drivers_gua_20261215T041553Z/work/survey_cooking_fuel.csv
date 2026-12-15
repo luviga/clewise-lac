@@ -1,0 +1,94 @@
+survey,year,area,fuel,households,share_pct,all_households,sample
+ENCOVI used wood last month,2011,national,0.0,496,0.02,2983543,13482
+ENCOVI used wood last month,2011,national,yes,2130601,71.41,2983543,13482
+ENCOVI used wood last month,2011,national,no,851340,28.53,2983543,13482
+ENCOVI used wood last month,2011,national,nan,1106,0.04,2983543,13482
+ENCOVI used wood last month,2011,urban,0.0,31,0.0,1580586,5581
+ENCOVI used wood last month,2011,urban,yes,805766,50.98,1580586,5581
+ENCOVI used wood last month,2011,urban,no,774789,49.02,1580586,5581
+ENCOVI used wood last month,2011,rural,0.0,465,0.03,1402957,7901
+ENCOVI used wood last month,2011,rural,yes,1324835,94.43,1402957,7901
+ENCOVI used wood last month,2011,rural,no,76551,5.46,1402957,7901
+ENCOVI used wood last month,2011,rural,nan,1106,0.08,1402957,7901
+ENCOVI used wood last month,2014,national,yes,2341592,69.83,3353483,11536
+ENCOVI used wood last month,2014,national,no,1011673,30.17,3353483,11536
+ENCOVI used wood last month,2014,national,nan,219,0.01,3353483,11536
+ENCOVI used wood last month,2014,urban,yes,912365,50.06,1822702,5246
+ENCOVI used wood last month,2014,urban,no,910118,49.93,1822702,5246
+ENCOVI used wood last month,2014,urban,nan,219,0.01,1822702,5246
+ENCOVI used wood last month,2014,rural,yes,1429227,93.37,1530782,6290
+ENCOVI used wood last month,2014,rural,no,101555,6.63,1530782,6290
+ENEI main fuel,2018 (2),national,electricity,47213,1.21,3912480,5277
+ENEI main fuel,2018 (2),national,propane,1695695,43.34,3912480,5277
+ENEI main fuel,2018 (2),national,kerosene,9330,0.24,3912480,5277
+ENEI main fuel,2018 (2),national,wood,2131262,54.47,3912480,5277
+ENEI main fuel,2018 (2),national,charcoal,8392,0.21,3912480,5277
+ENEI main fuel,2018 (2),national,does not cook,19551,0.5,3912480,5277
+ENEI main fuel,2018 (2),national,other,1037,0.03,3912480,5277
+ENEI main fuel,2018 (2),urban,electricity,34504,1.81,1906491,3394
+ENEI main fuel,2018 (2),urban,propane,1337486,70.15,1906491,3394
+ENEI main fuel,2018 (2),urban,kerosene,7102,0.37,1906491,3394
+ENEI main fuel,2018 (2),urban,wood,512688,26.89,1906491,3394
+ENEI main fuel,2018 (2),urban,charcoal,3771,0.2,1906491,3394
+ENEI main fuel,2018 (2),urban,does not cook,10940,0.57,1906491,3394
+ENEI main fuel,2018 (2),rural,electricity,12709,0.63,2005989,1883
+ENEI main fuel,2018 (2),rural,propane,358209,17.86,2005989,1883
+ENEI main fuel,2018 (2),rural,kerosene,2228,0.11,2005989,1883
+ENEI main fuel,2018 (2),rural,wood,1618574,80.69,2005989,1883
+ENEI main fuel,2018 (2),rural,charcoal,4621,0.23,2005989,1883
+ENEI main fuel,2018 (2),rural,does not cook,8611,0.43,2005989,1883
+ENEI main fuel,2018 (2),rural,other,1037,0.05,2005989,1883
+ENEI main fuel,2019 (2),national,electricity,36085,0.87,4135567,5508
+ENEI main fuel,2019 (2),national,propane,2110660,51.04,4135567,5508
+ENEI main fuel,2019 (2),national,kerosene,8887,0.21,4135567,5508
+ENEI main fuel,2019 (2),national,wood,1962416,47.45,4135567,5508
+ENEI main fuel,2019 (2),national,charcoal,3520,0.09,4135567,5508
+ENEI main fuel,2019 (2),national,does not cook,13999,0.34,4135567,5508
+ENEI main fuel,2019 (2),urban,electricity,25587,1.13,2255405,3611
+ENEI main fuel,2019 (2),urban,propane,1643016,72.85,2255405,3611
+ENEI main fuel,2019 (2),urban,kerosene,6899,0.31,2255405,3611
+ENEI main fuel,2019 (2),urban,wood,572578,25.39,2255405,3611
+ENEI main fuel,2019 (2),urban,charcoal,918,0.04,2255405,3611
+ENEI main fuel,2019 (2),urban,does not cook,6407,0.28,2255405,3611
+ENEI main fuel,2019 (2),rural,electricity,10498,0.56,1880162,1897
+ENEI main fuel,2019 (2),rural,propane,467644,24.87,1880162,1897
+ENEI main fuel,2019 (2),rural,kerosene,1988,0.11,1880162,1897
+ENEI main fuel,2019 (2),rural,wood,1389838,73.92,1880162,1897
+ENEI main fuel,2019 (2),rural,charcoal,2602,0.14,1880162,1897
+ENEI main fuel,2019 (2),rural,does not cook,7592,0.4,1880162,1897
+ENEI main fuel,2021,national,electricity,43650,1.11,3944078,5790
+ENEI main fuel,2021,national,propane,1797678,45.58,3944078,5790
+ENEI main fuel,2021,national,kerosene,19678,0.5,3944078,5790
+ENEI main fuel,2021,national,wood,2064765,52.35,3944078,5790
+ENEI main fuel,2021,national,charcoal,5079,0.13,3944078,5790
+ENEI main fuel,2021,national,does not cook,13228,0.34,3944078,5790
+ENEI main fuel,2021,urban,electricity,33410,1.94,1720428,3893
+ENEI main fuel,2021,urban,propane,1253075,72.84,1720428,3893
+ENEI main fuel,2021,urban,kerosene,11663,0.68,1720428,3893
+ENEI main fuel,2021,urban,wood,409975,23.83,1720428,3893
+ENEI main fuel,2021,urban,charcoal,2390,0.14,1720428,3893
+ENEI main fuel,2021,urban,does not cook,9915,0.58,1720428,3893
+ENEI main fuel,2021,rural,electricity,10240,0.46,2223650,1897
+ENEI main fuel,2021,rural,propane,544603,24.49,2223650,1897
+ENEI main fuel,2021,rural,kerosene,8015,0.36,2223650,1897
+ENEI main fuel,2021,rural,wood,1654790,74.42,2223650,1897
+ENEI main fuel,2021,rural,charcoal,2689,0.12,2223650,1897
+ENEI main fuel,2021,rural,does not cook,3313,0.15,2223650,1897
+ENIGH main fuel,2022-23,national,propane,1820163,46.42,3921264,13790
+ENIGH main fuel,2022-23,national,wood,2056521,52.45,3921264,13790
+ENIGH main fuel,2022-23,national,electricity,20736,0.53,3921264,13790
+ENIGH main fuel,2022-23,national,charcoal,1060,0.03,3921264,13790
+ENIGH main fuel,2022-23,national,kerosene,2596,0.07,3921264,13790
+ENIGH main fuel,2022-23,national,does not cook,20188,0.51,3921264,13790
+ENIGH main fuel,2022-23,urban,propane,1512443,67.69,2234307,6890
+ENIGH main fuel,2022-23,urban,wood,688163,30.8,2234307,6890
+ENIGH main fuel,2022-23,urban,electricity,19639,0.88,2234307,6890
+ENIGH main fuel,2022-23,urban,charcoal,324,0.01,2234307,6890
+ENIGH main fuel,2022-23,urban,kerosene,2296,0.1,2234307,6890
+ENIGH main fuel,2022-23,urban,does not cook,11442,0.51,2234307,6890
+ENIGH main fuel,2022-23,rural,propane,307720,18.24,1686957,6900
+ENIGH main fuel,2022-23,rural,wood,1368358,81.11,1686957,6900
+ENIGH main fuel,2022-23,rural,electricity,1097,0.07,1686957,6900
+ENIGH main fuel,2022-23,rural,charcoal,736,0.04,1686957,6900
+ENIGH main fuel,2022-23,rural,kerosene,300,0.02,1686957,6900
+ENIGH main fuel,2022-23,rural,does not cook,8746,0.52,1686957,6900
