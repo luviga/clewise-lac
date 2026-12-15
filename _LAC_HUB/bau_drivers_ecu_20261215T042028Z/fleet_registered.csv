@@ -1,0 +1,293 @@
+year,vehicle_class,fuel,total,state,rental,private,others,file,sheet,row
+2021,total,diesel,305697,137,95022,210513,25,ESTRA_2021_tabulados.xlsx,14,4
+2021,total,gasoline,2216724,164,82205,2134338,17,ESTRA_2021_tabulados.xlsx,14,5
+2021,total,hybrid,12792,3,2,12787,0,ESTRA_2021_tabulados.xlsx,14,6
+2021,total,electric,524,0,60,464,0,ESTRA_2021_tabulados.xlsx,14,7
+2021,total,LPG,116,0,5,111,0,ESTRA_2021_tabulados.xlsx,14,8
+2021,automovil,diesel,4543,0,305,4238,0,ESTRA_2021_tabulados.xlsx,14,9
+2021,automovil,gasoline,734024,35,65379,668607,3,ESTRA_2021_tabulados.xlsx,14,10
+2021,automovil,hybrid,8180,1,1,8178,0,ESTRA_2021_tabulados.xlsx,14,11
+2021,automovil,electric,190,0,27,163,0,ESTRA_2021_tabulados.xlsx,14,12
+2021,automovil,LPG,46,0,4,42,0,ESTRA_2021_tabulados.xlsx,14,13
+2021,autobus,diesel,22060,3,20994,1062,1,ESTRA_2021_tabulados.xlsx,14,14
+2021,autobus,gasoline,117,0,91,26,0,ESTRA_2021_tabulados.xlsx,14,15
+2021,autobus,electric,16,0,15,1,0,ESTRA_2021_tabulados.xlsx,14,16
+2021,camion,diesel,99256,28,37644,61572,12,ESTRA_2021_tabulados.xlsx,14,17
+2021,camion,gasoline,2854,1,187,2666,0,ESTRA_2021_tabulados.xlsx,14,18
+2021,camion,hybrid,1,0,0,1,0,ESTRA_2021_tabulados.xlsx,14,19
+2021,camion,electric,1,0,1,0,0,ESTRA_2021_tabulados.xlsx,14,20
+2021,camioneta,diesel,119206,61,8964,110180,1,ESTRA_2021_tabulados.xlsx,14,21
+2021,camioneta,gasoline,304047,18,10409,293617,3,ESTRA_2021_tabulados.xlsx,14,22
+2021,camioneta,hybrid,134,0,0,134,0,ESTRA_2021_tabulados.xlsx,14,23
+2021,camioneta,electric,43,0,0,43,0,ESTRA_2021_tabulados.xlsx,14,24
+2021,camioneta,LPG,15,0,1,14,0,ESTRA_2021_tabulados.xlsx,14,25
+2021,furgoneta,diesel,21332,2,8340,12989,1,ESTRA_2021_tabulados.xlsx,14,26
+2021,furgoneta,gasoline,30317,1,543,29773,0,ESTRA_2021_tabulados.xlsx,14,27
+2021,furgoneta,hybrid,200,0,0,200,0,ESTRA_2021_tabulados.xlsx,14,28
+2021,furgoneta,electric,1,0,0,1,0,ESTRA_2021_tabulados.xlsx,14,29
+2021,furgoneta,LPG,3,0,0,3,0,ESTRA_2021_tabulados.xlsx,14,30
+2021,suv,diesel,9535,0,6,9528,1,ESTRA_2021_tabulados.xlsx,14,31
+2021,suv,gasoline,421970,24,478,421457,11,ESTRA_2021_tabulados.xlsx,14,32
+2021,suv,hybrid,4235,2,0,4233,0,ESTRA_2021_tabulados.xlsx,14,33
+2021,suv,electric,200,0,13,187,0,ESTRA_2021_tabulados.xlsx,14,34
+2021,suv,LPG,22,0,0,22,0,ESTRA_2021_tabulados.xlsx,14,35
+2021,motocicleta,diesel,39,0,20,19,0,ESTRA_2021_tabulados.xlsx,14,36
+2021,motocicleta,gasoline,722239,84,5023,717132,0,ESTRA_2021_tabulados.xlsx,14,37
+2021,motocicleta,hybrid,5,0,1,4,0,ESTRA_2021_tabulados.xlsx,14,38
+2021,motocicleta,electric,68,0,0,68,0,ESTRA_2021_tabulados.xlsx,14,39
+2021,motocicleta,LPG,30,0,0,30,0,ESTRA_2021_tabulados.xlsx,14,40
+2021,tanquero,diesel,2422,2,1408,1011,1,ESTRA_2021_tabulados.xlsx,14,41
+2021,tanquero,gasoline,19,0,10,9,0,ESTRA_2021_tabulados.xlsx,14,42
+2021,trailer,diesel,11964,6,10157,1796,5,ESTRA_2021_tabulados.xlsx,14,43
+2021,trailer,gasoline,48,0,32,16,0,ESTRA_2021_tabulados.xlsx,14,44
+2021,trailer,electric,1,0,1,0,0,ESTRA_2021_tabulados.xlsx,14,45
+2021,volqueta,diesel,10611,7,5938,4664,2,ESTRA_2021_tabulados.xlsx,14,46
+2021,volqueta,gasoline,101,0,47,54,0,ESTRA_2021_tabulados.xlsx,14,47
+2021,volqueta,electric,4,0,3,1,0,ESTRA_2021_tabulados.xlsx,14,48
+2021,otra clase,diesel,4729,28,1246,3454,1,ESTRA_2021_tabulados.xlsx,14,49
+2021,otra clase,gasoline,988,1,6,981,0,ESTRA_2021_tabulados.xlsx,14,50
+2021,otra clase,hybrid,37,0,0,37,0,ESTRA_2021_tabulados.xlsx,14,51
+2022,total,diesel,379750,12025,110163,257457,105,ESTRA_2022_tabulados.xlsx,15,4
+2022,total,gasoline,2479869,17829,86133,2375154,753,ESTRA_2022_tabulados.xlsx,15,5
+2022,total,hybrid,19259,55,6,19182,16,ESTRA_2022_tabulados.xlsx,15,6
+2022,total,electric,1285,63,104,1115,3,ESTRA_2022_tabulados.xlsx,15,7
+2022,total,LPG,127,0,6,121,0,ESTRA_2022_tabulados.xlsx,15,8
+2022,total,other,620,15,150,304,151,ESTRA_2022_tabulados.xlsx,15,9
+2022,automovil,diesel,5168,6,356,4805,1,ESTRA_2022_tabulados.xlsx,15,10
+2022,automovil,gasoline,797341,2210,67636,727392,103,ESTRA_2022_tabulados.xlsx,15,11
+2022,automovil,hybrid,9207,27,4,9175,1,ESTRA_2022_tabulados.xlsx,15,12
+2022,automovil,electric,357,1,76,279,1,ESTRA_2022_tabulados.xlsx,15,13
+2022,automovil,LPG,51,0,4,47,0,ESTRA_2022_tabulados.xlsx,15,14
+2022,automovil,other,69,0,38,28,3,ESTRA_2022_tabulados.xlsx,15,15
+2022,autobus,diesel,26671,789,23620,2260,2,ESTRA_2022_tabulados.xlsx,15,16
+2022,autobus,gasoline,160,20,93,47,0,ESTRA_2022_tabulados.xlsx,15,17
+2022,autobus,electric,13,0,12,1,0,ESTRA_2022_tabulados.xlsx,15,18
+2022,autobus,other,9,1,8,0,0,ESTRA_2022_tabulados.xlsx,15,19
+2022,camion,diesel,125321,1821,44440,79041,19,ESTRA_2022_tabulados.xlsx,15,20
+2022,camion,gasoline,3127,54,208,2864,1,ESTRA_2022_tabulados.xlsx,15,21
+2022,camion,hybrid,1,0,0,1,0,ESTRA_2022_tabulados.xlsx,15,22
+2022,camion,electric,11,1,2,8,0,ESTRA_2022_tabulados.xlsx,15,23
+2022,camion,LPG,1,0,1,0,0,ESTRA_2022_tabulados.xlsx,15,24
+2022,camion,other,31,3,6,20,2,ESTRA_2022_tabulados.xlsx,15,25
+2022,camioneta,diesel,147869,5838,10737,131250,44,ESTRA_2022_tabulados.xlsx,15,26
+2022,camioneta,gasoline,338772,3802,9977,324956,37,ESTRA_2022_tabulados.xlsx,15,27
+2022,camioneta,hybrid,536,0,0,536,0,ESTRA_2022_tabulados.xlsx,15,28
+2022,camioneta,electric,121,28,0,93,0,ESTRA_2022_tabulados.xlsx,15,29
+2022,camioneta,LPG,21,0,0,21,0,ESTRA_2022_tabulados.xlsx,15,30
+2022,camioneta,other,59,2,19,35,3,ESTRA_2022_tabulados.xlsx,15,31
+2022,furgoneta,diesel,23958,313,9006,14631,8,ESTRA_2022_tabulados.xlsx,15,32
+2022,furgoneta,gasoline,27917,94,256,27557,10,ESTRA_2022_tabulados.xlsx,15,33
+2022,furgoneta,hybrid,2,0,0,2,0,ESTRA_2022_tabulados.xlsx,15,34
+2022,furgoneta,electric,28,13,0,15,0,ESTRA_2022_tabulados.xlsx,15,35
+2022,furgoneta,LPG,2,0,0,2,0,ESTRA_2022_tabulados.xlsx,15,36
+2022,furgoneta,other,6,0,2,4,0,ESTRA_2022_tabulados.xlsx,15,37
+2022,suv,diesel,10928,108,10,10792,18,ESTRA_2022_tabulados.xlsx,15,38
+2022,suv,gasoline,495651,4129,887,490056,579,ESTRA_2022_tabulados.xlsx,15,39
+2022,suv,hybrid,9423,28,2,9378,15,ESTRA_2022_tabulados.xlsx,15,40
+2022,suv,electric,480,18,12,449,1,ESTRA_2022_tabulados.xlsx,15,41
+2022,suv,LPG,24,0,0,24,0,ESTRA_2022_tabulados.xlsx,15,42
+2022,suv,other,82,1,36,40,5,ESTRA_2022_tabulados.xlsx,15,43
+2022,motocicleta,diesel,33,5,6,22,0,ESTRA_2022_tabulados.xlsx,15,44
+2022,motocicleta,gasoline,814976,7332,6959,800666,19,ESTRA_2022_tabulados.xlsx,15,45
+2022,motocicleta,hybrid,3,0,0,3,0,ESTRA_2022_tabulados.xlsx,15,46
+2022,motocicleta,electric,269,0,1,268,0,ESTRA_2022_tabulados.xlsx,15,47
+2022,motocicleta,LPG,28,0,1,27,0,ESTRA_2022_tabulados.xlsx,15,48
+2022,motocicleta,other,209,1,35,169,4,ESTRA_2022_tabulados.xlsx,15,49
+2022,tanquero,diesel,2763,275,1390,1097,1,ESTRA_2022_tabulados.xlsx,15,50
+2022,tanquero,gasoline,37,11,14,12,0,ESTRA_2022_tabulados.xlsx,15,51
+2022,tanquero,other,1,0,0,1,0,ESTRA_2022_tabulados.xlsx,15,52
+2022,trailer,diesel,15968,168,12858,2939,3,ESTRA_2022_tabulados.xlsx,15,53
+2022,trailer,gasoline,69,1,38,29,1,ESTRA_2022_tabulados.xlsx,15,54
+2022,trailer,electric,2,1,0,0,1,ESTRA_2022_tabulados.xlsx,15,55
+2022,trailer,other,7,1,4,1,1,ESTRA_2022_tabulados.xlsx,15,56
+2022,volqueta,diesel,13327,1346,5976,6004,1,ESTRA_2022_tabulados.xlsx,15,57
+2022,volqueta,gasoline,163,14,54,95,0,ESTRA_2022_tabulados.xlsx,15,58
+2022,volqueta,electric,3,1,1,1,0,ESTRA_2022_tabulados.xlsx,15,59
+2022,volqueta,other,3,0,0,3,0,ESTRA_2022_tabulados.xlsx,15,60
+2022,otra clase,diesel,7744,1356,1764,4616,8,ESTRA_2022_tabulados.xlsx,15,61
+2022,otra clase,gasoline,1656,162,11,1480,3,ESTRA_2022_tabulados.xlsx,15,62
+2022,otra clase,hybrid,87,0,0,87,0,ESTRA_2022_tabulados.xlsx,15,63
+2022,otra clase,electric,1,0,0,1,0,ESTRA_2022_tabulados.xlsx,15,64
+2022,otra clase,other,144,6,2,3,133,ESTRA_2022_tabulados.xlsx,15,65
+2023,total nacional,diesel,409322,10814,117659,280729,120,ESTRA_2023_tabulados.xlsx,15,4
+2023,total nacional,electric,2853,28,141,2672,12,ESTRA_2023_tabulados.xlsx,15,5
+2023,total nacional,LPG,128,2,9,117,0,ESTRA_2023_tabulados.xlsx,15,6
+2023,total nacional,gasoline,2625347,15466,89208,2519769,904,ESTRA_2023_tabulados.xlsx,15,7
+2023,total nacional,hybrid,27983,65,7,27887,24,ESTRA_2023_tabulados.xlsx,15,8
+2023,total nacional,other,334,11,10,295,18,ESTRA_2023_tabulados.xlsx,15,9
+2023,autobus,diesel,26917,751,24128,2033,5,ESTRA_2023_tabulados.xlsx,15,10
+2023,autobus,gasoline,149,16,85,48,0,ESTRA_2023_tabulados.xlsx,15,11
+2023,autobus,hybrid,1,0,0,1,0,ESTRA_2023_tabulados.xlsx,15,12
+2023,autobus,electric,18,0,15,3,0,ESTRA_2023_tabulados.xlsx,15,13
+2023,autobus,LPG,1,0,1,0,0,ESTRA_2023_tabulados.xlsx,15,14
+2023,autobus,other,6,1,5,0,0,ESTRA_2023_tabulados.xlsx,15,15
+2023,automovil,diesel,5512,5,388,5118,1,ESTRA_2023_tabulados.xlsx,15,16
+2023,automovil,gasoline,836082,2084,71289,762594,115,ESTRA_2023_tabulados.xlsx,15,17
+2023,automovil,hybrid,11912,31,3,11874,4,ESTRA_2023_tabulados.xlsx,15,18
+2023,automovil,electric,533,1,108,422,2,ESTRA_2023_tabulados.xlsx,15,19
+2023,automovil,LPG,45,0,5,40,0,ESTRA_2023_tabulados.xlsx,15,20
+2023,automovil,other,70,0,4,61,5,ESTRA_2023_tabulados.xlsx,15,21
+2023,camioneta,diesel,163392,5591,11694,146055,52,ESTRA_2023_tabulados.xlsx,15,22
+2023,camioneta,gasoline,333793,3033,9233,321474,53,ESTRA_2023_tabulados.xlsx,15,23
+2023,camioneta,hybrid,956,0,0,956,0,ESTRA_2023_tabulados.xlsx,15,24
+2023,camioneta,electric,157,13,0,144,0,ESTRA_2023_tabulados.xlsx,15,25
+2023,camioneta,LPG,22,2,0,20,0,ESTRA_2023_tabulados.xlsx,15,26
+2023,camioneta,other,14,0,0,10,4,ESTRA_2023_tabulados.xlsx,15,27
+2023,camion,diesel,132924,1386,47484,84042,12,ESTRA_2023_tabulados.xlsx,15,28
+2023,camion,gasoline,3151,34,207,2909,1,ESTRA_2023_tabulados.xlsx,15,29
+2023,camion,hybrid,3,0,0,3,0,ESTRA_2023_tabulados.xlsx,15,30
+2023,camion,electric,17,0,7,10,0,ESTRA_2023_tabulados.xlsx,15,31
+2023,camion,LPG,2,0,1,1,0,ESTRA_2023_tabulados.xlsx,15,32
+2023,camion,other,10,0,0,9,1,ESTRA_2023_tabulados.xlsx,15,33
+2023,furgoneta,diesel,25845,218,10159,15453,15,ESTRA_2023_tabulados.xlsx,15,34
+2023,furgoneta,gasoline,34164,86,238,33831,9,ESTRA_2023_tabulados.xlsx,15,35
+2023,furgoneta,hybrid,2,0,0,2,0,ESTRA_2023_tabulados.xlsx,15,36
+2023,furgoneta,electric,27,0,0,27,0,ESTRA_2023_tabulados.xlsx,15,37
+2023,furgoneta,LPG,1,0,0,1,0,ESTRA_2023_tabulados.xlsx,15,38
+2023,furgoneta,other,13,0,0,13,0,ESTRA_2023_tabulados.xlsx,15,39
+2023,motocicleta,diesel,24,3,1,20,0,ESTRA_2023_tabulados.xlsx,15,40
+2023,motocicleta,gasoline,868938,6325,6846,855736,31,ESTRA_2023_tabulados.xlsx,15,41
+2023,motocicleta,hybrid,7,0,1,6,0,ESTRA_2023_tabulados.xlsx,15,42
+2023,motocicleta,electric,192,2,0,190,0,ESTRA_2023_tabulados.xlsx,15,43
+2023,motocicleta,LPG,28,0,2,26,0,ESTRA_2023_tabulados.xlsx,15,44
+2023,motocicleta,other,140,0,0,133,7,ESTRA_2023_tabulados.xlsx,15,45
+2023,suv,diesel,12584,90,18,12457,19,ESTRA_2023_tabulados.xlsx,15,46
+2023,suv,gasoline,546798,3713,1198,541194,693,ESTRA_2023_tabulados.xlsx,15,47
+2023,suv,hybrid,14980,34,3,14923,20,ESTRA_2023_tabulados.xlsx,15,48
+2023,suv,electric,1890,11,8,1861,10,ESTRA_2023_tabulados.xlsx,15,49
+2023,suv,LPG,26,0,0,26,0,ESTRA_2023_tabulados.xlsx,15,50
+2023,suv,other,66,1,0,65,0,ESTRA_2023_tabulados.xlsx,15,51
+2023,tanquero,diesel,2770,238,1435,1095,2,ESTRA_2023_tabulados.xlsx,15,52
+2023,tanquero,gasoline,39,8,12,19,0,ESTRA_2023_tabulados.xlsx,15,53
+2023,trailer,diesel,17193,153,14038,2999,3,ESTRA_2023_tabulados.xlsx,15,54
+2023,trailer,gasoline,65,1,34,30,0,ESTRA_2023_tabulados.xlsx,15,55
+2023,trailer,hybrid,1,0,0,1,0,ESTRA_2023_tabulados.xlsx,15,56
+2023,trailer,electric,3,0,1,2,0,ESTRA_2023_tabulados.xlsx,15,57
+2023,volqueta,diesel,13005,1080,5872,6052,1,ESTRA_2023_tabulados.xlsx,15,58
+2023,volqueta,gasoline,143,10,45,88,0,ESTRA_2023_tabulados.xlsx,15,59
+2023,volqueta,electric,3,1,1,1,0,ESTRA_2023_tabulados.xlsx,15,60
+2023,volqueta,other,1,0,0,1,0,ESTRA_2023_tabulados.xlsx,15,61
+2023,otra clase,diesel,9156,1299,2442,5405,10,ESTRA_2023_tabulados.xlsx,15,62
+2023,otra clase,gasoline,2025,156,21,1846,2,ESTRA_2023_tabulados.xlsx,15,63
+2023,otra clase,hybrid,121,0,0,121,0,ESTRA_2023_tabulados.xlsx,15,64
+2023,otra clase,electric,13,0,1,12,0,ESTRA_2023_tabulados.xlsx,15,65
+2023,otra clase,LPG,3,0,0,3,0,ESTRA_2023_tabulados.xlsx,15,66
+2023,otra clase,other,14,9,1,3,1,ESTRA_2023_tabulados.xlsx,15,67
+2024,total nacional,diesel,423438,12465,118748,292094,131,ESTRA_2024_vehiculos.xlsx,17,4
+2024,total nacional,electric,4579,47,154,4342,36,ESTRA_2024_vehiculos.xlsx,17,5
+2024,total nacional,LPG,123,0,8,112,3,ESTRA_2024_vehiculos.xlsx,17,6
+2024,total nacional,gasoline,2673548,15624,90688,2566253,983,ESTRA_2024_vehiculos.xlsx,17,7
+2024,total nacional,hybrid,36321,65,9,36211,36,ESTRA_2024_vehiculos.xlsx,17,8
+2024,total nacional,other,553,10,8,348,187,ESTRA_2024_vehiculos.xlsx,17,9
+2024,autobus,diesel,27517,933,24480,2098,6,ESTRA_2024_vehiculos.xlsx,17,10
+2024,autobus,gasoline,140,15,85,37,3,ESTRA_2024_vehiculos.xlsx,17,11
+2024,autobus,hybrid,3,0,1,0,2,ESTRA_2024_vehiculos.xlsx,17,12
+2024,autobus,electric,22,0,15,6,1,ESTRA_2024_vehiculos.xlsx,17,13
+2024,autobus,other,2,0,2,0,0,ESTRA_2024_vehiculos.xlsx,17,14
+2024,automovil,diesel,5705,5,388,5310,2,ESTRA_2024_vehiculos.xlsx,17,15
+2024,automovil,gasoline,826244,2077,73217,750833,117,ESTRA_2024_vehiculos.xlsx,17,16
+2024,automovil,hybrid,13076,32,5,13030,9,ESTRA_2024_vehiculos.xlsx,17,17
+2024,automovil,electric,916,5,117,783,11,ESTRA_2024_vehiculos.xlsx,17,18
+2024,automovil,LPG,50,0,6,42,2,ESTRA_2024_vehiculos.xlsx,17,19
+2024,automovil,other,61,0,3,56,2,ESTRA_2024_vehiculos.xlsx,17,20
+2024,camioneta,diesel,175138,6374,12279,156429,56,ESTRA_2024_vehiculos.xlsx,17,21
+2024,camioneta,gasoline,324673,2955,8396,313263,59,ESTRA_2024_vehiculos.xlsx,17,22
+2024,camioneta,hybrid,1219,1,1,1217,0,ESTRA_2024_vehiculos.xlsx,17,23
+2024,camioneta,electric,180,21,2,152,5,ESTRA_2024_vehiculos.xlsx,17,24
+2024,camioneta,LPG,22,0,0,22,0,ESTRA_2024_vehiculos.xlsx,17,25
+2024,camioneta,other,21,0,0,13,8,ESTRA_2024_vehiculos.xlsx,17,26
+2024,camion,diesel,133741,1744,47527,84460,10,ESTRA_2024_vehiculos.xlsx,17,27
+2024,camion,gasoline,2890,42,182,2663,3,ESTRA_2024_vehiculos.xlsx,17,28
+2024,camion,hybrid,2,0,0,2,0,ESTRA_2024_vehiculos.xlsx,17,29
+2024,camion,electric,23,1,6,16,0,ESTRA_2024_vehiculos.xlsx,17,30
+2024,camion,LPG,2,0,0,1,1,ESTRA_2024_vehiculos.xlsx,17,31
+2024,camion,other,12,0,0,9,3,ESTRA_2024_vehiculos.xlsx,17,32
+2024,furgoneta,diesel,26278,242,10317,15704,15,ESTRA_2024_vehiculos.xlsx,17,33
+2024,furgoneta,gasoline,33683,81,182,33409,11,ESTRA_2024_vehiculos.xlsx,17,34
+2024,furgoneta,hybrid,1,0,0,0,1,ESTRA_2024_vehiculos.xlsx,17,35
+2024,furgoneta,electric,26,1,0,25,0,ESTRA_2024_vehiculos.xlsx,17,36
+2024,furgoneta,LPG,1,0,0,1,0,ESTRA_2024_vehiculos.xlsx,17,37
+2024,furgoneta,other,9,0,1,7,1,ESTRA_2024_vehiculos.xlsx,17,38
+2024,motocicleta,diesel,22,2,1,19,0,ESTRA_2024_vehiculos.xlsx,17,39
+2024,motocicleta,gasoline,913931,6382,6897,900617,35,ESTRA_2024_vehiculos.xlsx,17,40
+2024,motocicleta,hybrid,9,0,2,7,0,ESTRA_2024_vehiculos.xlsx,17,41
+2024,motocicleta,electric,127,2,0,123,2,ESTRA_2024_vehiculos.xlsx,17,42
+2024,motocicleta,LPG,23,0,2,21,0,ESTRA_2024_vehiculos.xlsx,17,43
+2024,motocicleta,other,352,1,0,191,160,ESTRA_2024_vehiculos.xlsx,17,44
+2024,suv,diesel,13044,89,17,12919,19,ESTRA_2024_vehiculos.xlsx,17,45
+2024,suv,gasoline,569740,3895,1635,563460,750,ESTRA_2024_vehiculos.xlsx,17,46
+2024,suv,hybrid,21808,32,0,21752,24,ESTRA_2024_vehiculos.xlsx,17,47
+2024,suv,electric,3268,17,12,3222,17,ESTRA_2024_vehiculos.xlsx,17,48
+2024,suv,LPG,25,0,0,25,0,ESTRA_2024_vehiculos.xlsx,17,49
+2024,suv,other,75,1,0,62,12,ESTRA_2024_vehiculos.xlsx,17,50
+2024,tanquero,diesel,2710,287,1427,995,1,ESTRA_2024_vehiculos.xlsx,17,51
+2024,tanquero,gasoline,29,5,11,13,0,ESTRA_2024_vehiculos.xlsx,17,52
+2024,trailer,diesel,17257,168,14258,2830,1,ESTRA_2024_vehiculos.xlsx,17,53
+2024,trailer,gasoline,51,1,30,20,0,ESTRA_2024_vehiculos.xlsx,17,54
+2024,volqueta,diesel,12394,1228,5606,5558,2,ESTRA_2024_vehiculos.xlsx,17,55
+2024,volqueta,gasoline,115,6,39,70,0,ESTRA_2024_vehiculos.xlsx,17,56
+2024,volqueta,electric,3,0,2,1,0,ESTRA_2024_vehiculos.xlsx,17,57
+2024,volqueta,other,1,0,0,0,1,ESTRA_2024_vehiculos.xlsx,17,58
+2024,otra clase,diesel,9632,1393,2448,5772,19,ESTRA_2024_vehiculos.xlsx,17,59
+2024,otra clase,gasoline,2052,165,14,1868,5,ESTRA_2024_vehiculos.xlsx,17,60
+2024,otra clase,hybrid,203,0,0,203,0,ESTRA_2024_vehiculos.xlsx,17,61
+2024,otra clase,electric,14,0,0,14,0,ESTRA_2024_vehiculos.xlsx,17,62
+2024,otra clase,other,20,8,2,10,0,ESTRA_2024_vehiculos.xlsx,17,63
+2025,total nacional,diesel,452342,14306,123598,314249,189,ESTRA_2025_vehiculos.xlsx,17,4
+2025,total nacional,electric,11141,112,229,10770,30,ESTRA_2025_vehiculos.xlsx,17,5
+2025,total nacional,LPG,116,1,11,104,0,ESTRA_2025_vehiculos.xlsx,17,6
+2025,total nacional,gasoline,2793794,13592,89057,2690211,934,ESTRA_2025_vehiculos.xlsx,17,7
+2025,total nacional,hybrid,55826,81,18,55683,44,ESTRA_2025_vehiculos.xlsx,17,8
+2025,total nacional,other,171,3,2,165,1,ESTRA_2025_vehiculos.xlsx,17,9
+2025,autobus,diesel,29538,970,26263,2299,6,ESTRA_2025_vehiculos.xlsx,17,10
+2025,autobus,gasoline,65,15,17,32,1,ESTRA_2025_vehiculos.xlsx,17,11
+2025,autobus,electric,79,34,28,17,0,ESTRA_2025_vehiculos.xlsx,17,12
+2025,autobus,LPG,1,0,1,0,0,ESTRA_2025_vehiculos.xlsx,17,13
+2025,automovil,diesel,5408,4,399,4967,38,ESTRA_2025_vehiculos.xlsx,17,14
+2025,automovil,gasoline,808516,1286,72974,734135,121,ESTRA_2025_vehiculos.xlsx,17,15
+2025,automovil,hybrid,14890,35,7,14842,6,ESTRA_2025_vehiculos.xlsx,17,16
+2025,automovil,electric,2431,5,140,2284,2,ESTRA_2025_vehiculos.xlsx,17,17
+2025,automovil,LPG,46,0,5,41,0,ESTRA_2025_vehiculos.xlsx,17,18
+2025,automovil,other,51,0,2,49,0,ESTRA_2025_vehiculos.xlsx,17,19
+2025,camioneta,diesel,193427,7610,14044,171715,58,ESTRA_2025_vehiculos.xlsx,17,20
+2025,camioneta,gasoline,315529,2882,7130,305464,53,ESTRA_2025_vehiculos.xlsx,17,21
+2025,camioneta,hybrid,2359,1,3,2354,1,ESTRA_2025_vehiculos.xlsx,17,22
+2025,camioneta,electric,281,27,5,244,5,ESTRA_2025_vehiculos.xlsx,17,23
+2025,camioneta,LPG,20,1,1,18,0,ESTRA_2025_vehiculos.xlsx,17,24
+2025,camioneta,other,4,0,0,3,1,ESTRA_2025_vehiculos.xlsx,17,25
+2025,camion,diesel,138579,1984,47209,89376,10,ESTRA_2025_vehiculos.xlsx,17,26
+2025,camion,gasoline,2754,45,146,2562,1,ESTRA_2025_vehiculos.xlsx,17,27
+2025,camion,hybrid,1,0,0,1,0,ESTRA_2025_vehiculos.xlsx,17,28
+2025,camion,electric,38,1,13,23,1,ESTRA_2025_vehiculos.xlsx,17,29
+2025,camion,LPG,4,0,2,2,0,ESTRA_2025_vehiculos.xlsx,17,30
+2025,camion,other,7,0,0,7,0,ESTRA_2025_vehiculos.xlsx,17,31
+2025,furgoneta,diesel,27375,261,10580,16519,15,ESTRA_2025_vehiculos.xlsx,17,32
+2025,furgoneta,gasoline,35603,92,101,35400,10,ESTRA_2025_vehiculos.xlsx,17,33
+2025,furgoneta,hybrid,1,0,0,1,0,ESTRA_2025_vehiculos.xlsx,17,34
+2025,furgoneta,electric,51,12,0,39,0,ESTRA_2025_vehiculos.xlsx,17,35
+2025,furgoneta,LPG,1,0,0,1,0,ESTRA_2025_vehiculos.xlsx,17,36
+2025,furgoneta,other,6,0,0,6,0,ESTRA_2025_vehiculos.xlsx,17,37
+2025,motocicleta,diesel,67,1,2,63,1,ESTRA_2025_vehiculos.xlsx,17,38
+2025,motocicleta,gasoline,1027312,5600,6266,1015414,32,ESTRA_2025_vehiculos.xlsx,17,39
+2025,motocicleta,hybrid,3,0,1,2,0,ESTRA_2025_vehiculos.xlsx,17,40
+2025,motocicleta,electric,114,1,1,110,2,ESTRA_2025_vehiculos.xlsx,17,41
+2025,motocicleta,LPG,18,0,2,16,0,ESTRA_2025_vehiculos.xlsx,17,42
+2025,motocicleta,other,55,2,0,53,0,ESTRA_2025_vehiculos.xlsx,17,43
+2025,suv,diesel,13223,79,10,13115,19,ESTRA_2025_vehiculos.xlsx,17,44
+2025,suv,gasoline,602109,3488,2353,595556,712,ESTRA_2025_vehiculos.xlsx,17,45
+2025,suv,hybrid,38223,45,6,38135,37,ESTRA_2025_vehiculos.xlsx,17,46
+2025,suv,electric,8104,32,39,8013,20,ESTRA_2025_vehiculos.xlsx,17,47
+2025,suv,LPG,26,0,0,26,0,ESTRA_2025_vehiculos.xlsx,17,48
+2025,suv,other,48,1,0,47,0,ESTRA_2025_vehiculos.xlsx,17,49
+2025,tanquero,diesel,3263,359,1660,1242,2,ESTRA_2025_vehiculos.xlsx,17,50
+2025,tanquero,gasoline,39,9,8,22,0,ESTRA_2025_vehiculos.xlsx,17,51
+2025,trailer,diesel,18606,203,15372,3030,1,ESTRA_2025_vehiculos.xlsx,17,52
+2025,trailer,gasoline,43,2,24,16,1,ESTRA_2025_vehiculos.xlsx,17,53
+2025,trailer,hybrid,1,0,1,0,0,ESTRA_2025_vehiculos.xlsx,17,54
+2025,volqueta,diesel,14393,1292,6360,6737,4,ESTRA_2025_vehiculos.xlsx,17,55
+2025,volqueta,gasoline,105,4,30,71,0,ESTRA_2025_vehiculos.xlsx,17,56
+2025,volqueta,electric,4,0,3,1,0,ESTRA_2025_vehiculos.xlsx,17,57
+2025,otra clase,diesel,8463,1543,1699,5186,35,ESTRA_2025_vehiculos.xlsx,17,58
+2025,otra clase,gasoline,1719,169,8,1539,3,ESTRA_2025_vehiculos.xlsx,17,59
+2025,otra clase,hybrid,348,0,0,348,0,ESTRA_2025_vehiculos.xlsx,17,60
+2025,otra clase,electric,39,0,0,39,0,ESTRA_2025_vehiculos.xlsx,17,61
