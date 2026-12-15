@@ -1,0 +1,53 @@
+year,vehicle_class,fuel,fleet,km_a_year,fuel_split,mj_per_km,pj_chosen_legs,pj_model_legs,legs_kept_at_model_value
+2021,Automobiles,gasoline,459826,20000,0.91,2.9832,24.966,25.22,
+2021,Automobiles,diesel,459826,20000,0.09,3.2948,2.727,0.0,
+2021,Pick up and jeep,gasoline,61913,20000,0.91,2.9832,3.361,1.51,
+2021,Pick up and jeep,diesel,61913,20000,0.09,3.2948,0.367,0.668,
+2021,Light truck,gasoline,106155,10000,0.91,2.9832,2.882,0.882,km
+2021,Light truck,diesel,106155,10000,0.09,3.2948,0.315,0.915,km
+2021,Heavy truck,gasoline,15964,27000,0.09,6.2978,0.244,0.0,km
+2021,Heavy truck,diesel,15964,27000,0.9,6.9556,2.698,7.62,km
+2021,Minibus,gasoline,5650,40000,0.09,6.2978,0.128,0.24,km
+2021,Minibus,diesel,5650,40000,0.9,6.9556,1.415,0.416,km
+2021,Bus public,diesel,212,76161,1,6.9556,0.112,0.042,
+2021,Taxi,gasoline,14840,69000,1,3.7453,3.835,2.626,
+2021,Motorcycle,gasoline,20680,12000,1,3.0141,0.748,1.105,"km, fuel per km, fuel split"
+2022,Automobiles,gasoline,459826,20000,0.91,2.9832,24.966,27.286,
+2022,Automobiles,diesel,459826,20000,0.09,3.2948,2.727,0.0,
+2022,Pick up and jeep,gasoline,61913,20000,0.91,2.9832,3.361,1.634,
+2022,Pick up and jeep,diesel,61913,20000,0.09,3.2948,0.367,0.723,
+2022,Light truck,gasoline,106155,10000,0.91,2.9832,2.882,0.955,km
+2022,Light truck,diesel,106155,10000,0.09,3.2948,0.315,0.99,km
+2022,Heavy truck,gasoline,15964,27000,0.09,6.2978,0.244,0.0,km
+2022,Heavy truck,diesel,15964,27000,0.9,6.9556,2.698,8.244,km
+2022,Minibus,gasoline,5650,40000,0.09,6.2978,0.128,0.26,km
+2022,Minibus,diesel,5650,40000,0.9,6.9556,1.415,0.45,km
+2022,Bus public,diesel,183,76161,1,6.9556,0.097,0.045,
+2022,Taxi,gasoline,14840,69000,1,3.7453,3.835,2.841,
+2022,Motorcycle,gasoline,20680,12000,1,3.0141,0.748,1.195,"km, fuel per km, fuel split"
+2023,Automobiles,gasoline,459826,20000,0.91,2.9832,24.966,28.559,
+2023,Automobiles,diesel,459826,20000,0.09,3.2948,2.727,0.0,
+2023,Pick up and jeep,gasoline,61913,20000,0.91,2.9832,3.361,1.71,
+2023,Pick up and jeep,diesel,61913,20000,0.09,3.2948,0.367,0.757,
+2023,Light truck,gasoline,106155,10000,0.91,2.9832,2.882,0.999,km
+2023,Light truck,diesel,106155,10000,0.09,3.2948,0.315,1.036,km
+2023,Heavy truck,gasoline,15964,27000,0.09,6.2978,0.244,0.0,km
+2023,Heavy truck,diesel,15964,27000,0.9,6.9556,2.698,8.628,km
+2023,Minibus,gasoline,5650,40000,0.09,6.2978,0.128,0.272,km
+2023,Minibus,diesel,5650,40000,0.9,6.9556,1.415,0.471,km
+2023,Bus public,diesel,169,76161,1,6.9556,0.09,0.047,
+2023,Taxi,gasoline,14840,69000,1,3.7453,3.835,2.974,
+2023,Motorcycle,gasoline,20680,12000,1,3.0141,0.748,1.251,"km, fuel per km, fuel split"
+2024,Automobiles,gasoline,459826,20000,0.91,2.9832,24.966,29.107,
+2024,Automobiles,diesel,459826,20000,0.09,3.2948,2.727,0.0,
+2024,Pick up and jeep,gasoline,61913,20000,0.91,2.9832,3.361,1.743,
+2024,Pick up and jeep,diesel,61913,20000,0.09,3.2948,0.367,0.771,
+2024,Light truck,gasoline,106155,10000,0.91,2.9832,2.882,1.018,km
+2024,Light truck,diesel,106155,10000,0.09,3.2948,0.315,1.056,km
+2024,Heavy truck,gasoline,15964,27000,0.09,6.2978,0.244,0.0,km
+2024,Heavy truck,diesel,15964,27000,0.9,6.9556,2.698,8.794,km
+2024,Minibus,gasoline,5650,40000,0.09,6.2978,0.128,0.278,km
+2024,Minibus,diesel,5650,40000,0.9,6.9556,1.415,0.48,km
+2024,Bus public,diesel,209,76161,1,6.9556,0.111,0.048,
+2024,Taxi,gasoline,14840,69000,1,3.7453,3.835,3.031,
+2024,Motorcycle,gasoline,20680,12000,1,3.0141,0.748,1.275,"km, fuel per km, fuel split"
