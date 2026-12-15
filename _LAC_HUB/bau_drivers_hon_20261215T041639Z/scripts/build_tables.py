@@ -105,7 +105,7 @@ for t, c in CL.items():
         f = FU(IAR[x].FUEL); mv = IAR[x].Value
         if x in FE: leg(t, f, 'fuel per km', 2019, mv, FE[x] * 0.036, 'MJ per km', NO, 'SEN-ELECTROMOV', T1, '%s: %s kWh/100 km' % (FEN[x], FE[x]), 'yes', 'It is the only national document read that prints fuel use per distance by vehicle type and fuel; kWh per 100 km times 0.036 gives MJ per km.')
         else: leg(t, f, 'fuel per km', 2018, mv, None, 'MJ per km', NS, '', '', '', 'no', 'The national table has no row for this vehicle and fuel; left to the regional table, model value kept in the sourced estimate and flagged.' if not (t == A) else 'The national table gives all private cars as gasoline, so this technology has no activity in the sourced estimate.')
-        if t in SP: 
+        if t in SP:
             n, dd = SP[t].get(x, (0, 1)); leg(t, f, 'fuel split', 2019, s, n / dd, 'share of the class', NO, 'SEN-ELECTROMOV', T1, SPV.get(x, 'Turismo (Diésel): no row printed'), 'yes', 'The same table counts each type by fuel from registry data.')
         else: leg(t, f, 'fuel split', 2018, s, None, 'share of the class', NS, '', '', '', 'no', 'No national document read prints this class by fuel; left to the regional table, model value kept in the sourced estimate and flagged.')
     if t in OC: leg(t, 'all', 'occupancy or load', 2019, c['occ'], OC[t][0], 'persons per vehicle', NO, 'SEN-ELECTROMOV', T1, '%s: Factor de carga %s pasaj/vehíc' % (OC[t][1], OC[t][0]), 'yes', 'It is the only national document read that prints passengers per vehicle by type.' + (' The figure equals a seat count, so it may overstate average occupancy; fuel does not depend on it.' if t in (BP, MI, TX) else ''))

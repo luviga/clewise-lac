@@ -1,6 +1,6 @@
 # REPORT LAC_BAU_DRIVERS Honduras (HON), stamp 20261215T041639Z
 
-Pull request: PRNUM (draft). Branch `job/drivers-hon` from `origin/main`, the six demand trace merges; the start tree matched the brief. No model file, workbook, input table or config row changed.
+Pull request: #41 (draft). Branch `job/drivers-hon` from `origin/main`, the six demand trace merges; the start tree matched the brief. No model file, workbook, input table or config row changed.
 
 Tools: Python 3.11.7 with pandas 2.1.4 and openpyxl 3.0.10, GitHub CLI 2.107.0, Git 2.49.0. PDF and SPSS readers were installed in the job's own virtual environment.
 
@@ -164,4 +164,4 @@ No national plan read prints an elasticity. The secretariat's plan prints passen
 3. Cited values 389, values whose page or file was opened 389. A script looked for each printed number in the text of its page: 234 found, 8 are in tables printed as pictures and were read by eye, 147 come from workbooks or databases. 35 source ids used, 35 in `sources.csv`, all with a URL and a file in `downloads/`.
 4. No documentation page or repository of the model builders and no internal file in `sources.csv` (0 hits).
 5. Both identities of step A1 hold (section 3). No leg was changed to match a balance.
-6. `git diff --check` on the commits: clean.
+6. `git diff --check` over the whole branch against `main`: clean. The first commit alone had trailing spaces in two script lines; the second commit removed them.

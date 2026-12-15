@@ -18,3 +18,4 @@
 - Next: household vehicle check, GDP scan, build_tables.py.
 - transport_legs.csv, transport_bottom_up.csv built, both identities hold (scripts/build_tables.py). Next: parameters.csv, firewood_check.csv, sources.csv, outputs, gates, pull request.
 - All tables, REPORT, GAPS and CHANGES written. Gates 2 to 5 pass. Next: gate 1 and 6, commit, push, draft pull request, then the pull request number in REPORT (second commit).
+- Committed, pushed, draft pull request #41 opened. Second commit: number in REPORT, trailing spaces in two scripts. Done.

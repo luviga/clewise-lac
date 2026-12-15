@@ -34,7 +34,7 @@ for y, f in files():
     ur = next((low[c] for c in ('ur', 'area') if c in low), None)
     rel = next((c for c in df.columns if pl(lab[c] or '').startswith('relacion') or c.lower() in ('rela_j',)), None)
     print(y, os.path.basename(f), len(df), cand, [lab[c] for c in cand], 'w', w, 'ur', ur, m.variable_value_labels.get(ur), 'rel', rel, (m.variable_value_labels.get(rel) or {}).get(1.0))
-    if not cand or not w or not rel: 
+    if not cand or not w or not rel:
         print('   candidates:', [c for c in df.columns if re.search('fact|pond|fexp|area|domin', pl(c + ' ' + str(lab[c])))][:15]); continue
     c = cand[0]; vl = m.variable_value_labels[c]; h = df[df[rel] == 1]
     for a, q in (('total', None), ('urban', 1), ('rural', 2)):

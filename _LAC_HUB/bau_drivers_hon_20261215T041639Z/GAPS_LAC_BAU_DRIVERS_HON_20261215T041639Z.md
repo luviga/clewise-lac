@@ -17,7 +17,7 @@
 13. 2020 has no survey wave with cooking fuel. 2012 to 2017 have no public database file; 2013 and 2016 come from an ECLAC table of the institute's data.
 14. Firewood use has no low and high here. Candidates for the regional run are listed below.
 15. For 2020 the diesel under unspecified transport is counted as road (134 kBEP against 3,806).
-16. Commits. The brief asks for one commit and for the pull request number in REPORT. The number exists only after the pull request is opened, so it is added in a second small commit.
+16. Commits. The brief asks for one commit and for the pull request number in REPORT. The number exists only after the pull request is opened and a force push is not allowed, so a second small commit adds it. The same commit removes trailing spaces in two script lines that the whitespace check had flagged.
 
 ## Leads for the regional run
 
