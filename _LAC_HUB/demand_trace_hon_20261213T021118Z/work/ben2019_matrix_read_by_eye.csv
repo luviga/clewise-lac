@@ -1,0 +1,48 @@
+year,pdf_page,row,column,value_printed,value
+2019,90,Exportación,ELECTRICIDAD,334.5,334.5
+2019,90,Exportación,GLP,"1,890.7",1890.7
+2019,90,Exportación,GASOLINAS,88.9,88.9
+2019,90,Exportación,DIESEL,149.8,149.8
+2019,90,Exportación,FUEL OIL,10.1,10.1
+2019,90,Centrales Electricas,ELECTRICIDAD,"5,639.9",5639.9
+2019,90,Auto Productores,ELECTRICIDAD,887.5,887.5
+2019,90,Consumo Propio,ELECTRICIDAD,22.0,22.0
+2019,90,Pérdidas,ELECTRICIDAD,"1,958.0",1958.0
+2019,90,Transporte,GLP,52.9,52.9
+2019,90,Transporte,GASOLINAS,"5,219.1",5219.1
+2019,90,Transporte,KEROSENE - AV JET,423.8,423.8
+2019,90,Transporte,DIESEL,"4,854.1",4854.1
+2019,90,Transporte,FUEL OIL,0.0,0.0
+2019,90,Industria,ELECTRICIDAD,"1,420.5",1420.5
+2019,90,Industria,GLP,169.0,169.0
+2019,90,Industria,GASOLINAS,84.9,84.9
+2019,90,Industria,KEROSENE - AV JET,3.1,3.1
+2019,90,Industria,DIESEL,803.2,803.2
+2019,90,Industria,FUEL OIL,508.4,508.4
+2019,90,Industria,COQUE,745.6,745.6
+2019,90,Industria,LEÑA,659.5,659.5
+2019,90,Industria,BAGAZO,395.1,395.1
+2019,90,Residencial,ELECTRICIDAD,"1,638.8",1638.8
+2019,90,Residencial,GLP,378.9,378.9
+2019,90,Residencial,KEROSENE - AV JET,136.9,136.9
+2019,90,Residencial,DIESEL,0.0,0.0
+2019,90,Residencial,FUEL OIL,0.0,0.0
+2019,90,Residencial,CARBON VEGETAL,2.0,2.0
+2019,90,Residencial,LEÑA,"9,841.5",9841.5
+2019,90,Comercial & Servicios Publicos,ELECTRICIDAD,"1,434.2",1434.2
+2019,90,Comercial & Servicios Publicos,GLP,480.2,480.2
+2019,90,Comercial & Servicios Publicos,GASOLINAS,16.8,16.8
+2019,90,Comercial & Servicios Publicos,KEROSENE - AV JET,0.0,0.0
+2019,90,Comercial & Servicios Publicos,DIESEL,105.0,105.0
+2019,90,Comercial & Servicios Publicos,FUEL OIL,0.0,0.0
+2019,90,Comercial & Servicios Publicos,LEÑA,570.7,570.7
+2019,90,Agro/Pesca/Mineras,GLP,4.5,4.5
+2019,90,Agro/Pesca/Mineras,GASOLINAS,7.2,7.2
+2019,90,Agro/Pesca/Mineras,KEROSENE - AV JET,0.0,0.0
+2019,90,Agro/Pesca/Mineras,DIESEL,356.7,356.7
+2019,90,Agro/Pesca/Mineras,FUEL OIL,1.2,1.2
+2019,90,Construccion & Otros,GLP,0.0,0.0
+2019,90,Construccion & Otros,GASOLINAS,2.0,2.0
+2019,90,Construccion & Otros,KEROSENE - AV JET,0.0,0.0
+2019,90,Construccion & Otros,DIESEL,130.1,130.1
+2019,90,Construccion & Otros,FUEL OIL,0.0,0.0

@@ -1,0 +1,275 @@
+item,file,sheet,year,model_value,official_value,source_id,difference,use_in_model,note
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2019,3.87,2.6,HON-BCH-BE2025,diff +1.27,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),"flat 3.5 from 2021; 2019 and 2020 (3.87, -1.52) are not Honduras"
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2020,-1.52,-8.9653,HON-BCH-BE2025,diff +7.45,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),"flat 3.5 from 2021; 2019 and 2020 (3.87, -1.52) are not Honduras"
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2021,3.5,12.5655,HON-BCH-BE2025,diff -9.07,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2022,3.5,4.1437,HON-BCH-BE2025,diff -0.64,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2023,3.5,3.5756,HON-BCH-BE2025,diff -0.08,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2024,3.5,3.6327,HON-BCH-BE2025,diff -0.13,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2025,3.5,3.7511,HON-BCH-BE2025,diff -0.25,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2026,3.5,3.5,HON-BCH-PM2026,diff +0.00; inside the BCH range 3.0 to 4.0,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),official value is the midpoint of the BCH projection range 3.0 to 4.0
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2027,3.5,3.5,HON-BCH-PM2026,diff +0.00; inside the BCH range 3.0 to 4.0,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),official value is the midpoint of the BCH projection range 3.0 to 4.0
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2028,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2029,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2030,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2031,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2032,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2033,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2034,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2035,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2036,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2037,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2038,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2039,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2040,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2041,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2042,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2043,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2044,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2045,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2046,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2047,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2048,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2049,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+GDP growth (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2050,3.5,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2019,0.8203,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),"no source recorded or found; 2019-2023 values (0.82, 16.06, 5.25, 1.80, 0.63) look fitted to a series, 2024-2050 a straight line to 0.296"
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2020,16.0616,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2021,5.2484,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2022,1.7973,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2023,0.6268,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2024,0.6176,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2025,0.6073,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2026,0.597,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2027,0.5865,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2028,0.5752,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2029,0.5631,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2030,0.5504,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2031,0.5377,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2032,0.525,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2033,0.5123,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2034,0.4995,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2035,0.4868,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2036,0.4741,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2037,0.4614,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2038,0.4487,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2039,0.436,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2040,0.4233,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2041,0.4106,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2042,0.3978,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2043,0.3851,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2044,0.3724,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2045,0.3597,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2046,0.347,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2047,0.3343,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2048,0.3216,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2049,0.3089,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+passenger elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2050,0.2962,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2019,0.8203,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),"no source recorded or found; 2019-2023 values (0.82, 16.06, 5.25, 1.80, 0.63) look fitted to a series, 2024-2050 a straight line to 0.296"
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2020,16.0616,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2021,5.2484,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2022,1.7973,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2023,0.6268,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2024,0.6176,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2025,0.6073,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2026,0.597,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2027,0.5865,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2028,0.5752,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2029,0.5631,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2030,0.5504,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2031,0.5377,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2032,0.525,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2033,0.5123,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2034,0.4995,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2035,0.4868,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2036,0.4741,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2037,0.4614,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2038,0.4487,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2039,0.436,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2040,0.4233,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2041,0.4106,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2042,0.3978,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2043,0.3851,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2044,0.3724,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2045,0.3597,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2046,0.347,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2047,0.3343,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2048,0.3216,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2049,0.3089,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+freight elasticity,A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2050,0.2962,,,,drives the four transport demands (compiler: demand(y) = demand(y-1) x (1 + elasticity x GDP growth / 100)),
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2019,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2020,-25.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2021,15.4701,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2022,15.4701,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2023,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2024,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2025,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2026,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2027,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2028,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2029,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2030,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2031,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2032,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2033,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2034,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2035,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2036,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2037,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2038,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2039,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2040,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2041,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2042,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2043,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2044,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2045,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2046,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2047,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2048,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2049,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Passenger (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2050,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2019,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2020,-25.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2021,15.4701,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2022,15.4701,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2023,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2024,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2025,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2026,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2027,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2028,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2029,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2030,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2031,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2032,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2033,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2034,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2035,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2036,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2037,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2038,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2039,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2040,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2041,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2042,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2043,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2044,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2045,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2046,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2047,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2048,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2049,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+Variation_km_Freight (percent),A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,2050,0.0,,,,"changes km per vehicle used for vehicle costs and capacity, not the demand",
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2018,,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,"level 68004.0; identical GDP sheet in the CR, DR and GUA energy folders"
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2019,3.8674,2.6,HON-BCH-BE2025,diff +1.27,B1 runner divides cost results by it (results per GDP); no demand reads it,level 70634.0
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2020,-1.5191,-8.9653,HON-BCH-BE2025,diff +7.45,B1 runner divides cost results by it (results per GDP); no demand reads it,level 69561.0
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2021,3.5,12.5655,HON-BCH-BE2025,diff -9.07,B1 runner divides cost results by it (results per GDP); no demand reads it,level 71995.6
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2022,3.5,4.1437,HON-BCH-BE2025,diff -0.64,B1 runner divides cost results by it (results per GDP); no demand reads it,level 74515.5
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2023,3.5,3.5756,HON-BCH-BE2025,diff -0.08,B1 runner divides cost results by it (results per GDP); no demand reads it,level 77123.5
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2024,3.5,3.6327,HON-BCH-BE2025,diff -0.13,B1 runner divides cost results by it (results per GDP); no demand reads it,level 79822.8
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2025,3.5,3.7511,HON-BCH-BE2025,diff -0.25,B1 runner divides cost results by it (results per GDP); no demand reads it,level 82616.6
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2026,3.5,3.5,HON-BCH-PM2026,diff -0.00; inside the BCH range 3.0 to 4.0,B1 runner divides cost results by it (results per GDP); no demand reads it,level 85508.2
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2027,3.5,3.5,HON-BCH-PM2026,diff -0.00; inside the BCH range 3.0 to 4.0,B1 runner divides cost results by it (results per GDP); no demand reads it,level 88501.0
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2028,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 91598.6
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2029,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 94804.5
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2030,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 98122.7
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2031,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 101557.0
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2032,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 105111.4
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2033,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 108790.3
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2034,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 112598.0
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2035,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 116538.9
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2036,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 120617.8
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2037,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 124839.4
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2038,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 129208.8
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2039,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 133731.1
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2040,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 138411.7
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2041,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 143256.1
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2042,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 148270.1
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2043,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 153459.5
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2044,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 158830.6
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2045,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 164389.7
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2046,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 170143.3
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2047,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 176098.3
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2048,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 182261.8
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2049,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 188640.9
+GDP level (unit not recorded) and its growth (percent),_GDP_Ref.xlsx,GDP,2050,3.5,,,,B1 runner divides cost results by it (results per GDP); no demand reads it,level 195243.4
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2019,"e_Passenger 2.4, e_Freight 1.8",,,,not read by any Honduras energy script,
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2020,"e_Passenger -6.2, e_Freight -3.6",,,,not read by any Honduras energy script,
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2021,"e_Passenger 1.6, e_Freight 1.1",,,,not read by any Honduras energy script,
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2022,"e_Passenger 1.6, e_Freight 1.1",,,,not read by any Honduras energy script,
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2023,"e_Passenger 1.6, e_Freight 1.1",,,,not read by any Honduras energy script,
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2024,"e_Passenger 1.6, e_Freight 1.1",,,,not read by any Honduras energy script,
+_GDP_Ref Elasticities,_GDP_Ref.xlsx,Elasticities,2050,"e_Passenger 0.8, e_Freight 1.0",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2018,"i_NT_elec 569.6922011940475, i_NT_fossil 617.8477228927711",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2019,"i_NT_elec 572.0953503978254, i_NT_fossil 726.6615233626865",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2020,"i_NT_elec 565.7144974914105, i_NT_fossil 757.1376149652823",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2021,"i_NT_elec 560.6923498361303, i_NT_fossil 749.2415583493182",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2022,"i_NT_elec 560.6923498361303, i_NT_fossil 749.2415583493182",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2023,"i_NT_elec 560.6923498361303, i_NT_fossil 749.2415583493182",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2024,"i_NT_elec 560.6923498361303, i_NT_fossil 749.2415583493182",,,,not read by any Honduras energy script,
+_GDP_Ref Intensities,_GDP_Ref.xlsx,Intensities,2050,"i_NT_elec 392.4949213732243, i_NT_fossil 497.92920331860444",,,,not read by any Honduras energy script,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2018,,,,,"side sheet; the compiler drops it, no demand reads it",row source note says Project database
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2018,9792850.0,9012229.0,HON-INE-PROY2013-2050,diff +780621.00,side sheet; not used,"model value equals the UN World Population Prospects 2022 estimate to the person (origin of the side sheet, not an official national figure)"
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2019,2.653,2.6,HON-BCH-BE2025,diff +0.05,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2019,9958829.0,9158345.0,HON-INE-PROY2013-2050,diff +800484.00,side sheet; not used,"model value equals the UN World Population Prospects 2022 estimate to the person (origin of the side sheet, not an official national figure)"
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2020,-8.9648,-8.9653,HON-BCH-BE2025,diff +0.00,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2020,10121763.0,9304380.0,HON-INE-PROY2013-2050,diff +817383.00,side sheet; not used,"model value equals the UN World Population Prospects 2022 estimate to the person (origin of the side sheet, not an official national figure)"
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2021,8.1523,12.5655,HON-BCH-BE2025,diff -4.41,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2021,10278345.0,9450711.0,HON-INE-PROY2013-2050,diff +827634.00,side sheet; not used,"model value equals the UN World Population Prospects 2022 estimate to the person (origin of the side sheet, not an official national figure)"
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2022,2.999,4.1437,HON-BCH-BE2025,diff -1.14,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2022,10432860.0,9597739.0,HON-INE-PROY2013-2050,diff +835121.00,side sheet; not used,"model value equals the UN World Population Prospects 2022 estimate to the person (origin of the side sheet, not an official national figure)"
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2023,3.021,3.5756,HON-BCH-BE2025,diff -0.55,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2023,10560257.8571,9745149.0,HON-INE-PROY2013-2050,diff +815108.86,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2024,3.4267,3.6327,HON-BCH-BE2025,diff -0.21,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2024,10687655.7143,9892632.0,HON-INE-PROY2013-2050,diff +795023.71,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2025,3.7647,3.7511,HON-BCH-BE2025,diff +0.01,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2025,10815053.5714,10039862.0,HON-INE-PROY2013-2050,diff +775191.57,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2026,3.7647,3.5,HON-BCH-PM2026,diff +0.26; inside the BCH range 3.0 to 4.0,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2026,10942451.4286,10186738.0,HON-INE-PROY2013-2050,diff +755713.43,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2027,3.7647,3.5,HON-BCH-PM2026,diff +0.26; inside the BCH range 3.0 to 4.0,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2027,11069849.2857,10333151.0,HON-INE-PROY2013-2050,diff +736698.29,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2028,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2028,11197247.1429,10478798.0,HON-INE-PROY2013-2050,diff +718449.14,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2029,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2029,11324645.0,10623391.0,HON-INE-PROY2013-2050,diff +701254.00,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2030,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2030,11452042.8571,10766670.0,HON-INE-PROY2013-2050,diff +685372.86,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2031,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2031,11579440.7143,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2032,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2032,11706838.5714,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2033,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2033,11834236.4286,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2034,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2034,11961634.2857,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2035,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2035,12089032.1429,11464062.0,HON-INE-PROY2013-2050,diff +624970.14,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2036,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2036,12216430.0,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2037,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2037,12343827.8571,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2038,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2038,12471225.7143,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2039,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2039,12598623.5714,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2040,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2040,12726021.4286,12121153.0,HON-INE-PROY2013-2050,diff +604868.43,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2041,3.7647,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2041,12853419.2857,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2042,0.0,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2042,12980817.1429,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2043,2.0276,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2043,13108215.0,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2044,1.9873,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2044,13235612.8571,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2045,1.9486,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2045,13363010.7143,12733685.0,HON-INE-PROY2013-2050,diff +629325.71,side sheet; not used,
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2046,1.9113,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2046,13490408.5714,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2047,1.8755,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2047,13617806.4286,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2048,1.8409,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2048,13745204.2857,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2049,1.8077,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2049,13872602.1429,,,,side sheet; not used,INE prints no value for years between its five-year steps after 2030
+growth_formula GDP change (percent),A1_Outputs/A-O_Demand.xlsx,growth_formula,2050,1.7756,,,,"side sheet; the compiler drops it, no demand reads it",
+growth_formula population (persons),A1_Outputs/A-O_Demand.xlsx,growth_formula,2050,14000000.0,13300468.0,HON-INE-PROY2013-2050,diff +699532.00,side sheet; not used,
