@@ -1,0 +1,49 @@
+fuel,year,PJ_model_compiled_activity,PJ_model_legs_2018_fleet_x_km,PJ_chosen_legs,PJ_balance,balance_factor,balance_source_id,page_or_table,diff_model_PJ,diff_model_pct,diff_chosen_PJ,diff_chosen_pct,note
+diesel,2018,29.73,30.1,31.82,42.11,1005.8 ktep x 41.868 GJ per tep,DR-BNEU-T5,PDF p.15 Cuadro 2.7,-12.38,-29.4,-10.29,-24.4,
+gasoline,2018,41.15,41.61,56.82,44.53,1063.5 ktep x 41.868 GJ per tep,DR-BNEU-T5,PDF p.14 Cuadro 2.6,-3.37,-7.6,12.29,27.6,
+LPG,2018,14.32,13.12,13.2,20.64,493.0 ktep x 41.868 GJ per tep,DR-BNEU-T5,PDF p.15 Cuadro 2.8,-6.32,-30.6,-7.44,-36.0,
+natural gas,2018,0.67,0.68,0.39,0.73,17.4 ktep x 41.868 GJ per tep,DR-BNEU-T5,PDF p.16 Cuadro 2.9,-0.05,-7.5,-0.34,-46.4,
+electricity,2018,0.21,0.11,0.0,0.0004,0.01 ktep x 41.868 GJ per tep,DR-BNEU-T5,PDF p.16 Cuadro 2.9 (electricity),,,,,
+"oil products, all road",2018,85.21,84.83,101.84,101.58,"terajoules as printed, no conversion",UNSD-EB2019,PDF p.43,-16.37,-16.1,0.26,0.3,"international check; printed: Road 101,580"
+"natural gas, road (UN)",2018,0.67,0.68,0.39,0.652,"terajoules as printed, no conversion",UNSD-EB2019,PDF p.43,0.02,3.3,-0.26,-40.1,international check
+diesel,2019,31.0,,33.4,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+gasoline,2019,42.83,,60.45,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+LPG,2019,14.98,,13.82,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+natural gas,2019,0.65,,0.41,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+electricity,2019,0.22,,0.0,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+"oil products, all road",2019,88.81,,107.67,106.514,"terajoules as printed, no conversion",UNSD-EB2020,PDF p.43,-17.7,-16.6,1.15,1.1,"international check; printed: Road 106,514"
+"natural gas, road (UN)",2019,0.65,,0.41,0.643,"terajoules as printed, no conversion",UNSD-EB2020,PDF p.43,0.01,1.1,-0.23,-35.9,international check
+diesel,2020,28.66,,34.64,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+gasoline,2020,39.6,,63.17,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+LPG,2020,13.85,,14.31,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+natural gas,2020,0.57,,0.43,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+electricity,2020,0.18,,0.0,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+"oil products, all road",2020,82.1,,112.12,96.042,"terajoules as printed, no conversion",UNSD-EB2021,PDF p.43,-13.94,-14.5,16.08,16.7,"international check; printed: Road 96,042"
+"natural gas, road (UN)",2020,0.57,,0.43,0.743,"terajoules as printed, no conversion",UNSD-EB2021,PDF p.43,-0.17,-22.8,-0.31,-42.3,international check
+diesel,2021,32.35,,36.35,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+gasoline,2021,44.71,,67.16,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+LPG,2021,15.63,,15.04,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+natural gas,2021,0.65,,0.45,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+electricity,2021,0.2,,0.0,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+"oil products, all road",2021,92.69,,118.56,112.321,"terajoules as printed, no conversion",UNSD-EB2022,PDF p.43,-19.63,-17.5,6.24,5.6,"international check; printed: Road 90,928 plus Transport, n.e.s 21,393"
+"natural gas, road (UN)",2021,0.65,,0.45,0.588,"terajoules as printed, no conversion",UNSD-EB2022,PDF p.43,0.06,10.1,-0.14,-23.1,international check
+diesel,2022,34.42,,38.08,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+gasoline,2022,47.56,,71.05,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+LPG,2022,16.63,,15.71,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+natural gas,2022,0.69,,0.47,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+electricity,2022,0.22,,0.0,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+"oil products, all road",2022,98.61,,124.84,114.371,"terajoules as printed, no conversion",UNSD-EB2023,PDF p.43,-15.76,-13.8,10.47,9.2,"international check; printed: Road 93,196 plus Transport, n.e.s 21,175"
+"natural gas, road (UN)",2022,0.69,,0.47,0.775,"terajoules as printed, no conversion",UNSD-EB2023,PDF p.43,-0.09,-11.1,-0.3,-39.2,international check
+diesel,2023,34.92,,40.21,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+gasoline,2023,48.26,,75.38,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+LPG,2023,16.88,,16.43,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+natural gas,2023,0.7,,0.49,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+electricity,2023,0.22,,0.0,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+"oil products, all road",2023,100.07,,132.03,115.636,"terajoules as printed, no conversion",UNSD-EB2023,PDF p.44,-15.57,-13.5,16.39,14.2,"international check; printed: Road 94,038 plus Transport, n.e.s 21,598"
+"natural gas, road (UN)",2023,0.7,,0.49,0.991,"terajoules as printed, no conversion",UNSD-EB2023,PDF p.44,-0.29,-29.5,-0.5,-50.7,international check
+diesel,2024,36.05,,42.62,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+gasoline,2024,49.82,,80.17,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+LPG,2024,17.42,,17.2,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+natural gas,2024,0.72,,0.51,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+electricity,2024,0.22,,0.0,,,,,,,,,balance by fuel not yet sourced: the report server of the CNE refuses scripted export (manual_downloads.csv)
+"oil products, all road",2024,103.29,,140.0,,,,,,,,,no balance for this year was opened

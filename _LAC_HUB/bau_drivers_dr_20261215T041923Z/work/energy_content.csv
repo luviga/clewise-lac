@@ -1,0 +1,6 @@
+fuel,tep_per_m3_implied,MJ_per_litre_or_m3
+gasoline,0.7803,32.6678
+diesel,0.8749,36.6286
+LPG,0.5852,24.5011
+natural gas,0.8307,34.781
+electricity,nan,3.6
