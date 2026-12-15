@@ -1,0 +1,39 @@
+code,year,model_pj,official_pj,printed,source_id,locator,difference_pj,result
+E5AGRPURDSL,2022,1.1626,1.16264,"1,162.64 TJ",CR-BEN2022,"PDF p.57 matrix row 35 Agro, Pesca, Mineria, column Diesel",-0.0,match
+E5AGRPURGSL,2022,0.3119,0.31028,310.28 TJ,CR-BEN2022,"PDF p.57 matrix row 35, column Gasolina Regular",0.0016,match
+E5AGRKJF,2022,0.1711,0.17112,171.12 TJ,CR-BEN2022,"PDF p.57 matrix row 35, column Jet Fuel",-0.0,match
+E5AGRDSL,2022,0.0,0.0,0.00 TJ,CR-BEN2022,PDF p.57 matrix row 35 (no biodiesel blend in the balance),0.0,match
+E5AGRELE,2022,0.0,0.0,0.00 TJ,CR-BEN2022,"PDF p.57 matrix row 35, column Electricidad",0.0,match
+E5AGRLPG,2022,0.0,0.0,0.00 TJ,CR-BEN2022,"PDF p.57 matrix row 35, column GLP",0.0,match
+E5COMPURDSL,2022,0.4063,0.40633,406.33 TJ,CR-BEN2022,"PDF p.57 matrix row 32 Comercio y Servicio (incl serv publicos), column Diesel",-0.0,match
+E5COMELE,2022,11.923,11.92345,"11,923.45 TJ",CR-BEN2022,"PDF p.57 matrix row 32, column Electricidad (3 312.069 GWh on PDF p.39)",-0.0005,match
+E5COMFOI,2022,0.1542,0.15416,154.16 TJ,CR-BEN2022,"PDF p.57 matrix row 32, column Fuel Oil",0.0,match
+E5COMPURGSL,2022,0.0008,0.0008,0.03 + 0.77 TJ,CR-BEN2022,"PDF p.57 matrix row 32, columns Gasolina Regular and Gasolina Super",0.0,match
+E5COMLPG,2022,1.7565,1.75654,"1,756.54 TJ",CR-BEN2022,"PDF p.57 matrix row 32, column GLP",-0.0,match
+E5COMFIR,2022,0.0,0.0,0.00 TJ,CR-BEN2022,"PDF p.57 matrix row 32, column Lena",0.0,match
+E5INDPURDSL,2022,2.3338,2.33376,"2,333.76 TJ",CR-BEN2022,"PDF p.57 matrix row 34 Industria, column Diesel",0.0,match
+E5INDDSL,2022,0.0,0.0,0.00 TJ,CR-BEN2022,PDF p.57 matrix row 34 (no biodiesel blend in the balance),0.0,match
+E5INDELE,2022,11.1952,11.19523,"11,195.23 TJ",CR-BEN2022,"PDF p.57 matrix row 34, column Electricidad (3 109.786 GWh on PDF p.39)",-0.0,match
+E5INDFOI,2022,3.18,3.17099,"3,170.99 TJ",CR-BEN2022,"PDF p.57 matrix row 34, column Fuel Oil",0.009,match
+E5INDPURGSL,2022,0.0011,0.00111,0.25 + 0.86 TJ,CR-BEN2022,"PDF p.57 matrix row 34, columns Gasolina Regular and Gasolina Super",-0.0,match
+E5INDGSL,2022,0.0,0.0,0.00 TJ,CR-BEN2022,PDF p.57 matrix row 34 (no ethanol blend sold to industry),0.0,match
+E5INDHYD,2022,0.0,0.0,0.00 TJ,CR-BEN2022,PDF p.57 matrix (no hydrogen column),0.0,match
+E5INDCOK,2022,3.713,3.71316,"3,713.16 TJ",CR-BEN2022,"PDF p.57 matrix row 34, column Coque Petroleo",-0.0002,match
+E5INDLPG,2022,3.4098,3.40975,"3,409.75 TJ",CR-BEN2022,"PDF p.57 matrix row 34, column GLP",0.0001,match
+E5INDSUG,2022,9.6046,9.60458,"9,604.58 TJ",CR-BEN2022,"PDF p.57 matrix row 34, column Bagazo de Cana",0.0,match
+E5INDBMS,2022,3.9901,3.99006,"339.44 + 2,832.82 + 817.80 TJ",CR-BEN2022,"PDF p.57 matrix row 34, columns Cascarilla Cafe, Otros residuos vegetales, Residuos Industriales",0.0,match
+E5INDCOA,2022,0.0067,0.00667,6.67 TJ,CR-BEN2022,"PDF p.57 matrix row 34, column Carbon Mineral",0.0,match
+E5INDIWA,2022,0.0,0.0,0.00 TJ,CR-BEN2022,PDF p.57 matrix row 34 (industrial waste counted in E5INDBMS),0.0,match
+E5RESELE,2022,15.221,15.22121,"15,221.21 TJ",CR-BEN2022,"PDF p.57 matrix row 32 Residencial, column Electricidad (4 228.113 GWh on PDF p.39)",-0.0002,match
+E5RESLPG,2022,3.719,3.71973,"3,719.73 TJ",CR-BEN2022,"PDF p.57 matrix row 32 Residencial, column GLP",-0.0007,match
+E5EXPFIR,2022,0.0,0.00023,0.23 TJ,CR-BEN2022,"PDF p.57 matrix row 3 Exportacion, column Lena",-0.0002,match
+E5PUBELE,2022,0.0,0.0,0.00 TJ,CR-BEN2022,PDF p.57 matrix (public services are inside row 32 Comercio y Servicio),0.0,match
+E5TMADSL,2022,0.1015,0.10153,101.53 TJ,CR-BEN2022,"PDF p.57 matrix row 33-d Acuatico, column Diesel",-0.0,match
+E5TAEJTF,2022,0.8376,10.65272,"10,652.72 TJ",CR-BEN2022,"PDF p.57 matrix row 33-b Aereo, column Jet Fuel",-9.8151,no match
+E5TAEAVG,2022,0.0027,0.03498,34.98 TJ,CR-BEN2022,"PDF p.57 matrix row 33-b Aereo, column Av-Gas",-0.0323,match
+E5EXPELE,2021,5.9082,5.908158,"1 641 154,91 MWh",CR-CENCE2021,"PDF p.27 Intercambio Regional, TOTAL Exportacion",0.0,match
+E5EXPELE,2022,4.9925,4.992525,"1 386 812,48 MWh",CR-CENCE2022,"PDF p.28 Intercambio Regional, TOTAL Exportacion",-0.0,match
+E5EXPELE,2023,1.5611,1.561057,"433,626.92 MWh",CR-CENCE2023,"PDF p.26 Intercambio Regional, TOTAL Exportacion",0.0,match
+E5EXPELE,2024,3.0401,3.040186,"844.496,01 MWh",CR-CENCE2024,"PDF p.24 Intercambio Regional, TOTAL Exportacion",-0.0001,match
+E5COMELE+E5INDELE+E5RESELE,2021,35.807,36.8604,10 239 GWh,CR-ICE-PEG2024,"PDF p.77 Table 6.2 Ventas SEN, Energia GWh, Media",-1.0534,no match
+E5COMELE+E5INDELE+E5RESELE,2022,38.3392,38.3184,10 644 GWh,CR-ICE-PEG2024,"PDF p.77 Table 6.2 Ventas SEN, Energia GWh, Media",0.0208,match
