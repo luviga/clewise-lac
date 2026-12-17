@@ -1,0 +1,89 @@
+year,vehicle_class,fuel,pj_model_legs,pj_chosen_legs
+2021,Microbuses,diesel,2.2974,1.6024
+2021,Microbuses,LPG,0.0,0.0005
+2021,Buses,diesel,0.6759,4.4183
+2021,Taxis,diesel,0.9148,0.4211
+2021,Taxis,gasoline,1.1484,0.7244
+2021,Taxis,electricity,0.0108,0.0002
+2021,Motorcycles,gasoline,4.036,3.8608
+2021,Motorcycles,electricity,0.0021,0.0003
+2021,Sedans,diesel,0.6667,2.3176
+2021,Sedans,gasoline,19.0867,20.4801
+2021,Sedans,LPG,0.4408,0.0937
+2021,Sedans,electricity,0.02,0.0073
+2021,SUVs,diesel,6.3211,0.9083
+2021,SUVs,gasoline,12.0792,8.0262
+2021,SUVs,LPG,0.3239,0.0182
+2021,SUVs,electricity,0.0132,0.0028
+2021,Heavy freight,diesel,17.6364,16.8539
+2021,Heavy freight,LPG,0.0,0.001
+2021,Light freight,diesel,13.136,7.107
+2021,Light freight,gasoline,4.3435,3.088
+2021,Light freight,LPG,0.1085,0.0243
+2021,Light freight,electricity,0.0,0.0001
+2022,Microbuses,diesel,2.2824,1.5962
+2022,Microbuses,LPG,0.0,0.0005
+2022,Buses,diesel,0.6718,4.4012
+2022,Taxis,diesel,0.9092,0.4115
+2022,Taxis,gasoline,1.1353,0.7078
+2022,Taxis,electricity,0.0108,0.0002
+2022,Motorcycles,gasoline,4.2179,4.4602
+2022,Motorcycles,electricity,0.0022,0.0004
+2022,Sedans,diesel,0.7009,2.4518
+2022,Sedans,gasoline,19.9418,21.6658
+2022,Sedans,LPG,0.4662,0.0992
+2022,Sedans,electricity,0.0205,0.0077
+2022,SUVs,diesel,6.6434,0.9608
+2022,SUVs,gasoline,12.627,8.4909
+2022,SUVs,LPG,0.3425,0.0192
+2022,SUVs,electricity,0.0134,0.003
+2022,Heavy freight,diesel,18.9428,17.8044
+2022,Heavy freight,LPG,0.0,0.0011
+2022,Light freight,diesel,14.1089,7.6959
+2022,Light freight,gasoline,4.6403,3.3439
+2022,Light freight,LPG,0.1085,0.0263
+2022,Light freight,electricity,0.0,0.0001
+2023,Microbuses,diesel,2.2688,1.5835
+2023,Microbuses,LPG,0.0,0.0005
+2023,Buses,diesel,0.6677,4.3662
+2023,Taxis,diesel,0.9037,0.4075
+2023,Taxis,gasoline,1.1224,0.701
+2023,Taxis,electricity,0.0108,0.0002
+2023,Motorcycles,gasoline,4.1702,4.4495
+2023,Motorcycles,electricity,0.0022,0.0004
+2023,Sedans,diesel,0.6966,2.4463
+2023,Sedans,gasoline,19.7166,21.6176
+2023,Sedans,LPG,0.4666,0.0989
+2023,Sedans,electricity,0.0203,0.0077
+2023,SUVs,diesel,6.6035,0.9587
+2023,SUVs,gasoline,12.4842,8.472
+2023,SUVs,LPG,0.3427,0.0192
+2023,SUVs,electricity,0.0133,0.0029
+2023,Heavy freight,diesel,18.8286,17.7737
+2023,Heavy freight,LPG,0.0,0.0011
+2023,Light freight,diesel,14.0239,7.6739
+2023,Light freight,gasoline,4.5877,3.3344
+2023,Light freight,LPG,0.1085,0.0262
+2023,Light freight,electricity,0.0,0.0001
+2024,Microbuses,diesel,2.2616,1.6918
+2024,Microbuses,LPG,0.0,0.0005
+2024,Buses,diesel,0.6656,4.6648
+2024,Taxis,diesel,0.9005,0.379
+2024,Taxis,gasoline,1.1125,0.652
+2024,Taxis,electricity,0.0108,0.0002
+2024,Motorcycles,gasoline,4.2503,4.974
+2024,Motorcycles,electricity,0.0022,0.0004
+2024,Sedans,diesel,0.7138,2.6299
+2024,Sedans,gasoline,20.0955,23.24
+2024,Sedans,LPG,0.4812,0.1064
+2024,Sedans,electricity,0.0206,0.0083
+2024,SUVs,diesel,6.7665,1.0307
+2024,SUVs,gasoline,12.7245,9.1078
+2024,SUVs,LPG,0.3536,0.0206
+2024,SUVs,electricity,0.0134,0.0032
+2024,Heavy freight,diesel,19.2318,18.474
+2024,Heavy freight,LPG,0.0,0.0011
+2024,Light freight,diesel,14.3238,8.2661
+2024,Light freight,gasoline,4.6614,3.5917
+2024,Light freight,LPG,0.1096,0.0283
+2024,Light freight,electricity,0.0,0.0001

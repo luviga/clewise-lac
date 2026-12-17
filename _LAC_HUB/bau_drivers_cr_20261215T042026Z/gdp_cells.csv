@@ -1,0 +1,6 @@
+file,sheet,holds,read_by,replaced_by
+A2_Extra_Inputs/A-Xtra_Projections.xlsx,Projections,"column Variation_GDP 2022 to 2050, with e_Passenger, e_Freight and e_Public","A2_Compiler_CostaRica.py, the four transport demands","parameters.csv, real GDP growth 2022 to 2050"
+_GDP_Ref.xlsx,GDP,GDP level 2018 to 2050 and growth; not Costa Rica data,"B1_Base_Scenarios_Adj_Parallel_CostaRica.py, only to divide cost results by GDP",the same growth series applied to a Costa Rica GDP level; the level was not part of this job
+_GDP_Ref.xlsx,Elasticities and Intensities,elasticities 2019 to 2024 and electricity and fossil intensities,not read by the A2 compiler or the B1 runner,none needed
+A2_Extra_Inputs/NDC_CR_20250623.xlsx,Projections,a copy of the columns of A-Xtra_Projections.xlsx,no script of the model names this file,same as A-Xtra_Projections.xlsx if it is kept
+A1_Outputs/A-O_Demand.xlsx,Demand_Projection,no GDP value; the projection mode of four rows names GDP coupling,A2_Compiler_CostaRica.py,no change

@@ -1,0 +1,666 @@
+table,row,source_id,page,printed,found
+parameters.csv,2,CR-MH-MFMP2026S,PDF p.63 Grafico 20 a,"8,2",yes
+parameters.csv,3,CR-MH-MFMP2026S,PDF p.63 Grafico 20 a,"5,5",yes
+parameters.csv,4,CR-MH-MFMP2026S,PDF p.63 Grafico 20 a,"4,8",yes
+parameters.csv,5,CR-MH-MFMP2026S,PDF p.63 Grafico 20 a,"4,1",yes
+parameters.csv,6,CR-MH-MFMP2026S,PDF p.63 Grafico 20 a,"4,6",yes
+parameters.csv,7,CR-BCCR-MA2025,PDF p.17,"4,1",yes
+parameters.csv,8,CR-BCCR-MA2025,PDF p.17,"4,6",yes
+parameters.csv,9,CR-BCCR-MA2025,PDF p.17,"3,7",yes
+parameters.csv,10,CR-BCCR-OCT2026,PDF p.1,"3,2",yes
+parameters.csv,11,CR-BCCR-OCT2026,PDF p.1,"3,3",yes
+parameters.csv,12,CR-BCCR-OCT2026,PDF p.1,"3,6",yes
+parameters.csv,13,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,6",yes
+parameters.csv,14,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,8",yes
+parameters.csv,15,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,7",yes
+parameters.csv,16,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,7",yes
+parameters.csv,17,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,4",yes
+parameters.csv,18,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,5",yes
+parameters.csv,19,CR-MH-MFMP2026S,PDF p.56 Cuadro 21,"3,5",yes
+parameters.csv,20,CR-MH-MFMP2026A,PDF p.82 Cuadro 36,3.5,yes
+parameters.csv,21,CR-MH-MFMP2026A,PDF p.82 Cuadro 36,3.6,yes
+parameters.csv,22,CR-MH-MFMP2026A,PDF p.82 Cuadro 36,3.7,yes
+parameters.csv,23,CR-MH-MFMP2026A,PDF p.82 Cuadro 36,3.9,yes
+parameters.csv,24,CR-MH-MFMP2026A,PDF p.82 Cuadro 36,4.0,yes
+parameters.csv,25,CR-MH-MFMP2026A,PDF p.82 Cuadro 36,4.0,yes
+parameters.csv,26,CR-INEC-POB,PDF p.43 Cuadro 3.11,5 077 667,yes
+parameters.csv,27,CR-INEC-POB,PDF p.43 Cuadro 3.11,5 104 907,yes
+parameters.csv,28,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 135 912,yes
+parameters.csv,29,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 164 860,yes
+parameters.csv,30,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 191 823,yes
+parameters.csv,31,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 217 295,yes
+parameters.csv,32,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 241 449,yes
+parameters.csv,33,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 263 912,yes
+parameters.csv,34,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 284 616,yes
+parameters.csv,35,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 303 115,yes
+parameters.csv,36,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 319 393,yes
+parameters.csv,37,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 334 186,yes
+parameters.csv,38,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 348 122,yes
+parameters.csv,39,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 361 936,yes
+parameters.csv,40,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 375 045,yes
+parameters.csv,41,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 387 338,yes
+parameters.csv,42,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 398 339,yes
+parameters.csv,43,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 407 991,yes
+parameters.csv,44,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 416 650,yes
+parameters.csv,45,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 423 898,yes
+parameters.csv,46,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 429 961,yes
+parameters.csv,47,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 434 572,yes
+parameters.csv,48,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 438 002,yes
+parameters.csv,49,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 439 639,yes
+parameters.csv,50,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 439 395,yes
+parameters.csv,51,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 436 984,yes
+parameters.csv,52,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 432 644,yes
+parameters.csv,53,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 426 003,yes
+parameters.csv,54,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 417 124,yes
+parameters.csv,55,CR-INEC-POB,PDF p.54 Cuadro 4.1,5 405 872,yes
+parameters.csv,56,CR-INEC-AE2122,PDF p.369 Cuadro 9.1,1 666 276,yes
+parameters.csv,57,CR-INEC-AE2122,PDF p.369 Cuadro 9.1,"3,09",yes
+parameters.csv,58,CR-INEC-AE2122,PDF p.369 Cuadro 9.1,1 734 039,yes
+parameters.csv,59,CR-INEC-AE2122,PDF p.369 Cuadro 9.1,"3,00",yes
+parameters.csv,60,CR-INEC-AE2223,PDF p.353 Cuadro 11.1,1 790 029,yes
+parameters.csv,61,CR-INEC-AE2223,PDF p.353 Cuadro 11.1,"2,94",yes
+parameters.csv,62,CR-INEC-AE2425,PDF p.464 Cuadro 11.1,1 821 955,yes
+parameters.csv,63,CR-INEC-AE2425,PDF p.464 Cuadro 11.1,"2,91",yes
+parameters.csv,64,CR-INEC-AE2425,PDF p.465 Cuadro 11.1,1 889 698,yes
+parameters.csv,65,CR-INEC-AE2425,PDF p.465 Cuadro 11.1,"2,8",yes
+parameters.csv,66,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,10 239,yes
+parameters.csv,67,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,4.9%,yes
+parameters.csv,68,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,10 644,yes
+parameters.csv,69,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,4.0%,yes
+parameters.csv,70,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,11 131,yes
+parameters.csv,71,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,4.6%,yes
+parameters.csv,72,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,11 437,yes
+parameters.csv,72,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,11 598,yes
+parameters.csv,72,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,11 762,yes
+parameters.csv,73,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.8%,yes
+parameters.csv,73,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,4.2%,yes
+parameters.csv,73,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,5.7%,yes
+parameters.csv,74,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,11 797,yes
+parameters.csv,74,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,11 991,yes
+parameters.csv,74,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 168,yes
+parameters.csv,75,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.2%,yes
+parameters.csv,75,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.4%,yes
+parameters.csv,75,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.4%,yes
+parameters.csv,76,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 146,yes
+parameters.csv,76,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 354,yes
+parameters.csv,76,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 540,yes
+parameters.csv,77,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.0%,yes
+parameters.csv,77,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.0%,yes
+parameters.csv,77,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.1%,yes
+parameters.csv,78,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 527,yes
+parameters.csv,78,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 672,yes
+parameters.csv,78,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 829,yes
+parameters.csv,79,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.1%,yes
+parameters.csv,79,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.6%,yes
+parameters.csv,79,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.3%,yes
+parameters.csv,80,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 763,yes
+parameters.csv,80,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 022,yes
+parameters.csv,80,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 268,yes
+parameters.csv,81,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.9%,yes
+parameters.csv,81,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.8%,yes
+parameters.csv,81,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.4%,yes
+parameters.csv,82,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,12 990,yes
+parameters.csv,82,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 366,yes
+parameters.csv,82,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 707,yes
+parameters.csv,83,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.8%,yes
+parameters.csv,83,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.6%,yes
+parameters.csv,83,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.3%,yes
+parameters.csv,84,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 197,yes
+parameters.csv,84,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 695,yes
+parameters.csv,84,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 144,yes
+parameters.csv,85,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.6%,yes
+parameters.csv,85,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.5%,yes
+parameters.csv,85,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.2%,yes
+parameters.csv,86,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 379,yes
+parameters.csv,86,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 011,yes
+parameters.csv,86,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 562,yes
+parameters.csv,87,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.4%,yes
+parameters.csv,87,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.3%,yes
+parameters.csv,87,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,3.0%,yes
+parameters.csv,88,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 544,yes
+parameters.csv,88,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 320,yes
+parameters.csv,88,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 972,yes
+parameters.csv,89,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.2%,yes
+parameters.csv,89,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.2%,yes
+parameters.csv,89,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.8%,yes
+parameters.csv,90,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 704,yes
+parameters.csv,90,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 621,yes
+parameters.csv,90,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,15 374,yes
+parameters.csv,91,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.2%,yes
+parameters.csv,91,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.1%,yes
+parameters.csv,91,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.7%,yes
+parameters.csv,92,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,13 864,yes
+parameters.csv,92,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 915,yes
+parameters.csv,92,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,15 760,yes
+parameters.csv,93,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.2%,yes
+parameters.csv,93,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.0%,yes
+parameters.csv,93,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.5%,yes
+parameters.csv,94,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 010,yes
+parameters.csv,94,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,15 196,yes
+parameters.csv,94,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,16 118,yes
+parameters.csv,95,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.1%,yes
+parameters.csv,95,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.9%,yes
+parameters.csv,95,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.3%,yes
+parameters.csv,96,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 143,yes
+parameters.csv,96,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,15 460,yes
+parameters.csv,96,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,16 458,yes
+parameters.csv,97,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.0%,yes
+parameters.csv,97,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.7%,yes
+parameters.csv,97,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,2.1%,yes
+parameters.csv,98,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 267,yes
+parameters.csv,98,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,15 705,yes
+parameters.csv,98,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,16 777,yes
+parameters.csv,99,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,0.9%,yes
+parameters.csv,99,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.6%,yes
+parameters.csv,99,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.9%,yes
+parameters.csv,100,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 369,yes
+parameters.csv,100,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,15 932,yes
+parameters.csv,100,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,17 057,yes
+parameters.csv,101,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,0.7%,yes
+parameters.csv,101,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.4%,yes
+parameters.csv,101,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.7%,yes
+parameters.csv,102,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 458,yes
+parameters.csv,102,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,16 139,yes
+parameters.csv,102,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,17 327,yes
+parameters.csv,103,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,0.6%,yes
+parameters.csv,103,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.3%,yes
+parameters.csv,103,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.6%,yes
+parameters.csv,104,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,14 544,yes
+parameters.csv,104,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,16 327,yes
+parameters.csv,104,CR-ICE-PEG2024,PDF p.77 Tabla 6.2,17 575,yes
+parameters.csv,105,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,0.6%,yes
+parameters.csv,105,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.2%,yes
+parameters.csv,105,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.4%,yes
+parameters.csv,106,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,0.6%,yes
+parameters.csv,106,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.2%,yes
+parameters.csv,106,CR-ICE-PEG2024,PDF p.78 Tabla 6.3,1.4%,yes
+parameters.csv,107,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,62 982,yes
+parameters.csv,108,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,62 982,yes
+parameters.csv,108,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,1 578 161,yes
+parameters.csv,109,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,722 245,yes
+parameters.csv,109,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,1 578 161,yes
+parameters.csv,110,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,784 883,yes
+parameters.csv,110,CR-INEC-AE1920,PDF p.361 Cuadro 11.6,1 578 161,yes
+parameters.csv,111,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,65 758,yes
+parameters.csv,112,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,65 758,yes
+parameters.csv,112,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,1 581 585,yes
+parameters.csv,113,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,745 012,yes
+parameters.csv,113,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,1 581 585,yes
+parameters.csv,114,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,763 433,yes
+parameters.csv,114,CR-INEC-AE2021,PDF p.386 Cuadro 11.6,1 581 585,yes
+parameters.csv,115,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,64 455,yes
+parameters.csv,116,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,64 455,yes
+parameters.csv,116,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,1 650 361,yes
+parameters.csv,117,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,794 770,yes
+parameters.csv,117,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,1 650 361,yes
+parameters.csv,118,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,782 001,yes
+parameters.csv,118,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,1 650 361,yes
+parameters.csv,119,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,59 796,yes
+parameters.csv,120,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,59 796,yes
+parameters.csv,120,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,1 722 602,yes
+parameters.csv,121,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,829 089,yes
+parameters.csv,121,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,1 722 602,yes
+parameters.csv,122,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,827 279,yes
+parameters.csv,122,CR-INEC-AE2122,PDF p.420 Cuadro 11.6,1 722 602,yes
+parameters.csv,123,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,54 413,yes
+parameters.csv,124,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,54 413,yes
+parameters.csv,124,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,1 778 254,yes
+parameters.csv,125,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,869 876,yes
+parameters.csv,125,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,1 778 254,yes
+parameters.csv,126,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,846 195,yes
+parameters.csv,126,CR-INEC-AE2324,PDF p.472 Cuadro 13.6,1 778 254,yes
+parameters.csv,127,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,45 820,yes
+parameters.csv,128,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,45 820,yes
+parameters.csv,128,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,1 808 710,yes
+parameters.csv,129,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,905 823,yes
+parameters.csv,129,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,1 808 710,yes
+parameters.csv,130,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,850 413,yes
+parameters.csv,130,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,1 808 710,yes
+parameters.csv,131,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,39 884,yes
+parameters.csv,132,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,39 884,yes
+parameters.csv,132,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,1 873 372,yes
+parameters.csv,133,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,967 356,yes
+parameters.csv,133,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,1 873 372,yes
+parameters.csv,134,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,858 433,yes
+parameters.csv,134,CR-INEC-AE2425,PDF p.525 Cuadro 13.6,1 873 372,yes
+parameters.csv,135,CR-SEPSE-RES2018,PDF p.89 Tabla 22,"195,88",yes
+parameters.csv,136,CR-DSE-RES2012,PDF p.65,"306,81",yes
+parameters.csv,137,CR-SEPSE-RES2018,PDF p.89 Tabla 22,"144,00",yes
+parameters.csv,138,CR-SEPSE-RES2018,PDF p.89 Tabla 22,"217,50",yes
+parameters.csv,139,CR-BEN2022,PDF p.43,3 708. 65,yes
+parameters.csv,139,CR-BEN2022,PDF p.43,204,yes
+parameters.csv,140,CR-DSE-RES2012,PDF p.66,"11,2",yes
+parameters.csv,141,CR-DSE-RES2012,PDF p.45,"9,1",yes
+parameters.csv,142,CR-SEPSE-RES2018,PDF p.87 Tabla 21,"1,15",yes
+parameters.csv,143,CR-BEN2018,sheet bal2018 cell D33,2453.82,yes
+parameters.csv,144,CR-BEN2022,PDF p.57 row 36,"3,708.65",yes
+parameters.csv,145,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+parameters.csv,145,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+parameters.csv,146,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+parameters.csv,146,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+parameters.csv,146,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+parameters.csv,146,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+parameters.csv,147,CR-BEN2022,PDF p.41 Tabla 4,56 626 646.75,yes
+parameters.csv,147,CR-BEN2022,PDF p.41 Tabla 4,1 446.56,yes
+transport_legs.csv,2,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,10 005,yes
+transport_legs.csv,3,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,306 160,yes
+transport_legs.csv,4,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,42 914,yes
+transport_legs.csv,5,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,207 131,yes
+transport_legs.csv,6,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,1 018 788,yes
+transport_legs.csv,6,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,6,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,7,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,1 018 788,yes
+transport_legs.csv,7,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,7,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,8,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,17 566,yes
+transport_legs.csv,8,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,8,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,8,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,8,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,9,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,17 566,yes
+transport_legs.csv,9,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,9,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,9,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,9,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,10,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,9 777,yes
+transport_legs.csv,11,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,353 689,yes
+transport_legs.csv,12,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,45 334,yes
+transport_legs.csv,13,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,224 295,yes
+transport_legs.csv,14,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,1 077 769,yes
+transport_legs.csv,14,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,14,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,15,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,1 077 769,yes
+transport_legs.csv,15,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,15,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,16,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,17 498,yes
+transport_legs.csv,16,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,16,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,16,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,16,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,17,CR-INEC-AE2122,PDF p.397 Cuadro 10.16,17 498,yes
+transport_legs.csv,17,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,17,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,17,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,17,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,18,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,9 682,yes
+transport_legs.csv,19,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,352 839,yes
+transport_legs.csv,20,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,45 256,yes
+transport_legs.csv,21,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,223 654,yes
+transport_legs.csv,22,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,1 075 375,yes
+transport_legs.csv,22,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,22,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,23,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,1 075 375,yes
+transport_legs.csv,23,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,23,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,24,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,17 359,yes
+transport_legs.csv,24,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,24,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,24,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,24,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,25,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,17 359,yes
+transport_legs.csv,25,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,25,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,25,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,25,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,26,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,9 005,yes
+transport_legs.csv,27,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,394 437,yes
+transport_legs.csv,28,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,47 039,yes
+transport_legs.csv,29,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,240 913,yes
+transport_legs.csv,30,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,1 156 078,yes
+transport_legs.csv,30,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,30,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,31,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,1 156 078,yes
+transport_legs.csv,31,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,31,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,32,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,18 546,yes
+transport_legs.csv,32,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,32,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,32,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,32,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,33,CR-INEC-AE2324,PDF p.433 Cuadro 12.18,18 546,yes
+transport_legs.csv,33,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,33,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,33,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,33,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,34,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,8 144,yes
+transport_legs.csv,35,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,423 834,yes
+transport_legs.csv,36,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,49 287,yes
+transport_legs.csv,37,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,249 739,yes
+transport_legs.csv,38,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,1 195 714,yes
+transport_legs.csv,38,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,38,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,39,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,1 195 714,yes
+transport_legs.csv,39,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,39,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,40,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,19 050,yes
+transport_legs.csv,40,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,40,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,40,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,40,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,41,CR-INEC-AE2425,PDF p.505 Cuadro 12.18,19 050,yes
+transport_legs.csv,41,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,41,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,41,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,41,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,42,CR-RTV-2021,PDF p.18,18.723,yes
+transport_legs.csv,43,CR-RTV-2021,PDF p.18,174.535,yes
+transport_legs.csv,44,CR-RTV-2021,PDF p.18,173.306,yes
+transport_legs.csv,45,CR-RTV-2021,PDF p.18,24.459,yes
+transport_legs.csv,45,CR-RTV-2021,PDF p.18,11.108,yes
+transport_legs.csv,46,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,47,CR-DSE-2013,PDF p.21 Cuadro 2,598523,yes
+transport_legs.csv,48,CR-DSE-2013,PDF p.21 Cuadro 2,203562,yes
+transport_legs.csv,49,CR-DSE-2013,PDF p.21 Cuadro 2,11662,yes
+transport_legs.csv,50,CR-DSE-2013,PDF p.21 Cuadro 2,238138,yes
+transport_legs.csv,51,CR-DSE-2013,PDF p.21 Cuadro 2,36941,yes
+transport_legs.csv,52,CR-DSE-2013,PDF p.21 Cuadro 2,161489,yes
+transport_legs.csv,53,CR-DSE-2013,PDF p.21 Cuadro 2,5292,yes
+transport_legs.csv,54,CR-DSE-2013,PDF p.21 Cuadro 2,10566,yes
+transport_legs.csv,55,CR-RTV-2021,PDF p.19,58.999,yes
+transport_legs.csv,56,CR-RTV-2021,PDF p.19,46.880,yes
+transport_legs.csv,57,CR-RTV-2021,PDF p.19,7.413,yes
+transport_legs.csv,58,CR-RTV-2021,PDF p.19,12.095,yes
+transport_legs.csv,59,CR-RTV-2021,PDF p.19,12.095,yes
+transport_legs.csv,60,CR-RTV-2021,PDF p.19,15.455,yes
+transport_legs.csv,61,CR-RTV-2021,PDF p.19 and p.18,32.843,yes
+transport_legs.csv,61,CR-RTV-2021,PDF p.19 and p.18,19.773,yes
+transport_legs.csv,61,CR-RTV-2021,PDF p.19 and p.18,39.405,yes
+transport_legs.csv,61,CR-RTV-2021,PDF p.19 and p.18,7.011,yes
+transport_legs.csv,61,CR-RTV-2021,PDF p.19 and p.18,9.777,yes
+transport_legs.csv,61,CR-RTV-2021,PDF p.19 and p.18,5.205,yes
+transport_legs.csv,62,CR-RTV-2021,PDF p.19,32.843,yes
+transport_legs.csv,63,CR-RTV-2021,PDF p.19 and p.18,26.979,yes
+transport_legs.csv,63,CR-RTV-2021,PDF p.19 and p.18,42.877,yes
+transport_legs.csv,63,CR-RTV-2021,PDF p.19 and p.18,24.459,yes
+transport_legs.csv,63,CR-RTV-2021,PDF p.19 and p.18,11.108,yes
+transport_legs.csv,64,CR-RTV-2021,PDF p.19,26.979,yes
+transport_legs.csv,65,CR-RTV-2018,PDF p.42,65460,yes
+transport_legs.csv,66,CR-RTV-2018,PDF p.42,48704,yes
+transport_legs.csv,67,CR-RTV-2018,PDF p.42,7327,yes
+transport_legs.csv,68,CR-RTV-2018,PDF p.42,14773,yes
+transport_legs.csv,69,CR-RTV-2018,PDF p.42,14773,yes
+transport_legs.csv,70,CR-RTV-2018,PDF p.42,17413,yes
+transport_legs.csv,71,CR-RTV-2018,PDF p.42,32599,yes
+transport_legs.csv,72,CR-RTV-2018,PDF p.42,45876,yes
+transport_legs.csv,73,CR-DSE-2013,PDF p.35 Cuadro 10,"862,3",yes
+transport_legs.csv,74,CR-DSE-2013,PDF p.35 Cuadro 10,"1289,0",yes
+transport_legs.csv,75,CR-DSE-2013,PDF p.35 Cuadro 10,"502,9",yes
+transport_legs.csv,76,CR-DSE-2013,PDF p.35 Cuadro 10,"416,8",yes
+transport_legs.csv,77,CR-DSE-2013,PDF p.35 Cuadro 10,"424,7",yes
+transport_legs.csv,78,CR-DSE-2013,PDF p.35 Cuadro 10,"547,5",yes
+transport_legs.csv,79,CR-DSE-2013,PDF p.35 Cuadro 10,"1288,7",yes
+transport_legs.csv,80,CR-DSE-2013,PDF p.35 Cuadro 10,"713,4",yes
+transport_legs.csv,81,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,81,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,81,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,81,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,81,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,81,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,82,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,82,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,82,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,82,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,82,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,82,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,83,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,83,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,83,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,83,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,83,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,83,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,84,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,84,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,84,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,84,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,84,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,84,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,85,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,85,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,85,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,85,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,85,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,85,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,86,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,86,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,86,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,86,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,86,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,86,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,87,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,87,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,87,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,87,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,87,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,87,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,88,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,88,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,88,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,88,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,88,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,88,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,89,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,89,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,89,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,89,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,89,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,89,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,90,CR-RTV-2021,PDF p.18,759.630,yes
+transport_legs.csv,90,CR-RTV-2021,PDF p.18,80.973,yes
+transport_legs.csv,90,CR-RTV-2021,PDF p.18,2.480,yes
+transport_legs.csv,90,CR-RTV-2021,PDF p.18,2.082,yes
+transport_legs.csv,90,CR-RTV-2021,PDF p.18,642,yes
+transport_legs.csv,90,CR-RTV-2021,PDF p.18,845.807,yes
+transport_legs.csv,91,CR-RTV-2021,PDF p.18,174.367,yes
+transport_legs.csv,91,CR-RTV-2021,PDF p.18,29,yes
+transport_legs.csv,91,CR-RTV-2021,PDF p.18,139,yes
+transport_legs.csv,91,CR-RTV-2021,PDF p.18,174.535,yes
+transport_legs.csv,92,CR-RTV-2021,PDF p.18,174.367,yes
+transport_legs.csv,92,CR-RTV-2021,PDF p.18,29,yes
+transport_legs.csv,92,CR-RTV-2021,PDF p.18,139,yes
+transport_legs.csv,92,CR-RTV-2021,PDF p.18,174.535,yes
+transport_legs.csv,93,CR-RTV-2021,PDF p.18,174.367,yes
+transport_legs.csv,93,CR-RTV-2021,PDF p.18,29,yes
+transport_legs.csv,93,CR-RTV-2021,PDF p.18,139,yes
+transport_legs.csv,93,CR-RTV-2021,PDF p.18,174.535,yes
+transport_legs.csv,94,CR-RTV-2021,PDF p.18,54.562,yes
+transport_legs.csv,94,CR-RTV-2021,PDF p.18,118.265,yes
+transport_legs.csv,94,CR-RTV-2021,PDF p.18,473,yes
+transport_legs.csv,94,CR-RTV-2021,PDF p.18,173.306,yes
+transport_legs.csv,95,CR-RTV-2021,PDF p.18,54.562,yes
+transport_legs.csv,95,CR-RTV-2021,PDF p.18,118.265,yes
+transport_legs.csv,95,CR-RTV-2021,PDF p.18,473,yes
+transport_legs.csv,95,CR-RTV-2021,PDF p.18,173.306,yes
+transport_legs.csv,96,CR-RTV-2021,PDF p.18,54.562,yes
+transport_legs.csv,96,CR-RTV-2021,PDF p.18,118.265,yes
+transport_legs.csv,96,CR-RTV-2021,PDF p.18,473,yes
+transport_legs.csv,96,CR-RTV-2021,PDF p.18,173.306,yes
+transport_legs.csv,97,CR-RTV-2021,PDF p.18,54.562,yes
+transport_legs.csv,97,CR-RTV-2021,PDF p.18,118.265,yes
+transport_legs.csv,97,CR-RTV-2021,PDF p.18,473,yes
+transport_legs.csv,97,CR-RTV-2021,PDF p.18,173.306,yes
+transport_legs.csv,98,CR-RTV-2021,PDF p.18,54.562,yes
+transport_legs.csv,98,CR-RTV-2021,PDF p.18,118.265,yes
+transport_legs.csv,98,CR-RTV-2021,PDF p.18,473,yes
+transport_legs.csv,98,CR-RTV-2021,PDF p.18,173.306,yes
+transport_legs.csv,99,CR-RTV-2021,PDF p.18,11.518,yes
+transport_legs.csv,99,CR-RTV-2021,PDF p.18,6.308,yes
+transport_legs.csv,99,CR-RTV-2021,PDF p.18,853,yes
+transport_legs.csv,99,CR-RTV-2021,PDF p.18,42,yes
+transport_legs.csv,99,CR-RTV-2021,PDF p.18,18.723,yes
+transport_legs.csv,100,CR-RTV-2021,PDF p.18,11.518,yes
+transport_legs.csv,100,CR-RTV-2021,PDF p.18,6.308,yes
+transport_legs.csv,100,CR-RTV-2021,PDF p.18,853,yes
+transport_legs.csv,100,CR-RTV-2021,PDF p.18,42,yes
+transport_legs.csv,100,CR-RTV-2021,PDF p.18,18.723,yes
+transport_legs.csv,101,CR-RTV-2021,PDF p.18,11.518,yes
+transport_legs.csv,101,CR-RTV-2021,PDF p.18,6.308,yes
+transport_legs.csv,101,CR-RTV-2021,PDF p.18,853,yes
+transport_legs.csv,101,CR-RTV-2021,PDF p.18,42,yes
+transport_legs.csv,101,CR-RTV-2021,PDF p.18,18.723,yes
+transport_legs.csv,102,CR-RTV-2021,PDF p.18,11.518,yes
+transport_legs.csv,102,CR-RTV-2021,PDF p.18,6.308,yes
+transport_legs.csv,102,CR-RTV-2021,PDF p.18,853,yes
+transport_legs.csv,102,CR-RTV-2021,PDF p.18,42,yes
+transport_legs.csv,102,CR-RTV-2021,PDF p.18,18.723,yes
+transport_legs.csv,103,CR-RTV-2021,PDF p.18,11.518,yes
+transport_legs.csv,103,CR-RTV-2021,PDF p.18,6.308,yes
+transport_legs.csv,103,CR-RTV-2021,PDF p.18,853,yes
+transport_legs.csv,103,CR-RTV-2021,PDF p.18,42,yes
+transport_legs.csv,103,CR-RTV-2021,PDF p.18,18.723,yes
+transport_legs.csv,104,CR-RTV-2021,PDF p.18,24.450,yes
+transport_legs.csv,104,CR-RTV-2021,PDF p.18,11.108,yes
+transport_legs.csv,104,CR-RTV-2021,PDF p.18,24.459,yes
+transport_legs.csv,105,CR-RTV-2021,PDF p.18,24.450,yes
+transport_legs.csv,105,CR-RTV-2021,PDF p.18,11.108,yes
+transport_legs.csv,105,CR-RTV-2021,PDF p.18,24.459,yes
+transport_legs.csv,106,CR-RTV-2021,PDF p.18,24.450,yes
+transport_legs.csv,106,CR-RTV-2021,PDF p.18,11.108,yes
+transport_legs.csv,106,CR-RTV-2021,PDF p.18,24.459,yes
+transport_legs.csv,107,CR-RTV-2021,PDF p.18,8.727,yes
+transport_legs.csv,107,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,108,CR-RTV-2021,PDF p.18,8.727,yes
+transport_legs.csv,108,CR-RTV-2021,PDF p.18,8.731,yes
+transport_legs.csv,109,CR-RTV-2021,PDF p.18,9.761,yes
+transport_legs.csv,109,CR-RTV-2021,PDF p.18,6.982,yes
+transport_legs.csv,109,CR-RTV-2021,PDF p.18,5.204,yes
+transport_legs.csv,109,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,109,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,109,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,110,CR-RTV-2021,PDF p.18,9.761,yes
+transport_legs.csv,110,CR-RTV-2021,PDF p.18,6.982,yes
+transport_legs.csv,110,CR-RTV-2021,PDF p.18,5.204,yes
+transport_legs.csv,110,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,110,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,110,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,111,CR-RTV-2021,PDF p.18,9.761,yes
+transport_legs.csv,111,CR-RTV-2021,PDF p.18,6.982,yes
+transport_legs.csv,111,CR-RTV-2021,PDF p.18,5.204,yes
+transport_legs.csv,111,CR-RTV-2021,PDF p.18,9.777,yes
+transport_legs.csv,111,CR-RTV-2021,PDF p.18,7.011,yes
+transport_legs.csv,111,CR-RTV-2021,PDF p.18,5.205,yes
+transport_legs.csv,112,CR-DSE-2013,PDF p.26 Cuadro 5,"58,3%",yes
+transport_legs.csv,112,CR-DSE-2013,PDF p.26 Cuadro 5,"39,3%",yes
+transport_legs.csv,113,CR-DSE-2013,PDF p.26 Cuadro 5,"2,4%",yes
+transport_legs.csv,114,CR-DSE-2013,PDF p.26 Cuadro 5,"36,2%",yes
+transport_legs.csv,114,CR-DSE-2013,PDF p.26 Cuadro 5,"40,7%",yes
+transport_legs.csv,115,CR-DSE-2013,PDF p.26 Cuadro 5,"22,9%",yes
+transport_legs.csv,116,CR-DSE-2013,PDF p.26 Cuadro 5,"36,2%",yes
+transport_legs.csv,116,CR-DSE-2013,PDF p.26 Cuadro 5,"13,6%",yes
+transport_legs.csv,117,CR-DSE-2013,PDF p.26 Cuadro 5,"49,4%",yes
+transport_legs.csv,118,CR-DSE-2013,PDF p.26 Cuadro 5,"44,85%",yes
+transport_legs.csv,118,CR-DSE-2013,PDF p.26 Cuadro 5,"19,38%",yes
+transport_legs.csv,119,CR-DSE-2013,PDF p.26 Cuadro 5,"30,81%",yes
+transport_legs.csv,120,CR-DSE-2013,PDF p.36 Cuadro 11,"51,38",yes
+transport_legs.csv,120,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,120,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,120,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,120,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,121,CR-DSE-2013,PDF p.31 conversion lines,51.42,yes
+transport_legs.csv,121,CR-DSE-2013,PDF p.31 conversion lines,51.56,yes
+transport_legs.csv,121,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,121,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,121,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,121,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,122,CR-DSE-2013,PDF p.36 Cuadro 11,"51,38",yes
+transport_legs.csv,122,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,122,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,123,CR-DSE-2013,PDF p.31 conversion lines,47.32,yes
+transport_legs.csv,123,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,123,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,124,CR-DSE-2013,PDF p.36 Cuadro 11,"44,59",yes
+transport_legs.csv,124,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,124,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,124,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,124,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,125,CR-DSE-2013,PDF p.31 conversion lines,48.09,yes
+transport_legs.csv,125,CR-DSE-2013,PDF p.31 conversion lines,37.02,yes
+transport_legs.csv,125,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,125,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,125,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,125,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,126,CR-DSE-2013,PDF p.36 Cuadro 11,"44,59",yes
+transport_legs.csv,126,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,126,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,127,CR-DSE-2013,PDF p.31 conversion lines,52.49,yes
+transport_legs.csv,127,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,127,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,128,CR-DSE-2013,PDF p.36 Cuadro 11,"74,82",yes
+transport_legs.csv,128,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,128,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,128,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,128,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,129,CR-DSE-2013,PDF p.31 conversion lines,66.78,yes
+transport_legs.csv,129,CR-DSE-2013,PDF p.31 conversion lines,82.48,yes
+transport_legs.csv,129,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,129,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,129,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,129,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,130,CR-DSE-2013,PDF p.36 Cuadro 11,"50,76",yes
+transport_legs.csv,130,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,130,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,130,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,130,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,131,CR-DSE-2013,PDF p.31 conversion lines,52.02,yes
+transport_legs.csv,131,CR-DSE-2013,PDF p.31 conversion lines,46.28,yes
+transport_legs.csv,131,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,131,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,131,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,131,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,132,CR-DSE-2013,PDF p.36 Cuadro 11,"50,76",yes
+transport_legs.csv,132,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,132,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,133,CR-DSE-2013,PDF p.31 conversion lines,50.96,yes
+transport_legs.csv,133,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,133,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,134,CR-DSE-2013,PDF p.36 Cuadro 11,"41,58",yes
+transport_legs.csv,134,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,134,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,134,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,134,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,135,CR-DSE-2013,PDF p.31 conversion lines,43.99,yes
+transport_legs.csv,135,CR-DSE-2013,PDF p.31 conversion lines,31.90,yes
+transport_legs.csv,135,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,135,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,135,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,135,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,136,CR-DSE-2013,PDF p.36 Cuadro 11,"41,58",yes
+transport_legs.csv,136,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,136,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,137,CR-DSE-2013,PDF p.31 conversion lines,42.47,yes
+transport_legs.csv,137,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,137,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,138,CR-DSE-2013,PDF p.36 Cuadro 11,"11,00",yes
+transport_legs.csv,138,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,138,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,139,CR-DSE-2013,PDF p.36 Cuadro 11,"30,28",yes
+transport_legs.csv,139,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,139,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,140,CR-ARESEP-2015,PDF p.25,"0,42",yes
+transport_legs.csv,140,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,140,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,141,CR-MINAE-BUS,PDF p.20,0.55,yes
+transport_legs.csv,141,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,141,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,142,CR-DSE-2013,PDF p.36 Cuadro 11,"30,28",yes
+transport_legs.csv,142,CR-BEN2022,PDF p.41 Tabla 4,967 799 496.00,yes
+transport_legs.csv,142,CR-BEN2022,PDF p.41 Tabla 4,34 584.99,yes
+transport_legs.csv,143,CR-MINAE-BUS,PDF p.20,0.92,yes
+transport_legs.csv,144,CR-PNE-2015,PDF p.107,13 y 14,yes
+transport_legs.csv,144,CR-BEN2022,PDF p.41 Tabla 4,635 349 517.00,yes
+transport_legs.csv,144,CR-BEN2022,PDF p.41 Tabla 4,657 103 729.00,yes
+transport_legs.csv,144,CR-BEN2022,PDF p.41 Tabla 4,21 305.96,yes
+transport_legs.csv,144,CR-BEN2022,PDF p.41 Tabla 4,22 192.75,yes
+transport_legs.csv,159,CR-DSE-2013,PDF p.25 Cuadro 4,"1,5",yes
+transport_legs.csv,160,CR-DSE-2013,PDF p.25 Cuadro 4,"1,6",yes
+transport_legs.csv,161,CR-DSE-2013,PDF p.25 Cuadro 4,"1,1",yes
+transport_legs.csv,162,CR-DSE-2013,PDF p.25 Cuadro 4,"1,2",yes
+transport_legs.csv,163,CR-DSE-2013,PDF p.25 Cuadro 4,"1,9",yes
+transport_legs.csv,165,CR-DSE-2013,PDF p.25 Cuadro 4,"1,5",yes
+transport_legs.csv,167,CR-MINAE-BUS,PDF p.20,3.71,yes
+transport_legs.csv,168,CR-DSE-2013,PDF p.26 section 4.2.1,"11,16",yes
+transport_legs.csv,170,CR-DSE-2013,PDF p.26 section 4.2.1,"1,86",yes
+transport_bottom_up.csv,6,CR-BEN2022,PDF p.57 row 33-a,"34,439.70",yes
+transport_bottom_up.csv,7,CR-BEN2022,PDF p.57 row 33-a,"21,305.96",yes
+transport_bottom_up.csv,7,CR-BEN2022,PDF p.57 row 33-a,"22,192.76",yes
+transport_bottom_up.csv,8,CR-BEN2022,PDF p.57 row 33-a,"1,446.56",yes
+transport_bottom_up.csv,9,CR-BEN2022,PDF p.57 row 33-a,0.00,yes
